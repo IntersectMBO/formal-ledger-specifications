@@ -11,20 +11,20 @@ module Test.Examples.MultiSigV2.Datum where
 
 open import Tactic.Derive.DecEq
 
-data Label : Set where
-  Holding : Label
-  Collecting : ℕ -> ℕ -> ℕ -> List ℕ -> Label
-unquoteDecl DecEq-Label = derive-DecEq
-  ((quote Label , DecEq-Label) ∷ [])
+data Datum : Set where
+  Holding : Datum
+  Collecting : ℕ -> ℕ -> ℕ -> List ℕ -> Datum
+unquoteDecl DecEq-Datum = derive-DecEq
+  ((quote Datum , DecEq-Datum) ∷ [])
 
-data Input : Set where
-  Propose : ℕ -> ℕ -> ℕ -> Input
-  Add     : ℕ -> Input
-  Pay     : Input
-  Cancel  : Input
-  Cleanup : Input
-unquoteDecl DecEq-Input = derive-DecEq
-  ((quote Input , DecEq-Input) ∷ [])
+data Redeemer : Set where
+  Propose : ℕ -> ℕ -> ℕ -> Redeemer
+  Add     : ℕ -> Redeemer
+  Pay     : Redeemer
+  Cancel  : Redeemer
+  Stop    : Redeemer
+unquoteDecl DecEq-Redeemer = derive-DecEq
+  ((quote Redeemer , DecEq-Redeemer) ∷ [])
 
-MultiSigData = Label ⊎ Input
+MultiSigData = Datum ⊎ Redeemer
 ```

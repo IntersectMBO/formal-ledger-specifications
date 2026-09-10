@@ -17,18 +17,18 @@ import Data.Vec.Relation.Binary.Pointwise.Inductive as Vec
 
 open import Data.Rational.Base
 
-data Label : Set where
- -- Holding : Label
-  Always : ℚ -> ℕ -> Label 
-unquoteDecl DecEq-Label = derive-DecEq
-  ((quote Label , DecEq-Label) ∷ [])
+data Datum : Set where
+ -- Holding : Datum
+  Always : ℚ -> ℕ -> Datum 
+unquoteDecl DecEq-Datum = derive-DecEq
+  ((quote Datum , DecEq-Datum) ∷ [])
 
-data Input : Set where
-  Update   : ℕ -> ℚ -> Input
-  Exchange : ℕ -> ℕ -> Input
-  Close    : Input
-unquoteDecl DecEq-Input = derive-DecEq
-  ((quote Input , DecEq-Input) ∷ [])
+data Redeemer : Set where
+  Update   : ℕ -> ℚ -> Redeemer
+  Exchange : ℕ -> ℕ -> Redeemer
+  Stop     : Redeemer
+unquoteDecl DecEq-Redeemer = derive-DecEq
+  ((quote Redeemer , DecEq-Redeemer) ∷ [])
 
-DExData = Label ⊎ Input
+DExData = Datum ⊎ Redeemer
 ```

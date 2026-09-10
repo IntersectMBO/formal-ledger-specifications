@@ -11,21 +11,21 @@ module Test.Examples.MultiSig.Datum where
 
 open import Tactic.Derive.DecEq
 
-data Label : Set where
-  Holding : Label
-  Collecting : ℕ -> ℕ -> ℕ -> List ℕ -> Label
-unquoteDecl DecEq-Label = derive-DecEq
-  ((quote Label , DecEq-Label) ∷ [])
+data Datum : Set where
+  Holding : Datum
+  Collecting : ℕ -> ℕ -> ℕ -> List ℕ -> Datum
+unquoteDecl DecEq-Datum = derive-DecEq
+  ((quote Datum , DecEq-Datum) ∷ [])
 
-data Input : Set where
+data Redeemer : Set where
   -- Propose: Ada amount, Target Wallet, Slot Deadline
-  Propose : ℕ -> ℕ -> ℕ -> Input
+  Propose : ℕ -> ℕ -> ℕ -> Redeemer
   --  Add: Wallet signature to add
-  Add     : ℕ -> Input
-  Pay     : Input
-  Cancel  : Input
-unquoteDecl DecEq-Input = derive-DecEq
-  ((quote Input , DecEq-Input) ∷ [])
+  Add     : ℕ -> Redeemer
+  Pay     : Redeemer
+  Cancel  : Redeemer
+unquoteDecl DecEq-Redeemer = derive-DecEq
+  ((quote Redeemer , DecEq-Redeemer) ∷ [])
 
-MultiSigData = Label ⊎ Input
+MultiSigData = Datum ⊎ Redeemer
 ```
