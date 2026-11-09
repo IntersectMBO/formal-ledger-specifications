@@ -126,18 +126,3 @@ for native tokens is currently incomplete. As such, the example
 currently exchanges Ada for Ada. When multiple assets can be used,
 the code can be easily modified to fulfill its full purpose.
 
-
-```agda
-import Test.Examples.MultiSigV2.Datum
-import Test.Examples.MultiSigV2.Validator
-import Test.Examples.MultiSigV2.Test.Trace
-```
-
-The second implementation of "MultiSig" is, at its core, the same
-contract, but with some modifications made to aid the effort of
-proving properties of the validator. Many of these changes were
-primarily made in order to better integrate with the Thread Token
-mechanism necessary for certain properties of UTxO-based smart
-contracts. Due to similar problems to the distributed exchange,
-tokens are not currently fully functional, so for now, it can
-be viewed as an alternative implementation of the same specification.
