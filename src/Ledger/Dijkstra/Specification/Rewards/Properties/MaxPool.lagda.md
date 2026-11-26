@@ -314,7 +314,7 @@ gives the same result as no cap.
 
 ```agda
   module _ (l : ℚ) (σ pledge : UnitInterval)
-           (h : fromUnitInterval σ ⊓ (1 / (1 ⊔ noptₚ)) ⦃ nonZero-max-1 noptₚ ⦄
+           (h : fromUnitInterval σ ⊓ z0 ⦃ nonZero-max-1 noptₚ ⦄
                 ℚ.≤ fromUnitInterval pledge * l) where
     maxPool-nonbinding : ∀ rewardPot
       → maxPool a0ₚ noptₚ (just l) rewardPot σ pledge ≡ maxPool a0ₚ noptₚ nothing rewardPot σ pledge
@@ -323,6 +323,34 @@ gives the same result as no cap.
 ```agda
     maxPool-nonbinding rewardPot =
       rewardℕ-cong (just l) nothing rewardPot σ σ pledge (ℚ.p≤q⇒p⊓q≡p h)
+```
+-->
+
+### Binding cap
+
+Dually, a leverage cap `l` binds whenever `l` times the relative pledge is at
+most the relative stake capped at the saturation point `z0`.  Once the cap
+binds, the reward pot no longer depends on the relative stake at all.
+
+```agda
+  module _ (l : ℚ) (pledge : UnitInterval) {σ₁ σ₂ : UnitInterval}
+           (h₁ : fromUnitInterval pledge * l
+                 ℚ.≤ fromUnitInterval σ₁ ⊓ z0 ⦃ nonZero-max-1 noptₚ ⦄)
+           (h₂ : fromUnitInterval pledge * l
+                 ℚ.≤ fromUnitInterval σ₂ ⊓ z0 ⦃ nonZero-max-1 noptₚ ⦄) where
+    maxPool-binding : ∀ rewardPot
+      → maxPool a0ₚ noptₚ (just l) rewardPot σ₁ pledge
+        ≡ maxPool a0ₚ noptₚ (just l) rewardPot σ₂ pledge
+```
+<!--
+```agda
+    maxPool-binding rewardPot =
+      rewardℕ-cong (just l) (just l) rewardPot σ₁ σ₂ pledge
+        (begin
+           (fromUnitInterval σ₁ ⊓ z0) ⊓ (fromUnitInterval pledge * l)  ≡⟨ ℚ.p≥q⇒p⊓q≡q h₁ ⟩
+           fromUnitInterval pledge * l                                 ≡⟨ ℚ.p≥q⇒p⊓q≡q h₂ ⟨
+           (fromUnitInterval σ₂ ⊓ z0) ⊓ (fromUnitInterval pledge * l)  ∎)
+      where open ≡-Reasoning
 ```
 -->
 
@@ -433,8 +461,8 @@ change the result.
 
 ```agda
   module _ (σ₁ σ₂ : UnitInterval)
-           (h₁ : (1 / (1 ⊔ noptₚ)) ⦃ nonZero-max-1 noptₚ ⦄ ℚ.≤ fromUnitInterval σ₁)
-           (h₂ : (1 / (1 ⊔ noptₚ)) ⦃ nonZero-max-1 noptₚ ⦄ ℚ.≤ fromUnitInterval σ₂) where
+           (h₁ : z0 ⦃ nonZero-max-1 noptₚ ⦄ ℚ.≤ fromUnitInterval σ₁)
+           (h₂ : z0 ⦃ nonZero-max-1 noptₚ ⦄ ℚ.≤ fromUnitInterval σ₂) where
     maxPool-saturated : ∀ maxLeverageFactor rewardPot pledge
       → maxPool a0ₚ noptₚ maxLeverageFactor rewardPot σ₁ pledge
         ≡ maxPool a0ₚ noptₚ maxLeverageFactor rewardPot σ₂ pledge
