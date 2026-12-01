@@ -32,7 +32,8 @@ open import Data.Integer.Properties as Int
         ; m-n≡m⊖n; +-inverseˡ)
 
 open import Relation.Binary             using (IsEquivalence)
-open import Data.List.Relation.Unary.Any using (here)
+open import stdlib.Data.List using (all-false⇒∃∈)
+open import stdlib.Data.Maybe using (>>=-nothingˡ; >>=-nothingʳ; maybe-nothing)
 
 open import Algebra.Morphism              using (module MonoidMorphisms; IsMagmaHomomorphism)
 open import Algebra.Definitions.RawMagma +-rawMagma using () renaming (_,_ to _,≤_)
@@ -249,36 +250,6 @@ module _ {txb : TxBody} {utxo : UTxO} where
 -- a redeemer, so with no redeemers there is nothing to run, and evaluation
 -- succeeds.
 
-all-false⇒∈ : ∀ {A : Type} {p : A → Bool} {xs : List A} → all p xs ≡ false → ∃[ x ] x ∈ˡ xs
-all-false⇒∈ {xs = []} ()
-all-false⇒∈ {xs = x ∷ _} _ = x , here refl
-
-bind-nothing : ∀ {A B : Type} (m : Maybe A) {k : A → Maybe B}
-  → (∀ a → k a ≡ nothing) → (m >>= k) ≡ nothing
-bind-nothing nothing  _ = refl
-bind-nothing (just a) h = h a
-
-nothing-bind : ∀ {A B : Type} {m : Maybe A} {k : A → Maybe B} → m ≡ nothing → (m >>= k) ≡ nothing
-nothing-bind refl = refl
-
-maybe-nothing : ∀ {X Y : Type} (m : Maybe X) {f : X → Maybe Y}
-  → (∀ a → f a ≡ nothing) → maybe {B = λ _ → Maybe Y} f nothing m ≡ nothing
-maybe-nothing nothing  _ = refl
-maybe-nothing (just a) h = h a
-
-lookupᵐ?-∉ : ∀ {A B : Type} ⦃ _ : DecEq A ⦄ {m : A ⇀ B} {x : A} ⦃ d : (x ∈ dom (m ˢ)) ⁇ ⦄
-  → x ∉ dom (m ˢ) → lookupᵐ? m x ⦃ d ⦄ ≡ nothing
-lookupᵐ?-∉ ⦃ d = ⁇ no _ ⦄  _  = refl
-lookupᵐ?-∉ ⦃ d = ⁇ yes p ⦄ ¬p = ⊥-elim (¬p p)
-
-opaque
-  unfolding setToList
-
-  ∈-setToList-mapPartial : ∀ {A B : Type} {f : A → Maybe B} {X : ℙ A} {y : B}
-    → y ∈ˡ setToList (mapPartial f X) → ∃[ x ] x ∈ X × f x ≡ just y
-  ∈-setToList-mapPartial {f = f} {X} y∈ =
-    from ∈-mapPartial (from (proj₂ (finiteness (mapPartial f X))) y∈)
-
 module _ {pp : PParams} {tx : Tx} {utxo : UTxO} where
   open Tx tx using (wits); open TxWitnesses wits using (txrdmrs)
 
@@ -293,12 +264,15 @@ module _ {pp : PParams} {tx : Tx} {utxo : UTxO} where
 
     toScriptInput-∅ : txrdmrs ˢ ≡ ∅ → ∀ a → toScriptInput pp tx utxo a ≡ nothing
     toScriptInput-∅ rdmrs∅ (sp , c) =
-      bind-nothing (credentialToP2Script utxo tx c) λ _ →
-        nothing-bind (indexedRdmrs-∅ rdmrs∅ sp)
+      >>=-nothingʳ (credentialToP2Script utxo tx c) λ _ →
+        >>=-nothingˡ (indexedRdmrs-∅ rdmrs∅ sp)
 
     failed-scripts-have-redeemers :
       evalP2Scripts (collectP2ScriptsWithContext pp tx utxo) ≡ false → txrdmrs ˢ ≢ ∅
-    failed-scripts-have-redeemers evalFalse rdmrs∅ = let (y , y∈) = all-false⇒∈ {xs = collectP2ScriptsWithContext pp tx utxo} evalFalse in let (a , _ , fa≡) = ∈-setToList-mapPartial {f = toScriptInput pp tx utxo} {X = credsNeeded utxo (Tx.body tx)} y∈ in case trans (sym fa≡) (toScriptInput-∅ rdmrs∅ a) of λ ()
+    failed-scripts-have-redeemers evalFalse rdmrs∅ =
+      let (y , y∈) = all-false⇒∃∈ {xs = collectP2ScriptsWithContext pp tx utxo} evalFalse in
+      let (a , _ , fa≡) = from (∈-mapPartial {f = toScriptInput pp tx utxo}) (from ∈-setToList y∈) in
+      case trans (sym fa≡) (toScriptInput-∅ rdmrs∅ a) of λ ()
 
 
 module _
