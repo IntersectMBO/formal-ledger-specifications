@@ -244,8 +244,10 @@ module _ {txb : TxBody} {utxo : UTxO} where
     collateral-coin-preserved eq λ key∈remaining key∈returned →
       collateralOuts-disjoint fresh (res-comp-domᵐ key∈remaining) key∈returned
 
--- A transaction whose phase-2 scripts fail has redeemers: a script is
--- collected only when its purpose points at a redeemer.
+-- A transaction whose phase-2 scripts fail has redeemers:
+-- collectP2ScriptsWithContext lists a script to run only when its purpose has
+-- a redeemer, so with no redeemers there is nothing to run, and evaluation
+-- succeeds.
 
 all-false⇒∈ : ∀ {A : Type} {p : A → Bool} {xs : List A} → all p xs ≡ false → ∃[ x ] x ∈ˡ xs
 all-false⇒∈ {xs = []} ()
