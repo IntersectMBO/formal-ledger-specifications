@@ -298,7 +298,7 @@ d_DecEq'45'Tag_22
 -- Ledger.Conway.Specification.Transaction.TransactionStructure
 d_TransactionStructure_24 = ()
 data T_TransactionStructure_24
-  = C_constructor_3802 MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
+  = C_constructor_3808 MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
                        MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
                        MAlonzo.Code.Ledger.Core.Specification.Crypto.T_isHashableSet_10
                        MAlonzo.Code.Ledger.Core.Specification.Epoch.T_GlobalConstants_296
@@ -495,7 +495,7 @@ d_DecEq'45'Ix_1358 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Ix_1358 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v5
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.DecEq-TxId
 d_DecEq'45'TxId_1360 ::
@@ -503,7 +503,7 @@ d_DecEq'45'TxId_1360 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'TxId_1360 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v6
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v6
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.adHashingScheme
 d_adHashingScheme_1362 ::
@@ -511,7 +511,7 @@ d_adHashingScheme_1362 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_isHashableSet_10
 d_adHashingScheme_1362 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v7
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v7
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.THash
 d_THash_1366 :: T_TransactionStructure_24 -> ()
@@ -553,7 +553,7 @@ d_globalConstants_1376 ::
   MAlonzo.Code.Ledger.Core.Specification.Epoch.T_GlobalConstants_296
 d_globalConstants_1376 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v8
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v8
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.ActiveSlotCoeff
 d_ActiveSlotCoeff_1380 ::
@@ -690,7 +690,7 @@ d_cryptoStructure_1418 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_CryptoStructure_140
 d_cryptoStructure_1418 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v9
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 -> coe v9
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.Dec-isSigned
 d_Dec'45'isSigned_1422 ::
@@ -1855,7 +1855,7 @@ d_epochStructure_1796 ::
   MAlonzo.Code.Ledger.Core.Specification.Epoch.T_EpochStructure_22
 d_epochStructure_1796 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
         -> coe v10
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._+ᵉ_
@@ -2882,7 +2882,7 @@ d_scriptStructure_2068 ::
   MAlonzo.Code.Ledger.Conway.Specification.Script.Base.T_ScriptStructure_286
 d_scriptStructure_2068 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
         -> coe v11
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._≤ᵉᵘ_
@@ -4571,7 +4571,7 @@ d_govParams_2538 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_GovParams_1474
 d_govParams_2538 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
         -> coe v12
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.DecEq-UpdT
@@ -4635,7 +4635,7 @@ d_tokenAlgebra_2556 ::
   MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.T_TokenAlgebra_14
 d_tokenAlgebra_2556 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
         -> coe v13
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._∙_
@@ -5064,7 +5064,7 @@ d_cong_2668 = erased
 d_txidBytes_2670 :: T_TransactionStructure_24 -> AgdaAny -> AgdaAny
 d_txidBytes_2670 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
         -> coe v14
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Hashable-ScriptIntegrity
@@ -5073,7 +5073,7 @@ d_Hashable'45'ScriptIntegrity_2672 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_Hashable'45'ScriptIntegrity_2672 v0
   = case coe v0 of
-      C_constructor_3802 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
+      C_constructor_3808 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15
         -> coe v15
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.govStructure
@@ -5831,9 +5831,9 @@ d_UTxOOf_3444 v0 = coe d_UTxOOf_3438 (coe v0)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody
 d_TxBody_3446 a0 = ()
 data T_TxBody_3446
-  = C_constructor_3520 [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+  = C_constructor_3524 [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
                        [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-                       [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+                       [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] (Maybe Integer)
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 AgdaAny
                        [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
                        Integer MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
@@ -5842,278 +5842,285 @@ data T_TxBody_3446
                        [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
                        (Maybe AgdaAny) (Maybe Integer) AgdaAny [AgdaAny] (Maybe AgdaAny)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txIns
-d_txIns_3484 ::
+d_txIns_3486 ::
   T_TxBody_3446 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_txIns_3484 v0
+d_txIns_3486 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.refInputs
-d_refInputs_3486 ::
+d_refInputs_3488 ::
   T_TxBody_3446 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_refInputs_3486 v0
+d_refInputs_3488 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.collateralInputs
-d_collateralInputs_3488 ::
+d_collateralInputs_3490 ::
   T_TxBody_3446 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_collateralInputs_3488 v0
+d_collateralInputs_3490 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txOuts
-d_txOuts_3490 ::
-  T_TxBody_3446 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txOuts_3490 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.totalCollateral
+d_totalCollateral_3492 :: T_TxBody_3446 -> Maybe Integer
+d_totalCollateral_3492 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txId
-d_txId_3492 :: T_TxBody_3446 -> AgdaAny
-d_txId_3492 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txOuts
+d_txOuts_3494 ::
+  T_TxBody_3446 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_txOuts_3494 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txCerts
-d_txCerts_3494 ::
-  T_TxBody_3446 ->
-  [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_txCerts_3494 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txId
+d_txId_3496 :: T_TxBody_3446 -> AgdaAny
+d_txId_3496 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v6
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txFee
-d_txFee_3496 :: T_TxBody_3446 -> Integer
-d_txFee_3496 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txCerts
+d_txCerts_3498 ::
+  T_TxBody_3446 ->
+  [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
+d_txCerts_3498 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v7
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txWithdrawals
-d_txWithdrawals_3498 ::
-  T_TxBody_3446 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txWithdrawals_3498 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txFee
+d_txFee_3500 :: T_TxBody_3446 -> Integer
+d_txFee_3500 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v8
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txVldt
-d_txVldt_3500 ::
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txWithdrawals
+d_txWithdrawals_3502 ::
   T_TxBody_3446 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txVldt_3500 v0
+d_txWithdrawals_3502 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v9
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txADhash
-d_txADhash_3502 :: T_TxBody_3446 -> Maybe AgdaAny
-d_txADhash_3502 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txVldt
+d_txVldt_3504 ::
+  T_TxBody_3446 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_txVldt_3504 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v10
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txDonation
-d_txDonation_3504 :: T_TxBody_3446 -> Integer
-d_txDonation_3504 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txADhash
+d_txADhash_3506 :: T_TxBody_3446 -> Maybe AgdaAny
+d_txADhash_3506 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v11
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txGovVotes
-d_txGovVotes_3506 ::
-  T_TxBody_3446 ->
-  [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026]
-d_txGovVotes_3506 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txDonation
+d_txDonation_3508 :: T_TxBody_3446 -> Integer
+d_txDonation_3508 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v12
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txGovProposals
-d_txGovProposals_3508 ::
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txGovVotes
+d_txGovVotes_3510 ::
   T_TxBody_3446 ->
-  [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
-d_txGovProposals_3508 v0
+  [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026]
+d_txGovVotes_3510 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v13
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txNetworkId
-d_txNetworkId_3510 :: T_TxBody_3446 -> Maybe AgdaAny
-d_txNetworkId_3510 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txGovProposals
+d_txGovProposals_3512 ::
+  T_TxBody_3446 ->
+  [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
+d_txGovProposals_3512 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v14
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.currentTreasury
-d_currentTreasury_3512 :: T_TxBody_3446 -> Maybe Integer
-d_currentTreasury_3512 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.txNetworkId
+d_txNetworkId_3514 :: T_TxBody_3446 -> Maybe AgdaAny
+d_txNetworkId_3514 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v15
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.mint
-d_mint_3514 :: T_TxBody_3446 -> AgdaAny
-d_mint_3514 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.currentTreasury
+d_currentTreasury_3516 :: T_TxBody_3446 -> Maybe Integer
+d_currentTreasury_3516 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v16
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.reqSignerHashes
-d_reqSignerHashes_3516 :: T_TxBody_3446 -> [AgdaAny]
-d_reqSignerHashes_3516 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.mint
+d_mint_3518 :: T_TxBody_3446 -> AgdaAny
+d_mint_3518 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v17
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.scriptIntegrityHash
-d_scriptIntegrityHash_3518 :: T_TxBody_3446 -> Maybe AgdaAny
-d_scriptIntegrityHash_3518 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.reqSignerHashes
+d_reqSignerHashes_3520 :: T_TxBody_3446 -> [AgdaAny]
+d_reqSignerHashes_3520 v0
   = case coe v0 of
-      C_constructor_3520 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
         -> coe v18
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxBody
-d_HasTxBody_3526 a0 a1 a2 = ()
-newtype T_HasTxBody_3526
-  = C_constructor_3536 (AgdaAny -> T_TxBody_3446)
--- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxBody.TxBodyOf
-d_TxBodyOf_3534 :: T_HasTxBody_3526 -> AgdaAny -> T_TxBody_3446
-d_TxBodyOf_3534 v0
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.TxBody.scriptIntegrityHash
+d_scriptIntegrityHash_3522 :: T_TxBody_3446 -> Maybe AgdaAny
+d_scriptIntegrityHash_3522 v0
   = case coe v0 of
-      C_constructor_3536 v1 -> coe v1
+      C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
+        -> coe v19
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxBody
+d_HasTxBody_3530 a0 a1 a2 = ()
+newtype T_HasTxBody_3530
+  = C_constructor_3540 (AgdaAny -> T_TxBody_3446)
+-- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxBody.TxBodyOf
+d_TxBodyOf_3538 :: T_HasTxBody_3530 -> AgdaAny -> T_TxBody_3446
+d_TxBodyOf_3538 v0
+  = case coe v0 of
+      C_constructor_3540 v1 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.TxBodyOf
-d_TxBodyOf_3540 :: T_HasTxBody_3526 -> AgdaAny -> T_TxBody_3446
-d_TxBodyOf_3540 v0 = coe d_TxBodyOf_3534 (coe v0)
+d_TxBodyOf_3544 :: T_HasTxBody_3530 -> AgdaAny -> T_TxBody_3446
+d_TxBodyOf_3544 v0 = coe d_TxBodyOf_3538 (coe v0)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasDCerts
-d_HasDCerts_3546 a0 a1 a2 = ()
-newtype T_HasDCerts_3546
-  = C_constructor_3556 (AgdaAny ->
+d_HasDCerts_3550 a0 a1 a2 = ()
+newtype T_HasDCerts_3550
+  = C_constructor_3560 (AgdaAny ->
                         [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358])
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasDCerts.DCertsOf
-d_DCertsOf_3554 ::
-  T_HasDCerts_3546 ->
+d_DCertsOf_3558 ::
+  T_HasDCerts_3550 ->
   AgdaAny ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_DCertsOf_3554 v0
+d_DCertsOf_3558 v0
   = case coe v0 of
-      C_constructor_3556 v1 -> coe v1
+      C_constructor_3560 v1 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.DCertsOf
-d_DCertsOf_3560 ::
-  T_HasDCerts_3546 ->
+d_DCertsOf_3564 ::
+  T_HasDCerts_3550 ->
   AgdaAny ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_DCertsOf_3560 v0 = coe d_DCertsOf_3554 (coe v0)
+d_DCertsOf_3564 v0 = coe d_DCertsOf_3558 (coe v0)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasGovProposals
-d_HasGovProposals_3566 a0 a1 a2 = ()
-newtype T_HasGovProposals_3566
-  = C_constructor_3576 (AgdaAny ->
+d_HasGovProposals_3570 a0 a1 a2 = ()
+newtype T_HasGovProposals_3570
+  = C_constructor_3580 (AgdaAny ->
                         [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106])
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasGovProposals.GovProposalsOf
-d_GovProposalsOf_3574 ::
-  T_HasGovProposals_3566 ->
+d_GovProposalsOf_3578 ::
+  T_HasGovProposals_3570 ->
   AgdaAny ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
-d_GovProposalsOf_3574 v0
+d_GovProposalsOf_3578 v0
   = case coe v0 of
-      C_constructor_3576 v1 -> coe v1
+      C_constructor_3580 v1 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.GovProposalsOf
-d_GovProposalsOf_3580 ::
-  T_HasGovProposals_3566 ->
+d_GovProposalsOf_3584 ::
+  T_HasGovProposals_3570 ->
   AgdaAny ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
-d_GovProposalsOf_3580 v0 = coe d_GovProposalsOf_3574 (coe v0)
+d_GovProposalsOf_3584 v0 = coe d_GovProposalsOf_3578 (coe v0)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasGovVotes
-d_HasGovVotes_3586 a0 a1 a2 = ()
-newtype T_HasGovVotes_3586
-  = C_constructor_3596 (AgdaAny ->
+d_HasGovVotes_3590 a0 a1 a2 = ()
+newtype T_HasGovVotes_3590
+  = C_constructor_3600 (AgdaAny ->
                         [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026])
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasGovVotes.GovVotesOf
-d_GovVotesOf_3594 ::
-  T_HasGovVotes_3586 ->
+d_GovVotesOf_3598 ::
+  T_HasGovVotes_3590 ->
   AgdaAny ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026]
-d_GovVotesOf_3594 v0
+d_GovVotesOf_3598 v0
   = case coe v0 of
-      C_constructor_3596 v1 -> coe v1
+      C_constructor_3600 v1 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.GovVotesOf
-d_GovVotesOf_3600 ::
-  T_HasGovVotes_3586 ->
+d_GovVotesOf_3604 ::
+  T_HasGovVotes_3590 ->
   AgdaAny ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026]
-d_GovVotesOf_3600 v0 = coe d_GovVotesOf_3594 (coe v0)
+d_GovVotesOf_3604 v0 = coe d_GovVotesOf_3598 (coe v0)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxId
-d_HasTxId_3606 a0 a1 a2 = ()
-newtype T_HasTxId_3606 = C_constructor_3616 (AgdaAny -> AgdaAny)
+d_HasTxId_3610 a0 a1 a2 = ()
+newtype T_HasTxId_3610 = C_constructor_3620 (AgdaAny -> AgdaAny)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxId.TxIdOf
-d_TxIdOf_3614 :: T_HasTxId_3606 -> AgdaAny -> AgdaAny
-d_TxIdOf_3614 v0
+d_TxIdOf_3618 :: T_HasTxId_3610 -> AgdaAny -> AgdaAny
+d_TxIdOf_3618 v0
   = case coe v0 of
-      C_constructor_3616 v1 -> coe v1
+      C_constructor_3620 v1 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.TxIdOf
-d_TxIdOf_3620 :: T_HasTxId_3606 -> AgdaAny -> AgdaAny
-d_TxIdOf_3620 v0 = coe d_TxIdOf_3614 (coe v0)
+d_TxIdOf_3624 :: T_HasTxId_3610 -> AgdaAny -> AgdaAny
+d_TxIdOf_3624 v0 = coe d_TxIdOf_3618 (coe v0)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasDonations-TxBody
-d_HasDonations'45'TxBody_3622 ::
+d_HasDonations'45'TxBody_3626 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-d_HasDonations'45'TxBody_3622 ~v0 = du_HasDonations'45'TxBody_3622
-du_HasDonations'45'TxBody_3622 ::
+d_HasDonations'45'TxBody_3626 ~v0 = du_HasDonations'45'TxBody_3626
+du_HasDonations'45'TxBody_3626 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-du_HasDonations'45'TxBody_3622
+du_HasDonations'45'TxBody_3626
   = coe
       MAlonzo.Code.Ledger.Prelude.Base.C_constructor_40
-      (coe (\ v0 -> d_txDonation_3504 (coe v0)))
+      (coe (\ v0 -> d_txDonation_3508 (coe v0)))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxWitnesses
-d_TxWitnesses_3624 a0 = ()
-data T_TxWitnesses_3624
-  = C_constructor_3644 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_TxWitnesses_3628 a0 = ()
+data T_TxWitnesses_3628
+  = C_constructor_3648 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
                        [MAlonzo.Code.Data.Sum.Base.T__'8846'__30] [AgdaAny]
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxWitnesses.vkSigs
-d_vkSigs_3634 ::
-  T_TxWitnesses_3624 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_vkSigs_3634 v0
+d_vkSigs_3638 ::
+  T_TxWitnesses_3628 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_vkSigs_3638 v0
   = case coe v0 of
-      C_constructor_3644 v1 v2 v3 v4 -> coe v1
+      C_constructor_3648 v1 v2 v3 v4 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxWitnesses.scripts
-d_scripts_3636 ::
-  T_TxWitnesses_3624 -> [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_scripts_3636 v0
+d_scripts_3640 ::
+  T_TxWitnesses_3628 -> [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
+d_scripts_3640 v0
   = case coe v0 of
-      C_constructor_3644 v1 v2 v3 v4 -> coe v2
+      C_constructor_3648 v1 v2 v3 v4 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxWitnesses.txdats
-d_txdats_3638 :: T_TxWitnesses_3624 -> [AgdaAny]
-d_txdats_3638 v0
+d_txdats_3642 :: T_TxWitnesses_3628 -> [AgdaAny]
+d_txdats_3642 v0
   = case coe v0 of
-      C_constructor_3644 v1 v2 v3 v4 -> coe v3
+      C_constructor_3648 v1 v2 v3 v4 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxWitnesses.txrdmrs
-d_txrdmrs_3640 ::
-  T_TxWitnesses_3624 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txrdmrs_3640 v0
+d_txrdmrs_3644 ::
+  T_TxWitnesses_3628 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_txrdmrs_3644 v0
   = case coe v0 of
-      C_constructor_3644 v1 v2 v3 v4 -> coe v4
+      C_constructor_3648 v1 v2 v3 v4 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxWitnesses.scriptsP1
-d_scriptsP1_3642 ::
-  T_TransactionStructure_24 -> T_TxWitnesses_3624 -> [AgdaAny]
-d_scriptsP1_3642 ~v0 v1 = du_scriptsP1_3642 v1
-du_scriptsP1_3642 :: T_TxWitnesses_3624 -> [AgdaAny]
-du_scriptsP1_3642 v0
+d_scriptsP1_3646 ::
+  T_TransactionStructure_24 -> T_TxWitnesses_3628 -> [AgdaAny]
+d_scriptsP1_3646 ~v0 v1 = du_scriptsP1_3646 v1
+du_scriptsP1_3646 :: T_TxWitnesses_3628 -> [AgdaAny]
+du_scriptsP1_3646 v0
   = coe
       MAlonzo.Code.Axiom.Set.du_mapPartial_604
       (MAlonzo.Code.Axiom.Set.d_th_1516
@@ -6121,137 +6128,137 @@ du_scriptsP1_3642 v0
             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Script.Base.du_toP1Script_424)
-      (d_scripts_3636 (coe v0))
+      (d_scripts_3640 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Tx
-d_Tx_3646 a0 = ()
-data T_Tx_3646
-  = C_constructor_3668 T_TxBody_3446 T_TxWitnesses_3624 Integer Bool
+d_Tx_3650 a0 = ()
+data T_Tx_3650
+  = C_constructor_3672 T_TxBody_3446 T_TxWitnesses_3628 Integer Bool
                        (Maybe AgdaAny)
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Tx.body
-d_body_3658 :: T_Tx_3646 -> T_TxBody_3446
-d_body_3658 v0
+d_body_3662 :: T_Tx_3650 -> T_TxBody_3446
+d_body_3662 v0
   = case coe v0 of
-      C_constructor_3668 v1 v2 v3 v4 v5 -> coe v1
+      C_constructor_3672 v1 v2 v3 v4 v5 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Tx.wits
-d_wits_3660 :: T_Tx_3646 -> T_TxWitnesses_3624
-d_wits_3660 v0
+d_wits_3664 :: T_Tx_3650 -> T_TxWitnesses_3628
+d_wits_3664 v0
   = case coe v0 of
-      C_constructor_3668 v1 v2 v3 v4 v5 -> coe v2
+      C_constructor_3672 v1 v2 v3 v4 v5 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Tx.txsize
-d_txsize_3662 :: T_Tx_3646 -> Integer
-d_txsize_3662 v0
+d_txsize_3666 :: T_Tx_3650 -> Integer
+d_txsize_3666 v0
   = case coe v0 of
-      C_constructor_3668 v1 v2 v3 v4 v5 -> coe v3
+      C_constructor_3672 v1 v2 v3 v4 v5 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Tx.isValid
-d_isValid_3664 :: T_Tx_3646 -> Bool
-d_isValid_3664 v0
+d_isValid_3668 :: T_Tx_3650 -> Bool
+d_isValid_3668 v0
   = case coe v0 of
-      C_constructor_3668 v1 v2 v3 v4 v5 -> coe v4
+      C_constructor_3672 v1 v2 v3 v4 v5 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.Tx.txAD
-d_txAD_3666 :: T_Tx_3646 -> Maybe AgdaAny
-d_txAD_3666 v0
+d_txAD_3670 :: T_Tx_3650 -> Maybe AgdaAny
+d_txAD_3670 v0
   = case coe v0 of
-      C_constructor_3668 v1 v2 v3 v4 v5 -> coe v5
+      C_constructor_3672 v1 v2 v3 v4 v5 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxBody-Tx
-d_HasTxBody'45'Tx_3670 ::
-  T_TransactionStructure_24 -> T_HasTxBody_3526
-d_HasTxBody'45'Tx_3670 ~v0 = du_HasTxBody'45'Tx_3670
-du_HasTxBody'45'Tx_3670 :: T_HasTxBody_3526
-du_HasTxBody'45'Tx_3670
-  = coe C_constructor_3536 (coe (\ v0 -> d_body_3658 (coe v0)))
+d_HasTxBody'45'Tx_3674 ::
+  T_TransactionStructure_24 -> T_HasTxBody_3530
+d_HasTxBody'45'Tx_3674 ~v0 = du_HasTxBody'45'Tx_3674
+du_HasTxBody'45'Tx_3674 :: T_HasTxBody_3530
+du_HasTxBody'45'Tx_3674
+  = coe C_constructor_3540 (coe (\ v0 -> d_body_3662 (coe v0)))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasFees-Tx
-d_HasFees'45'Tx_3672 ::
+d_HasFees'45'Tx_3676 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-d_HasFees'45'Tx_3672 ~v0 = du_HasFees'45'Tx_3672
-du_HasFees'45'Tx_3672 ::
+d_HasFees'45'Tx_3676 ~v0 = du_HasFees'45'Tx_3676
+du_HasFees'45'Tx_3676 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-du_HasFees'45'Tx_3672
+du_HasFees'45'Tx_3676
   = coe
       MAlonzo.Code.Ledger.Prelude.Base.C_constructor_60
-      (coe (\ v0 -> d_txFee_3496 (coe d_body_3658 (coe v0))))
+      (coe (\ v0 -> d_txFee_3500 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasDCerts-Tx
-d_HasDCerts'45'Tx_3674 ::
-  T_TransactionStructure_24 -> T_HasDCerts_3546
-d_HasDCerts'45'Tx_3674 ~v0 = du_HasDCerts'45'Tx_3674
-du_HasDCerts'45'Tx_3674 :: T_HasDCerts_3546
-du_HasDCerts'45'Tx_3674
+d_HasDCerts'45'Tx_3678 ::
+  T_TransactionStructure_24 -> T_HasDCerts_3550
+d_HasDCerts'45'Tx_3678 ~v0 = du_HasDCerts'45'Tx_3678
+du_HasDCerts'45'Tx_3678 :: T_HasDCerts_3550
+du_HasDCerts'45'Tx_3678
   = coe
-      C_constructor_3556
-      (coe (\ v0 -> d_txCerts_3494 (coe d_body_3658 (coe v0))))
+      C_constructor_3560
+      (coe (\ v0 -> d_txCerts_3498 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasGovProposals-Tx
-d_HasGovProposals'45'Tx_3676 ::
-  T_TransactionStructure_24 -> T_HasGovProposals_3566
-d_HasGovProposals'45'Tx_3676 ~v0 = du_HasGovProposals'45'Tx_3676
-du_HasGovProposals'45'Tx_3676 :: T_HasGovProposals_3566
-du_HasGovProposals'45'Tx_3676
+d_HasGovProposals'45'Tx_3680 ::
+  T_TransactionStructure_24 -> T_HasGovProposals_3570
+d_HasGovProposals'45'Tx_3680 ~v0 = du_HasGovProposals'45'Tx_3680
+du_HasGovProposals'45'Tx_3680 :: T_HasGovProposals_3570
+du_HasGovProposals'45'Tx_3680
   = coe
-      C_constructor_3576
-      (coe (\ v0 -> d_txGovProposals_3508 (coe d_body_3658 (coe v0))))
+      C_constructor_3580
+      (coe (\ v0 -> d_txGovProposals_3512 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasGovVotes-Tx
-d_HasGovVotes'45'Tx_3678 ::
-  T_TransactionStructure_24 -> T_HasGovVotes_3586
-d_HasGovVotes'45'Tx_3678 ~v0 = du_HasGovVotes'45'Tx_3678
-du_HasGovVotes'45'Tx_3678 :: T_HasGovVotes_3586
-du_HasGovVotes'45'Tx_3678
+d_HasGovVotes'45'Tx_3682 ::
+  T_TransactionStructure_24 -> T_HasGovVotes_3590
+d_HasGovVotes'45'Tx_3682 ~v0 = du_HasGovVotes'45'Tx_3682
+du_HasGovVotes'45'Tx_3682 :: T_HasGovVotes_3590
+du_HasGovVotes'45'Tx_3682
   = coe
-      C_constructor_3596
-      (coe (\ v0 -> d_txGovVotes_3506 (coe d_body_3658 (coe v0))))
+      C_constructor_3600
+      (coe (\ v0 -> d_txGovVotes_3510 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasWithdrawals-TxBody
-d_HasWithdrawals'45'TxBody_3680 ::
+d_HasWithdrawals'45'TxBody_3684 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_HasWithdrawals_194
-d_HasWithdrawals'45'TxBody_3680 ~v0
-  = du_HasWithdrawals'45'TxBody_3680
-du_HasWithdrawals'45'TxBody_3680 ::
+d_HasWithdrawals'45'TxBody_3684 ~v0
+  = du_HasWithdrawals'45'TxBody_3684
+du_HasWithdrawals'45'TxBody_3684 ::
   MAlonzo.Code.Ledger.Core.Specification.Address.T_HasWithdrawals_194
-du_HasWithdrawals'45'TxBody_3680
+du_HasWithdrawals'45'TxBody_3684
   = coe
       MAlonzo.Code.Ledger.Core.Specification.Address.C_constructor_204
-      (coe (\ v0 -> d_txWithdrawals_3498 (coe v0)))
+      (coe (\ v0 -> d_txWithdrawals_3502 (coe v0)))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasWithdrawals-Tx
-d_HasWithdrawals'45'Tx_3682 ::
+d_HasWithdrawals'45'Tx_3686 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_HasWithdrawals_194
-d_HasWithdrawals'45'Tx_3682 ~v0 = du_HasWithdrawals'45'Tx_3682
-du_HasWithdrawals'45'Tx_3682 ::
+d_HasWithdrawals'45'Tx_3686 ~v0 = du_HasWithdrawals'45'Tx_3686
+du_HasWithdrawals'45'Tx_3686 ::
   MAlonzo.Code.Ledger.Core.Specification.Address.T_HasWithdrawals_194
-du_HasWithdrawals'45'Tx_3682
+du_HasWithdrawals'45'Tx_3686
   = coe
       MAlonzo.Code.Ledger.Core.Specification.Address.C_constructor_204
-      (coe (\ v0 -> d_txWithdrawals_3498 (coe d_body_3658 (coe v0))))
+      (coe (\ v0 -> d_txWithdrawals_3502 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasTxId-Tx
-d_HasTxId'45'Tx_3684 :: T_TransactionStructure_24 -> T_HasTxId_3606
-d_HasTxId'45'Tx_3684 ~v0 = du_HasTxId'45'Tx_3684
-du_HasTxId'45'Tx_3684 :: T_HasTxId_3606
-du_HasTxId'45'Tx_3684
+d_HasTxId'45'Tx_3688 :: T_TransactionStructure_24 -> T_HasTxId_3610
+d_HasTxId'45'Tx_3688 ~v0 = du_HasTxId'45'Tx_3688
+du_HasTxId'45'Tx_3688 :: T_HasTxId_3610
+du_HasTxId'45'Tx_3688
   = coe
-      C_constructor_3616
-      (coe (\ v0 -> d_txId_3492 (coe d_body_3658 (coe v0))))
+      C_constructor_3620
+      (coe (\ v0 -> d_txId_3496 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasDonations-Tx
-d_HasDonations'45'Tx_3686 ::
+d_HasDonations'45'Tx_3690 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-d_HasDonations'45'Tx_3686 ~v0 = du_HasDonations'45'Tx_3686
-du_HasDonations'45'Tx_3686 ::
+d_HasDonations'45'Tx_3690 ~v0 = du_HasDonations'45'Tx_3690
+du_HasDonations'45'Tx_3690 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-du_HasDonations'45'Tx_3686
+du_HasDonations'45'Tx_3690
   = coe
       MAlonzo.Code.Ledger.Prelude.Base.C_constructor_40
-      (coe (\ v0 -> d_txDonation_3504 (coe d_body_3658 (coe v0))))
+      (coe (\ v0 -> d_txDonation_3508 (coe d_body_3662 (coe v0))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.getValue
-d_getValue_3688 ::
+d_getValue_3692 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-d_getValue_3688 ~v0 v1 = du_getValue_3688 v1
-du_getValue_3688 ::
+d_getValue_3692 ~v0 v1 = du_getValue_3692 v1
+du_getValue_3692 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-du_getValue_3688 v0
+du_getValue_3692 v0
   = case coe v0 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v1 v2
         -> case coe v2 of
@@ -6259,14 +6266,14 @@ du_getValue_3688 v0
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.TxOutʰ
-d_TxOut'688'_3692 :: T_TransactionStructure_24 -> ()
-d_TxOut'688'_3692 = erased
+d_TxOut'688'_3696 :: T_TransactionStructure_24 -> ()
+d_TxOut'688'_3696 = erased
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.txOutHash
-d_txOutHash_3694 ::
+d_txOutHash_3698 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txOutHash_3694 v0 v1
+d_txOutHash_3698 v0 v1
   = case coe v1 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v2 v3
         -> case coe v3 of
@@ -6298,13 +6305,13 @@ d_txOutHash_3694 v0 v1
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.getValueʰ
-d_getValue'688'_3704 ::
+d_getValue'688'_3708 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-d_getValue'688'_3704 ~v0 v1 = du_getValue'688'_3704 v1
-du_getValue'688'_3704 ::
+d_getValue'688'_3708 ~v0 v1 = du_getValue'688'_3708 v1
+du_getValue'688'_3708 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-du_getValue'688'_3704 v0
+du_getValue'688'_3708 v0
   = case coe v0 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v1 v2
         -> case coe v2 of
@@ -6312,12 +6319,12 @@ du_getValue'688'_3704 v0
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.txInsVKey
-d_txInsVKey_3708 ::
+d_txInsVKey_3712 ::
   T_TransactionStructure_24 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_txInsVKey_3708 v0 v1 v2
+d_txInsVKey_3712 v0 v1 v2
   = coe
       MAlonzo.Code.Axiom.Set.du__'8745'__732
       (coe
@@ -6351,15 +6358,15 @@ d_txInsVKey_3708 v0 v1 v2
                        MAlonzo.Code.Ledger.Core.Specification.Address.du_payCred_254
                        (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v3)))))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.scriptOuts
-d_scriptOuts_3714 ::
+d_scriptOuts_3718 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_scriptOuts_3714 ~v0 v1 = du_scriptOuts_3714 v1
-du_scriptOuts_3714 ::
+d_scriptOuts_3718 ~v0 v1 = du_scriptOuts_3718 v1
+du_scriptOuts_3718 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_scriptOuts_3714 v0
+du_scriptOuts_3718 v0
   = coe
       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_filter'7504'_1446
       (\ v1 ->
@@ -6372,12 +6379,12 @@ du_scriptOuts_3714 v0
                  (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v1)))))
       v0
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.txInsScript
-d_txInsScript_3722 ::
+d_txInsScript_3726 ::
   T_TransactionStructure_24 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_txInsScript_3722 v0 v1 v2
+d_txInsScript_3726 v0 v1 v2
   = coe
       MAlonzo.Code.Axiom.Set.du__'8745'__732
       (coe
@@ -6402,14 +6409,14 @@ d_txInsScript_3722 v0 v1 v2
          (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Set_592)
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
-            (coe du_scriptOuts_3714 (coe v2))))
+            (coe du_scriptOuts_3718 (coe v2))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.refScripts
-d_refScripts_3728 ::
+d_refScripts_3732 ::
   T_TransactionStructure_24 ->
-  T_Tx_3646 ->
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_refScripts_3728 v0 v1 v2
+d_refScripts_3732 v0 v1 v2
   = coe
       MAlonzo.Code.Axiom.Set.du_mapPartial_604
       (MAlonzo.Code.Axiom.Set.d_th_1516
@@ -6448,191 +6455,199 @@ d_refScripts_3728 v0 v1 v2
                   MAlonzo.Code.Axiom.Set.d_th_1516
                   (coe
                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-               (coe d_txIns_3484 (coe d_body_3658 (coe v1)))
-               (coe d_refInputs_3486 (coe d_body_3658 (coe v1))))))
+               (coe d_txIns_3486 (coe d_body_3662 (coe v1)))
+               (coe d_refInputs_3488 (coe d_body_3662 (coe v1))))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.collateralInputs
-d_collateralInputs_3740 ::
-  T_Tx_3646 ->
+d_collateralInputs_3744 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_collateralInputs_3740 v0 ~v1 = du_collateralInputs_3740 v0
-du_collateralInputs_3740 ::
-  T_Tx_3646 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-du_collateralInputs_3740 v0
-  = coe d_collateralInputs_3488 (coe d_body_3658 (coe v0))
+d_collateralInputs_3744 v0 ~v1 = du_collateralInputs_3744 v0
+du_collateralInputs_3744 ::
+  T_Tx_3650 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+du_collateralInputs_3744 v0
+  = coe d_collateralInputs_3490 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.currentTreasury
-d_currentTreasury_3742 ::
-  T_Tx_3646 ->
+d_currentTreasury_3746 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Maybe Integer
-d_currentTreasury_3742 v0 ~v1 = du_currentTreasury_3742 v0
-du_currentTreasury_3742 :: T_Tx_3646 -> Maybe Integer
-du_currentTreasury_3742 v0
-  = coe d_currentTreasury_3512 (coe d_body_3658 (coe v0))
+d_currentTreasury_3746 v0 ~v1 = du_currentTreasury_3746 v0
+du_currentTreasury_3746 :: T_Tx_3650 -> Maybe Integer
+du_currentTreasury_3746 v0
+  = coe d_currentTreasury_3516 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.mint
-d_mint_3744 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-d_mint_3744 v0 ~v1 = du_mint_3744 v0
-du_mint_3744 :: T_Tx_3646 -> AgdaAny
-du_mint_3744 v0 = coe d_mint_3514 (coe d_body_3658 (coe v0))
+d_mint_3748 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
+d_mint_3748 v0 ~v1 = du_mint_3748 v0
+du_mint_3748 :: T_Tx_3650 -> AgdaAny
+du_mint_3748 v0 = coe d_mint_3518 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.refInputs
-d_refInputs_3746 ::
-  T_Tx_3646 ->
+d_refInputs_3750 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_refInputs_3746 v0 ~v1 = du_refInputs_3746 v0
-du_refInputs_3746 ::
-  T_Tx_3646 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-du_refInputs_3746 v0
-  = coe d_refInputs_3486 (coe d_body_3658 (coe v0))
+d_refInputs_3750 v0 ~v1 = du_refInputs_3750 v0
+du_refInputs_3750 ::
+  T_Tx_3650 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+du_refInputs_3750 v0
+  = coe d_refInputs_3488 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.reqSignerHashes
-d_reqSignerHashes_3748 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
-d_reqSignerHashes_3748 v0 ~v1 = du_reqSignerHashes_3748 v0
-du_reqSignerHashes_3748 :: T_Tx_3646 -> [AgdaAny]
-du_reqSignerHashes_3748 v0
-  = coe d_reqSignerHashes_3516 (coe d_body_3658 (coe v0))
+d_reqSignerHashes_3752 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
+d_reqSignerHashes_3752 v0 ~v1 = du_reqSignerHashes_3752 v0
+du_reqSignerHashes_3752 :: T_Tx_3650 -> [AgdaAny]
+du_reqSignerHashes_3752 v0
+  = coe d_reqSignerHashes_3520 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.scriptIntegrityHash
-d_scriptIntegrityHash_3750 ::
-  T_Tx_3646 ->
+d_scriptIntegrityHash_3754 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Maybe AgdaAny
-d_scriptIntegrityHash_3750 v0 ~v1 = du_scriptIntegrityHash_3750 v0
-du_scriptIntegrityHash_3750 :: T_Tx_3646 -> Maybe AgdaAny
-du_scriptIntegrityHash_3750 v0
-  = coe d_scriptIntegrityHash_3518 (coe d_body_3658 (coe v0))
+d_scriptIntegrityHash_3754 v0 ~v1 = du_scriptIntegrityHash_3754 v0
+du_scriptIntegrityHash_3754 :: T_Tx_3650 -> Maybe AgdaAny
+du_scriptIntegrityHash_3754 v0
+  = coe d_scriptIntegrityHash_3522 (coe d_body_3662 (coe v0))
+-- Ledger.Conway.Specification.Transaction.TransactionStructure._._.totalCollateral
+d_totalCollateral_3756 ::
+  T_Tx_3650 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Maybe Integer
+d_totalCollateral_3756 v0 ~v1 = du_totalCollateral_3756 v0
+du_totalCollateral_3756 :: T_Tx_3650 -> Maybe Integer
+du_totalCollateral_3756 v0
+  = coe d_totalCollateral_3492 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txADhash
-d_txADhash_3752 ::
-  T_Tx_3646 ->
+d_txADhash_3758 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Maybe AgdaAny
-d_txADhash_3752 v0 ~v1 = du_txADhash_3752 v0
-du_txADhash_3752 :: T_Tx_3646 -> Maybe AgdaAny
-du_txADhash_3752 v0
-  = coe d_txADhash_3502 (coe d_body_3658 (coe v0))
+d_txADhash_3758 v0 ~v1 = du_txADhash_3758 v0
+du_txADhash_3758 :: T_Tx_3650 -> Maybe AgdaAny
+du_txADhash_3758 v0
+  = coe d_txADhash_3506 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txCerts
-d_txCerts_3754 ::
-  T_Tx_3646 ->
+d_txCerts_3760 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_txCerts_3754 v0 ~v1 = du_txCerts_3754 v0
-du_txCerts_3754 ::
-  T_Tx_3646 ->
+d_txCerts_3760 v0 ~v1 = du_txCerts_3760 v0
+du_txCerts_3760 ::
+  T_Tx_3650 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-du_txCerts_3754 v0 = coe d_txCerts_3494 (coe d_body_3658 (coe v0))
+du_txCerts_3760 v0 = coe d_txCerts_3498 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txDonation
-d_txDonation_3756 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
-d_txDonation_3756 v0 ~v1 = du_txDonation_3756 v0
-du_txDonation_3756 :: T_Tx_3646 -> Integer
-du_txDonation_3756 v0
-  = coe d_txDonation_3504 (coe d_body_3658 (coe v0))
+d_txDonation_3762 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
+d_txDonation_3762 v0 ~v1 = du_txDonation_3762 v0
+du_txDonation_3762 :: T_Tx_3650 -> Integer
+du_txDonation_3762 v0
+  = coe d_txDonation_3508 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txFee
-d_txFee_3758 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
-d_txFee_3758 v0 ~v1 = du_txFee_3758 v0
-du_txFee_3758 :: T_Tx_3646 -> Integer
-du_txFee_3758 v0 = coe d_txFee_3496 (coe d_body_3658 (coe v0))
+d_txFee_3764 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
+d_txFee_3764 v0 ~v1 = du_txFee_3764 v0
+du_txFee_3764 :: T_Tx_3650 -> Integer
+du_txFee_3764 v0 = coe d_txFee_3500 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txGovProposals
-d_txGovProposals_3760 ::
-  T_Tx_3646 ->
+d_txGovProposals_3766 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
-d_txGovProposals_3760 v0 ~v1 = du_txGovProposals_3760 v0
-du_txGovProposals_3760 ::
-  T_Tx_3646 ->
+d_txGovProposals_3766 v0 ~v1 = du_txGovProposals_3766 v0
+du_txGovProposals_3766 ::
+  T_Tx_3650 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106]
-du_txGovProposals_3760 v0
-  = coe d_txGovProposals_3508 (coe d_body_3658 (coe v0))
+du_txGovProposals_3766 v0
+  = coe d_txGovProposals_3512 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txGovVotes
-d_txGovVotes_3762 ::
-  T_Tx_3646 ->
+d_txGovVotes_3768 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026]
-d_txGovVotes_3762 v0 ~v1 = du_txGovVotes_3762 v0
-du_txGovVotes_3762 ::
-  T_Tx_3646 ->
+d_txGovVotes_3768 v0 ~v1 = du_txGovVotes_3768 v0
+du_txGovVotes_3768 ::
+  T_Tx_3650 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVote_1026]
-du_txGovVotes_3762 v0
-  = coe d_txGovVotes_3506 (coe d_body_3658 (coe v0))
+du_txGovVotes_3768 v0
+  = coe d_txGovVotes_3510 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txId
-d_txId_3764 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-d_txId_3764 v0 ~v1 = du_txId_3764 v0
-du_txId_3764 :: T_Tx_3646 -> AgdaAny
-du_txId_3764 v0 = coe d_txId_3492 (coe d_body_3658 (coe v0))
+d_txId_3770 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
+d_txId_3770 v0 ~v1 = du_txId_3770 v0
+du_txId_3770 :: T_Tx_3650 -> AgdaAny
+du_txId_3770 v0 = coe d_txId_3496 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txIns
-d_txIns_3766 ::
-  T_Tx_3646 ->
+d_txIns_3772 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_txIns_3766 v0 ~v1 = du_txIns_3766 v0
-du_txIns_3766 ::
-  T_Tx_3646 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-du_txIns_3766 v0 = coe d_txIns_3484 (coe d_body_3658 (coe v0))
+d_txIns_3772 v0 ~v1 = du_txIns_3772 v0
+du_txIns_3772 ::
+  T_Tx_3650 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+du_txIns_3772 v0 = coe d_txIns_3486 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txNetworkId
-d_txNetworkId_3768 ::
-  T_Tx_3646 ->
+d_txNetworkId_3774 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Maybe AgdaAny
-d_txNetworkId_3768 v0 ~v1 = du_txNetworkId_3768 v0
-du_txNetworkId_3768 :: T_Tx_3646 -> Maybe AgdaAny
-du_txNetworkId_3768 v0
-  = coe d_txNetworkId_3510 (coe d_body_3658 (coe v0))
+d_txNetworkId_3774 v0 ~v1 = du_txNetworkId_3774 v0
+du_txNetworkId_3774 :: T_Tx_3650 -> Maybe AgdaAny
+du_txNetworkId_3774 v0
+  = coe d_txNetworkId_3514 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txOuts
-d_txOuts_3770 ::
-  T_Tx_3646 ->
+d_txOuts_3776 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txOuts_3770 v0 ~v1 = du_txOuts_3770 v0
-du_txOuts_3770 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_txOuts_3770 v0 = coe d_txOuts_3490 (coe d_body_3658 (coe v0))
+d_txOuts_3776 v0 ~v1 = du_txOuts_3776 v0
+du_txOuts_3776 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_txOuts_3776 v0 = coe d_txOuts_3494 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txVldt
-d_txVldt_3772 ::
-  T_Tx_3646 ->
+d_txVldt_3778 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txVldt_3772 v0 ~v1 = du_txVldt_3772 v0
-du_txVldt_3772 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_txVldt_3772 v0 = coe d_txVldt_3500 (coe d_body_3658 (coe v0))
+d_txVldt_3778 v0 ~v1 = du_txVldt_3778 v0
+du_txVldt_3778 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_txVldt_3778 v0 = coe d_txVldt_3504 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._._.txWithdrawals
-d_txWithdrawals_3774 ::
-  T_Tx_3646 ->
+d_txWithdrawals_3780 ::
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txWithdrawals_3774 v0 ~v1 = du_txWithdrawals_3774 v0
-du_txWithdrawals_3774 ::
-  T_Tx_3646 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_txWithdrawals_3774 v0
-  = coe d_txWithdrawals_3498 (coe d_body_3658 (coe v0))
+d_txWithdrawals_3780 v0 ~v1 = du_txWithdrawals_3780 v0
+du_txWithdrawals_3780 ::
+  T_Tx_3650 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_txWithdrawals_3780 v0
+  = coe d_txWithdrawals_3502 (coe d_body_3662 (coe v0))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.txscripts
-d_txscripts_3776 ::
+d_txscripts_3782 ::
   T_TransactionStructure_24 ->
-  T_Tx_3646 ->
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_txscripts_3776 v0 v1 v2
+d_txscripts_3782 v0 v1 v2
   = coe
       MAlonzo.Code.Axiom.Set.du__'8746'__708
       (coe
          MAlonzo.Code.Axiom.Set.d_th_1516
          (coe
             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-      (coe d_scripts_3636 (coe d_wits_3660 (coe v1)))
-      (coe d_refScripts_3728 (coe v0) (coe v1) (coe v2))
+      (coe d_scripts_3640 (coe d_wits_3664 (coe v1)))
+      (coe d_refScripts_3732 (coe v0) (coe v1) (coe v2))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.lookupScriptHash
-d_lookupScriptHash_3786 ::
+d_lookupScriptHash_3792 ::
   T_TransactionStructure_24 ->
   AgdaAny ->
-  T_Tx_3646 ->
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Maybe MAlonzo.Code.Data.Sum.Base.T__'8846'__30
-d_lookupScriptHash_3786 v0 v1 v2 v3
+d_lookupScriptHash_3792 v0 v1 v2 v3
   = coe
       MAlonzo.Code.Axiom.Set.Map.du_lookup'7504''63'_2058
       (coe
          MAlonzo.Code.Axiom.Set.d_th_1516
          (coe
             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-      (coe du_m_3798 (coe v0) (coe v2) (coe v3)) (coe v1)
+      (coe du_m_3804 (coe v0) (coe v2) (coe v3)) (coe v1)
       (coe
          MAlonzo.Code.Class.Decidable.Core.du_'8263''178'__102
          (coe
@@ -6651,21 +6666,21 @@ d_lookupScriptHash_3786 v0 v1 v2 v3
                MAlonzo.Code.Axiom.Set.Rel.du_dom_358 v4
                (coe
                   MAlonzo.Code.Axiom.Set.Map.du__'738'_580
-                  (coe du_m_3798 (coe v0) (coe v2) (coe v3))))))
+                  (coe du_m_3804 (coe v0) (coe v2) (coe v3))))))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure._.m
-d_m_3798 ::
+d_m_3804 ::
   T_TransactionStructure_24 ->
   AgdaAny ->
-  T_Tx_3646 ->
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_m_3798 v0 ~v1 v2 v3 = du_m_3798 v0 v2 v3
-du_m_3798 ::
+d_m_3804 v0 ~v1 v2 v3 = du_m_3804 v0 v2 v3
+du_m_3804 ::
   T_TransactionStructure_24 ->
-  T_Tx_3646 ->
+  T_Tx_3650 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_m_3798 v0 v1 v2
+du_m_3804 v0 v1 v2
   = coe
       MAlonzo.Code.Ledger.Prelude.du_setToMap_24
       (coe
@@ -6692,12 +6707,12 @@ du_m_3798 v0 v1 v2
                         MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                         (coe d_scriptStructure_2068 (coe v0))))))
             (coe (\ v3 -> v3)))
-         (d_txscripts_3776 (coe v0) (coe v1) (coe v2)))
+         (d_txscripts_3782 (coe v0) (coe v1) (coe v2)))
 -- Ledger.Conway.Specification.Transaction.TransactionStructure.HasCoin-TxOut
-d_HasCoin'45'TxOut_3800 ::
+d_HasCoin'45'TxOut_3806 ::
   T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-d_HasCoin'45'TxOut_3800 v0
+d_HasCoin'45'TxOut_3806 v0
   = coe
       MAlonzo.Code.Ledger.Prelude.HasCoin.C_constructor_20
       (coe
