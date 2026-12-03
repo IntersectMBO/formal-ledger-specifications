@@ -42,6 +42,7 @@ open import Ledger.Dijkstra.Specification.Script.Validation txs abs
 open import Ledger.Dijkstra.Specification.Fees using (scriptsCost)
 
 open import Data.Maybe using (fromMaybe)
+import Data.List as L
 import Data.List.Relation.Unary.All as List
 import Data.List.Relation.Unary.AllPairs as List
 import Data.List.Relation.Unary.Any as List
@@ -235,7 +236,10 @@ private
 
 ```agda
 outs : Tx ℓ  → UTxO
-outs tx = mapKeys (TxIdOf tx ,_) (TxOutsOf tx)
+outs tx = mapKeys (TxIdOf tx ,_) (fromListᵐ (L.zip indices (TxOutsOf tx)))
+  where
+    indices : List Ix
+    indices = L.applyUpTo natToIx (length (TxOutsOf tx))
 
 balance : UTxO → Value
 balance utxo = ∑[ x ← mapValues txOutToValue utxo ] x
@@ -471,11 +475,11 @@ data _⊢_⇀⦇_,SUBUTXO⦈_ : SubUTxOEnv → UTxOState → SubLevelTx → UTxO
     ∙ SpendInputsOf txSub ⊆ dom (UTxOOf s₀) -- (3)
     ∙ inInterval (SlotOf Γ) (ValidIntervalOf txSub)
     ∙ coin (MintedValueOf txSub) ≡ 0
-    ∙ ∀[ (_ , o) ∈ ∣ TxOutsOf txSub ∣ ]
+    ∙ ∀[ o ∈ fromList (TxOutsOf txSub) ]
        (inject ((UTxOOverhead + utxoEntrySize o) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue o)
-    ∙ ∀[ (_ , o) ∈ ∣ TxOutsOf txSub ∣ ] (serializedSize (txOutToValue o) ≤ maxValSize (PParamsOf Γ))
-    ∙ ∀[ (a , _) ∈ range (TxOutsOf txSub) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize) a)
-    ∙ ∀[ (a , _) ∈ range (TxOutsOf txSub) ] (netId a ≡ NetworkId)
+    ∙ ∀[ o ∈ fromList (TxOutsOf txSub) ] (serializedSize (txOutToValue o) ≤ maxValSize (PParamsOf Γ))
+    ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txSub) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize) a)
+    ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txSub) ] (netId a ≡ NetworkId)
     ∙ MaybeNetworkIdOf txSub ~ just NetworkId
     ∙ CurrentTreasuryOf txSub ~ just (TreasuryOf Γ)
       ────────────────────────────────
@@ -531,11 +535,11 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState 
     ∙ ((RedeemersOf txTop ˢ ≢ ∅) ⊎ (List.Any (λ txSub → RedeemersOf txSub ˢ ≢ ∅) (SubTransactionsOf txTop))
         → collateralCheck (PParamsOf Γ) txTop (UTxOOf Γ))
     ∙ lengthˢ (CollateralInputsOf txTop) ≤ (PParamsOf Γ) .maxCollateralInputs
-    ∙ ∀[ (_ , o) ∈ ∣ TxOutsOf txTop ∣ ]
+    ∙ ∀[ o ∈ fromList (TxOutsOf txTop) ]
          (inject ((UTxOOverhead + utxoEntrySize o) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue o)
-    ∙ ∀[ (_ , o) ∈ ∣ TxOutsOf txTop ∣ ] (serializedSize (txOutToValue o) ≤ maxValSize (PParamsOf Γ))
-    ∙ ∀[ (a , _) ∈ range (TxOutsOf txTop) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize)) a
-    ∙ ∀[ (a , _) ∈ range (TxOutsOf txTop) ] (netId a ≡ NetworkId)
+    ∙ ∀[ o ∈ fromList (TxOutsOf txTop) ] (serializedSize (txOutToValue o) ≤ maxValSize (PParamsOf Γ))
+    ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txTop) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize)) a
+    ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txTop) ] (netId a ≡ NetworkId)
     ∙ MaybeNetworkIdOf txTop ~ just NetworkId
     ∙ CurrentTreasuryOf txTop  ~ just (TreasuryOf Γ)
     ∙ Γ ⊢ _ ⇀⦇ txTop ,UTXOS⦈ _

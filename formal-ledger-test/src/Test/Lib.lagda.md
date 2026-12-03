@@ -106,8 +106,9 @@ createInitUtxoState (suc wallet) value = createUTxO (suc wallet) (suc wallet) va
 fromList' : List (TxIn × TxOut) → UTxO
 fromList' = fromListᵐ
 
-fromListIx : List (Implementation.Ix × TxOut) → Implementation.Ix ⇀ TxOut
-fromListIx = fromListᵐ
+-- An output's index is its position in the list, so the indices given here are dropped.
+fromListIx : List (Implementation.Ix × TxOut) → List TxOut
+fromListIx = map proj₂
 
 applyScript : (Maybe D → Maybe D → Bool) → List D → Bool
 applyScript f [] = f nothing nothing
