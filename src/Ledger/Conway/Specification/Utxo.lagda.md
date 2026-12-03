@@ -27,6 +27,7 @@ design. (See also [Corduan22](#adr3).)
 {-# OPTIONS --safe #-}
 
 open import Algebra              using (CommutativeMonoid)
+open import Data.Nat             using (_∸_)
 open import Data.Nat.Properties  using (+-0-monoid)
 import Data.List as L
 import Data.Maybe as M
@@ -161,8 +162,7 @@ Here we define, among other things,
    a transaction; it maps the transaction id and each output's index (its position in
    `txOuts`{.AgdaField}, converted by `natToIx`{.AgdaField}) to the output;
 
-+  the `balance`{.AgdaFunction} function, which calculates sum total of all the coin in a
-   given UTxO;
++  the `balance`{.AgdaFunction} function, which sums the values in a UTxO;
 
 +  the `minfee`{.AgdaFunction} function, which includes the cost for reference
    scripts, calculated using the [`scriptsCost`{.AgdaFunction}][scriptsCost] function
@@ -195,6 +195,35 @@ module _ (let open Tx; open TxBody; open TxWitnesses) where opaque
                      + txscriptfee (pp .prices) (totExUnits tx)
                      + scriptsCost pp (refScriptsSize utxo tx)
 ```
+
+`collateralOuts`{.AgdaFunction} puts the collateral return, if present, at the
+index after the ordinary outputs.  Values have no subtraction, so
+`collateralBalance`{.AgdaFunction} says that the collateral inputs hold the
+return plus the ADA-only charge `collateralFees`{.AgdaFunction}; every native
+token in the collateral goes to the return.
+
+```agda
+  collateralOuts : TxBody → UTxO
+  collateralOuts txb =
+    M.maybe′ (singletonᵐ (txb .txId , natToIx (length (txb .txOuts)))) ∅ᵐ (txb .collateralReturn)
+
+  collateralFees : TxBody → UTxO → Coin
+  collateralFees txb utxo =
+    cbalance (utxo ∣ txb .collateralInputs) ∸ cbalance (collateralOuts txb)
+
+  collateralBalance : TxBody → UTxO → Type
+  collateralBalance txb utxo =
+    balance (utxo ∣ txb .collateralInputs)
+      ≡ balance (collateralOuts txb) +ᵛ inject (collateralFees txb utxo)
+```
+
+<!--
+```agda
+  instance
+    Dec-collateralBalance : ∀ {txb utxo} → collateralBalance txb utxo ⁇
+    Dec-collateralBalance = ⁇ (_ ≟ _)
+```
+-->
 
 <!--
 ```agda
