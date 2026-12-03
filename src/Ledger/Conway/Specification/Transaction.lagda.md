@@ -158,6 +158,7 @@ record TransactionStructure : Type₁ where
       refInputs            : ℙ TxIn
       collateralInputs     : ℙ TxIn
       totalCollateral      : Maybe Coin
+      collateralReturn     : Maybe TxOut
       txOuts               : List TxOut
       txId                 : TxId
       txCerts              : List DCert
