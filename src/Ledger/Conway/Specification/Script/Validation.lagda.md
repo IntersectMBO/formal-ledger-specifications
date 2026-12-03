@@ -101,23 +101,23 @@ txOutToP2Script : UTxO → Tx → TxOut → Maybe P2Script
 txOutToP2Script utxo tx = credentialToP2Script utxo tx ∘ payCred ∘ proj₁
 
 opaque
+  toScriptInput
+    : PParams → Tx → UTxO → ScriptPurpose × Credential
+    → Maybe (P2Script × List Data × ExUnits × CostModel)
+  toScriptInput pp tx utxo (sp , c) =
+    do p2s ← credentialToP2Script utxo tx c
+       (rdmr , exunits) ← indexedRdmrs tx sp
+       let data'     = maybe [_] [] (getDatum tx utxo sp) ++ rdmr ∷ [ valContext (txInfo (language p2s) pp utxo tx) sp ]
+       costModel ← lookupᵐ? (PParams.costmdls pp) (language p2s)
+       just (p2s , data' , exunits , costModel)
+
   collectP2ScriptsWithContext
     : PParams → Tx → UTxO
     → List (P2Script × List Data × ExUnits × CostModel)
   collectP2ScriptsWithContext pp tx utxo
     = setToList
-    $ mapPartial toScriptInput
+    $ mapPartial (toScriptInput pp tx utxo)
     $ credsNeeded utxo (tx .Tx.body)
-    where
-      toScriptInput
-        : ScriptPurpose × Credential
-        → Maybe (P2Script × List Data × ExUnits × CostModel)
-      toScriptInput (sp , c) =
-        do p2s ← credentialToP2Script utxo tx c
-           (rdmr , exunits) ← indexedRdmrs tx sp
-           let data'     = maybe [_] [] (getDatum tx utxo sp) ++ rdmr ∷ [ valContext (txInfo (language p2s) pp utxo tx) sp ]
-           costModel ← lookupᵐ? (PParams.costmdls pp) (language p2s)
-           just (p2s , data' , exunits , costModel)
 
 evalP2Scripts : List (P2Script × List Data × ExUnits × CostModel) → Bool
 evalP2Scripts = all (λ (s , d , eu , cm) → ¿ validP2Script cm d eu s ¿ᵇ)

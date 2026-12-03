@@ -18,6 +18,7 @@ open import Prelude; open Equivalence
 open import Ledger.Prelude hiding (≤-trans; ≤-antisym; All); open Properties
 open import Ledger.Conway.Specification.Certs govStructure
 open import Ledger.Conway.Specification.Utxo txs abs
+open import Ledger.Conway.Specification.Script.Validation txs abs
 
 open import Tactic.EquationalReasoning using (module ≡-Reasoning)
 open import Tactic.Cong using (cong!)
@@ -31,6 +32,7 @@ open import Data.Integer.Properties as Int
         ; m-n≡m⊖n; +-inverseˡ)
 
 open import Relation.Binary             using (IsEquivalence)
+open import Data.List.Relation.Unary.Any using (here)
 
 open import Algebra.Morphism              using (module MonoidMorphisms; IsMagmaHomomorphism)
 open import Algebra.Definitions.RawMagma +-rawMagma using () renaming (_,_ to _,≤_)
@@ -242,6 +244,60 @@ module _ {txb : TxBody} {utxo : UTxO} where
     collateral-coin-preserved eq λ key∈remaining key∈returned →
       collateralOuts-disjoint fresh (res-comp-domᵐ key∈remaining) key∈returned
 
+-- A transaction whose phase-2 scripts fail has redeemers: a script is
+-- collected only when its purpose points at a redeemer.
+
+all-false⇒∈ : ∀ {A : Type} {p : A → Bool} {xs : List A} → all p xs ≡ false → ∃[ x ] x ∈ˡ xs
+all-false⇒∈ {xs = []} ()
+all-false⇒∈ {xs = x ∷ _} _ = x , here refl
+
+bind-nothing : ∀ {A B : Type} (m : Maybe A) {k : A → Maybe B}
+  → (∀ a → k a ≡ nothing) → (m >>= k) ≡ nothing
+bind-nothing nothing  _ = refl
+bind-nothing (just a) h = h a
+
+nothing-bind : ∀ {A B : Type} {m : Maybe A} {k : A → Maybe B} → m ≡ nothing → (m >>= k) ≡ nothing
+nothing-bind refl = refl
+
+maybe-nothing : ∀ {X Y : Type} (m : Maybe X) {f : X → Maybe Y}
+  → (∀ a → f a ≡ nothing) → maybe {B = λ _ → Maybe Y} f nothing m ≡ nothing
+maybe-nothing nothing  _ = refl
+maybe-nothing (just a) h = h a
+
+lookupᵐ?-∉ : ∀ {A B : Type} ⦃ _ : DecEq A ⦄ {m : A ⇀ B} {x : A} ⦃ d : (x ∈ dom (m ˢ)) ⁇ ⦄
+  → x ∉ dom (m ˢ) → lookupᵐ? m x ⦃ d ⦄ ≡ nothing
+lookupᵐ?-∉ ⦃ d = ⁇ no _ ⦄  _  = refl
+lookupᵐ?-∉ ⦃ d = ⁇ yes p ⦄ ¬p = ⊥-elim (¬p p)
+
+opaque
+  unfolding setToList
+
+  ∈-setToList-mapPartial : ∀ {A B : Type} {f : A → Maybe B} {X : ℙ A} {y : B}
+    → y ∈ˡ setToList (mapPartial f X) → ∃[ x ] x ∈ X × f x ≡ just y
+  ∈-setToList-mapPartial {f = f} {X} y∈ =
+    from ∈-mapPartial (from (proj₂ (finiteness (mapPartial f X))) y∈)
+
+module _ {pp : PParams} {tx : Tx} {utxo : UTxO} where
+  open Tx tx using (wits); open TxWitnesses wits using (txrdmrs)
+
+  indexedRdmrs-∅ : txrdmrs ˢ ≡ ∅ → ∀ sp → indexedRdmrs tx sp ≡ nothing
+  indexedRdmrs-∅ rdmrs∅ sp =
+    maybe-nothing (rdptr (Tx.body tx) sp) λ ptr →
+      lookupᵐ?-∉ {m = txrdmrs} {x = ptr} λ ptr∈ →
+        ∉-∅ (subst ((ptr , proj₁ (from dom∈ ptr∈)) ∈_) rdmrs∅ (proj₂ (from dom∈ ptr∈)))
+
+  opaque
+    unfolding toScriptInput
+
+    toScriptInput-∅ : txrdmrs ˢ ≡ ∅ → ∀ a → toScriptInput pp tx utxo a ≡ nothing
+    toScriptInput-∅ rdmrs∅ (sp , c) =
+      bind-nothing (credentialToP2Script utxo tx c) λ _ →
+        nothing-bind (indexedRdmrs-∅ rdmrs∅ sp)
+
+    failed-scripts-have-redeemers :
+      evalP2Scripts (collectP2ScriptsWithContext pp tx utxo) ≡ false → txrdmrs ˢ ≢ ∅
+    failed-scripts-have-redeemers evalFalse rdmrs∅ = let (y , y∈) = all-false⇒∈ {xs = collectP2ScriptsWithContext pp tx utxo} evalFalse in let (a , _ , fa≡) = ∈-setToList-mapPartial {f = toScriptInput pp tx utxo} {X = credsNeeded utxo (Tx.body tx)} y∈ in case trans (sym fa≡) (toScriptInput-∅ rdmrs∅ a) of λ ()
+
 
 module _
   {utxo utxo' : UTxO}
@@ -291,6 +347,18 @@ module _
     noMintAda' (UTXO-inductive⋯ _ _ _ _ _ _ _ _ _ _ x _ _ _ _ _ _ _ _ _ _ _ _) = x
     noMintAda : coin mint ≡ 0
     noMintAda = noMintAda' step
+    collateralCheck' : Γ ⊢ ⟦ utxo  , fees  , deposits  , donations  ⟧ ⇀⦇ tx ,UTXO⦈
+                     ⟦ utxo' , fees' , deposits' , donations' ⟧
+               → TxWitnesses.txrdmrs (Tx.wits tx) ˢ ≢ ∅ → collateralCheck pp tx utxo
+    collateralCheck' (UTXO-inductive⋯ _ _ _ _ _ _ _ x _ _ _ _ _ _ _ _ _ _ _ _ _ _ _) = x
+    evalEq' : ∀ {s'} → Γ ⊢ ⟦ utxo , fees , deposits , donations ⟧ ⇀⦇ tx ,UTXOS⦈ s'
+            → evalP2Scripts (collectP2ScriptsWithContext pp tx utxo) ≡ isValid
+    evalEq' (Scripts-Yes (_ , e , _)) = e
+    evalEq' (Scripts-No (e , _))      = e
+    -- On the failure path the transaction has redeemers, so UTXO checked its collateral.
+    collateralBalance' : isValid ≡ false → collateralBalance txb utxo
+    collateralBalance' invalid = proj₁ $ proj₂ $ collateralCheck' step
+      $ failed-scripts-have-redeemers {pp} {tx} {utxo} (trans (evalEq' stepS) invalid)
     remDepTot : Coin
     remDepTot = getCoin deposits - ref
 
@@ -472,16 +540,20 @@ module _
 
   pov-no-scripts :  isValid ≡ false
                     →  cbalance utxo + fees + dep + donations + wdls * χ(isValid)
-                       ≡ cbalance (utxo ∣ collateralInputs ᶜ) + (fees + cbalance (utxo ∣ collateralInputs)) + dep + donations
+                       ≡ cbalance ((utxo ∣ collateralInputs ᶜ) ∪ˡ collateralOuts txb)
+                         + (fees + collateralFees txb utxo) + dep + donations
   pov-no-scripts invalid = begin
     cbalance utxo + fees + dep + donations + wdls * χ(isValid) ≡⟨ cong (λ x → cbalance utxo + fees + dep + donations + wdls * χ x) invalid ⟩
     cbalance utxo + fees + dep + donations + wdls * 0 ≡⟨ cong (cbalance utxo + fees + dep + donations +_ ) (*-zeroʳ wdls) ⟩
     cbalance utxo + fees + dep + donations + 0 ≡⟨ +-identityʳ _ ⟩
     cbalance utxo + fees + dep + donations ≡⟨ cong (λ x → x + dep + donations) $ begin
-      cbalance utxo ℕ.+ fees ≡⟨ cong (_+ fees) (split-balance collateralInputs) ⟩
-      cbalance (utxo ∣ collateralInputs ᶜ) ℕ.+ cbalance (utxo ∣ collateralInputs) ℕ.+ fees ≡t⟨⟩
-      cbalance (utxo ∣ collateralInputs ᶜ) ℕ.+ (cbalance (utxo ∣ collateralInputs) ℕ.+ fees) ≡⟨ cong (cbalance (utxo ∣ collateralInputs ᶜ) +_) (+-comm _ fees) ⟩
-      cbalance (utxo ∣ collateralInputs ᶜ) ℕ.+ (fees ℕ.+ cbalance (utxo ∣ collateralInputs)) ∎ ⟩
-    cbalance (utxo ∣ collateralInputs ᶜ) + (fees + cbalance (utxo ∣ collateralInputs)) + dep + donations
+      cbalance utxo ℕ.+ fees ≡⟨ cong (_+ fees) (collateral-coin-preserved-fresh {txb} {utxo} h' (collateralBalance' invalid)) ⟩
+      cbalance kept ℕ.+ charge ℕ.+ fees ≡t⟨⟩
+      cbalance kept ℕ.+ (charge ℕ.+ fees) ≡⟨ cong (cbalance kept +_) (+-comm charge fees) ⟩
+      cbalance kept ℕ.+ (fees ℕ.+ charge) ∎ ⟩
+    cbalance kept + (fees + charge) + dep + donations
     ∎
+    where
+    kept   = (utxo ∣ collateralInputs ᶜ) ∪ˡ collateralOuts txb
+    charge = collateralFees txb utxo
 ```
