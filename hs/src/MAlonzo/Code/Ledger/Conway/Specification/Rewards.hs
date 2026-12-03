@@ -398,250 +398,250 @@ d_treasuryCut_1510 v0
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_treasuryCut_386
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.DState
-d_DState_2076 a0 a1 = ()
+d_DState_2078 a0 a1 = ()
 -- Ledger.Conway.Specification.Rewards._.HasPools
-d_HasPools_2166 a0 a1 a2 a3 = ()
+d_HasPools_2168 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Specification.Rewards._.HasStake
-d_HasStake_2188 a0 a1 a2 a3 = ()
+d_HasStake_2190 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Specification.Rewards._.HasStakeDelegs
-d_HasStakeDelegs_2192 a0 a1 a2 a3 = ()
+d_HasStakeDelegs_2194 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Specification.Rewards._.PState
-d_PState_2210 a0 a1 = ()
+d_PState_2212 a0 a1 = ()
 -- Ledger.Conway.Specification.Rewards._.Pools
-d_Pools_2220 ::
+d_Pools_2222 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_Pools_2220 = erased
+d_Pools_2222 = erased
 -- Ledger.Conway.Specification.Rewards._.PoolsOf
-d_PoolsOf_2222 ::
+d_PoolsOf_2224 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_PoolsOf_2222 v0
+d_PoolsOf_2224 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_PoolsOf_1266
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.Rewards
-d_Rewards_2228 ::
+d_Rewards_2230 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_Rewards_2228 = erased
+d_Rewards_2230 = erased
 -- Ledger.Conway.Specification.Rewards._.Stake
-d_Stake_2232 ::
+d_Stake_2234 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_Stake_2232 = erased
+d_Stake_2234 = erased
 -- Ledger.Conway.Specification.Rewards._.StakeDelegs
-d_StakeDelegs_2234 ::
+d_StakeDelegs_2236 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_StakeDelegs_2234 = erased
+d_StakeDelegs_2236 = erased
 -- Ledger.Conway.Specification.Rewards._.StakeDelegsOf
-d_StakeDelegsOf_2236 ::
+d_StakeDelegsOf_2238 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_StakeDelegsOf_2236 v0
+d_StakeDelegsOf_2238 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_StakeDelegsOf_1330
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakeOf
-d_StakeOf_2238 ::
+d_StakeOf_2240 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStake_1306 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_StakeOf_2238 v0
+d_StakeOf_2240 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_StakeOf_1314
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakePoolParams
-d_StakePoolParams_2240 a0 a1 = ()
+d_StakePoolParams_2242 a0 a1 = ()
 -- Ledger.Conway.Specification.Rewards._.DState.rewards
-d_rewards_2346 ::
+d_rewards_2348 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_rewards_2346 v0
+d_rewards_2348 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_rewards_1434
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.DState.stakeDelegs
-d_stakeDelegs_2348 ::
+d_stakeDelegs_2350 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_stakeDelegs_2348 v0
+d_stakeDelegs_2350 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.DState.voteDelegs
-d_voteDelegs_2350 ::
+d_voteDelegs_2352 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_voteDelegs_2350 v0
+d_voteDelegs_2352 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_voteDelegs_1430
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.HasPools.PoolsOf
-d_PoolsOf_2402 ::
+d_PoolsOf_2404 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_PoolsOf_2402 v0
+d_PoolsOf_2404 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_PoolsOf_1266
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.HasStake.StakeOf
-d_StakeOf_2414 ::
+d_StakeOf_2416 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStake_1306 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_StakeOf_2414 v0
+d_StakeOf_2416 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_StakeOf_1314
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.HasStakeDelegs.StakeDelegsOf
-d_StakeDelegsOf_2418 ::
+d_StakeDelegsOf_2420 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_StakeDelegsOf_2418 v0
+d_StakeDelegsOf_2420 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_StakeDelegsOf_1330
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.PState.fPools
-d_fPools_2422 ::
+d_fPools_2424 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_fPools_2422 v0
+d_fPools_2424 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_fPools_1448
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.PState.pools
-d_pools_2424 ::
+d_pools_2426 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pools_2424 v0
+d_pools_2426 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pools_1446
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.PState.retiring
-d_retiring_2426 ::
+d_retiring_2428 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_retiring_2426 v0
+d_retiring_2428 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakePoolParams.cost
-d_cost_2430 ::
+d_cost_2432 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   Integer
-d_cost_2430 v0
+d_cost_2432 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_cost_1180 (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakePoolParams.margin
-d_margin_2432 ::
+d_margin_2434 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28
-d_margin_2432 v0
+d_margin_2434 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_margin_1182
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakePoolParams.owners
-d_owners_2434 ::
+d_owners_2436 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   [AgdaAny]
-d_owners_2434 v0
+d_owners_2436 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_owners_1178
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakePoolParams.pledge
-d_pledge_2436 ::
+d_pledge_2438 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   Integer
-d_pledge_2436 v0
+d_pledge_2438 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pledge_1184
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.StakePoolParams.rewardAccount
-d_rewardAccount_2438 ::
+d_rewardAccount_2440 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20
-d_rewardAccount_2438 v0
+d_rewardAccount_2440 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_rewardAccount_1186
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.HasDState-LState
-d_HasDState'45'LState_2456 ::
+d_HasDState'45'LState_2458 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDState_1502
-d_HasDState'45'LState_2456 ~v0 ~v1 = du_HasDState'45'LState_2456
-du_HasDState'45'LState_2456 ::
+d_HasDState'45'LState_2458 ~v0 ~v1 = du_HasDState'45'LState_2458
+du_HasDState'45'LState_2458 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDState_1502
-du_HasDState'45'LState_2456
+du_HasDState'45'LState_2458
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDState'45'LState_3036
 -- Ledger.Conway.Specification.Rewards._.HasFees-LState
-d_HasFees'45'LState_2462 ::
+d_HasFees'45'LState_2464 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-d_HasFees'45'LState_2462 ~v0 ~v1 = du_HasFees'45'LState_2462
-du_HasFees'45'LState_2462 ::
+d_HasFees'45'LState_2464 ~v0 ~v1 = du_HasFees'45'LState_2464
+du_HasFees'45'LState_2464 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-du_HasFees'45'LState_2462
+du_HasFees'45'LState_2464
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasFees'45'LState_3044
 -- Ledger.Conway.Specification.Rewards._.HasPState-LState
-d_HasPState'45'LState_2474 ::
+d_HasPState'45'LState_2476 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPState_1522
-d_HasPState'45'LState_2474 ~v0 ~v1 = du_HasPState'45'LState_2474
-du_HasPState'45'LState_2474 ::
+d_HasPState'45'LState_2476 ~v0 ~v1 = du_HasPState'45'LState_2476
+du_HasPState'45'LState_2476 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPState_1522
-du_HasPState'45'LState_2474
+du_HasPState'45'LState_2476
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasPState'45'LState_3038
 -- Ledger.Conway.Specification.Rewards._.HasUTxO-LState
-d_HasUTxO'45'LState_2478 ::
+d_HasUTxO'45'LState_2480 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_HasUTxO_3434
-d_HasUTxO'45'LState_2478 ~v0 ~v1 = du_HasUTxO'45'LState_2478
-du_HasUTxO'45'LState_2478 ::
+d_HasUTxO'45'LState_2480 ~v0 ~v1 = du_HasUTxO'45'LState_2480
+du_HasUTxO'45'LState_2480 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_HasUTxO_3434
-du_HasUTxO'45'LState_2478
+du_HasUTxO'45'LState_2480
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasUTxO'45'LState_3024
 -- Ledger.Conway.Specification.Rewards._.LState
-d_LState_2492 a0 a1 = ()
+d_LState_2494 a0 a1 = ()
 -- Ledger.Conway.Specification.Rewards._.LState.certState
-d_certState_2530 ::
+d_certState_2532 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466
-d_certState_2530 v0
+d_certState_2532 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2998
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.LState.govSt
-d_govSt_2532 ::
+d_govSt_2534 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_govSt_2532 v0
+d_govSt_2534 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
       (coe v0)
 -- Ledger.Conway.Specification.Rewards._.LState.utxoSt
-d_utxoSt_2534 ::
+d_utxoSt_2536 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
-d_utxoSt_2534 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
+d_utxoSt_2536 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2994
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.nonZero-max-1
 d_nonZero'45'max'45'1_2740 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer -> MAlonzo.Code.Data.Nat.Base.T_NonZero_112
 d_nonZero'45'max'45'1_2740 ~v0 ~v1 v2
   = du_nonZero'45'max'45'1_2740 v2
@@ -651,7 +651,7 @@ du_nonZero'45'max'45'1_2740 v0
   = coe seq (coe v0) (coe MAlonzo.Code.Data.Nat.Base.du_nonZero_124)
 -- Ledger.Conway.Specification.Rewards.nonZero-1/n
 d_nonZero'45'1'47'n_2748 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Data.Nat.Base.T_NonZero_112 ->
   MAlonzo.Code.Data.Nat.Base.T_NonZero_112
@@ -667,7 +667,7 @@ du_nonZero'45'1'47'n_2748 v0
 -- Ledger.Conway.Specification.Rewards.nonZero-1+max0-x
 d_nonZero'45'1'43'max0'45'x_2756 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Data.Rational.Base.T_ℚ_6 ->
   MAlonzo.Code.Data.Nat.Base.T_NonZero_112
 d_nonZero'45'1'43'max0'45'x_2756 ~v0 ~v1 v2
@@ -728,7 +728,7 @@ du_nonZero'45'1'43'max0'45'x_2756 v0
 -- Ledger.Conway.Specification.Rewards.maxPool
 d_maxPool_2760 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -744,7 +744,7 @@ du_maxPool_2760 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards._.a0
 d_a0_2774 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -764,7 +764,7 @@ du_a0_2774 v0
 -- Ledger.Conway.Specification.Rewards._.1+a0
 d_1'43'a0_2776 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -783,7 +783,7 @@ du_1'43'a0_2776 v0
 -- Ledger.Conway.Specification.Rewards._.nopt
 d_nopt_2778 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -801,7 +801,7 @@ du_nopt_2778 v0
 -- Ledger.Conway.Specification.Rewards._.z0
 d_z0_2782 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -820,7 +820,7 @@ du_z0_2782 v0 v1
 -- Ledger.Conway.Specification.Rewards._.stake'
 d_stake''_2784 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -841,7 +841,7 @@ du_stake''_2784 v0 v1
 -- Ledger.Conway.Specification.Rewards._.pledge'
 d_pledge''_2786 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -862,7 +862,7 @@ du_pledge''_2786 v0 v1
 -- Ledger.Conway.Specification.Rewards._.rewardℚ
 d_rewardℚ_2792 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -909,7 +909,7 @@ du_rewardℚ_2792 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards._.rewardℕ
 d_rewardℕ_2794 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -929,7 +929,7 @@ du_rewardℕ_2794 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards.mkApparentPerformance
 d_mkApparentPerformance_2796 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
   Integer -> Integer -> MAlonzo.Code.Data.Rational.Base.T_ℚ_6
 d_mkApparentPerformance_2796 ~v0 ~v1 v2 v3 v4
@@ -947,7 +947,7 @@ du_mkApparentPerformance_2796 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.ratioBlocks
 d_ratioBlocks_2812 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
   Integer ->
   Integer ->
@@ -966,7 +966,7 @@ du_ratioBlocks_2812 v0 v1
 -- Ledger.Conway.Specification.Rewards.rewardOwners
 d_rewardOwners_2814 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1018,7 +1018,7 @@ du_rewardOwners_2814 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards._.ratioStake
 d_ratioStake_2828 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1041,7 +1041,7 @@ du_ratioStake_2828 v0 v1
 -- Ledger.Conway.Specification.Rewards._.cost
 d_cost_2830 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1056,7 +1056,7 @@ du_cost_2830 v0
 -- Ledger.Conway.Specification.Rewards._.margin
 d_margin_2832 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1075,7 +1075,7 @@ du_margin_2832 v0
 -- Ledger.Conway.Specification.Rewards.rewardMember
 d_rewardMember_2834 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1126,7 +1126,7 @@ du_rewardMember_2834 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards._.ratioStake
 d_ratioStake_2848 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1149,7 +1149,7 @@ du_ratioStake_2848 v0 v1
 -- Ledger.Conway.Specification.Rewards._.cost
 d_cost_2850 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1164,7 +1164,7 @@ du_cost_2850 v0
 -- Ledger.Conway.Specification.Rewards._.margin
 d_margin_2852 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
@@ -1183,7 +1183,7 @@ du_margin_2852 v0
 -- Ledger.Conway.Specification.Rewards.rewardOnePool
 d_rewardOnePool_2854 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1237,7 +1237,7 @@ du_rewardOnePool_2854 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
 -- Ledger.Conway.Specification.Rewards._.mkRelativeStake
 d_mkRelativeStake_2878 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1262,7 +1262,7 @@ du_mkRelativeStake_2878 v0 v1
 -- Ledger.Conway.Specification.Rewards._.owners
 d_owners_2882 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1291,7 +1291,7 @@ du_owners_2882 v0
 -- Ledger.Conway.Specification.Rewards._.ownerStake
 d_ownerStake_2884 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1360,7 +1360,7 @@ du_ownerStake_2884 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.pledge
 d_pledge_2886 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1382,7 +1382,7 @@ du_pledge_2886 v0
 -- Ledger.Conway.Specification.Rewards._.maxP
 d_maxP_2888 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1425,7 +1425,7 @@ du_maxP_2888 v0 v1 v2 v3 v4 v5 v6
 -- Ledger.Conway.Specification.Rewards._.poolReward
 d_poolReward_2890 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1464,7 +1464,7 @@ du_poolReward_2890 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
 -- Ledger.Conway.Specification.Rewards._.stakeMap[_]
 d_stakeMap'91'_'93'_2894 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1509,7 +1509,7 @@ du_stakeMap'91'_'93'_2894 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11
 -- Ledger.Conway.Specification.Rewards._.memberRewards
 d_memberRewards_2898 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1572,7 +1572,7 @@ du_memberRewards_2898 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
 -- Ledger.Conway.Specification.Rewards._.ownersRewards
 d_ownersRewards_2902 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
   Integer ->
@@ -1614,7 +1614,7 @@ du_ownersRewards_2902 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
 -- Ledger.Conway.Specification.Rewards.poolStake
 d_poolStake_2904 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -1685,13 +1685,13 @@ du_poolStake_2904 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards.BlocksMade
 d_BlocksMade_2912 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_BlocksMade_2912 = erased
 -- Ledger.Conway.Specification.Rewards.uncurryᵐ
 d_uncurry'7504'_2924 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   () ->
   () ->
   () ->
@@ -1718,7 +1718,7 @@ du_uncurry'7504'_2924 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.lookup'
 d_lookup''_2938 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   () ->
   () ->
   () ->
@@ -1788,7 +1788,7 @@ du_lookup''_2938 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards._.joinˢ
 d_join'738'_2948 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   () ->
   () ->
   () ->
@@ -1810,7 +1810,7 @@ du_join'738'_2948
 -- Ledger.Conway.Specification.Rewards._.domain'
 d_domain''_2950 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   () ->
   () ->
   () ->
@@ -1862,7 +1862,7 @@ du_domain''_2950 v0
 -- Ledger.Conway.Specification.Rewards.reward
 d_reward_2960 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -1888,7 +1888,7 @@ du_reward_2960 v0 v1 v2 v3 v4 v5 v6 v7
 -- Ledger.Conway.Specification.Rewards._.active
 d_active_2980 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -1928,7 +1928,7 @@ du_active_2980 v0 v1
 -- Ledger.Conway.Specification.Rewards._.Σ_/total
 d_Σ_'47'total_2984 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -1974,7 +1974,7 @@ du_Σ_'47'total_2984 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.Σ_/active
 d_Σ_'47'active_2990 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2020,7 +2020,7 @@ du_Σ_'47'active_2990 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.N
 d_N_2996 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2052,7 +2052,7 @@ du_N_2996 v0 v1
 -- Ledger.Conway.Specification.Rewards._.mkPoolData
 d_mkPoolData_3000 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2114,7 +2114,7 @@ du_mkPoolData_3000 v0 v1 v2 v3 v4 v5
 -- Ledger.Conway.Specification.Rewards._.pdata
 d_pdata_3008 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2143,7 +2143,7 @@ du_pdata_3008 v0 v1 v2 v3 v4
 -- Ledger.Conway.Specification.Rewards._.f
 d_f_3010 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2189,7 +2189,7 @@ du_f_3010 v0 v1 v2 v3 v4 v5 v6
 -- Ledger.Conway.Specification.Rewards._.results
 d_results_3020 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2244,7 +2244,7 @@ du_results_3020 v0 v1 v2 v3 v4 v5 v6 v7
 -- Ledger.Conway.Specification.Rewards._.rewards
 d_rewards_3022 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Integer ->
@@ -2413,7 +2413,7 @@ d_pools_3078 v0
 -- Ledger.Conway.Specification.Rewards.HasStake-Snapshot
 d_HasStake'45'Snapshot_3082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStake_1306
 d_HasStake'45'Snapshot_3082 ~v0 ~v1 = du_HasStake'45'Snapshot_3082
 du_HasStake'45'Snapshot_3082 ::
@@ -2425,7 +2425,7 @@ du_HasStake'45'Snapshot_3082
 -- Ledger.Conway.Specification.Rewards.HasStakeDelegs-Snapshot
 d_HasStakeDelegs'45'Snapshot_3084 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322
 d_HasStakeDelegs'45'Snapshot_3084 ~v0 ~v1
   = du_HasStakeDelegs'45'Snapshot_3084
@@ -2438,7 +2438,7 @@ du_HasStakeDelegs'45'Snapshot_3084
 -- Ledger.Conway.Specification.Rewards.HasPools-Snapshot
 d_HasPools'45'Snapshot_3086 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
 d_HasPools'45'Snapshot_3086 ~v0 ~v1 = du_HasPools'45'Snapshot_3086
 du_HasPools'45'Snapshot_3086 ::
@@ -2450,7 +2450,7 @@ du_HasPools'45'Snapshot_3086
 -- Ledger.Conway.Specification.Rewards.HasCast-Snapshot
 d_HasCast'45'Snapshot_3088 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'Snapshot_3088 ~v0 ~v1 = du_HasCast'45'Snapshot_3088
 du_HasCast'45'Snapshot_3088 ::
@@ -2492,7 +2492,7 @@ du_HasCast'45'Snapshot_3088
                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                            (coe
                               (MAlonzo.RTE.QName
-                                 (2232 :: Integer) (11784521472326443595 :: Integer)
+                                 (2234 :: Integer) (11784521472326443595 :: Integer)
                                  "Ledger.Conway.Specification.Rewards._.Stake"
                                  (MAlonzo.RTE.Fixity MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
@@ -2527,7 +2527,7 @@ du_HasCast'45'Snapshot_3088
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (2234 :: Integer) (11784521472326443595 :: Integer)
+                                    (2236 :: Integer) (11784521472326443595 :: Integer)
                                     "Ledger.Conway.Specification.Rewards._.StakeDelegs"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2563,7 +2563,7 @@ du_HasCast'45'Snapshot_3088
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (2220 :: Integer) (11784521472326443595 :: Integer)
+                                       (2222 :: Integer) (11784521472326443595 :: Integer)
                                        "Ledger.Conway.Specification.Rewards._.Pools"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2573,7 +2573,7 @@ du_HasCast'45'Snapshot_3088
 -- Ledger.Conway.Specification.Rewards.getStakeCred
 d_getStakeCred_3090 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Maybe
     MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20
@@ -2597,7 +2597,7 @@ du_getStakeCred_3090 v0
 -- Ledger.Conway.Specification.Rewards.stakeDistr
 d_stakeDistr_3094 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
@@ -2649,7 +2649,7 @@ du_stakeDistr_3094 v0 v1 v2 v3
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (2232 :: Integer) (11784521472326443595 :: Integer)
+                                    (2234 :: Integer) (11784521472326443595 :: Integer)
                                     "Ledger.Conway.Specification.Rewards._.Stake"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2685,7 +2685,7 @@ du_stakeDistr_3094 v0 v1 v2 v3
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (2234 :: Integer) (11784521472326443595 :: Integer)
+                                       (2236 :: Integer) (11784521472326443595 :: Integer)
                                        "Ledger.Conway.Specification.Rewards._.StakeDelegs"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2722,7 +2722,7 @@ du_stakeDistr_3094 v0 v1 v2 v3
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (2220 :: Integer) (11784521472326443595 :: Integer)
+                                          (2222 :: Integer) (11784521472326443595 :: Integer)
                                           "Ledger.Conway.Specification.Rewards._.Pools"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2741,7 +2741,7 @@ du_stakeDistr_3094 v0 v1 v2 v3
 -- Ledger.Conway.Specification.Rewards._.pools
 d_pools_3106 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
@@ -2757,7 +2757,7 @@ du_pools_3106 v0
 -- Ledger.Conway.Specification.Rewards._.utxoBalance
 d_utxoBalance_3108 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
@@ -2772,7 +2772,7 @@ du_utxoBalance_3108 ::
   Integer
 du_utxoBalance_3108 v0 v1 v2
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_cbalance_2590
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_cbalance_2598
       (coe v0)
       (coe
          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du__'8739''94'''__1462
@@ -2804,7 +2804,7 @@ du_utxoBalance_3108 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.activeDelegs
 d_activeDelegs_3114 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
@@ -2881,7 +2881,7 @@ du_activeDelegs_3114 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.activeRewards
 d_activeRewards_3116 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
@@ -2932,7 +2932,7 @@ du_activeRewards_3116 v0 v1 v2
 -- Ledger.Conway.Specification.Rewards._.activeStake
 d_activeStake_3118 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
@@ -3003,7 +3003,7 @@ d_SnapshotsOf_3162 v0 = coe d_SnapshotsOf_3156 (coe v0)
 -- Ledger.Conway.Specification.Rewards.HasFees-Snapshots
 d_HasFees'45'Snapshots_3164 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
 d_HasFees'45'Snapshots_3164 ~v0 ~v1 = du_HasFees'45'Snapshots_3164
 du_HasFees'45'Snapshots_3164 ::
@@ -3015,7 +3015,7 @@ du_HasFees'45'Snapshots_3164
 -- Ledger.Conway.Specification.Rewards.HasCast-Snapshots
 d_HasCast'45'Snapshots_3166 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'Snapshots_3166 ~v0 ~v1 = du_HasCast'45'Snapshots_3166
 du_HasCast'45'Snapshots_3166 ::

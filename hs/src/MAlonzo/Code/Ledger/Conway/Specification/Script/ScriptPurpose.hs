@@ -157,93 +157,93 @@ d_stake_1712 v0
   = coe
       MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124 (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.DCert
-d_DCert_2060 a0 = ()
+d_DCert_2062 a0 = ()
 -- Ledger.Conway.Specification.Script.ScriptPurpose.ScriptPurpose
-d_ScriptPurpose_2434 a0 = ()
-data T_ScriptPurpose_2434
-  = C_Cert_2436 MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 |
-    C_Rwrd_2438 MAlonzo.Code.Ledger.Core.Specification.Address.T_RewardAddress_116 |
-    C_Mint_2440 AgdaAny |
-    C_Spend_2442 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 |
-    C_Vote_2444 MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVoter_1002 |
-    C_Propose_2446 MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106
+d_ScriptPurpose_2436 a0 = ()
+data T_ScriptPurpose_2436
+  = C_Cert_2438 MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 |
+    C_Rwrd_2440 MAlonzo.Code.Ledger.Core.Specification.Address.T_RewardAddress_116 |
+    C_Mint_2442 AgdaAny |
+    C_Spend_2444 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 |
+    C_Vote_2446 MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVoter_1002 |
+    C_Propose_2448 MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo
-d_TxInfo_2448 a0 = ()
-data T_TxInfo_2448
-  = C_constructor_2494 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-                       MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 AgdaAny AgdaAny
+d_TxInfo_2450 a0 = ()
+data T_TxInfo_2450
+  = C_constructor_2496 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+                       [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] AgdaAny AgdaAny
                        [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 AgdaAny
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 [AgdaAny] [AgdaAny] AgdaAny
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.realizedInputs
-d_realizedInputs_2472 ::
-  T_TxInfo_2448 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_realizedInputs_2472 v0
+d_realizedInputs_2474 ::
+  T_TxInfo_2450 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_realizedInputs_2474 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v1
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txOuts
-d_txOuts_2474 ::
-  T_TxInfo_2448 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txOuts_2474 v0
+d_txOuts_2476 ::
+  T_TxInfo_2450 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+d_txOuts_2476 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v2
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.fee
-d_fee_2476 :: T_TxInfo_2448 -> AgdaAny
-d_fee_2476 v0
+d_fee_2478 :: T_TxInfo_2450 -> AgdaAny
+d_fee_2478 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v3
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.mint
-d_mint_2478 :: T_TxInfo_2448 -> AgdaAny
-d_mint_2478 v0
+d_mint_2480 :: T_TxInfo_2450 -> AgdaAny
+d_mint_2480 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v4
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txCerts
-d_txCerts_2480 ::
-  T_TxInfo_2448 ->
+d_txCerts_2482 ::
+  T_TxInfo_2450 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_txCerts_2480 v0
+d_txCerts_2482 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v5
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txWithdrawals
-d_txWithdrawals_2482 ::
-  T_TxInfo_2448 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txWithdrawals_2482 v0
+d_txWithdrawals_2484 ::
+  T_TxInfo_2450 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_txWithdrawals_2484 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v6
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v6
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txPOSIXTimeVldt
-d_txPOSIXTimeVldt_2484 :: T_TxInfo_2448 -> AgdaAny
-d_txPOSIXTimeVldt_2484 v0
+d_txPOSIXTimeVldt_2486 :: T_TxInfo_2450 -> AgdaAny
+d_txPOSIXTimeVldt_2486 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v7
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v7
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txVldt
-d_txVldt_2486 ::
-  T_TxInfo_2448 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_txVldt_2486 v0
+d_txVldt_2488 ::
+  T_TxInfo_2450 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_txVldt_2488 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v8
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v8
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.vkKey
-d_vkKey_2488 :: T_TxInfo_2448 -> [AgdaAny]
-d_vkKey_2488 v0
+d_vkKey_2490 :: T_TxInfo_2450 -> [AgdaAny]
+d_vkKey_2490 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v9
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v9
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txdats
-d_txdats_2490 :: T_TxInfo_2448 -> [AgdaAny]
-d_txdats_2490 v0
+d_txdats_2492 :: T_TxInfo_2450 -> [AgdaAny]
+d_txdats_2492 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v10
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v10
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txId
-d_txId_2492 :: T_TxInfo_2448 -> AgdaAny
-d_txId_2492 v0
+d_txId_2494 :: T_TxInfo_2450 -> AgdaAny
+d_txId_2494 v0
   = case coe v0 of
-      C_constructor_2494 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v11
+      C_constructor_2496 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v11
       _ -> MAlonzo.RTE.mazUnreachableError

@@ -459,710 +459,690 @@ d_treasuryCut_1504 v0
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_treasuryCut_386
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,LEDGERS⦈_
-d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2048 ::
+d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2050 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654] ->
+  [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658] ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 -> ()
-d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2048 = erased
+d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2050 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,LEDGER⦈_
-d__'8866'_'8640''10631'_'44'LEDGER'10632'__2050 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'LEDGER'10632'__2052 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCCHotKeys-LState
-d_HasCCHotKeys'45'LState_2052 ::
+d_HasCCHotKeys'45'LState_2054 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCCHotKeys_1242
-d_HasCCHotKeys'45'LState_2052 ~v0 ~v1
-  = du_HasCCHotKeys'45'LState_2052
-du_HasCCHotKeys'45'LState_2052 ::
+d_HasCCHotKeys'45'LState_2054 ~v0 ~v1
+  = du_HasCCHotKeys'45'LState_2054
+du_HasCCHotKeys'45'LState_2054 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCCHotKeys_1242
-du_HasCCHotKeys'45'LState_2052
+du_HasCCHotKeys'45'LState_2054
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasCCHotKeys'45'LState_3046
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-LEnv
-d_HasCast'45'LEnv_2054 ::
+d_HasCast'45'LEnv_2056 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'LEnv_2054 ~v0 ~v1 = du_HasCast'45'LEnv_2054
-du_HasCast'45'LEnv_2054 ::
+d_HasCast'45'LEnv_2056 ~v0 ~v1 = du_HasCast'45'LEnv_2056
+du_HasCast'45'LEnv_2056 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'LEnv_2054
+du_HasCast'45'LEnv_2056
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasCast'45'LEnv_3050
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-LState
-d_HasCast'45'LState_2056 ::
+d_HasCast'45'LState_2058 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'LState_2056 ~v0 ~v1 = du_HasCast'45'LState_2056
-du_HasCast'45'LState_2056 ::
+d_HasCast'45'LState_2058 ~v0 ~v1 = du_HasCast'45'LState_2058
+du_HasCast'45'LState_2058 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'LState_2056
+du_HasCast'45'LState_2058
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasCast'45'LState_3052
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCertState-LState
-d_HasCertState'45'LState_2058 ::
+d_HasCertState'45'LState_2060 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCertState_1562
-d_HasCertState'45'LState_2058 ~v0 ~v1
-  = du_HasCertState'45'LState_2058
-du_HasCertState'45'LState_2058 ::
+d_HasCertState'45'LState_2060 ~v0 ~v1
+  = du_HasCertState'45'LState_2060
+du_HasCertState'45'LState_2060 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCertState_1562
-du_HasCertState'45'LState_2058
+du_HasCertState'45'LState_2060
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasCertState'45'LState_3028
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDReps-LState
-d_HasDReps'45'LState_2060 ::
+d_HasDReps'45'LState_2062 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasDReps_1464
-d_HasDReps'45'LState_2060 ~v0 ~v1 = du_HasDReps'45'LState_2060
-du_HasDReps'45'LState_2060 ::
+d_HasDReps'45'LState_2062 ~v0 ~v1 = du_HasDReps'45'LState_2062
+du_HasDReps'45'LState_2062 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasDReps_1464
-du_HasDReps'45'LState_2060
+du_HasDReps'45'LState_2062
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDReps'45'LState_3048
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDState-LState
-d_HasDState'45'LState_2062 ::
+d_HasDState'45'LState_2064 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDState_1502
-d_HasDState'45'LState_2062 ~v0 ~v1 = du_HasDState'45'LState_2062
-du_HasDState'45'LState_2062 ::
+d_HasDState'45'LState_2064 ~v0 ~v1 = du_HasDState'45'LState_2064
+du_HasDState'45'LState_2064 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDState_1502
-du_HasDState'45'LState_2062
+du_HasDState'45'LState_2064
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDState'45'LState_3036
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDeposits-LState
-d_HasDeposits'45'LState_2064 ::
+d_HasDeposits'45'LState_2066 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDeposits_1206
-d_HasDeposits'45'LState_2064 ~v0 ~v1
-  = du_HasDeposits'45'LState_2064
-du_HasDeposits'45'LState_2064 ::
+d_HasDeposits'45'LState_2066 ~v0 ~v1
+  = du_HasDeposits'45'LState_2066
+du_HasDeposits'45'LState_2066 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDeposits_1206
-du_HasDeposits'45'LState_2064
+du_HasDeposits'45'LState_2066
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDeposits'45'LState_3030
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDonations-LState
-d_HasDonations'45'LState_2066 ::
+d_HasDonations'45'LState_2068 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-d_HasDonations'45'LState_2066 ~v0 ~v1
-  = du_HasDonations'45'LState_2066
-du_HasDonations'45'LState_2066 ::
+d_HasDonations'45'LState_2068 ~v0 ~v1
+  = du_HasDonations'45'LState_2068
+du_HasDonations'45'LState_2068 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-du_HasDonations'45'LState_2066
+du_HasDonations'45'LState_2068
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDonations'45'LState_3042
 -- Ledger.Conway.Conformance.Equivalence.L._.HasFees-LState
-d_HasFees'45'LState_2068 ::
+d_HasFees'45'LState_2070 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-d_HasFees'45'LState_2068 ~v0 ~v1 = du_HasFees'45'LState_2068
-du_HasFees'45'LState_2068 ::
+d_HasFees'45'LState_2070 ~v0 ~v1 = du_HasFees'45'LState_2070
+du_HasFees'45'LState_2070 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-du_HasFees'45'LState_2068
+du_HasFees'45'LState_2070
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasFees'45'LState_3044
 -- Ledger.Conway.Conformance.Equivalence.L._.HasGState-LState
-d_HasGState'45'LState_2070 ::
+d_HasGState'45'LState_2072 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasGState_1542
-d_HasGState'45'LState_2070 ~v0 ~v1 = du_HasGState'45'LState_2070
-du_HasGState'45'LState_2070 ::
+d_HasGState'45'LState_2072 ~v0 ~v1 = du_HasGState'45'LState_2072
+du_HasGState'45'LState_2072 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasGState_1542
-du_HasGState'45'LState_2070
+du_HasGState'45'LState_2072
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasGState'45'LState_3034
 -- Ledger.Conway.Conformance.Equivalence.L._.HasGovState-LState
-d_HasGovState'45'LState_2072 ::
+d_HasGovState'45'LState_2074 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.T_HasGovState_1858
-d_HasGovState'45'LState_2072 ~v0 ~v1
-  = du_HasGovState'45'LState_2072
-du_HasGovState'45'LState_2072 ::
+d_HasGovState'45'LState_2074 ~v0 ~v1
+  = du_HasGovState'45'LState_2074
+du_HasGovState'45'LState_2074 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.T_HasGovState_1858
-du_HasGovState'45'LState_2072
+du_HasGovState'45'LState_2074
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasGovState'45'LState_3026
 -- Ledger.Conway.Conformance.Equivalence.L._.HasLState
-d_HasLState_2074 a0 a1 a2 a3 = ()
+d_HasLState_2076 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPParams-LEnv
-d_HasPParams'45'LEnv_2078 ::
+d_HasPParams'45'LEnv_2080 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
-d_HasPParams'45'LEnv_2078 ~v0 ~v1 = du_HasPParams'45'LEnv_2078
-du_HasPParams'45'LEnv_2078 ::
+d_HasPParams'45'LEnv_2080 ~v0 ~v1 = du_HasPParams'45'LEnv_2080
+du_HasPParams'45'LEnv_2080 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
-du_HasPParams'45'LEnv_2078
+du_HasPParams'45'LEnv_2080
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasPParams'45'LEnv_2984
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPState-LState
-d_HasPState'45'LState_2080 ::
+d_HasPState'45'LState_2082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPState_1522
-d_HasPState'45'LState_2080 ~v0 ~v1 = du_HasPState'45'LState_2080
-du_HasPState'45'LState_2080 ::
+d_HasPState'45'LState_2082 ~v0 ~v1 = du_HasPState'45'LState_2082
+du_HasPState'45'LState_2082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPState_1522
-du_HasPState'45'LState_2080
+du_HasPState'45'LState_2082
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasPState'45'LState_3038
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPools-LState
-d_HasPools'45'LState_2082 ::
+d_HasPools'45'LState_2084 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
-d_HasPools'45'LState_2082 ~v0 ~v1 = du_HasPools'45'LState_2082
-du_HasPools'45'LState_2082 ::
+d_HasPools'45'LState_2084 ~v0 ~v1 = du_HasPools'45'LState_2084
+du_HasPools'45'LState_2084 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
-du_HasPools'45'LState_2082
+du_HasPools'45'LState_2084
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasPools'45'LState_3032
 -- Ledger.Conway.Conformance.Equivalence.L._.HasUTxO-LState
-d_HasUTxO'45'LState_2084 ::
+d_HasUTxO'45'LState_2086 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_HasUTxO_3434
-d_HasUTxO'45'LState_2084 ~v0 ~v1 = du_HasUTxO'45'LState_2084
-du_HasUTxO'45'LState_2084 ::
+d_HasUTxO'45'LState_2086 ~v0 ~v1 = du_HasUTxO'45'LState_2086
+du_HasUTxO'45'LState_2086 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_HasUTxO_3434
-du_HasUTxO'45'LState_2084
+du_HasUTxO'45'LState_2086
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasUTxO'45'LState_3024
 -- Ledger.Conway.Conformance.Equivalence.L._.HasUTxOState-LState
-d_HasUTxOState'45'LState_2086 ::
+d_HasUTxOState'45'LState_2088 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2538
-d_HasUTxOState'45'LState_2086 ~v0 ~v1
-  = du_HasUTxOState'45'LState_2086
-du_HasUTxOState'45'LState_2086 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2538
-du_HasUTxOState'45'LState_2086
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2540
+d_HasUTxOState'45'LState_2088 ~v0 ~v1
+  = du_HasUTxOState'45'LState_2088
+du_HasUTxOState'45'LState_2088 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2540
+du_HasUTxOState'45'LState_2088
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasUTxOState'45'LState_3022
 -- Ledger.Conway.Conformance.Equivalence.L._.HasVoteDelegs-LState
-d_HasVoteDelegs'45'LState_2088 ::
+d_HasVoteDelegs'45'LState_2090 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasVoteDelegs_1076
-d_HasVoteDelegs'45'LState_2088 ~v0 ~v1
-  = du_HasVoteDelegs'45'LState_2088
-du_HasVoteDelegs'45'LState_2088 ::
+d_HasVoteDelegs'45'LState_2090 ~v0 ~v1
+  = du_HasVoteDelegs'45'LState_2090
+du_HasVoteDelegs'45'LState_2090 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasVoteDelegs_1076
-du_HasVoteDelegs'45'LState_2088
+du_HasVoteDelegs'45'LState_2090
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasVoteDelegs'45'LState_3040
 -- Ledger.Conway.Conformance.Equivalence.L._.LEnv
-d_LEnv_2094 a0 a1 = ()
+d_LEnv_2096 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.LState
-d_LState_2098 a0 a1 = ()
+d_LState_2100 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.LStateOf
-d_LStateOf_2102 ::
+d_LStateOf_2104 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_HasLState_3006 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986
-d_LStateOf_2102 v0
+d_LStateOf_2104 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_LStateOf_3014
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.allColdCreds
-d_allColdCreds_2104 ::
+d_allColdCreds_2106 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20]
-d_allColdCreds_2104 ~v0 ~v1 = du_allColdCreds_2104
-du_allColdCreds_2104 ::
+d_allColdCreds_2106 ~v0 ~v1 = du_allColdCreds_2106
+du_allColdCreds_2106 ::
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20]
-du_allColdCreds_2104
+du_allColdCreds_2106
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
 -- Ledger.Conway.Conformance.Equivalence.L._.rmOrphanDRepVotes
-d_rmOrphanDRepVotes_2106 ::
+d_rmOrphanDRepVotes_2108 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_rmOrphanDRepVotes_2106 v0 ~v1 = du_rmOrphanDRepVotes_2106 v0
-du_rmOrphanDRepVotes_2106 ::
+d_rmOrphanDRepVotes_2108 v0 ~v1 = du_rmOrphanDRepVotes_2108 v0
+du_rmOrphanDRepVotes_2108 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-du_rmOrphanDRepVotes_2106 v0
+du_rmOrphanDRepVotes_2108 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_rmOrphanDRepVotes_3102
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_rmOrphanDRepVotes_3104
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.txgov
-d_txgov_2108 ::
+d_txgov_2110 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_txgov_2108 ~v0 ~v1 = du_txgov_2108
-du_txgov_2108 ::
+d_txgov_2110 ~v0 ~v1 = du_txgov_2110
+du_txgov_2110 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-du_txgov_2108
+du_txgov_2110
   = coe MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_txgov_3054
 -- Ledger.Conway.Conformance.Equivalence.L._.HasLState.LStateOf
-d_LStateOf_2120 ::
+d_LStateOf_2122 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_HasLState_3006 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986
-d_LStateOf_2120 v0
+d_LStateOf_2122 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_LStateOf_3014
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LEnv.enactState
-d_enactState_2124 ::
+d_enactState_2126 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186
-d_enactState_2124 v0
+d_enactState_2126 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_enactState_2978
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LEnv.pparams
-d_pparams_2126 ::
+d_pparams_2128 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pparams_2126 v0
+d_pparams_2128 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LEnv.ppolicy
-d_ppolicy_2128 ::
+d_ppolicy_2130 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   Maybe AgdaAny
-d_ppolicy_2128 v0
+d_ppolicy_2130 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_ppolicy_2974
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LEnv.slot
-d_slot_2130 ::
+d_slot_2132 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   AgdaAny
-d_slot_2130 v0
+d_slot_2132 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_slot_2972
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LEnv.treasury
-d_treasury_2132 ::
+d_treasury_2134 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   Integer
-d_treasury_2132 v0
+d_treasury_2134 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_treasury_2980
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LState.certState
-d_certState_2136 ::
+d_certState_2138 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466
-d_certState_2136 v0
+d_certState_2138 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2998
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LState.govSt
-d_govSt_2138 ::
+d_govSt_2140 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_govSt_2138 v0
+d_govSt_2140 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.LState.utxoSt
-d_utxoSt_2140 ::
+d_utxoSt_2142 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
-d_utxoSt_2140 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
+d_utxoSt_2142 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2994
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,UTXOS⦈_
-d__'8866'_'8640''10631'_'44'UTXOS'10632'__2144 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'UTXOS'10632'__2146 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,UTXO⦈_
-d__'8866'_'8640''10631'_'44'UTXO'10632'__2146 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'UTXO'10632'__2148 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.Dec-ValidCertDeposits
-d_Dec'45'ValidCertDeposits_2148 ::
+d_Dec'45'ValidCertDeposits_2150 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-d_Dec'45'ValidCertDeposits_2148 v0 ~v1
-  = du_Dec'45'ValidCertDeposits_2148 v0
-du_Dec'45'ValidCertDeposits_2148 ::
+d_Dec'45'ValidCertDeposits_2150 v0 ~v1
+  = du_Dec'45'ValidCertDeposits_2150 v0
+du_Dec'45'ValidCertDeposits_2150 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-du_Dec'45'ValidCertDeposits_2148 v0
+du_Dec'45'ValidCertDeposits_2150 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_Dec'45'ValidCertDeposits_2932
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_Dec'45'ValidCertDeposits_2926
       (coe v0)
--- Ledger.Conway.Conformance.Equivalence.L._.Dec-collBalance
-d_Dec'45'collBalance_2150 ::
+-- Ledger.Conway.Conformance.Equivalence.L._.Dec-collateralBalance
+d_Dec'45'collateralBalance_2152 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-d_Dec'45'collBalance_2150 v0 ~v1 = du_Dec'45'collBalance_2150 v0
-du_Dec'45'collBalance_2150 ::
+d_Dec'45'collateralBalance_2152 v0 ~v1
+  = du_Dec'45'collateralBalance_2152 v0
+du_Dec'45'collateralBalance_2152 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-du_Dec'45'collBalance_2150 v0
+du_Dec'45'collateralBalance_2152 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_Dec'45'collBalance_2642
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_Dec'45'collateralBalance_2636
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.Dec-inInterval
-d_Dec'45'inInterval_2152 ::
+d_Dec'45'inInterval_2154 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-d_Dec'45'inInterval_2152 v0 ~v1 = du_Dec'45'inInterval_2152 v0
-du_Dec'45'inInterval_2152 ::
+d_Dec'45'inInterval_2154 v0 ~v1 = du_Dec'45'inInterval_2154 v0
+du_Dec'45'inInterval_2154 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-du_Dec'45'inInterval_2152 v0
+du_Dec'45'inInterval_2154 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_Dec'45'inInterval_3156
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_Dec'45'inInterval_3154
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-UTxOEnv
-d_HasCast'45'UTxOEnv_2154 ::
+d_HasCast'45'UTxOEnv_2156 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'UTxOEnv_2154 ~v0 ~v1 = du_HasCast'45'UTxOEnv_2154
-du_HasCast'45'UTxOEnv_2154 ::
+d_HasCast'45'UTxOEnv_2156 ~v0 ~v1 = du_HasCast'45'UTxOEnv_2156
+du_HasCast'45'UTxOEnv_2156 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'UTxOEnv_2154
+du_HasCast'45'UTxOEnv_2156
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOEnv_2564
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOEnv_2566
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-UTxOState
-d_HasCast'45'UTxOState_2156 ::
+d_HasCast'45'UTxOState_2158 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'UTxOState_2156 ~v0 ~v1 = du_HasCast'45'UTxOState_2156
-du_HasCast'45'UTxOState_2156 ::
+d_HasCast'45'UTxOState_2158 ~v0 ~v1 = du_HasCast'45'UTxOState_2158
+du_HasCast'45'UTxOState_2158 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'UTxOState_2156
+du_HasCast'45'UTxOState_2158
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOState_2566
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOState_2568
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCoin-UTxO
-d_HasCoin'45'UTxO_2158 ::
+d_HasCoin'45'UTxO_2160 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-d_HasCoin'45'UTxO_2158 v0 ~v1 = du_HasCoin'45'UTxO_2158 v0
-du_HasCoin'45'UTxO_2158 ::
+d_HasCoin'45'UTxO_2160 v0 ~v1 = du_HasCoin'45'UTxO_2160 v0
+du_HasCoin'45'UTxO_2160 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-du_HasCoin'45'UTxO_2158 v0
+du_HasCoin'45'UTxO_2160 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCoin'45'UTxO_2644
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCoin'45'UTxO_2638
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCoin-UTxOState
-d_HasCoin'45'UTxOState_2160 ::
+d_HasCoin'45'UTxOState_2162 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-d_HasCoin'45'UTxOState_2160 v0 ~v1
-  = du_HasCoin'45'UTxOState_2160 v0
-du_HasCoin'45'UTxOState_2160 ::
+d_HasCoin'45'UTxOState_2162 v0 ~v1
+  = du_HasCoin'45'UTxOState_2162 v0
+du_HasCoin'45'UTxOState_2162 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-du_HasCoin'45'UTxOState_2160 v0
+du_HasCoin'45'UTxOState_2162 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCoin'45'UTxOState_3258
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCoin'45'UTxOState_3256
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDeposits-UTxOState
-d_HasDeposits'45'UTxOState_2162 ::
+d_HasDeposits'45'UTxOState_2164 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDeposits_1206
-d_HasDeposits'45'UTxOState_2162 ~v0 ~v1
-  = du_HasDeposits'45'UTxOState_2162
-du_HasDeposits'45'UTxOState_2162 ::
+d_HasDeposits'45'UTxOState_2164 ~v0 ~v1
+  = du_HasDeposits'45'UTxOState_2164
+du_HasDeposits'45'UTxOState_2164 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDeposits_1206
-du_HasDeposits'45'UTxOState_2162
+du_HasDeposits'45'UTxOState_2164
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasDeposits'45'UTxOState_2560
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasDeposits'45'UTxOState_2562
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDonations-UTxOState
-d_HasDonations'45'UTxOState_2164 ::
+d_HasDonations'45'UTxOState_2166 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-d_HasDonations'45'UTxOState_2164 ~v0 ~v1
-  = du_HasDonations'45'UTxOState_2164
-du_HasDonations'45'UTxOState_2164 ::
+d_HasDonations'45'UTxOState_2166 ~v0 ~v1
+  = du_HasDonations'45'UTxOState_2166
+du_HasDonations'45'UTxOState_2166 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-du_HasDonations'45'UTxOState_2164
+du_HasDonations'45'UTxOState_2166
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasDonations'45'UTxOState_2562
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasDonations'45'UTxOState_2564
 -- Ledger.Conway.Conformance.Equivalence.L._.HasFee-UTxOState
-d_HasFee'45'UTxOState_2166 ::
+d_HasFee'45'UTxOState_2168 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-d_HasFee'45'UTxOState_2166 ~v0 ~v1 = du_HasFee'45'UTxOState_2166
-du_HasFee'45'UTxOState_2166 ::
+d_HasFee'45'UTxOState_2168 ~v0 ~v1 = du_HasFee'45'UTxOState_2168
+du_HasFee'45'UTxOState_2168 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-du_HasFee'45'UTxOState_2166
+du_HasFee'45'UTxOState_2168
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasFee'45'UTxOState_2558
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasFee'45'UTxOState_2560
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPParams-UTxOEnv
-d_HasPParams'45'UTxOEnv_2168 ::
+d_HasPParams'45'UTxOEnv_2170 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
-d_HasPParams'45'UTxOEnv_2168 ~v0 ~v1
-  = du_HasPParams'45'UTxOEnv_2168
-du_HasPParams'45'UTxOEnv_2168 ::
+d_HasPParams'45'UTxOEnv_2170 ~v0 ~v1
+  = du_HasPParams'45'UTxOEnv_2170
+du_HasPParams'45'UTxOEnv_2170 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
-du_HasPParams'45'UTxOEnv_2168
+du_HasPParams'45'UTxOEnv_2170
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasPParams'45'UTxOEnv_2554
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasPParams'45'UTxOEnv_2556
 -- Ledger.Conway.Conformance.Equivalence.L._.HasUTxO-UTxOState
-d_HasUTxO'45'UTxOState_2170 ::
+d_HasUTxO'45'UTxOState_2172 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_HasUTxO_3434
-d_HasUTxO'45'UTxOState_2170 ~v0 ~v1 = du_HasUTxO'45'UTxOState_2170
-du_HasUTxO'45'UTxOState_2170 ::
+d_HasUTxO'45'UTxOState_2172 ~v0 ~v1 = du_HasUTxO'45'UTxOState_2172
+du_HasUTxO'45'UTxOState_2172 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_HasUTxO_3434
-du_HasUTxO'45'UTxOState_2170
+du_HasUTxO'45'UTxOState_2172
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasUTxO'45'UTxOState_2556
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasUTxO'45'UTxOState_2558
 -- Ledger.Conway.Conformance.Equivalence.L._.HasUTxOState
-d_HasUTxOState_2172 a0 a1 a2 a3 = ()
+d_HasUTxOState_2174 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.Scripts-No-premises
-d_Scripts'45'No'45'premises_2178 ::
+d_Scripts'45'No'45'premises_2180 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_Scripts'45'No'45'premises_2178 v0 v1
+d_Scripts'45'No'45'premises_2180 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_Scripts'45'No'45'premises_3514
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_Scripts'45'No'45'premises_3518
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.Scripts-Yes-premises
-d_Scripts'45'Yes'45'premises_2182 ::
+d_Scripts'45'Yes'45'premises_2184 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_Scripts'45'Yes'45'premises_2182 v0 v1
+d_Scripts'45'Yes'45'premises_2184 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_Scripts'45'Yes'45'premises_3512
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_Scripts'45'Yes'45'premises_3516
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTXO-premises
-d_UTXO'45'premises_2186 ::
+d_UTXO'45'premises_2188 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_UTXO'45'premises_2186 v0 v1
+d_UTXO'45'premises_2188 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_UTXO'45'premises_3662
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_UTXO'45'premises_3664
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOEnv
-d_UTxOEnv_2188 a0 a1 = ()
+d_UTxOEnv_2190 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOState
-d_UTxOState_2192 a0 a1 = ()
+d_UTxOState_2194 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOStateOf
-d_UTxOStateOf_2196 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2538 ->
+d_UTxOStateOf_2198 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2540 ->
   AgdaAny ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
-d_UTxOStateOf_2196 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
+d_UTxOStateOf_2198 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_UTxOStateOf_2546
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_UTxOStateOf_2548
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.ValidCertDeposits
-d_ValidCertDeposits_2198 a0 a1 a2 a3 a4 = ()
+d_ValidCertDeposits_2200 a0 a1 a2 a3 a4 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.balance
-d_balance_2202 ::
+d_balance_2204 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-d_balance_2202 v0 ~v1 = du_balance_2202 v0
-du_balance_2202 ::
+d_balance_2204 v0 ~v1 = du_balance_2204 v0
+du_balance_2204 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
-du_balance_2202 v0
+du_balance_2204 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_balance_2584
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_balance_2592
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.cbalance
-d_cbalance_2206 ::
+d_cbalance_2208 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
-d_cbalance_2206 v0 ~v1 = du_cbalance_2206 v0
-du_cbalance_2206 ::
+d_cbalance_2208 v0 ~v1 = du_cbalance_2208 v0
+du_cbalance_2208 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
-du_cbalance_2206 v0
+du_cbalance_2208 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_cbalance_2590
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_cbalance_2598
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.certDeposit
-d_certDeposit_2210 ::
+d_certDeposit_2212 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_certDeposit_2210 ~v0 ~v1 = du_certDeposit_2210
-du_certDeposit_2210 ::
+d_certDeposit_2212 ~v0 ~v1 = du_certDeposit_2212
+du_certDeposit_2212 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_certDeposit_2210
+du_certDeposit_2212
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_certDeposit_2646
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_certDeposit_2640
 -- Ledger.Conway.Conformance.Equivalence.L._.certRefund
-d_certRefund_2212 ::
+d_certRefund_2214 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DepositPurpose_1190]
-d_certRefund_2212 ~v0 ~v1 = du_certRefund_2212
-du_certRefund_2212 ::
+d_certRefund_2214 ~v0 ~v1 = du_certRefund_2214
+du_certRefund_2214 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DepositPurpose_1190]
-du_certRefund_2212
+du_certRefund_2214
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_certRefund_2664
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_certRefund_2658
 -- Ledger.Conway.Conformance.Equivalence.L._.coinPolicies
-d_coinPolicies_2214 ::
+d_coinPolicies_2216 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [AgdaAny]
-d_coinPolicies_2214 v0 ~v1 = du_coinPolicies_2214 v0
-du_coinPolicies_2214 ::
+d_coinPolicies_2216 v0 ~v1 = du_coinPolicies_2216 v0
+du_coinPolicies_2216 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   [AgdaAny]
-du_coinPolicies_2214 v0
+du_coinPolicies_2216 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_coinPolicies_3262
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_coinPolicies_3260
       (coe v0)
--- Ledger.Conway.Conformance.Equivalence.L._.collBalance
-d_collBalance_2216 ::
+-- Ledger.Conway.Conformance.Equivalence.L._.collateralBalance
+d_collateralBalance_2218 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
-d_collBalance_2216 = erased
--- Ledger.Conway.Conformance.Equivalence.L._.collOuts
-d_collOuts_2218 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_collOuts_2218 v0 ~v1 = du_collOuts_2218 v0
-du_collOuts_2218 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_collOuts_2218 v0
-  = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_collOuts_2612
-      (coe v0)
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
+d_collateralBalance_2218 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.collateralCheck
 d_collateralCheck_2220 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
 d_collateralCheck_2220 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.collateralFees
 d_collateralFees_2222 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 d_collateralFees_2222 v0 ~v1 = du_collateralFees_2222 v0
 du_collateralFees_2222 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 du_collateralFees_2222 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_collateralFees_2620
       (coe v0)
--- Ledger.Conway.Conformance.Equivalence.L._.collateralReturnIndex
-d_collateralReturnIndex_2224 ::
+-- Ledger.Conway.Conformance.Equivalence.L._.collateralOuts
+d_collateralOuts_2224 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  Integer -> AgdaAny
-d_collateralReturnIndex_2224 v0 ~v1
-  = du_collateralReturnIndex_2224 v0
-du_collateralReturnIndex_2224 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_collateralOuts_2224 v0 ~v1 = du_collateralOuts_2224 v0
+du_collateralOuts_2224 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  Integer -> AgdaAny
-du_collateralReturnIndex_2224 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_collateralOuts_2224 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_collateralReturnIndex_2608
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_collateralOuts_2616
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.consumed
 d_consumed_2226 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 d_consumed_2226 v0 ~v1 = du_consumed_2226 v0
 du_consumed_2226 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 du_consumed_2226 v0
@@ -1172,16 +1152,16 @@ du_consumed_2226 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.depositRefunds
 d_depositRefunds_2230 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 d_depositRefunds_2230 v0 ~v1 = du_depositRefunds_2230 v0
 du_depositRefunds_2230 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 du_depositRefunds_2230 v0
@@ -1191,7 +1171,7 @@ du_depositRefunds_2230 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.depositsChange
 d_depositsChange_2232 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
@@ -1203,41 +1183,41 @@ du_depositsChange_2232 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 du_depositsChange_2232 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_depositsChange_3126
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_depositsChange_3124
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.inInterval
 d_inInterval_2238 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.isAdaOnly
 d_isAdaOnly_2240 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny -> ()
 d_isAdaOnly_2240 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.minfee
 d_minfee_2244 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   Integer
 d_minfee_2244 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_minfee_2600
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_minfee_2608
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.newDeposits
 d_newDeposits_2246 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 d_newDeposits_2246 v0 ~v1 = du_newDeposits_2246 v0
 du_newDeposits_2246 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 du_newDeposits_2246 v0
@@ -1247,28 +1227,30 @@ du_newDeposits_2246 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.outs
 d_outs_2250 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_outs_2250 ~v0 ~v1 = du_outs_2250
+d_outs_2250 v0 ~v1 = du_outs_2250 v0
 du_outs_2250 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_outs_2250
-  = coe MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_outs_2578
+du_outs_2250 v0
+  = coe
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_outs_2580 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.produced
 d_produced_2252 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 d_produced_2252 v0 ~v1 = du_produced_2252 v0
 du_produced_2252 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 du_produced_2252 v0
@@ -1278,7 +1260,7 @@ du_produced_2252 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.proposalDepositsΔ
 d_proposalDepositsΔ_2254 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106] ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
@@ -1292,38 +1274,38 @@ du_proposalDepositsΔ_2254 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_proposalDepositsΔ_2254 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_proposalDepositsΔ_3074
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_proposalDepositsΔ_3070
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.refScriptsSize
 d_refScriptsSize_2256 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   Integer
 d_refScriptsSize_2256 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_refScriptsSize_2594
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_refScriptsSize_2602
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.totExUnits
 d_totExUnits_2266 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   AgdaAny
 d_totExUnits_2266 v0 ~v1 = du_totExUnits_2266 v0
 du_totExUnits_2266 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   AgdaAny
 du_totExUnits_2266 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2480
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2482
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.updateCertDeposits
 d_updateCertDeposits_2268 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -1337,12 +1319,12 @@ du_updateCertDeposits_2268 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_updateCertDeposits_2268 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateCertDeposits_2934
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateCertDeposits_2928
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.updateDeposits
 d_updateDeposits_2270 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -1356,12 +1338,12 @@ du_updateDeposits_2270 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_updateDeposits_2270 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3024
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3018
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.updateProposalDeposits
 d_updateProposalDeposits_2272 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106] ->
   AgdaAny ->
   Integer ->
@@ -1378,12 +1360,12 @@ du_updateProposalDeposits_2272 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_updateProposalDeposits_2272 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateProposalDeposits_3012
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateProposalDeposits_3006
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.utxoEntrySize
 d_utxoEntrySize_2276 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 d_utxoEntrySize_2276 v0 ~v1 = du_utxoEntrySize_2276 v0
 du_utxoEntrySize_2276 ::
@@ -1391,11 +1373,11 @@ du_utxoEntrySize_2276 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 du_utxoEntrySize_2276 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_utxoEntrySize_2494
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_utxoEntrySize_2496
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.utxoEntrySizeWithoutVal
 d_utxoEntrySizeWithoutVal_2278 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   Integer
 d_utxoEntrySizeWithoutVal_2278 ~v0
   = du_utxoEntrySizeWithoutVal_2278
@@ -1403,73 +1385,73 @@ du_utxoEntrySizeWithoutVal_2278 :: Integer
 du_utxoEntrySizeWithoutVal_2278 = coe (8 :: Integer)
 -- Ledger.Conway.Conformance.Equivalence.L._.HasUTxOState.UTxOStateOf
 d_UTxOStateOf_2294 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2538 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_HasUTxOState_2540 ->
   AgdaAny ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_UTxOStateOf_2294 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_UTxOStateOf_2546
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_UTxOStateOf_2548
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOEnv.pparams
 d_pparams_2298 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_2298 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOEnv.slot
 d_slot_2300 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   AgdaAny
 d_slot_2300 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_slot_2506 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_slot_2508 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOEnv.treasury
 d_treasury_2302 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   Integer
 d_treasury_2302 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_treasury_2510
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_treasury_2512
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOState.deposits
 d_deposits_2306 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_deposits_2306 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOState.donations
 d_donations_2308 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   Integer
 d_donations_2308 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOState.fees
 d_fees_2310 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   Integer
 d_fees_2310 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.UTxOState.utxo
 d_utxo_2312 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_utxo_2312 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,UTXOW⦈_
 d__'8866'_'8640''10631'_'44'UTXOW'10632'__2346 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.Dec-HasDataHash
 d_Dec'45'HasDataHash_2348 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'HasDataHash_2348 ~v0 ~v1 = du_Dec'45'HasDataHash_2348
@@ -1482,7 +1464,7 @@ du_Dec'45'HasDataHash_2348
 -- Ledger.Conway.Conformance.Equivalence.L._.Dec-HasInlineDatum
 d_Dec'45'HasInlineDatum_2350 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'HasInlineDatum_2350 ~v0 ~v1
@@ -1496,7 +1478,7 @@ du_Dec'45'HasInlineDatum_2350
 -- Ledger.Conway.Conformance.Equivalence.L._.Dec-UsesV3Features
 d_Dec'45'UsesV3Features_2352 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'UsesV3Features_2352 ~v0 ~v1
@@ -1506,7 +1488,7 @@ du_Dec'45'UsesV3Features_2352 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 du_Dec'45'UsesV3Features_2352
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'UsesV3Features_2824
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'UsesV3Features_2826
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDataHash
 d_HasDataHash_2356 a0 a1 a2 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasInlineDatum
@@ -1514,57 +1496,57 @@ d_HasInlineDatum_2360 a0 a1 a2 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.IsConwayCert
 d_IsConwayCert_2370 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 -> ()
 d_IsConwayCert_2370 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.TxOutSpendable-PlutusV1
 d_TxOutSpendable'45'PlutusV1_2372 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
 d_TxOutSpendable'45'PlutusV1_2372 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.TxOutSpendable-PlutusV2
 d_TxOutSpendable'45'PlutusV2_2374 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
 d_TxOutSpendable'45'PlutusV2_2374 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.UTXOW-inductive-premises
 d_UTXOW'45'inductive'45'premises_2378 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_UTXOW'45'inductive'45'premises_2378 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.d_UTXOW'45'inductive'45'premises_3158
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.d_UTXOW'45'inductive'45'premises_3164
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.UsesV3Features
 d_UsesV3Features_2380 a0 a1 a2 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.allowedLanguages
 d_allowedLanguages_2382 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
 d_allowedLanguages_2382 v0 ~v1 = du_allowedLanguages_2382 v0
 du_allowedLanguages_2382 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
 du_allowedLanguages_2382 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_allowedLanguages_2874
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_allowedLanguages_2876
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.d
 d_d_2384 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Maybe MAlonzo.Code.Data.Sum.Base.T__'8846'__30
 d_d_2384 ~v0 v1 = du_d_2384 v1
@@ -1580,34 +1562,34 @@ du_d_2384 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.hashScriptIntegrity
 d_hashScriptIntegrity_2388 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   [AgdaAny] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [AgdaAny] -> Maybe AgdaAny
 d_hashScriptIntegrity_2388 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.d_hashScriptIntegrity_2944
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.d_hashScriptIntegrity_2948
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.L._.languages
 d_languages_2390 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny] -> [AgdaAny]
 d_languages_2390 v0 ~v1 = du_languages_2390 v0
 du_languages_2390 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny] -> [AgdaAny]
 du_languages_2390 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_languages_2864
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_languages_2866
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.L._.poolOwners
 d_poolOwners_2392 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [AgdaAny]
 d_poolOwners_2392 ~v0 ~v1 = du_poolOwners_2392
@@ -1616,11 +1598,11 @@ du_poolOwners_2392 ::
   [AgdaAny]
 du_poolOwners_2392
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_poolOwners_2940
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_poolOwners_2944
 -- Ledger.Conway.Conformance.Equivalence.L._._connects_to_
 d__connects_to__2420 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
@@ -1628,7 +1610,7 @@ d__connects_to__2420 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,GOVS⦈_
 d__'8866'_'8640''10631'_'44'GOVS'10632'__2422 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.T_GovEnv_1874 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30] ->
@@ -1641,7 +1623,7 @@ d_GovEnv_2432 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.GovState
 d_GovState_2436 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_GovState_2436 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.GovStateOf
@@ -1655,7 +1637,7 @@ d_GovStateOf_2438 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-GovEnv
 d_HasCast'45'GovEnv_2440 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'GovEnv_2440 ~v0 ~v1 = du_HasCast'45'GovEnv_2440
 du_HasCast'45'GovEnv_2440 ::
@@ -1666,7 +1648,7 @@ du_HasCast'45'GovEnv_2440
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCertState-GovEnv
 d_HasCertState'45'GovEnv_2442 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCertState_1562
 d_HasCertState'45'GovEnv_2442 ~v0 ~v1
   = du_HasCertState'45'GovEnv_2442
@@ -1678,7 +1660,7 @@ du_HasCertState'45'GovEnv_2442
 -- Ledger.Conway.Conformance.Equivalence.L._.HasEnactState-GovEnv
 d_HasEnactState'45'GovEnv_2444 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_HasEnactState_1214
 d_HasEnactState'45'GovEnv_2444 ~v0 ~v1
   = du_HasEnactState'45'GovEnv_2444
@@ -1692,7 +1674,7 @@ d_HasGovState_2446 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPParams-GovEnv
 d_HasPParams'45'GovEnv_2450 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
 d_HasPParams'45'GovEnv_2450 ~v0 ~v1 = du_HasPParams'45'GovEnv_2450
 du_HasPParams'45'GovEnv_2450 ::
@@ -1703,7 +1685,7 @@ du_HasPParams'45'GovEnv_2450
 -- Ledger.Conway.Conformance.Equivalence.L._.Overlap
 d_Overlap_2454 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
   ()
@@ -1711,7 +1693,7 @@ d_Overlap_2454 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.Overlap?
 d_Overlap'63'_2456 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
@@ -1726,7 +1708,7 @@ du_Overlap'63'_2456
 -- Ledger.Conway.Conformance.Equivalence.L._.[_connects_to_?]
 d_'91'_connects_to_'63''93'_2458 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -1748,7 +1730,7 @@ du_'91'_connects_to_'63''93'_2458 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.actionValid
 d_actionValid_2462 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20] ->
   Maybe AgdaAny ->
   Maybe AgdaAny ->
@@ -1759,7 +1741,7 @@ d_actionValid_2462 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.actionValid?
 d_actionValid'63'_2464 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20] ->
   Maybe AgdaAny ->
   Maybe AgdaAny ->
@@ -1784,14 +1766,14 @@ du_actionValid'63'_2464 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.actionWellFormed
 d_actionWellFormed_2466 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovAction_892 ->
   ()
 d_actionWellFormed_2466 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.actionWellFormed?
 d_actionWellFormed'63'_2468 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovAction_892 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_actionWellFormed'63'_2468 v0 ~v1
@@ -1809,7 +1791,7 @@ du_actionWellFormed'63'_2468 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.addAction
 d_addAction_2470 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -1830,7 +1812,7 @@ du_addAction_2470
 -- Ledger.Conway.Conformance.Equivalence.L._.addVote
 d_addVote_2472 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVoter_1002 ->
@@ -1853,7 +1835,7 @@ du_addVote_2472 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.allEnactable
 d_allEnactable_2474 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> ()
 d_allEnactable_2474 = erased
@@ -1862,7 +1844,7 @@ d_allEnactable''_2476 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.allEnactable?
 d_allEnactable'63'_2478 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
@@ -1881,7 +1863,7 @@ du_allEnactable'63'_2478 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.allEnactable?'
 d_allEnactable'63'''_2480 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
@@ -1900,7 +1882,7 @@ du_allEnactable'63'''_2480 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.any?-connecting-subperm
 d_any'63''45'connecting'45'subperm_2482 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
@@ -1922,7 +1904,7 @@ du_any'63''45'connecting'45'subperm_2482 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.enactable
 d_enactable_2486 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
@@ -1930,7 +1912,7 @@ d_enactable_2486 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.enactable?
 d_enactable'63'_2488 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -1951,7 +1933,7 @@ du_enactable'63'_2488 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.getAidPairsList
 d_getAidPairsList_2490 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 d_getAidPairsList_2490 ~v0 ~v1 = du_getAidPairsList_2490
@@ -1964,7 +1946,7 @@ du_getAidPairsList_2490
 -- Ledger.Conway.Conformance.Equivalence.L._.govActionPriority
 d_govActionPriority_2492 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
   Integer
 d_govActionPriority_2492 ~v0 ~v1 = du_govActionPriority_2492
@@ -1977,7 +1959,7 @@ du_govActionPriority_2492
 -- Ledger.Conway.Conformance.Equivalence.L._.hasParent
 d_hasParent_2494 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -1988,7 +1970,7 @@ d_hasParent''_2496 a0 a1 a2 a3 a4 a5 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.hasParent?
 d_hasParent'63'_2498 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -2009,7 +1991,7 @@ du_hasParent'63'_2498 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.hasParent?'
 d_hasParent'63'''_2500 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -2030,7 +2012,7 @@ du_hasParent'63'''_2500 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.hasParentE
 d_hasParentE_2502 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -2039,7 +2021,7 @@ d_hasParentE_2502 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.hasParentE?
 d_hasParentE'63'_2504 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -2060,7 +2042,7 @@ du_hasParentE'63'_2504 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.insertGovAction
 d_insertGovAction_2506 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
@@ -2075,7 +2057,7 @@ du_insertGovAction_2506
 -- Ledger.Conway.Conformance.Equivalence.L._.isRegistered
 d_isRegistered_2508 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.T_GovEnv_1874 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVoter_1002 ->
   ()
@@ -2083,7 +2065,7 @@ d_isRegistered_2508 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.maxAllEnactable
 d_maxAllEnactable_2512 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [[MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]]
@@ -2102,7 +2084,7 @@ du_maxAllEnactable_2512 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.mkGovStatePair
 d_mkGovStatePair_2514 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_RewardAddress_116 ->
@@ -2121,7 +2103,7 @@ du_mkGovStatePair_2514
 -- Ledger.Conway.Conformance.Equivalence.L._.validHFAction
 d_validHFAction_2516 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
@@ -2130,7 +2112,7 @@ d_validHFAction_2516 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.∃?-connecting-subperm
 d_'8707''63''45'connecting'45'subperm_2518 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
@@ -2152,7 +2134,7 @@ du_'8707''63''45'connecting'45'subperm_2518 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.∃?-connecting-subset
 d_'8707''63''45'connecting'45'subset_2520 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
@@ -2174,7 +2156,7 @@ du_'8707''63''45'connecting'45'subset_2520 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.∈-maxAllEnactable→allEnactable
 d_'8712''45'maxAllEnactable'8594'allEnactable_2522 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
@@ -2198,7 +2180,7 @@ du_'8712''45'maxAllEnactable'8594'allEnactable_2522 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.∈-maxAllEnactable→maxLength
 d_'8712''45'maxAllEnactable'8594'maxLength_2524 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
@@ -2292,7 +2274,7 @@ d_GovStateOf_2550 v0
 -- Ledger.Conway.Conformance.Equivalence.L._._⊢_⇀⦇_,CERTS⦈_
 d__'8866'_'8640''10631'_'44'CERTS'10632'__2562 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
@@ -2318,7 +2300,7 @@ d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__2572 a0 a1 a2 a3 a4
 -- Ledger.Conway.Conformance.Equivalence.L._.CCHotKeys
 d_CCHotKeys_2574 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_CCHotKeys_2574 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.CCHotKeysOf
@@ -2358,7 +2340,7 @@ d_DStateOf_2612 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.DecEq-DCert
 d_DecEq'45'DCert_2614 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DCert_2614 v0 ~v1 = du_DecEq'45'DCert_2614 v0
 du_DecEq'45'DCert_2614 ::
@@ -2373,7 +2355,7 @@ du_DecEq'45'DCert_2614 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.DecEq-DepositPurpose
 d_DecEq'45'DepositPurpose_2616 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DepositPurpose_2616 v0 ~v1
   = du_DecEq'45'DepositPurpose_2616 v0
@@ -2389,7 +2371,7 @@ du_DecEq'45'DepositPurpose_2616 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.DecEq-StakePoolParams
 d_DecEq'45'StakePoolParams_2618 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'StakePoolParams_2618 v0 ~v1
   = du_DecEq'45'StakePoolParams_2618 v0
@@ -2409,7 +2391,7 @@ d_DepositPurpose_2624 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.Deposits
 d_Deposits_2626 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Deposits_2626 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.DepositsOf
@@ -2436,7 +2418,7 @@ d_HasCCHotKeys_2644 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCCHotKeys-CertState
 d_HasCCHotKeys'45'CertState_2648 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCCHotKeys_1242
 d_HasCCHotKeys'45'CertState_2648 ~v0 ~v1
   = du_HasCCHotKeys'45'CertState_2648
@@ -2448,7 +2430,7 @@ du_HasCCHotKeys'45'CertState_2648
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCCHotKeys-GState
 d_HasCCHotKeys'45'GState_2650 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCCHotKeys_1242
 d_HasCCHotKeys'45'GState_2650 ~v0 ~v1
   = du_HasCCHotKeys'45'GState_2650
@@ -2460,7 +2442,7 @@ du_HasCCHotKeys'45'GState_2650
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-CertEnv
 d_HasCast'45'CertEnv_2652 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'CertEnv_2652 ~v0 ~v1 = du_HasCast'45'CertEnv_2652
 du_HasCast'45'CertEnv_2652 ::
@@ -2471,7 +2453,7 @@ du_HasCast'45'CertEnv_2652
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-CertState
 d_HasCast'45'CertState_2654 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'CertState_2654 ~v0 ~v1 = du_HasCast'45'CertState_2654
 du_HasCast'45'CertState_2654 ::
@@ -2482,7 +2464,7 @@ du_HasCast'45'CertState_2654
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-DState
 d_HasCast'45'DState_2656 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'DState_2656 ~v0 ~v1 = du_HasCast'45'DState_2656
 du_HasCast'45'DState_2656 ::
@@ -2493,7 +2475,7 @@ du_HasCast'45'DState_2656
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-DelegEnv
 d_HasCast'45'DelegEnv_2658 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'DelegEnv_2658 ~v0 ~v1 = du_HasCast'45'DelegEnv_2658
 du_HasCast'45'DelegEnv_2658 ::
@@ -2504,7 +2486,7 @@ du_HasCast'45'DelegEnv_2658
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-GState
 d_HasCast'45'GState_2660 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'GState_2660 ~v0 ~v1 = du_HasCast'45'GState_2660
 du_HasCast'45'GState_2660 ::
@@ -2515,7 +2497,7 @@ du_HasCast'45'GState_2660
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCast-PState
 d_HasCast'45'PState_2662 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'PState_2662 ~v0 ~v1 = du_HasCast'45'PState_2662
 du_HasCast'45'PState_2662 ::
@@ -2528,7 +2510,7 @@ d_HasCertState_2664 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasCoin-CertState
 d_HasCoin'45'CertState_2668 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
 d_HasCoin'45'CertState_2668 v0 ~v1
   = du_HasCoin'45'CertState_2668 v0
@@ -2544,7 +2526,7 @@ du_HasCoin'45'CertState_2668 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDReps-CertState
 d_HasDReps'45'CertState_2670 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasDReps_1464
 d_HasDReps'45'CertState_2670 ~v0 ~v1
   = du_HasDReps'45'CertState_2670
@@ -2556,7 +2538,7 @@ du_HasDReps'45'CertState_2670
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDReps-GState
 d_HasDReps'45'GState_2672 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasDReps_1464
 d_HasDReps'45'GState_2672 ~v0 ~v1 = du_HasDReps'45'GState_2672
 du_HasDReps'45'GState_2672 ::
@@ -2569,7 +2551,7 @@ d_HasDState_2674 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasDState-CertState
 d_HasDState'45'CertState_2678 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDState_1502
 d_HasDState'45'CertState_2678 ~v0 ~v1
   = du_HasDState'45'CertState_2678
@@ -2585,7 +2567,7 @@ d_HasGState_2684 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasGState-CertState
 d_HasGState'45'CertState_2688 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasGState_1542
 d_HasGState'45'CertState_2688 ~v0 ~v1
   = du_HasGState'45'CertState_2688
@@ -2597,7 +2579,7 @@ du_HasGState'45'CertState_2688
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPParams-CertEnv
 d_HasPParams'45'CertEnv_2690 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
 d_HasPParams'45'CertEnv_2690 ~v0 ~v1
   = du_HasPParams'45'CertEnv_2690
@@ -2611,7 +2593,7 @@ d_HasPState_2692 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPState-CertState
 d_HasPState'45'CertState_2696 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPState_1522
 d_HasPState'45'CertState_2696 ~v0 ~v1
   = du_HasPState'45'CertState_2696
@@ -2625,7 +2607,7 @@ d_HasPools_2698 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPools-CertState
 d_HasPools'45'CertState_2702 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
 d_HasPools'45'CertState_2702 ~v0 ~v1
   = du_HasPools'45'CertState_2702
@@ -2637,7 +2619,7 @@ du_HasPools'45'CertState_2702
 -- Ledger.Conway.Conformance.Equivalence.L._.HasPools-PState
 d_HasPools'45'PState_2704 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
 d_HasPools'45'PState_2704 ~v0 ~v1 = du_HasPools'45'PState_2704
 du_HasPools'45'PState_2704 ::
@@ -2650,7 +2632,7 @@ d_HasRetiring_2706 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasRetiring-PState
 d_HasRetiring'45'PState_2710 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasRetiring_1274
 d_HasRetiring'45'PState_2710 ~v0 ~v1
   = du_HasRetiring'45'PState_2710
@@ -2664,7 +2646,7 @@ d_HasRewards_2712 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasRewards-CertState
 d_HasRewards'45'CertState_2716 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasRewards_1290
 d_HasRewards'45'CertState_2716 ~v0 ~v1
   = du_HasRewards'45'CertState_2716
@@ -2676,7 +2658,7 @@ du_HasRewards'45'CertState_2716
 -- Ledger.Conway.Conformance.Equivalence.L._.HasRewards-DState
 d_HasRewards'45'DState_2718 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasRewards_1290
 d_HasRewards'45'DState_2718 ~v0 ~v1 = du_HasRewards'45'DState_2718
 du_HasRewards'45'DState_2718 ::
@@ -2691,7 +2673,7 @@ d_HasStakeDelegs_2724 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.HasStakeDelegs-CertState
 d_HasStakeDelegs'45'CertState_2728 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322
 d_HasStakeDelegs'45'CertState_2728 ~v0 ~v1
   = du_HasStakeDelegs'45'CertState_2728
@@ -2703,7 +2685,7 @@ du_HasStakeDelegs'45'CertState_2728
 -- Ledger.Conway.Conformance.Equivalence.L._.HasStakeDelegs-DState
 d_HasStakeDelegs'45'DState_2730 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322
 d_HasStakeDelegs'45'DState_2730 ~v0 ~v1
   = du_HasStakeDelegs'45'DState_2730
@@ -2715,7 +2697,7 @@ du_HasStakeDelegs'45'DState_2730
 -- Ledger.Conway.Conformance.Equivalence.L._.HasVoteDelegs-CertState
 d_HasVoteDelegs'45'CertState_2732 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasVoteDelegs_1076
 d_HasVoteDelegs'45'CertState_2732 ~v0 ~v1
   = du_HasVoteDelegs'45'CertState_2732
@@ -2727,7 +2709,7 @@ du_HasVoteDelegs'45'CertState_2732
 -- Ledger.Conway.Conformance.Equivalence.L._.HasVoteDelegs-DState
 d_HasVoteDelegs'45'DState_2734 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasVoteDelegs_1076
 d_HasVoteDelegs'45'DState_2734 ~v0 ~v1
   = du_HasVoteDelegs'45'DState_2734
@@ -2739,7 +2721,7 @@ du_HasVoteDelegs'45'DState_2734
 -- Ledger.Conway.Conformance.Equivalence.L._.HasWithdrawals-CertEnv
 d_HasWithdrawals'45'CertEnv_2736 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_HasWithdrawals_194
 d_HasWithdrawals'45'CertEnv_2736 ~v0 ~v1
   = du_HasWithdrawals'45'CertEnv_2736
@@ -2762,13 +2744,13 @@ d_PStateOf_2746 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.PoolEnv
 d_PoolEnv_2750 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_PoolEnv_2750 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.Pools
 d_Pools_2752 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Pools_2752 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.PoolsOf
@@ -2782,7 +2764,7 @@ d_PoolsOf_2754 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.Retiring
 d_Retiring_2756 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Retiring_2756 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.RetiringOf
@@ -2796,7 +2778,7 @@ d_RetiringOf_2758 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.Rewards
 d_Rewards_2760 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Rewards_2760 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.RewardsOf
@@ -2810,13 +2792,13 @@ d_RewardsOf_2762 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.Stake
 d_Stake_2764 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Stake_2764 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.StakeDelegs
 d_StakeDelegs_2766 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_StakeDelegs_2766 = erased
 -- Ledger.Conway.Conformance.Equivalence.L._.StakeDelegsOf
@@ -2840,7 +2822,7 @@ d_StakePoolParams_2772 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.L._.cwitness
 d_cwitness_2778 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   Maybe
     MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20
@@ -2855,7 +2837,7 @@ du_cwitness_2778
 -- Ledger.Conway.Conformance.Equivalence.L._.isPoolRegistered
 d_isPoolRegistered_2786 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   AgdaAny ->
   Maybe
@@ -2876,7 +2858,7 @@ du_isPoolRegistered_2786 v0
 -- Ledger.Conway.Conformance.Equivalence.L._.rewardsBalance
 d_rewardsBalance_2796 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   Integer
 d_rewardsBalance_2796 v0 ~v1 = du_rewardsBalance_2796 v0
@@ -3175,11 +3157,11 @@ d_rewardAccount_2970 v0
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,LEDGERS⦈_
 d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2976 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654] ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 -> ()
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658] ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 -> ()
 d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2976 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,LEDGER⦈_
 d__'8866'_'8640''10631'_'44'LEDGER'10632'__2978 a0 a1 a2 a3 a4 a5
@@ -3187,7 +3169,7 @@ d__'8866'_'8640''10631'_'44'LEDGER'10632'__2978 a0 a1 a2 a3 a4 a5
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-LEnv
 d_HasCast'45'LEnv_2980 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'LEnv_2980 ~v0 ~v1 = du_HasCast'45'LEnv_2980
 du_HasCast'45'LEnv_2980 ::
@@ -3198,14 +3180,14 @@ du_HasCast'45'LEnv_2980
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-LState
 d_HasCast'45'LState_2982 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'LState_2982 ~v0 ~v1 = du_HasCast'45'LState_2982
 du_HasCast'45'LState_2982 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 du_HasCast'45'LState_2982
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.du_HasCast'45'LState_2736
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.du_HasCast'45'LState_2738
 -- Ledger.Conway.Conformance.Equivalence.C._.LEnv
 d_LEnv_2988 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.LState
@@ -3213,7 +3195,7 @@ d_LState_2992 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.allColdCreds
 d_allColdCreds_2996 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20]
@@ -3224,11 +3206,11 @@ du_allColdCreds_2996 ::
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20]
 du_allColdCreds_2996
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
 -- Ledger.Conway.Conformance.Equivalence.C._.rmOrphanDRepVotes
 d_rmOrphanDRepVotes_2998 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
@@ -3240,12 +3222,12 @@ du_rmOrphanDRepVotes_2998 ::
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 du_rmOrphanDRepVotes_2998 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_rmOrphanDRepVotes_3102
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_rmOrphanDRepVotes_3104
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.txgov
 d_txgov_3000 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
 d_txgov_3000 ~v0 ~v1 = du_txgov_3000
@@ -3296,26 +3278,26 @@ d_treasury_3020 v0
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.LState.certState
 d_certState_3024 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
 d_certState_3024 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.LState.govSt
 d_govSt_3026 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 d_govSt_3026 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.LState.utxoSt
 d_utxoSt_3028 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoSt_3028 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,UTXOS⦈_
 d__'8866'_'8640''10631'_'44'UTXOS'10632'__3032 a0 a1 a2 a3 a4 a5
@@ -3326,49 +3308,49 @@ d__'8866'_'8640''10631'_'44'UTXO'10632'__3034 a0 a1 a2 a3 a4 a5
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-UTxOState
 d_HasCast'45'UTxOState_3036 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'UTxOState_3036 ~v0 ~v1 = du_HasCast'45'UTxOState_3036
 du_HasCast'45'UTxOState_3036 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 du_HasCast'45'UTxOState_3036
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOState_2566
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOState_2568
 -- Ledger.Conway.Conformance.Equivalence.C._.Scripts-No-premises
 d_Scripts'45'No'45'premises_3040 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_Scripts'45'No'45'premises_3040 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Utxo.d_Scripts'45'No'45'premises_2890
+      MAlonzo.Code.Ledger.Conway.Conformance.Utxo.d_Scripts'45'No'45'premises_2894
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.C._.Scripts-Yes-premises
 d_Scripts'45'Yes'45'premises_3044 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_Scripts'45'Yes'45'premises_3044 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Utxo.d_Scripts'45'Yes'45'premises_2888
+      MAlonzo.Code.Ledger.Conway.Conformance.Utxo.d_Scripts'45'Yes'45'premises_2892
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTXO-premises
 d_UTXO'45'premises_3048 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_UTXO'45'premises_3048 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Utxo.d_UTXO'45'premises_3050
+      MAlonzo.Code.Ledger.Conway.Conformance.Utxo.d_UTXO'45'premises_3052
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOEnv
 d_UTxOEnv_3050 a0 a1 = ()
@@ -3377,7 +3359,7 @@ d_UTxOState_3054 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.balance
 d_balance_3058 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
 d_balance_3058 v0 ~v1 = du_balance_3058 v0
 du_balance_3058 ::
@@ -3385,12 +3367,12 @@ du_balance_3058 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
 du_balance_3058 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_balance_2584
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_balance_2592
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.cbalance
 d_cbalance_3060 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 d_cbalance_3060 v0 ~v1 = du_cbalance_3060 v0
 du_cbalance_3060 ::
@@ -3398,21 +3380,21 @@ du_cbalance_3060 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> Integer
 du_cbalance_3060 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_cbalance_2590
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_cbalance_2598
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.consumed
 d_consumed_3062 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 d_consumed_3062 v0 ~v1 = du_consumed_3062 v0
 du_consumed_3062 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 du_consumed_3062 v0
@@ -3422,16 +3404,16 @@ du_consumed_3062 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.depositRefunds
 d_depositRefunds_3064 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 d_depositRefunds_3064 v0 ~v1 = du_depositRefunds_3064 v0
 du_depositRefunds_3064 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 du_depositRefunds_3064 v0
@@ -3441,16 +3423,16 @@ du_depositRefunds_3064 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.newDeposits
 d_newDeposits_3066 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 d_newDeposits_3066 v0 ~v1 = du_newDeposits_3066 v0
 du_newDeposits_3066 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   Integer
 du_newDeposits_3066 v0
@@ -3460,28 +3442,30 @@ du_newDeposits_3066 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.outs
 d_outs_3068 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_outs_3068 ~v0 ~v1 = du_outs_3068
+d_outs_3068 v0 ~v1 = du_outs_3068 v0
 du_outs_3068 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_outs_3068
-  = coe MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_outs_2578
+du_outs_3068 v0
+  = coe
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_outs_2580 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.produced
 d_produced_3070 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 d_produced_3070 v0 ~v1 = du_produced_3070 v0
 du_produced_3070 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   AgdaAny
 du_produced_3070 v0
@@ -3491,33 +3475,33 @@ du_produced_3070 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.refScriptsSize
 d_refScriptsSize_3072 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   Integer
 d_refScriptsSize_3072 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_refScriptsSize_2594
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_refScriptsSize_2602
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.C._.totExUnits
 d_totExUnits_3074 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   AgdaAny
 d_totExUnits_3074 v0 ~v1 = du_totExUnits_3074 v0
 du_totExUnits_3074 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   AgdaAny
 du_totExUnits_3074 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2480
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2482
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.updateDeposits
 d_updateDeposits_3076 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -3531,80 +3515,80 @@ du_updateDeposits_3076 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_updateDeposits_3076 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3024
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3018
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOEnv.pparams
 d_pparams_3092 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_3092 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOEnv.slot
 d_slot_3094 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   AgdaAny
 d_slot_3094 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_slot_2506 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_slot_2508 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOEnv.treasury
 d_treasury_3096 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   Integer
 d_treasury_3096 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_treasury_2510
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_treasury_2512
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOState.deposits
 d_deposits_3100 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_deposits_3100 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOState.donations
 d_donations_3102 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   Integer
 d_donations_3102 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOState.fees
 d_fees_3104 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   Integer
 d_fees_3104 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._.UTxOState.utxo
 d_utxo_3106 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_utxo_3106 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,UTXOW⦈_
 d__'8866'_'8640''10631'_'44'UTXOW'10632'__3110 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.UTXOW-inductive-premises
 d_UTXOW'45'inductive'45'premises_3114 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_UTXOW'45'inductive'45'premises_3114 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Utxow.d_UTXOW'45'inductive'45'premises_2994
+      MAlonzo.Code.Ledger.Conway.Conformance.Utxow.d_UTXOW'45'inductive'45'premises_2996
       (coe v0) (coe v1)
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,CERTS⦈_
 d__'8866'_'8640''10631'_'44'CERTS'10632'__3122 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
@@ -3629,7 +3613,7 @@ d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__3132 a0 a1 a2 a3 a4
 -- Ledger.Conway.Conformance.Equivalence.C._.CCHotKeys
 d_CCHotKeys_3134 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_CCHotKeys_3134 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.CCHotKeysOf
@@ -3669,7 +3653,7 @@ d_DStateOf_3186 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.DecEq-DCert
 d_DecEq'45'DCert_3188 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DCert_3188 v0 ~v1 = du_DecEq'45'DCert_3188 v0
 du_DecEq'45'DCert_3188 ::
@@ -3686,7 +3670,7 @@ du_DecEq'45'DCert_3188 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.DecEq-DepositPurpose
 d_DecEq'45'DepositPurpose_3190 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DepositPurpose_3190 v0 ~v1
   = du_DecEq'45'DepositPurpose_3190 v0
@@ -3704,7 +3688,7 @@ du_DecEq'45'DepositPurpose_3190 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.DecEq-StakePoolParams
 d_DecEq'45'StakePoolParams_3192 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'StakePoolParams_3192 v0 ~v1
   = du_DecEq'45'StakePoolParams_3192 v0
@@ -3726,7 +3710,7 @@ d_DepositPurpose_3198 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.Deposits
 d_Deposits_3200 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Deposits_3200 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.DepositsOf
@@ -3753,7 +3737,7 @@ d_HasCCHotKeys_3224 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCCHotKeys-CertState
 d_HasCCHotKeys'45'CertState_3228 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCCHotKeys_1242
 d_HasCCHotKeys'45'CertState_3228 ~v0 ~v1
   = du_HasCCHotKeys'45'CertState_3228
@@ -3765,7 +3749,7 @@ du_HasCCHotKeys'45'CertState_3228
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCCHotKeys-GState
 d_HasCCHotKeys'45'GState_3230 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasCCHotKeys_1242
 d_HasCCHotKeys'45'GState_3230 ~v0 ~v1
   = du_HasCCHotKeys'45'GState_3230
@@ -3777,7 +3761,7 @@ du_HasCCHotKeys'45'GState_3230
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-CertEnv
 d_HasCast'45'CertEnv_3232 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'CertEnv_3232 ~v0 ~v1 = du_HasCast'45'CertEnv_3232
 du_HasCast'45'CertEnv_3232 ::
@@ -3788,7 +3772,7 @@ du_HasCast'45'CertEnv_3232
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-CertState
 d_HasCast'45'CertState_3234 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'CertState_3234 ~v0 ~v1 = du_HasCast'45'CertState_3234
 du_HasCast'45'CertState_3234 ::
@@ -3799,7 +3783,7 @@ du_HasCast'45'CertState_3234
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-DState
 d_HasCast'45'DState_3236 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'DState_3236 ~v0 ~v1 = du_HasCast'45'DState_3236
 du_HasCast'45'DState_3236 ::
@@ -3810,7 +3794,7 @@ du_HasCast'45'DState_3236
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-DelegEnv
 d_HasCast'45'DelegEnv_3238 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'DelegEnv_3238 ~v0 ~v1 = du_HasCast'45'DelegEnv_3238
 du_HasCast'45'DelegEnv_3238 ::
@@ -3821,7 +3805,7 @@ du_HasCast'45'DelegEnv_3238
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-GState
 d_HasCast'45'GState_3240 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'GState_3240 ~v0 ~v1 = du_HasCast'45'GState_3240
 du_HasCast'45'GState_3240 ::
@@ -3832,7 +3816,7 @@ du_HasCast'45'GState_3240
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCast-PState
 d_HasCast'45'PState_3242 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 d_HasCast'45'PState_3242 ~v0 ~v1 = du_HasCast'45'PState_3242
 du_HasCast'45'PState_3242 ::
@@ -3845,7 +3829,7 @@ d_HasCertState_3244 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasCoin-CertState
 d_HasCoin'45'CertState_3248 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
 d_HasCoin'45'CertState_3248 v0 ~v1
   = du_HasCoin'45'CertState_3248 v0
@@ -3863,7 +3847,7 @@ du_HasCoin'45'CertState_3248 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.HasDReps-CertState
 d_HasDReps'45'CertState_3250 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasDReps_1464
 d_HasDReps'45'CertState_3250 ~v0 ~v1
   = du_HasDReps'45'CertState_3250
@@ -3875,7 +3859,7 @@ du_HasDReps'45'CertState_3250
 -- Ledger.Conway.Conformance.Equivalence.C._.HasDReps-GState
 d_HasDReps'45'GState_3252 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasDReps_1464
 d_HasDReps'45'GState_3252 ~v0 ~v1 = du_HasDReps'45'GState_3252
 du_HasDReps'45'GState_3252 ::
@@ -3888,7 +3872,7 @@ d_HasDState_3254 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasDState-CertState
 d_HasDState'45'CertState_3258 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasDState_1502
 d_HasDState'45'CertState_3258 ~v0 ~v1
   = du_HasDState'45'CertState_3258
@@ -3904,7 +3888,7 @@ d_HasGState_3264 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasGState-CertState
 d_HasGState'45'CertState_3268 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasGState_1542
 d_HasGState'45'CertState_3268 ~v0 ~v1
   = du_HasGState'45'CertState_3268
@@ -3916,7 +3900,7 @@ du_HasGState'45'CertState_3268
 -- Ledger.Conway.Conformance.Equivalence.C._.HasPParams-CertEnv
 d_HasPParams'45'CertEnv_3270 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_HasPParams_438
 d_HasPParams'45'CertEnv_3270 ~v0 ~v1
   = du_HasPParams'45'CertEnv_3270
@@ -3930,7 +3914,7 @@ d_HasPState_3272 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasPState-CertState
 d_HasPState'45'CertState_3276 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPState_1522
 d_HasPState'45'CertState_3276 ~v0 ~v1
   = du_HasPState'45'CertState_3276
@@ -3944,7 +3928,7 @@ d_HasPools_3278 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasPools-CertState
 d_HasPools'45'CertState_3282 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
 d_HasPools'45'CertState_3282 ~v0 ~v1
   = du_HasPools'45'CertState_3282
@@ -3956,7 +3940,7 @@ du_HasPools'45'CertState_3282
 -- Ledger.Conway.Conformance.Equivalence.C._.HasPools-PState
 d_HasPools'45'PState_3284 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasPools_1258
 d_HasPools'45'PState_3284 ~v0 ~v1 = du_HasPools'45'PState_3284
 du_HasPools'45'PState_3284 ::
@@ -3969,7 +3953,7 @@ d_HasRetiring_3286 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasRetiring-PState
 d_HasRetiring'45'PState_3290 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasRetiring_1274
 d_HasRetiring'45'PState_3290 ~v0 ~v1
   = du_HasRetiring'45'PState_3290
@@ -3983,7 +3967,7 @@ d_HasRewards_3292 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasRewards-CertState
 d_HasRewards'45'CertState_3296 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasRewards_1290
 d_HasRewards'45'CertState_3296 ~v0 ~v1
   = du_HasRewards'45'CertState_3296
@@ -3995,7 +3979,7 @@ du_HasRewards'45'CertState_3296
 -- Ledger.Conway.Conformance.Equivalence.C._.HasRewards-DState
 d_HasRewards'45'DState_3298 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasRewards_1290
 d_HasRewards'45'DState_3298 ~v0 ~v1 = du_HasRewards'45'DState_3298
 du_HasRewards'45'DState_3298 ::
@@ -4010,7 +3994,7 @@ d_HasStakeDelegs_3304 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.HasStakeDelegs-CertState
 d_HasStakeDelegs'45'CertState_3308 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322
 d_HasStakeDelegs'45'CertState_3308 ~v0 ~v1
   = du_HasStakeDelegs'45'CertState_3308
@@ -4022,7 +4006,7 @@ du_HasStakeDelegs'45'CertState_3308
 -- Ledger.Conway.Conformance.Equivalence.C._.HasStakeDelegs-DState
 d_HasStakeDelegs'45'DState_3310 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_HasStakeDelegs_1322
 d_HasStakeDelegs'45'DState_3310 ~v0 ~v1
   = du_HasStakeDelegs'45'DState_3310
@@ -4034,7 +4018,7 @@ du_HasStakeDelegs'45'DState_3310
 -- Ledger.Conway.Conformance.Equivalence.C._.HasVoteDelegs-CertState
 d_HasVoteDelegs'45'CertState_3312 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasVoteDelegs_1076
 d_HasVoteDelegs'45'CertState_3312 ~v0 ~v1
   = du_HasVoteDelegs'45'CertState_3312
@@ -4046,7 +4030,7 @@ du_HasVoteDelegs'45'CertState_3312
 -- Ledger.Conway.Conformance.Equivalence.C._.HasVoteDelegs-DState
 d_HasVoteDelegs'45'DState_3314 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_HasVoteDelegs_1076
 d_HasVoteDelegs'45'DState_3314 ~v0 ~v1
   = du_HasVoteDelegs'45'DState_3314
@@ -4058,7 +4042,7 @@ du_HasVoteDelegs'45'DState_3314
 -- Ledger.Conway.Conformance.Equivalence.C._.HasWithdrawals-CertEnv
 d_HasWithdrawals'45'CertEnv_3316 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_HasWithdrawals_194
 d_HasWithdrawals'45'CertEnv_3316 ~v0 ~v1
   = du_HasWithdrawals'45'CertEnv_3316
@@ -4081,13 +4065,13 @@ d_PStateOf_3326 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.PoolEnv
 d_PoolEnv_3330 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_PoolEnv_3330 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.Pools
 d_Pools_3332 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Pools_3332 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.PoolsOf
@@ -4101,7 +4085,7 @@ d_PoolsOf_3334 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.Retiring
 d_Retiring_3336 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Retiring_3336 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.RetiringOf
@@ -4115,7 +4099,7 @@ d_RetiringOf_3338 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.Rewards
 d_Rewards_3340 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Rewards_3340 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.RewardsOf
@@ -4129,13 +4113,13 @@ d_RewardsOf_3342 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.Stake
 d_Stake_3344 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_Stake_3344 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.StakeDelegs
 d_StakeDelegs_3346 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
 d_StakeDelegs_3346 = erased
 -- Ledger.Conway.Conformance.Equivalence.C._.StakeDelegsOf
@@ -4159,7 +4143,7 @@ d_StakePoolParams_3352 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.certDeposit
 d_certDeposit_3358 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
@@ -4174,7 +4158,7 @@ du_certDeposit_3358
 -- Ledger.Conway.Conformance.Equivalence.C._.certRefund
 d_certRefund_3360 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DepositPurpose_1190]
 d_certRefund_3360 ~v0 ~v1 = du_certRefund_3360
@@ -4187,7 +4171,7 @@ du_certRefund_3360
 -- Ledger.Conway.Conformance.Equivalence.C._.cwitness
 d_cwitness_3362 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   Maybe
     MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20
@@ -4202,7 +4186,7 @@ du_cwitness_3362
 -- Ledger.Conway.Conformance.Equivalence.C._.isPoolRegistered
 d_isPoolRegistered_3370 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   AgdaAny ->
   Maybe
@@ -4225,7 +4209,7 @@ du_isPoolRegistered_3370 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.rewardsBalance
 d_rewardsBalance_3380 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   Integer
 d_rewardsBalance_3380 v0 ~v1 = du_rewardsBalance_3380 v0
@@ -4244,7 +4228,7 @@ du_rewardsBalance_3380 v0
 -- Ledger.Conway.Conformance.Equivalence.C._.updateCertDeposit
 d_updateCertDeposit_3382 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -4561,89 +4545,89 @@ d_CertDeps'42'_3580 a0 a1 a2 a3 = ()
 -- Ledger.Conway.Conformance.Equivalence._.CertStFromConf
 d_CertStFromConf_3584 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 d_CertStFromConf_3584 ~v0 ~v1 = du_CertStFromConf_3584
 du_CertStFromConf_3584 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 du_CertStFromConf_3584
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CertStFromConf_3288
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CertStFromConf_3290
 -- Ledger.Conway.Conformance.Equivalence._.CertStToConf
 d_CertStToConf_3586 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 d_CertStToConf_3586 ~v0 ~v1 = du_CertStToConf_3586
 du_CertStToConf_3586 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 du_CertStToConf_3586
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CertStToConf_3272
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CertStToConf_3274
 -- Ledger.Conway.Conformance.Equivalence._.CertDeps*.depsᵈ
 d_deps'7496'_3660 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_deps'7496'_3660 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7496'_3146
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7496'_3148
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.CertDeps*.depsᵍ
 d_deps'7501'_3662 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_deps'7501'_3662 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7501'_3148
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7501'_3150
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.CertDeps*.validᵈ
 d_valid'7496'_3664 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_ValidDeps'7496'_2966
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_ValidDeps'7496'_2968
 d_valid'7496'_3664 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_valid'7496'_3150
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_valid'7496'_3152
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.CertDeps*.validᵍ
 d_valid'7501'_3666 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_ValidDeps'7501'_3050
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_ValidDeps'7501'_3052
 d_valid'7501'_3666 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_valid'7501'_3152
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_valid'7501'_3154
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.setDeposits
 d_setDeposits_3722 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_setDeposits_3722 ~v0 ~v1 = du_setDeposits_3722
 du_setDeposits_3722 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_setDeposits_3722
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Utxo.du_setDeposits_3274
 -- Ledger.Conway.Conformance.Equivalence._.utxowDeposits
 d_utxowDeposits_3728 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_utxowDeposits_3728 v0 ~v1 = du_utxowDeposits_3728 v0
 du_utxowDeposits_3728 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_utxowDeposits_3728 v0 v1 v2 v3 v4 v5
@@ -4653,14 +4637,14 @@ du_utxowDeposits_3728 v0 v1 v2 v3 v4 v5
 -- Ledger.Conway.Conformance.Equivalence._._≡ᵈ_
 d__'8801''7496'__3734 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> ()
 d__'8801''7496'__3734 = erased
 -- Ledger.Conway.Conformance.Equivalence._.certDDeps
 d_certDDeps_3754 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_certDDeps_3754 ~v0 ~v1 = du_certDDeps_3754
@@ -4673,7 +4657,7 @@ du_certDDeps_3754
 -- Ledger.Conway.Conformance.Equivalence._.certDeposits
 d_certDeposits_3756 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_certDeposits_3756 ~v0 ~v1 = du_certDeposits_3756
@@ -4686,7 +4670,7 @@ du_certDeposits_3756
 -- Ledger.Conway.Conformance.Equivalence._.certGDeps
 d_certGDeps_3758 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_certGDeps_3758 ~v0 ~v1 = du_certGDeps_3758
@@ -4699,7 +4683,7 @@ du_certGDeps_3758
 -- Ledger.Conway.Conformance.Equivalence._.updateDDeps
 d_updateDDeps_3794 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -4718,7 +4702,7 @@ du_updateDDeps_3794 v0
 -- Ledger.Conway.Conformance.Equivalence._.updateGDeps
 d_updateGDeps_3798 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -4737,16 +4721,16 @@ du_updateGDeps_3798 v0
 -- Ledger.Conway.Conformance.Equivalence._.updateLedgerDeps
 d_updateLedgerDeps_3800 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_updateLedgerDeps_3800 v0 ~v1 = du_updateLedgerDeps_3800 v0
 du_updateLedgerDeps_3800 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_updateLedgerDeps_3800 v0
@@ -4756,23 +4740,23 @@ du_updateLedgerDeps_3800 v0
 -- Ledger.Conway.Conformance.Equivalence.lemInvalidDepositsL
 d_lemInvalidDepositsL_3828 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_lemInvalidDepositsL_3828 = erased
 -- Ledger.Conway.Conformance.Equivalence.lemInvalidDepositsC
 d_lemInvalidDepositsC_3840 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
@@ -4780,111 +4764,111 @@ d_lemInvalidDepositsC_3840 = erased
 -- Ledger.Conway.Conformance.Equivalence.lemDepositsC
 d_lemDepositsC_3852 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_lemDepositsC_3852 = erased
 -- Ledger.Conway.Conformance.Equivalence._.pparams
 d_pparams_3864 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_3864 ~v0 v1 ~v2 ~v3 ~v4 = du_pparams_3864 v1
 du_pparams_3864 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 du_pparams_3864 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.lemUpdateDeposits
 d_lemUpdateDeposits_3870 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_lemUpdateDeposits_3870 = erased
 -- Ledger.Conway.Conformance.Equivalence._.pparams
 d_pparams_3882 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_3882 ~v0 v1 ~v2 ~v3 ~v4 = du_pparams_3882 v1
 du_pparams_3882 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 du_pparams_3882 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.deposits
 d_deposits_3886 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_deposits_3886 ~v0 ~v1 v2 ~v3 ~v4 = du_deposits_3886 v2
 du_deposits_3886 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_deposits_3886 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.txCerts
 d_txCerts_3890 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 d_txCerts_3890 ~v0 ~v1 ~v2 v3 ~v4 = du_txCerts_3890 v3
 du_txCerts_3890 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 du_txCerts_3890 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence.getValidCertDeposits
 d_getValidCertDeposits_3892 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 d_getValidCertDeposits_3892 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 v7
   = du_getValidCertDeposits_3892 v7
 du_getValidCertDeposits_3892 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 du_getValidCertDeposits_3892 v0
   = case coe v0 of
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.C_UTXOW'45'inductive_3124 v5
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.C_UTXOW'45'inductive_3130 v5
         -> case coe v5 of
              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v6 v7
                -> case coe v7 of
@@ -4912,7 +4896,7 @@ du_getValidCertDeposits_3892 v0
                                                                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v28 v29
                                                                                             -> case coe
                                                                                                       v29 of
-                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_UTXO'45'inductive_3612 v34
+                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_UTXO'45'inductive_3614 v34
                                                                                                    -> case coe
                                                                                                              v34 of
                                                                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v35 v36
@@ -4972,7 +4956,7 @@ du_getValidCertDeposits_3892 v0
                                                                                                                                                                                                                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v71 v72
                                                                                                                                                                                                                                         -> case coe
                                                                                                                                                                                                                                                   v72 of
-                                                                                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_Scripts'45'Yes_3452 v79
+                                                                                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_Scripts'45'Yes_3454 v79
                                                                                                                                                                                                                                                -> case coe
                                                                                                                                                                                                                                                          v79 of
                                                                                                                                                                                                                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v80 v81
@@ -5015,124 +4999,124 @@ du_getValidCertDeposits_3892 v0
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence._.pparams
 d_pparams_3906 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_3906 ~v0 v1 ~v2 ~v3 ~v4 = du_pparams_3906 v1
 du_pparams_3906 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 du_pparams_3906 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.txCerts
 d_txCerts_3914 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 d_txCerts_3914 ~v0 ~v1 ~v2 v3 ~v4 = du_txCerts_3914 v3
 du_txCerts_3914 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 du_txCerts_3914 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence.makeCertDeps*
 d_makeCertDeps'42'_3916 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134
 d_makeCertDeps'42'_3916 v0 ~v1 v2 v3 v4 ~v5 ~v6 v7
   = du_makeCertDeps'42'_3916 v0 v2 v3 v4 v7
 du_makeCertDeps'42'_3916 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134
 du_makeCertDeps'42'_3916 v0 v1 v2 v3 v4
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.C_'10214'_'44'_'44'_'44'_'10215''42'_3154
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.C_'10214'_'44'_'44'_'44'_'10215''42'_3156
       (coe
          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certDDeps_3640
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
             (coe v2)))
       (coe
          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certGDeps_3648
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
             (coe v2)))
       (coe
          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_validDDeps_3884
          (coe v0)
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
             (coe v1))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                (coe v3)))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
             (coe v2))
          (coe du_validDeps_3932 (coe v4)))
       (coe
          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_validGDeps_3918
          (coe v0)
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
             (coe v1))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                (coe v3)))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
             (coe v2))
          (coe du_validDeps_3932 (coe v4)))
 -- Ledger.Conway.Conformance.Equivalence._.validDeps
 d_validDeps_3932 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 d_validDeps_3932 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 v7
   = du_validDeps_3932 v7
 du_validDeps_3932 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 du_validDeps_3932 v0 = coe du_getValidCertDeposits_3892 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.pparams
 d_pparams_3944 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_3944 ~v0 v1 ~v2 ~v3 ~v4 = du_pparams_3944 v1
@@ -5146,13 +5130,13 @@ du_pparams_3944 v0
 -- Ledger.Conway.Conformance.Equivalence.lem-cert-deposits-valid
 d_lem'45'cert'45'deposits'45'valid_3946 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3162 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3164 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_lem'45'cert'45'deposits'45'valid_3946 v0 ~v1 v2 v3 v4 ~v5 ~v6 v7
   = du_lem'45'cert'45'deposits'45'valid_3946 v0 v2 v3 v4 v7
@@ -5160,14 +5144,14 @@ du_lem'45'cert'45'deposits'45'valid_3946 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3162 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3164 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_lem'45'cert'45'deposits'45'valid_3946 v0 v1 v2 v3 v4
   = case coe v3 of
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676 v5 v6 v7 v8 v9
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680 v5 v6 v7 v8 v9
         -> case coe v4 of
-             MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3206 v22
+             MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3210 v22
                -> case coe v1 of
                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_constructor_2982 v23 v24 v25 v26 v27
                       -> case coe v2 of
@@ -5185,17 +5169,17 @@ du_lem'45'cert'45'deposits'45'valid_3946 v0 v1 v2 v3 v4
                                                       (coe v0) (coe v25)
                                                       (coe du_deps_3970 (coe v28))
                                                       (coe
-                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                          (coe v5) (coe v6) (coe v7)
                                                          (coe
                                                             MAlonzo.Code.Agda.Builtin.Bool.C_true_10)
                                                          (coe v9)))
                                                    (coe
-                                                      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lem'45'upd'45'gdeps_4780
+                                                      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lem'45'upd'45'gdeps_4782
                                                       (coe v0) (coe v25)
                                                       (coe du_deps_3970 (coe v28))
                                                       (coe
-                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                          (coe v5) (coe v6) (coe v7)
                                                          (coe
                                                             MAlonzo.Code.Agda.Builtin.Bool.C_true_10)
@@ -5209,17 +5193,17 @@ du_lem'45'cert'45'deposits'45'valid_3946 v0 v1 v2 v3 v4
 -- Ledger.Conway.Conformance.Equivalence._.deps
 d_deps_3970 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
@@ -5233,32 +5217,32 @@ d_deps_3970 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 v9 ~v10 ~v11 ~v12
             ~v13 ~v14 ~v15 ~v16 ~v17 ~v18 ~v19
   = du_deps_3970 v9
 du_deps_3970 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_deps_3970 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.lem-cert-deposits-invalid
 d_lem'45'cert'45'deposits'45'invalid_3988 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3162 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3164 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_lem'45'cert'45'deposits'45'invalid_3988 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5
                                           ~v6 v7
   = du_lem'45'cert'45'deposits'45'invalid_3988 v7
 du_lem'45'cert'45'deposits'45'invalid_3988 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3162 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3164 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_lem'45'cert'45'deposits'45'invalid_3988 v0
   = case coe v0 of
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3208 v11
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3212 v11
         -> coe
              seq (coe v11)
              (coe
@@ -5273,7 +5257,7 @@ du_lem'45'cert'45'deposits'45'invalid_3988 v0
 -- Ledger.Conway.Conformance.Equivalence.LStateToConf
 d_LStateToConf_3996 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 d_LStateToConf_3996 ~v0 ~v1 = du_LStateToConf_3996
 du_LStateToConf_3996 ::
@@ -5311,7 +5295,7 @@ du_LStateToConf_3996
                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                       (coe
                                          (MAlonzo.RTE.QName
-                                            (2720 :: Integer) (16262344046643431141 :: Integer)
+                                            (2722 :: Integer) (16262344046643431141 :: Integer)
                                             "Ledger.Conway.Conformance.Ledger.LState"
                                             (MAlonzo.RTE.Fixity
                                                MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -5323,7 +5307,7 @@ du_LStateToConf_3996
                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                       (coe
                                          (MAlonzo.RTE.QName
-                                            (2182 :: Integer) (16262344046643431141 :: Integer)
+                                            (2184 :: Integer) (16262344046643431141 :: Integer)
                                             "Ledger.Conway.Conformance.Ledger._.UTxOState"
                                             (MAlonzo.RTE.Fixity
                                                MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -5348,7 +5332,7 @@ du_LStateToConf_3996
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (2720 :: Integer) (16262344046643431141 :: Integer)
+                                               (2722 :: Integer) (16262344046643431141 :: Integer)
                                                "Ledger.Conway.Conformance.Ledger.LState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -5360,7 +5344,7 @@ du_LStateToConf_3996
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (2138 :: Integer) (16262344046643431141 :: Integer)
+                                               (2140 :: Integer) (16262344046643431141 :: Integer)
                                                "Ledger.Conway.Conformance.Ledger._.GovState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -5386,7 +5370,7 @@ du_LStateToConf_3996
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (2720 :: Integer)
+                                                  (2722 :: Integer)
                                                   (16262344046643431141 :: Integer)
                                                   "Ledger.Conway.Conformance.Ledger.LState"
                                                   (MAlonzo.RTE.Fixity
@@ -5399,7 +5383,7 @@ du_LStateToConf_3996
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (2286 :: Integer)
+                                                  (2288 :: Integer)
                                                   (16262344046643431141 :: Integer)
                                                   "Ledger.Conway.Conformance.Ledger._.CertState"
                                                   (MAlonzo.RTE.Fixity
@@ -5407,7 +5391,7 @@ du_LStateToConf_3996
                                             (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                 (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
               (coe
                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                  (coe
@@ -7279,10 +7263,10 @@ du_LStateToConf_3996
 -- Ledger.Conway.Conformance.Equivalence.LEDGERToConf
 d_LEDGERToConf_4020 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 d_LEDGERToConf_4020 v0 ~v1 v2 v3 v4 v5
@@ -7291,7 +7275,7 @@ du_LEDGERToConf_4020 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 du_LEDGERToConf_4020 v0 v1 v2 v3 v4
@@ -7300,7 +7284,7 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
       (coe
          (\ v5 v6 ->
             case coe v6 of
-              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3206 v19
+              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3210 v19
                 -> case coe v1 of
                      MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_constructor_2982 v20 v21 v22 v23 v24
                        -> case coe v2 of
@@ -7310,7 +7294,7 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
                                      -> case coe v19 of
                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v31 v32
                                             -> case coe v3 of
-                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676 v33 v34 v35 v36 v37
+                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680 v33 v34 v35 v36 v37
                                                    -> case coe v32 of
                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v38 v39
                                                           -> case coe v39 of
@@ -7321,7 +7305,7 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_updateLedgerDeps_3602
                                                                          (coe v0) (coe v22)
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                             (coe v33) (coe v34)
                                                                             (coe v35)
                                                                             (coe
@@ -7337,14 +7321,14 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
                                                                             (coe v0) (coe v1)
                                                                             (coe v2)
                                                                             (coe
-                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                (coe v33) (coe v34)
                                                                                (coe v35)
                                                                                (coe
                                                                                   MAlonzo.Code.Agda.Builtin.Bool.C_true_10)
                                                                                (coe v37))
                                                                             (coe
-                                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3206
+                                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3210
                                                                                (coe
                                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                   erased
@@ -7368,7 +7352,7 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
                                    _ -> MAlonzo.RTE.mazUnreachableError
                             _ -> MAlonzo.RTE.mazUnreachableError
                      _ -> MAlonzo.RTE.mazUnreachableError
-              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3208 v17
+              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3212 v17
                 -> case coe v17 of
                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v18 v19
                        -> coe
@@ -7381,12 +7365,12 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
                                (coe
                                   du_lem'45'cert'45'deposits'45'invalid_3988
                                   (coe
-                                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3208
+                                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3212
                                      (coe
                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased
                                         (coe v19))))
                                (coe
-                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2930
+                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2936
                                   (coe
                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased
                                      (coe
@@ -7398,24 +7382,24 @@ du_LEDGERToConf_4020 v0 v1 v2 v3 v4
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence._._.pparams
 d_pparams_4046 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
@@ -7428,54 +7412,54 @@ du_pparams_4046 ::
 du_pparams_4046 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.utxoSt
 d_utxoSt_4060 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoSt_4060 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 v9 ~v10 ~v11 ~v12
               ~v13 ~v14 ~v15 ~v16 ~v17 ~v18 ~v19
   = du_utxoSt_4060 v9
 du_utxoSt_4060 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_utxoSt_4060 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.certState
 d_certState_4064 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466
@@ -7488,24 +7472,24 @@ du_certState_4064 ::
 du_certState_4064 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.govSt
 d_govSt_4066 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
@@ -7518,54 +7502,54 @@ du_govSt_4066 ::
 du_govSt_4066 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.utxoSt
 d_utxoSt_4068 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoSt_4068 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 v10 ~v11 ~v12
               ~v13 ~v14 ~v15 ~v16 ~v17 ~v18 ~v19
   = du_utxoSt_4068 v10
 du_utxoSt_4068 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_utxoSt_4068 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.txCerts
 d_txCerts_4072 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
@@ -7577,29 +7561,29 @@ du_txCerts_4072 ::
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 du_txCerts_4072 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.deposits
 d_deposits_4074 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
@@ -7607,33 +7591,33 @@ d_deposits_4074 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 v10 ~v11
                 ~v12 ~v13 ~v14 ~v15 ~v16 ~v17 ~v18 ~v19 ~v20
   = du_deposits_4074 v10
 du_deposits_4074 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_deposits_4074 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.utxow'
 d_utxow''_4076 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834
@@ -7641,7 +7625,7 @@ d_utxow''_4076 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                ~v12 ~v13 ~v14 ~v15 ~v16 ~v17 v18 ~v19 ~v20
   = du_utxow''_4076 v18
 du_utxow''_4076 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834
 du_utxow''_4076 v0
   = coe
@@ -7652,27 +7636,27 @@ du_utxow''_4076 v0
 -- Ledger.Conway.Conformance.Equivalence._.utxoStC'
 d_utxoStC''_4078 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoStC''_4078 v0 ~v1 v2 ~v3 ~v4 ~v5 ~v6 ~v7 v8 ~v9 v10 v11 ~v12
                  ~v13 ~v14 ~v15 ~v16 ~v17 ~v18 ~v19 ~v20
   = du_utxoStC''_4078 v0 v2 v8 v10 v11
@@ -7680,127 +7664,127 @@ du_utxoStC''_4078 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_utxoStC''_4078 v0 v1 v2 v3 v4
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Utxo.du_setDeposits_3274
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3024
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3018
          (coe v0) (coe v2) (coe v1) (coe du_deposits_4074 (coe v3)))
       (coe v4)
 -- Ledger.Conway.Conformance.Equivalence._.cdeposits
 d_cdeposits_4080 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134
 d_cdeposits_4080 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 ~v11 ~v12 ~v13
                  ~v14 ~v15 ~v16 ~v17 v18 ~v19 ~v20
   = du_cdeposits_4080 v0 v2 v3 v4 v5 v7 v8 v9 v10 v18
 du_cdeposits_4080 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134
 du_cdeposits_4080 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
       du_makeCertDeps'42'_3916 (coe v0)
       (coe
          MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOEnv_2564)
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOEnv_2566)
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v5)
             (coe
                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v6) (coe v7))))
       (coe v8)
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
          (coe v1) (coe v2) (coe v3)
          (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v4))
       (coe v9)
 -- Ledger.Conway.Conformance.Equivalence._.cdeposits'
 d_cdeposits''_4082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134
 d_cdeposits''_4082 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 ~v11 ~v12
                    ~v13 ~v14 ~v15 ~v16 ~v17 v18 ~v19 ~v20
   = du_cdeposits''_4082 v0 v2 v3 v4 v5 v7 v8 v9 v10 v18
 du_cdeposits''_4082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3132
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.T_CertDeps'42'_3134
 du_cdeposits''_4082 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_updateCertDeps'42'_3262
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_updateCertDeps'42'_3264
       (coe v0)
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
          (coe
             MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOEnv_2564)
+               MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_HasCast'45'UTxOEnv_2566)
             (coe
                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v5)
                (coe
                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v6) (coe v7)))))
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
          (coe v1))
       (coe
          du_cdeposits_4080 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
@@ -7808,24 +7792,24 @@ du_cdeposits''_4082 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
 -- Ledger.Conway.Conformance.Equivalence._.certStateC'
 d_certStateC''_4084 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
@@ -7835,15 +7819,15 @@ d_certStateC''_4084 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 ~v11 ~v12
 du_certStateC''_4084 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
 du_certStateC''_4084 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10
   = coe
@@ -8470,7 +8454,7 @@ du_certStateC''_4084 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10
                            MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
                            (coe v9)))
                      (coe
-                        MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7496'_3146
+                        MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7496'_3148
                         (coe
                            du_cdeposits''_4082 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                            (coe v5) (coe v6) (coe v7) (coe v8) (coe v10)))))))
@@ -9584,31 +9568,31 @@ du_certStateC''_4084 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10
                            MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                            (coe v9)))
                      (coe
-                        MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7501'_3148
+                        MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7501'_3150
                         (coe
                            du_cdeposits''_4082 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                            (coe v5) (coe v6) (coe v7) (coe v8) (coe v10))))))))
 -- Ledger.Conway.Conformance.Equivalence._.certs'
 d_certs''_4086 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148
@@ -9619,21 +9603,21 @@ d_certs''_4086 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 v11 v12 v13 v14
 du_certs''_4086 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148
 du_certs''_4086 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
@@ -9641,7 +9625,7 @@ du_certs''_4086 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
       (coe
-         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CERTSToConf_3498
+         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CERTSToConf_3500
          (coe v0)
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Certs.C_constructor_1420
@@ -9653,43 +9637,43 @@ du_certs''_4086 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
             (coe v6)
             (let v18
                    = coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_mkGeneralizeTel_23701
+                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_mkGeneralizeTel_23725
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                           (coe v1) (coe v2) (coe v3)
                           (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v4))
                        (coe v5) (coe v6) (coe v7) (coe v8) (coe v9) (coe v10) (coe v11)
                        (coe v12) (coe v13) (coe v14) (coe v15) in
              coe
                (coe
-                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                      (coe
-                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_'46'generalizedField'45'tx_23675
+                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_'46'generalizedField'45'tx_23699
                         (coe v18)))))
             (let v18
                    = coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_mkGeneralizeTel_23701
+                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_mkGeneralizeTel_23725
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                           (coe v1) (coe v2) (coe v3)
                           (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v4))
                        (coe v5) (coe v6) (coe v7) (coe v8) (coe v9) (coe v10) (coe v11)
                        (coe v12) (coe v13) (coe v14) (coe v15) in
              coe
                (coe
-                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                      (coe
-                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_'46'generalizedField'45'tx_23675
+                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_'46'generalizedField'45'tx_23699
                         (coe v18)))))
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+               MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
                (coe v10) (coe v11)))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
             (coe v1)))
       (coe
          du_cdeposits_4080 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
@@ -9698,27 +9682,27 @@ du_certs''_4086 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
 -- Ledger.Conway.Conformance.Equivalence._.ledger'
 d_ledger''_4088 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756
 d_ledger''_4088 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 v11 v12 v13 v14
                 v15 v16 v17 v18 v19 v20
   = du_ledger''_4088
@@ -9726,37 +9710,37 @@ d_ledger''_4088 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 v11 v12 v13 v14
 du_ledger''_4088 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756
 du_ledger''_4088 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
                  v15 v16 v17 v18
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2852
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2856
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524 (coe v9))
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526 (coe v9))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526 (coe v9))
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528 (coe v9))
          (coe du_deposits_4074 (coe v8))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
             (coe v9)))
       (coe
          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased
@@ -9773,24 +9757,24 @@ du_ledger''_4088 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
 -- Ledger.Conway.Conformance.Equivalence._.utxoEq
 d_utxoEq_4090 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
@@ -9798,24 +9782,24 @@ d_utxoEq_4090 = erased
 -- Ledger.Conway.Conformance.Equivalence._.ddeps
 d_ddeps_4094 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
@@ -9825,42 +9809,42 @@ d_ddeps_4094 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 ~v11 ~v12 ~v13
 du_ddeps_4094 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_ddeps_4094 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7496'_3146
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7496'_3148
       (coe
          du_cdeposits_4080 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
          (coe v5) (coe v6) (coe v7) (coe v8) (coe v9))
 -- Ledger.Conway.Conformance.Equivalence._.gdeps
 d_gdeps_4096 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
@@ -9870,42 +9854,42 @@ d_gdeps_4096 v0 ~v1 v2 v3 v4 v5 ~v6 v7 v8 v9 v10 ~v11 ~v12 ~v13
 du_gdeps_4096 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_gdeps_4096 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7501'_3148
+      MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.d_deps'7501'_3150
       (coe
          du_cdeposits_4080 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
          (coe v5) (coe v6) (coe v7) (coe v8) (coe v9))
 -- Ledger.Conway.Conformance.Equivalence._.certsEq
 d_certsEq_4098 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   Integer ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   Maybe AgdaAny ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
@@ -9913,7 +9897,7 @@ d_certsEq_4098 = erased
 -- Ledger.Conway.Conformance.Equivalence.LStateFromConf
 d_LStateFromConf_4122 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 d_LStateFromConf_4122 ~v0 ~v1 = du_LStateFromConf_4122
 du_LStateFromConf_4122 ::
@@ -9963,7 +9947,7 @@ du_LStateFromConf_4122
                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                       (coe
                                          (MAlonzo.RTE.QName
-                                            (2322 :: Integer) (11007941034284287304 :: Integer)
+                                            (2324 :: Integer) (11007941034284287304 :: Integer)
                                             "Ledger.Conway.Specification.Ledger._.UTxOState"
                                             (MAlonzo.RTE.Fixity
                                                MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -10000,7 +9984,7 @@ du_LStateFromConf_4122
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (2148 :: Integer) (11007941034284287304 :: Integer)
+                                               (2150 :: Integer) (11007941034284287304 :: Integer)
                                                "Ledger.Conway.Specification.Ledger._.GovState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -10051,24 +10035,24 @@ du_LStateFromConf_4122
               (coe
                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                  (coe
-                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                     (coe v1))
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                        (coe v1))
                     (coe
                        MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CertStFromConf_3288)
+                          MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CertStFromConf_3290)
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                           (coe v1)))))))
 -- Ledger.Conway.Conformance.Equivalence.certDepositsC
 d_certDepositsC_4134 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_certDepositsC_4134 ~v0 ~v1 v2 = du_certDepositsC_4134 v2
@@ -10091,12 +10075,12 @@ du_certDepositsC_4134 v0
 -- Ledger.Conway.Conformance.Equivalence.WellformedLState
 d_WellformedLState_4146 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 -> ()
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 -> ()
 d_WellformedLState_4146 = erased
 -- Ledger.Conway.Conformance.Equivalence._.pp
 d_pp_4162 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
@@ -10113,7 +10097,7 @@ du_pp_4162 v0
 -- Ledger.Conway.Conformance.Equivalence.getValidCertDepositsCERTS
 d_getValidCertDepositsCERTS_4164 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
@@ -10121,7 +10105,7 @@ d_getValidCertDepositsCERTS_4164 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''42'__80 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 d_getValidCertDepositsCERTS_4164 v0 ~v1 v2 v3 v4 ~v5 v6 v7 v8
   = du_getValidCertDepositsCERTS_4164 v0 v2 v3 v4 v6 v7 v8
 du_getValidCertDepositsCERTS_4164 ::
@@ -10132,12 +10116,12 @@ du_getValidCertDepositsCERTS_4164 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''42'__80 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
   = case coe v6 of
       MAlonzo.Code.Interface.STS.C_BS'45'base_82 v10
         -> coe
-             MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'91''93'_2680
+             MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'91''93'_2674
       MAlonzo.Code.Interface.STS.C_BS'45'ind_84 v10 v13 v14
         -> case coe v3 of
              (:) v15 v16
@@ -10154,7 +10138,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                   -> case coe v15 of
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_delegate_1360 v52 v53 v54 v55
                                                          -> coe
-                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_delegate_2692
+                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_delegate_2686
                                                               (coe
                                                                  du_getValidCertDepositsCERTS_4164
                                                                  (coe v0) (coe v1)
@@ -10407,7 +10391,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                              (coe v52))
                                                                           (coe v55))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                     (coe v0) (coe v29)
                                                                     (coe
                                                                        du_certDepositsC_4134
@@ -10426,7 +10410,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                 -> case coe v54 of
                                                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v55 v56
                                                                        -> coe
-                                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_dereg_2728
+                                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_dereg_2722
                                                                             v38
                                                                             (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                                (coe
@@ -10708,7 +10692,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                                            (coe
                                                                                               v51)))))
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                                   (coe v0) (coe v29)
                                                                                   (coe
                                                                                      du_certDepositsC_4134
@@ -10726,7 +10710,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                   -> case coe v15 of
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_reg_1374 v50 v51
                                                          -> coe
-                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_reg_2718
+                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_reg_2712
                                                               (coe
                                                                  du_getValidCertDepositsCERTS_4164
                                                                  (coe v0) (coe v1)
@@ -10916,7 +10900,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                              MAlonzo.Code.Ledger.Conway.Specification.PParams.d_keyDeposit_380
                                                                              (coe v29)))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                     (coe v0) (coe v29)
                                                                     (coe
                                                                        du_certDepositsC_4134
@@ -10940,7 +10924,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                   -> case coe v15 of
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_regpool_1364 v45 v46
                                                          -> coe
-                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_regpool_2700
+                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_regpool_2694
                                                               (coe
                                                                  du_getValidCertDepositsCERTS_4164
                                                                  (coe v0) (coe v1)
@@ -11103,7 +11087,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                              MAlonzo.Code.Ledger.Conway.Specification.PParams.d_poolDeposit_382
                                                                              (coe v29)))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                     (coe v0) (coe v29)
                                                                     (coe
                                                                        du_certDepositsC_4134
@@ -11118,7 +11102,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                   -> case coe v15 of
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_retirepool_1366 v45 v46
                                                          -> coe
-                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_retirepool_2752
+                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_retirepool_2746
                                                               (coe
                                                                  du_getValidCertDepositsCERTS_4164
                                                                  (coe v0) (coe v1)
@@ -11163,7 +11147,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                     (coe v35))
                                                                  (coe v16) (coe v4)
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                     (coe v0) (coe v29)
                                                                     (coe
                                                                        du_certDepositsC_4134
@@ -11187,7 +11171,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                   -> case coe v15 of
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_regdrep_1368 v47 v48 v49
                                                          -> coe
-                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_regdrep_2710
+                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_regdrep_2704
                                                               (coe
                                                                  du_getValidCertDepositsCERTS_4164
                                                                  (coe v0) (coe v1)
@@ -11384,7 +11368,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                              (coe v47))
                                                                           (coe v48))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                     (coe v0) (coe v37)
                                                                     (coe
                                                                        du_certDepositsC_4134
@@ -11409,7 +11393,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                 -> case coe v37 of
                                                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v55 v56
                                                                        -> coe
-                                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_deregdrep_2736
+                                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_deregdrep_2730
                                                                             (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                                (coe
                                                                                   MAlonzo.Code.Function.Bundles.d_from_1870
@@ -11638,7 +11622,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                                            (coe
                                                                                               v53)))))
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                                   (coe v0) (coe v39)
                                                                                   (coe
                                                                                      du_certDepositsC_4134
@@ -11662,7 +11646,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                   -> case coe v15 of
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_ccreghot_1372 v46 v47
                                                          -> coe
-                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_ccreghot_2744
+                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_ccreghot_2738
                                                               (coe
                                                                  du_getValidCertDepositsCERTS_4164
                                                                  (coe v0) (coe v1)
@@ -11721,7 +11705,7 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
                                                                        (coe v45)))
                                                                  (coe v16) (coe v4)
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4890
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lemUpdCert_4894
                                                                     (coe v0) (coe v36)
                                                                     (coe
                                                                        du_certDepositsC_4134
@@ -11738,11 +11722,11 @@ du_getValidCertDepositsCERTS_4164 v0 v1 v2 v3 v4 v5 v6
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence._.pparams
 d_pparams_4294 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_4294 ~v0 v1 ~v2 ~v3 ~v4 = du_pparams_4294 v1
 du_pparams_4294 ::
@@ -11754,11 +11738,11 @@ du_pparams_4294 v0
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.slot
 d_slot_4296 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   AgdaAny
 d_slot_4296 ~v0 v1 ~v2 ~v3 ~v4 = du_slot_4296 v1
 du_slot_4296 ::
@@ -11770,97 +11754,97 @@ du_slot_4296 v0
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.txCerts
 d_txCerts_4300 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 d_txCerts_4300 ~v0 ~v1 ~v2 ~v3 v4 = du_txCerts_4300 v4
 du_txCerts_4300 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
 du_txCerts_4300 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence._.certState
 d_certState_4308 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
 d_certState_4308 ~v0 ~v1 v2 ~v3 ~v4 = du_certState_4308 v2
 du_certState_4308 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
 du_certState_4308 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.utxoSt
 d_utxoSt_4312 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoSt_4312 ~v0 ~v1 v2 ~v3 ~v4 = du_utxoSt_4312 v2
 du_utxoSt_4312 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_utxoSt_4312 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.deposits
 d_deposits_4316 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_deposits_4316 ~v0 ~v1 v2 ~v3 ~v4 = du_deposits_4316 v2
 du_deposits_4316 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_deposits_4316 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe
-         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence.getValidCertDepositsC
 d_getValidCertDepositsC_4320 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 d_getValidCertDepositsC_4320 v0 ~v1 v2 v3 ~v4 v5 v6 ~v7 v8
   = du_getValidCertDepositsC_4320 v0 v2 v3 v5 v6 v8
 du_getValidCertDepositsC_4320 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
 du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
   = case coe v3 of
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676 v6 v7 v8 v9 v10
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680 v6 v7 v8 v9 v10
         -> case coe v5 of
              MAlonzo.Code.Interface.STS.C_run_154 v13 v16
                -> case coe v16 of
@@ -11868,7 +11852,7 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                       -> coe
                            seq (coe v17)
                            (case coe v2 of
-                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734 v19 v20 v21
+                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736 v19 v20 v21
                                 -> case coe v21 of
                                      MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1632 v22 v23 v24
                                        -> case coe v22 of
@@ -11889,13 +11873,13 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                                                                 MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
                                                                 (coe v1))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                                                                 (coe v6))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                                                                 (coe v6))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
                                                                 (coe v20)
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_enactState_2978
@@ -11962,7 +11946,7 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                                                                                   (coe
                                                                                      MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                                   (coe
-                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                                                                                      (coe v6)))))
                                                                          (coe (0 :: Integer)))
                                                                       (coe v27)))
@@ -12029,7 +12013,7 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                                                                                                (coe
                                                                                                   v1))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                                                                                                (coe
                                                                                                   v6))
                                                                                             (coe
@@ -12043,7 +12027,7 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                                                                                             (coe
                                                                                                v29)
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                                                                                                (coe
                                                                                                   v6))
                                                                                             (coe
@@ -12051,7 +12035,7 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                                                                                             (coe
                                                                                                v27)
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
                                                                                                (coe
                                                                                                   v20)
                                                                                                (coe
@@ -12098,14 +12082,14 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
                                                                                      MAlonzo.Code.Axiom.Set.d_th_1516
                                                                                      (coe v34))
                                                                                   (coe
-                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                                                                                      (coe v6))))))))
                                                                 (coe v30) (coe v31)))
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                                                              (coe v6))
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                                              (coe v19))
                                                           (coe v4) (coe v18)
                                                    _ -> MAlonzo.RTE.mazUnreachableError
@@ -12117,28 +12101,28 @@ du_getValidCertDepositsC_4320 v0 v1 v2 v3 v4 v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence._.pparams
 d_pparams_4344 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 d_pparams_4344 ~v0 v1 ~v2 ~v3 ~v4 = du_pparams_4344 v1
 du_pparams_4344 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
 du_pparams_4344 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.lemUtxowDeposits
 d_lemUtxowDeposits_4348 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
@@ -12146,20 +12130,20 @@ d_lemUtxowDeposits_4348 = erased
 -- Ledger.Conway.Conformance.Equivalence.LEDGERFromConf
 d_LEDGERFromConf_4358 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 d_LEDGERFromConf_4358 v0 ~v1 v2 v3 v4 v5
   = du_LEDGERFromConf_4358 v0 v2 v3 v4 v5
 du_LEDGERFromConf_4358 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
 du_LEDGERFromConf_4358 v0 v1 v2 v3 v4
   = coe
@@ -12167,19 +12151,19 @@ du_LEDGERFromConf_4358 v0 v1 v2 v3 v4
       (coe
          (\ v5 v6 ->
             case coe v6 of
-              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2852 v10 v13
+              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2856 v10 v13
                 -> case coe v4 of
-                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734 v14 v15 v16
+                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736 v14 v15 v16
                        -> case coe v13 of
                             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v17 v18
                               -> case coe v3 of
-                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676 v19 v20 v21 v22 v23
+                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680 v19 v20 v21 v22 v23
                                      -> case coe v18 of
                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v24 v25
                                             -> case coe v25 of
                                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v26 v27
                                                    -> coe
-                                                        du_ledger''_4478 (coe v0) (coe v1) (coe v2)
+                                                        du_ledger''_4480 (coe v0) (coe v1) (coe v2)
                                                         (coe v19) (coe v20) (coe v21) (coe v23)
                                                         (coe v5) (coe v10) (coe v16) (coe v15)
                                                         (coe v24) (coe v26) (coe v27)
@@ -12188,7 +12172,7 @@ du_LEDGERFromConf_4358 v0 v1 v2 v3 v4
                                    _ -> MAlonzo.RTE.mazUnreachableError
                             _ -> MAlonzo.RTE.mazUnreachableError
                      _ -> MAlonzo.RTE.mazUnreachableError
-              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2930 v11
+              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2936 v11
                 -> case coe v11 of
                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v12 v13
                        -> let v14
@@ -12199,7 +12183,7 @@ du_LEDGERFromConf_4358 v0 v1 v2 v3 v4
                                     (coe MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 (coe v12)) v13 in
                           coe
                             (coe
-                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3208
+                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'I_3212
                                (coe
                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v12) (coe v14)))
                      _ -> MAlonzo.RTE.mazUnreachableError
@@ -12207,13 +12191,13 @@ du_LEDGERFromConf_4358 v0 v1 v2 v3 v4
 -- Ledger.Conway.Conformance.Equivalence._._.pparams
 d_pparams_4402 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
@@ -12233,38 +12217,38 @@ du_pparams_4402 v0
 -- Ledger.Conway.Conformance.Equivalence._._.utxoSt
 d_utxoSt_4416 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoSt_4416 ~v0 v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11 ~v12
   = du_utxoSt_4416 v1
 du_utxoSt_4416 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_utxoSt_4416 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._._.certState
 d_certState_4420 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
@@ -12281,13 +12265,13 @@ du_certState_4420 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.govSt
 d_govSt_4422 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
@@ -12303,52 +12287,52 @@ du_govSt_4422 v0 = coe v0
 -- Ledger.Conway.Conformance.Equivalence._._.utxoSt
 d_utxoSt_4424 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 d_utxoSt_4424 v0 ~v1 v2 v3 v4 v5 v6 v7 ~v8 v9 v10 v11 ~v12 ~v13
               ~v14
   = du_utxoSt_4424 v0 v2 v3 v4 v5 v6 v7 v9 v10 v11
 du_utxoSt_4424 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
 du_utxoSt_4424 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524 (coe v7))
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526 (coe v7))
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526 (coe v7))
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528 (coe v7))
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3024
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3018
          (coe v0)
          (let v10
                 = coe
-                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                     (coe v2)
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                        (coe v3) (coe v4) (coe v5)
                        (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v6))
                     (coe v1) (coe v7) (coe v8) (coe v9) in
@@ -12356,143 +12340,143 @@ du_utxoSt_4424 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
             (coe
                MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
                (coe
-                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                   (coe v10))))
          (coe v3)
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
             (coe v7)))
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
          (coe v7))
 -- Ledger.Conway.Conformance.Equivalence._._.txCerts
-d_txCerts_4444 ::
+d_txCerts_4446 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_txCerts_4444 ~v0 ~v1 v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
+d_txCerts_4446 ~v0 ~v1 v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                ~v12
-  = du_txCerts_4444 v2
-du_txCerts_4444 ::
+  = du_txCerts_4446 v2
+du_txCerts_4446 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-du_txCerts_4444 v0
+du_txCerts_4446 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._._.deposits
-d_deposits_4468 ::
+d_deposits_4470 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deposits_4468 ~v0 v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
+d_deposits_4470 ~v0 v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                 ~v12
-  = du_deposits_4468 v1
-du_deposits_4468 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  = du_deposits_4470 v1
+du_deposits_4470 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_deposits_4468 v0
+du_deposits_4470 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe
-         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence._.valid-deps
-d_valid'45'deps_4470 ::
+d_valid'45'deps_4472 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
-d_valid'45'deps_4470 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 ~v9 ~v10 ~v11 ~v12
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
+d_valid'45'deps_4472 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 ~v9 ~v10 ~v11 ~v12
                      v13 ~v14
-  = du_valid'45'deps_4470 v0 v2 v3 v4 v5 v6 v7 v8 v13
-du_valid'45'deps_4470 ::
+  = du_valid'45'deps_4472 v0 v2 v3 v4 v5 v6 v7 v8 v13
+du_valid'45'deps_4472 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2674
-du_valid'45'deps_4470 v0 v1 v2 v3 v4 v5 v6 v7 v8
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_ValidCertDeposits_2668
+du_valid'45'deps_4472 v0 v1 v2 v3 v4 v5 v6 v7 v8
   = coe
       du_getValidCertDepositsC_4320 (coe v0) (coe v1) (coe v2)
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
          (coe v3) (coe v4) (coe v5)
          (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v6))
       (coe v7) (coe v8)
 -- Ledger.Conway.Conformance.Equivalence._.utxow'
-d_utxow''_4472 ::
+d_utxow''_4474 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014
-d_utxow''_4472 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 ~v9 ~v10 ~v11 v12 v13
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018
+d_utxow''_4474 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 ~v9 ~v10 ~v11 v12 v13
                ~v14
-  = du_utxow''_4472 v0 v2 v3 v4 v5 v6 v7 v8 v12 v13
-du_utxow''_4472 ::
+  = du_utxow''_4474 v0 v2 v3 v4 v5 v6 v7 v8 v12 v13
+du_utxow''_4474 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3014
-du_utxow''_4472 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3018
+du_utxow''_4474 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
       (coe
@@ -12500,317 +12484,317 @@ du_utxow''_4472 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
       (coe
          MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42
          (coe
-            du_valid'45'deps_4470 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+            du_valid'45'deps_4472 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
             (coe v5) (coe v6) (coe v7) (coe v9)))
       v8
 -- Ledger.Conway.Conformance.Equivalence._.eqUtxo
-d_eqUtxo_4474 ::
+d_eqUtxo_4476 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_eqUtxo_4474 = erased
+d_eqUtxo_4476 = erased
 -- Ledger.Conway.Conformance.Equivalence._.ledger'
-d_ledger''_4478 ::
+d_ledger''_4480 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3162
-d_ledger''_4478 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
-  = du_ledger''_4478 v0 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
-du_ledger''_4478 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3164
+d_ledger''_4480 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
+  = du_ledger''_4480 v0 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14
+du_ledger''_4480 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3162
-du_ledger''_4478 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__3164
+du_ledger''_4480 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3206
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_LEDGER'45'V_3210
       (coe
          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
             (coe
-               du_utxow''_4472 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+               du_utxow''_4474 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                (coe v5) (coe v6) (coe v7) (coe v11) (coe v12))
             (coe
                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                (coe
                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CERTSFromConf_3586
+                     MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Certs.du_CERTSFromConf_3588
                      (let v14
                             = coe
-                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                 (coe v2)
                                 (coe
-                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                    (coe v3) (coe v4) (coe v5)
                                    (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v6))
                                 (coe v1) (coe v8) (coe v9) (coe v10) in
                       coe
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                            (coe
-                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                               (coe
-                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                  (coe v14))))))
                   (coe v12))
                (coe v13))))
 -- Ledger.Conway.Conformance.Equivalence._.pp
-d_pp_4504 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+d_pp_4506 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pp_4504 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_4504 v1
-du_pp_4504 ::
+d_pp_4506 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_4506 v1
+du_pp_4506 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pp_4504 v0
+du_pp_4506 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.lemCERTS'DepositsC
-d_lemCERTS''DepositsC_4506 ::
+d_lemCERTS''DepositsC_4508 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''42'__80 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_lemCERTS''DepositsC_4506 = erased
+d_lemCERTS''DepositsC_4508 = erased
 -- Ledger.Conway.Conformance.Equivalence._.pp
-d_pp_4534 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+d_pp_4536 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pp_4534 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_4534 v1
-du_pp_4534 ::
+d_pp_4536 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_4536 v1
+du_pp_4536 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pp_4534 v0
+du_pp_4536 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.lemCERTSDepositsC
-d_lemCERTSDepositsC_4536 ::
+d_lemCERTSDepositsC_4538 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_lemCERTSDepositsC_4536 = erased
+d_lemCERTSDepositsC_4538 = erased
 -- Ledger.Conway.Conformance.Equivalence.lemWellformed
-d_lemWellformed_4548 ::
+d_lemWellformed_4550 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_lemWellformed_4548 v0 ~v1 v2 v3 v4 ~v5 v6 v7
-  = du_lemWellformed_4548 v0 v2 v3 v4 v6 v7
-du_lemWellformed_4548 ::
+d_lemWellformed_4550 v0 ~v1 v2 v3 v4 ~v5 v6 v7
+  = du_lemWellformed_4550 v0 v2 v3 v4 v6 v7
+du_lemWellformed_4550 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_lemWellformed_4548 v0 v1 v2 v3 v4 v5
+du_lemWellformed_4550 v0 v1 v2 v3 v4 v5
   = case coe v5 of
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2852 v9 v12
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2856 v9 v12
         -> case coe v12 of
              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v13 v14
                -> case coe v3 of
-                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676 v15 v16 v17 v18 v19
+                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680 v15 v16 v17 v18 v19
                       -> case coe v14 of
                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v20 v21
                              -> coe
                                   seq (coe v21)
                                   (coe
-                                     du_goal_4660 (coe v0) (coe v1) (coe v2) (coe v15) (coe v16)
+                                     du_goal_4664 (coe v0) (coe v1) (coe v2) (coe v15) (coe v16)
                                      (coe v17) (coe v19) (coe v4))
                            _ -> MAlonzo.RTE.mazUnreachableError
                     _ -> MAlonzo.RTE.mazUnreachableError
              _ -> MAlonzo.RTE.mazUnreachableError
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2930 v10
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2936 v10
         -> coe seq (coe v10) (coe v4)
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence._._.pparams
-d_pparams_4588 ::
+d_pparams_4590 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pparams_4588 v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
+d_pparams_4590 v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                ~v12
-  = du_pparams_4588 v0
-du_pparams_4588 ::
+  = du_pparams_4590 v0
+du_pparams_4590 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pparams_4588 v0
+du_pparams_4590 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._._.txCerts
-d_txCerts_4608 ::
+d_txCerts_4612 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-d_txCerts_4608 ~v0 ~v1 v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
+d_txCerts_4612 ~v0 ~v1 v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                ~v12
-  = du_txCerts_4608 v2
-du_txCerts_4608 ::
+  = du_txCerts_4612 v2
+du_txCerts_4612 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
-du_txCerts_4608 v0
+du_txCerts_4612 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence._.deposits
-d_deposits_4630 ::
+d_deposits_4634 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deposits_4630 ~v0 ~v1 ~v2 v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
+d_deposits_4634 ~v0 ~v1 ~v2 v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                 ~v12 ~v13 ~v14
-  = du_deposits_4630 v3
-du_deposits_4630 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  = du_deposits_4634 v3
+du_deposits_4634 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_deposits_4630 v0
+du_deposits_4634 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
       (coe
-         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence._.deposits'
-d_deposits''_4632 ::
+d_deposits''_4636 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deposits''_4632 v0 ~v1 v2 v3 v4 v5 v6 v7 ~v8 v9 v10 v11 ~v12 ~v13
+d_deposits''_4636 v0 ~v1 v2 v3 v4 v5 v6 v7 ~v8 v9 v10 v11 ~v12 ~v13
                   ~v14
-  = du_deposits''_4632 v0 v2 v3 v4 v5 v6 v7 v9 v10 v11
-du_deposits''_4632 ::
+  = du_deposits''_4636 v0 v2 v3 v4 v5 v6 v7 v9 v10 v11
+du_deposits''_4636 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_deposits''_4632 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
+du_deposits''_4636 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3024
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3018
       (coe v0)
       (let v10
              = coe
-                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                  (coe v2)
                  (coe
-                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                     (coe v3) (coe v4) (coe v5)
                     (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v6))
                  (coe v1) (coe v7) (coe v8) (coe v9) in
@@ -12818,215 +12802,215 @@ du_deposits''_4632 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
             (coe
-               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                (coe v10))))
       (coe v3)
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
          (coe v7))
 -- Ledger.Conway.Conformance.Equivalence._.depositsL'
-d_depositsL''_4634 ::
+d_depositsL''_4638 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_depositsL''_4634 v0 ~v1 v2 v3 v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
+d_depositsL''_4638 v0 ~v1 v2 v3 v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11
                    ~v12 ~v13 ~v14
-  = du_depositsL''_4634 v0 v2 v3 v4
-du_depositsL''_4634 ::
+  = du_depositsL''_4638 v0 v2 v3 v4
+du_depositsL''_4638 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_depositsL''_4634 v0 v1 v2 v3
+du_depositsL''_4638 v0 v1 v2 v3
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3024
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_updateDeposits_3018
       (coe v0)
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
          (coe v1))
-      (coe v3) (coe du_deposits_4630 (coe v2))
+      (coe v3) (coe du_deposits_4634 (coe v2))
 -- Ledger.Conway.Conformance.Equivalence._.ddeps
-d_ddeps_4636 ::
+d_ddeps_4640 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_ddeps_4636 ~v0 ~v1 ~v2 v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11 ~v12
+d_ddeps_4640 ~v0 ~v1 ~v2 v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11 ~v12
              ~v13 ~v14
-  = du_ddeps_4636 v3
-du_ddeps_4636 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  = du_ddeps_4640 v3
+du_ddeps_4640 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_ddeps_4636 v0
+du_ddeps_4640 v0
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
       (coe
          du_certDepositsC_4134
          (coe
-            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
             (coe v0)))
 -- Ledger.Conway.Conformance.Equivalence._.gdeps
-d_gdeps_4638 ::
+d_gdeps_4642 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_gdeps_4638 ~v0 ~v1 ~v2 v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11 ~v12
+d_gdeps_4642 ~v0 ~v1 ~v2 v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 ~v10 ~v11 ~v12
              ~v13 ~v14
-  = du_gdeps_4638 v3
-du_gdeps_4638 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  = du_gdeps_4642 v3
+du_gdeps_4642 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_gdeps_4638 v0
+du_gdeps_4642 v0
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
       (coe
          du_certDepositsC_4134
          (coe
-            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
             (coe v0)))
 -- Ledger.Conway.Conformance.Equivalence._.ddeps'
-d_ddeps''_4640 ::
+d_ddeps''_4644 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_ddeps''_4640 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 v10 ~v11
+d_ddeps''_4644 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 v10 ~v11
                ~v12 ~v13 ~v14
-  = du_ddeps''_4640 v10
-du_ddeps''_4640 ::
+  = du_ddeps''_4644 v10
+du_ddeps''_4644 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_ddeps''_4640 v0
+du_ddeps''_4644 v0
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
       (coe du_certDepositsC_4134 (coe v0))
 -- Ledger.Conway.Conformance.Equivalence._.gdeps'
-d_gdeps''_4642 ::
+d_gdeps''_4646 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_gdeps''_4642 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 v10 ~v11
+d_gdeps''_4646 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 ~v7 ~v8 ~v9 v10 ~v11
                ~v12 ~v13 ~v14
-  = du_gdeps''_4642 v10
-du_gdeps''_4642 ::
+  = du_gdeps''_4646 v10
+du_gdeps''_4646 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_gdeps''_4642 v0
+du_gdeps''_4646 v0
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
       (coe du_certDepositsC_4134 (coe v0))
 -- Ledger.Conway.Conformance.Equivalence._.lem
-d_lem_4644 ::
+d_lem_4648 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_lem_4644 = erased
+d_lem_4648 = erased
 -- Ledger.Conway.Conformance.Equivalence._.lem₂
-d_lem'8322'_4652 ::
+d_lem'8322'_4656 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_lem'8322'_4652 v0 ~v1 v2 v3 v4 v5 v6 v7 ~v8 ~v9 ~v10 ~v11 ~v12
+d_lem'8322'_4656 v0 ~v1 v2 v3 v4 v5 v6 v7 ~v8 ~v9 ~v10 ~v11 ~v12
                  ~v13 ~v14
-  = du_lem'8322'_4652 v0 v2 v3 v4 v5 v6 v7
-du_lem'8322'_4652 ::
+  = du_lem'8322'_4656 v0 v2 v3 v4 v5 v6 v7
+du_lem'8322'_4656 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer -> Maybe AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_lem'8322'_4652 v0 v1 v2 v3 v4 v5 v6
+du_lem'8322'_4656 v0 v1 v2 v3 v4 v5 v6
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
       (coe
@@ -13035,51 +13019,51 @@ du_lem'8322'_4652 v0 v1 v2 v3 v4 v5 v6
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
             (coe v1))
-         (coe du_deposits_4630 (coe v2))
+         (coe du_deposits_4634 (coe v2))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
             (coe v3) (coe v4) (coe v5)
             (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v6)))
       (coe
-         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lem'45'upd'45'gdeps_4780
+         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_lem'45'upd'45'gdeps_4782
          (coe v0)
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
             (coe v1))
-         (coe du_deposits_4630 (coe v2))
+         (coe du_deposits_4634 (coe v2))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
             (coe v3) (coe v4) (coe v5)
             (coe MAlonzo.Code.Agda.Builtin.Bool.C_true_10) (coe v6)))
 -- Ledger.Conway.Conformance.Equivalence._.lem₃
-d_lem'8323'_4658 ::
+d_lem'8323'_4662 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_lem'8323'_4658 v0 ~v1 v2 v3 v4 ~v5 ~v6 ~v7 v8 ~v9 ~v10 ~v11 ~v12
+d_lem'8323'_4662 v0 ~v1 v2 v3 v4 ~v5 ~v6 ~v7 v8 ~v9 ~v10 ~v11 ~v12
                  ~v13 ~v14
-  = du_lem'8323'_4658 v0 v2 v3 v4 v8
-du_lem'8323'_4658 ::
+  = du_lem'8323'_4662 v0 v2 v3 v4 v8
+du_lem'8323'_4662 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_lem'8323'_4658 v0 v1 v2 v3 v4
+du_lem'8323'_4662 v0 v1 v2 v3 v4
   = coe
       MAlonzo.Code.Data.Product.Base.du_map_128
       (coe
@@ -13089,12 +13073,12 @@ du_lem'8323'_4658 v0 v1 v2 v3 v4
             MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
             (coe v1))
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
             (coe v3))
-         (coe du_ddeps_4636 (coe v2))
+         (coe du_ddeps_4640 (coe v2))
          (coe
             MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certDDeps_3640
-            (coe du_deposits_4630 (coe v2))))
+            (coe du_deposits_4634 (coe v2))))
       (coe
          (\ v5 ->
             coe
@@ -13104,45 +13088,45 @@ du_lem'8323'_4658 v0 v1 v2 v3 v4
                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
                  (coe v1))
               (coe
-                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                  (coe v3))
-              (coe du_gdeps_4638 (coe v2))
+              (coe du_gdeps_4642 (coe v2))
               (coe
                  MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certGDeps_3648
-                 (coe du_deposits_4630 (coe v2)))))
+                 (coe du_deposits_4634 (coe v2)))))
       (coe v4)
 -- Ledger.Conway.Conformance.Equivalence._.goal
-d_goal_4660 ::
+d_goal_4664 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__2834 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''7522''42'''__100 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_goal_4660 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 ~v9 ~v10 ~v11 ~v12 ~v13
+d_goal_4664 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 ~v9 ~v10 ~v11 ~v12 ~v13
             ~v14
-  = du_goal_4660 v0 v2 v3 v4 v5 v6 v7 v8
-du_goal_4660 ::
+  = du_goal_4664 v0 v2 v3 v4 v5 v6 v7 v8
+du_goal_4664 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3450 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3632 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3636 ->
   Integer ->
   Maybe AgdaAny ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_goal_4660 v0 v1 v2 v3 v4 v5 v6 v7
+du_goal_4664 v0 v1 v2 v3 v4 v5 v6 v7
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
       (coe
@@ -13153,14 +13137,14 @@ du_goal_4660 v0 v1 v2 v3 v4 v5 v6 v7
                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                  (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                     (coe
-                       du_lem'8322'_4652 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+                       du_lem'8322'_4656 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                        (coe v5) (coe v6)))
                  v8
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                        (coe
-                          du_lem'8323'_4658 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
+                          du_lem'8323'_4662 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
                     v8 v9)))
          (coe
             (\ v8 v9 ->
@@ -13168,13 +13152,13 @@ du_goal_4660 v0 v1 v2 v3 v4 v5 v6 v7
                  MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                  (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                     (coe
-                       du_lem'8323'_4658 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
+                       du_lem'8323'_4662 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
                  v8
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                        (coe
-                          du_lem'8322'_4652 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+                          du_lem'8322'_4656 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                           (coe v5) (coe v6)))
                     v8 v9))))
       (coe
@@ -13185,14 +13169,14 @@ du_goal_4660 v0 v1 v2 v3 v4 v5 v6 v7
                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                  (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                     (coe
-                       du_lem'8322'_4652 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+                       du_lem'8322'_4656 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                        (coe v5) (coe v6)))
                  v8
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                     (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                        (coe
-                          du_lem'8323'_4658 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
+                          du_lem'8323'_4662 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
                     v8 v9)))
          (coe
             (\ v8 v9 ->
@@ -13200,29 +13184,29 @@ du_goal_4660 v0 v1 v2 v3 v4 v5 v6 v7
                  MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                  (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                     (coe
-                       du_lem'8323'_4658 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
+                       du_lem'8323'_4662 (coe v0) (coe v1) (coe v2) (coe v3) (coe v7)))
                  v8
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                     (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                        (coe
-                          du_lem'8322'_4652 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+                          du_lem'8322'_4656 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
                           (coe v5) (coe v6)))
                     v8 v9))))
 -- Ledger.Conway.Conformance.Equivalence.setCertDeposits
-d_setCertDeposits_4674 ::
+d_setCertDeposits_4678 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
-d_setCertDeposits_4674 ~v0 ~v1 v2 v3
-  = du_setCertDeposits_4674 v2 v3
-du_setCertDeposits_4674 ::
+d_setCertDeposits_4678 ~v0 ~v1 v2 v3
+  = du_setCertDeposits_4678 v2 v3
+du_setCertDeposits_4678 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
-du_setCertDeposits_4674 v0 v1
+du_setCertDeposits_4678 v0 v1
   = case coe v0 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v2 v3
         -> coe
@@ -13388,21 +13372,21 @@ du_setCertDeposits_4674 v0 v1
                       (coe v3))))
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.updateCDep
-d_updateCDep_4690 ::
+d_updateCDep_4694 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_updateCDep_4690 v0 ~v1 v2 v3 v4 = du_updateCDep_4690 v0 v2 v3 v4
-du_updateCDep_4690 ::
+d_updateCDep_4694 v0 ~v1 v2 v3 v4 = du_updateCDep_4694 v0 v2 v3 v4
+du_updateCDep_4694 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_updateCDep_4690 v0 v1 v2 v3
+du_updateCDep_4694 v0 v1 v2 v3
   = case coe v3 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v4 v5
         -> coe
@@ -13415,9 +13399,9 @@ du_updateCDep_4690 v0 v1 v2 v3
                 (coe v0) (coe v1) (coe v2) (coe v5))
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.castCERTS'
-d_castCERTS''_4716 ::
+d_castCERTS''_4720 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
@@ -13428,9 +13412,9 @@ d_castCERTS''_4716 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''42'__80 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_castCERTS''_4716 v0 ~v1 v2 v3 v4 ~v5 v6 v7 ~v8 v9 v10
-  = du_castCERTS''_4716 v0 v2 v3 v4 v6 v7 v9 v10
-du_castCERTS''_4716 ::
+d_castCERTS''_4720 v0 ~v1 v2 v3 v4 ~v5 v6 v7 ~v8 v9 v10
+  = du_castCERTS''_4720 v0 v2 v3 v4 v6 v7 v9 v10
+du_castCERTS''_4720 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
@@ -13440,7 +13424,7 @@ du_castCERTS''_4716 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T__'8866'_'8640''10214'_'10215''42'__80 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
+du_castCERTS''_4720 v0 v1 v2 v3 v4 v5 v6 v7
   = case coe v7 of
       MAlonzo.Code.Interface.STS.C_BS'45'base_82 v11
         -> coe
@@ -13468,7 +13452,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                 (coe
                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                    (coe
-                                                      du_castCERTS''_4716 (coe v0) (coe v1)
+                                                      du_castCERTS''_4720 (coe v0) (coe v1)
                                                       (coe v17)
                                                       (coe
                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -13597,10 +13581,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                             MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                             (coe v3)))
                                                       (coe
-                                                         du_updateCDep_4690 (coe v0) (coe v30)
+                                                         du_updateCDep_4694 (coe v0) (coe v30)
                                                          (coe v16) (coe v4))
                                                       (coe
-                                                         du_updateCDep_4690 (coe v0) (coe v30)
+                                                         du_updateCDep_4694 (coe v0) (coe v30)
                                                          (coe v16) (coe v5))
                                                       (coe
                                                          MAlonzo.Code.Data.Product.Base.du_map_128
@@ -13633,7 +13617,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                       (coe
                                                          MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                          (coe
-                                                            du_castCERTS''_4716 (coe v0) (coe v1)
+                                                            du_castCERTS''_4720 (coe v0) (coe v1)
                                                             (coe v17)
                                                             (coe
                                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -13771,10 +13755,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                   (coe v3)))
                                                             (coe
-                                                               du_updateCDep_4690 (coe v0) (coe v30)
+                                                               du_updateCDep_4694 (coe v0) (coe v30)
                                                                (coe v16) (coe v4))
                                                             (coe
-                                                               du_updateCDep_4690 (coe v0) (coe v30)
+                                                               du_updateCDep_4694 (coe v0) (coe v30)
                                                                (coe v16) (coe v5))
                                                             (coe
                                                                MAlonzo.Code.Data.Product.Base.du_map_128
@@ -15151,7 +15135,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                          (coe
                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                             (coe
-                                                               du_castCERTS''_4716 (coe v0) (coe v1)
+                                                               du_castCERTS''_4720 (coe v0) (coe v1)
                                                                (coe v17)
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -15289,10 +15273,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                      MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                      (coe v3)))
                                                                (coe
-                                                                  du_updateCDep_4690 (coe v0)
+                                                                  du_updateCDep_4694 (coe v0)
                                                                   (coe v30) (coe v16) (coe v4))
                                                                (coe
-                                                                  du_updateCDep_4690 (coe v0)
+                                                                  du_updateCDep_4694 (coe v0)
                                                                   (coe v30) (coe v16) (coe v5))
                                                                (coe
                                                                   MAlonzo.Code.Data.Product.Base.du_map_128
@@ -15332,7 +15316,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                               (coe
                                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                  (coe
-                                                                    du_castCERTS''_4716 (coe v0)
+                                                                    du_castCERTS''_4720 (coe v0)
                                                                     (coe v1) (coe v17)
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -15490,10 +15474,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                           MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                           (coe v3)))
                                                                     (coe
-                                                                       du_updateCDep_4690 (coe v0)
+                                                                       du_updateCDep_4694 (coe v0)
                                                                        (coe v30) (coe v16) (coe v4))
                                                                     (coe
-                                                                       du_updateCDep_4690 (coe v0)
+                                                                       du_updateCDep_4694 (coe v0)
                                                                        (coe v30) (coe v16) (coe v5))
                                                                     (coe
                                                                        MAlonzo.Code.Data.Product.Base.du_map_128
@@ -15528,7 +15512,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                     (coe
                                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                        (coe
-                                                                          du_castCERTS''_4716
+                                                                          du_castCERTS''_4720
                                                                           (coe v0) (coe v1)
                                                                           (coe v17)
                                                                           (coe
@@ -15692,11 +15676,11 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                                 (coe v3)))
                                                                           (coe
-                                                                             du_updateCDep_4690
+                                                                             du_updateCDep_4694
                                                                              (coe v0) (coe v30)
                                                                              (coe v16) (coe v4))
                                                                           (coe
-                                                                             du_updateCDep_4690
+                                                                             du_updateCDep_4694
                                                                              (coe v0) (coe v30)
                                                                              (coe v16) (coe v5))
                                                                           (coe
@@ -17120,7 +17104,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                        (coe
                                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                           (coe
-                                                                             du_castCERTS''_4716
+                                                                             du_castCERTS''_4720
                                                                              (coe v0) (coe v1)
                                                                              (coe v17)
                                                                              (coe
@@ -17286,11 +17270,11 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                                    (coe v3)))
                                                                              (coe
-                                                                                du_updateCDep_4690
+                                                                                du_updateCDep_4694
                                                                                 (coe v0) (coe v30)
                                                                                 (coe v16) (coe v4))
                                                                              (coe
-                                                                                du_updateCDep_4690
+                                                                                du_updateCDep_4694
                                                                                 (coe v0) (coe v30)
                                                                                 (coe v16) (coe v5))
                                                                              (coe
@@ -17333,7 +17317,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                 (coe
                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                    (coe
-                                                      du_castCERTS''_4716 (coe v0) (coe v1)
+                                                      du_castCERTS''_4720 (coe v0) (coe v1)
                                                       (coe v17)
                                                       (coe
                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -17403,10 +17387,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                             MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                             (coe v3)))
                                                       (coe
-                                                         du_updateCDep_4690 (coe v0) (coe v30)
+                                                         du_updateCDep_4694 (coe v0) (coe v30)
                                                          (coe v16) (coe v4))
                                                       (coe
-                                                         du_updateCDep_4690 (coe v0) (coe v30)
+                                                         du_updateCDep_4694 (coe v0) (coe v30)
                                                          (coe v16) (coe v5))
                                                       (coe
                                                          MAlonzo.Code.Data.Product.Base.du_map_128
@@ -17439,7 +17423,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                       (coe
                                                          MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                          (coe
-                                                            du_castCERTS''_4716 (coe v0) (coe v1)
+                                                            du_castCERTS''_4720 (coe v0) (coe v1)
                                                             (coe v17)
                                                             (coe
                                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -17513,10 +17497,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                   (coe v3)))
                                                             (coe
-                                                               du_updateCDep_4690 (coe v0) (coe v30)
+                                                               du_updateCDep_4694 (coe v0) (coe v30)
                                                                (coe v16) (coe v4))
                                                             (coe
-                                                               du_updateCDep_4690 (coe v0) (coe v30)
+                                                               du_updateCDep_4694 (coe v0) (coe v30)
                                                                (coe v16) (coe v5))
                                                             (coe
                                                                MAlonzo.Code.Data.Product.Base.du_map_128
@@ -18827,7 +18811,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                          (coe
                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                             (coe
-                                                               du_castCERTS''_4716 (coe v0) (coe v1)
+                                                               du_castCERTS''_4720 (coe v0) (coe v1)
                                                                (coe v17)
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -18901,10 +18885,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                      MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                      (coe v3)))
                                                                (coe
-                                                                  du_updateCDep_4690 (coe v0)
+                                                                  du_updateCDep_4694 (coe v0)
                                                                   (coe v30) (coe v16) (coe v4))
                                                                (coe
-                                                                  du_updateCDep_4690 (coe v0)
+                                                                  du_updateCDep_4694 (coe v0)
                                                                   (coe v30) (coe v16) (coe v5))
                                                                (coe
                                                                   MAlonzo.Code.Data.Product.Base.du_map_128
@@ -18948,7 +18932,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                           (coe
-                                                             du_castCERTS''_4716 (coe v0) (coe v1)
+                                                             du_castCERTS''_4720 (coe v0) (coe v1)
                                                              (coe v17)
                                                              (coe
                                                                 MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -19088,7 +19072,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                              (coe
                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                 (coe
-                                                                   du_castCERTS''_4716 (coe v0)
+                                                                   du_castCERTS''_4720 (coe v0)
                                                                    (coe v1) (coe v17)
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -21121,7 +21105,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                 (coe
                                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                    (coe
-                                                                      du_castCERTS''_4716 (coe v0)
+                                                                      du_castCERTS''_4720 (coe v0)
                                                                       (coe v1) (coe v17)
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -21276,7 +21260,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                           (coe
-                                                             du_castCERTS''_4716 (coe v0) (coe v1)
+                                                             du_castCERTS''_4720 (coe v0) (coe v1)
                                                              (coe v17)
                                                              (coe
                                                                 MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -21323,7 +21307,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                              (coe
                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                 (coe
-                                                                   du_castCERTS''_4716 (coe v0)
+                                                                   du_castCERTS''_4720 (coe v0)
                                                                    (coe v1) (coe v17)
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -23176,7 +23160,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                 (coe
                                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                    (coe
-                                                                      du_castCERTS''_4716 (coe v0)
+                                                                      du_castCERTS''_4720 (coe v0)
                                                                       (coe v1) (coe v17)
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -23235,7 +23219,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                 (coe
                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                    (coe
-                                                      du_castCERTS''_4716 (coe v0) (coe v1)
+                                                      du_castCERTS''_4720 (coe v0) (coe v1)
                                                       (coe v17)
                                                       (coe
                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -23383,10 +23367,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                   (coe v3)))))
                                                       (coe
-                                                         du_updateCDep_4690 (coe v0) (coe v38)
+                                                         du_updateCDep_4694 (coe v0) (coe v38)
                                                          (coe v16) (coe v4))
                                                       (coe
-                                                         du_updateCDep_4690 (coe v0) (coe v38)
+                                                         du_updateCDep_4694 (coe v0) (coe v38)
                                                          (coe v16) (coe v5))
                                                       (coe
                                                          MAlonzo.Code.Data.Product.Base.du_map_128
@@ -23419,7 +23403,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                       (coe
                                                          MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                          (coe
-                                                            du_castCERTS''_4716 (coe v0) (coe v1)
+                                                            du_castCERTS''_4720 (coe v0) (coe v1)
                                                             (coe v17)
                                                             (coe
                                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -23572,10 +23556,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                         MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                         (coe v3)))))
                                                             (coe
-                                                               du_updateCDep_4690 (coe v0) (coe v38)
+                                                               du_updateCDep_4694 (coe v0) (coe v38)
                                                                (coe v16) (coe v4))
                                                             (coe
-                                                               du_updateCDep_4690 (coe v0) (coe v38)
+                                                               du_updateCDep_4694 (coe v0) (coe v38)
                                                                (coe v16) (coe v5))
                                                             (coe
                                                                MAlonzo.Code.Data.Product.Base.du_map_128
@@ -24285,7 +24269,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                          (coe
                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                             (coe
-                                                               du_castCERTS''_4716 (coe v0) (coe v1)
+                                                               du_castCERTS''_4720 (coe v0) (coe v1)
                                                                (coe v17)
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -24438,10 +24422,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                            MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                            (coe v3)))))
                                                                (coe
-                                                                  du_updateCDep_4690 (coe v0)
+                                                                  du_updateCDep_4694 (coe v0)
                                                                   (coe v38) (coe v16) (coe v4))
                                                                (coe
-                                                                  du_updateCDep_4690 (coe v0)
+                                                                  du_updateCDep_4694 (coe v0)
                                                                   (coe v38) (coe v16) (coe v5))
                                                                (coe
                                                                   MAlonzo.Code.Data.Product.Base.du_map_128
@@ -24482,7 +24466,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                           (coe
-                                                             du_castCERTS''_4716 (coe v0) (coe v1)
+                                                             du_castCERTS''_4720 (coe v0) (coe v1)
                                                              (coe v17)
                                                              (coe
                                                                 MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -24595,10 +24579,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                          (coe v3)))))
                                                              (coe
-                                                                du_updateCDep_4690 (coe v0)
+                                                                du_updateCDep_4694 (coe v0)
                                                                 (coe v40) (coe v16) (coe v4))
                                                              (coe
-                                                                du_updateCDep_4690 (coe v0)
+                                                                du_updateCDep_4694 (coe v0)
                                                                 (coe v40) (coe v16) (coe v5))
                                                              (coe
                                                                 MAlonzo.Code.Data.Product.Base.du_map_128
@@ -24631,7 +24615,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                              (coe
                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                 (coe
-                                                                   du_castCERTS''_4716 (coe v0)
+                                                                   du_castCERTS''_4720 (coe v0)
                                                                    (coe v1) (coe v17)
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -24746,10 +24730,10 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                                (coe v3)))))
                                                                    (coe
-                                                                      du_updateCDep_4690 (coe v0)
+                                                                      du_updateCDep_4694 (coe v0)
                                                                       (coe v40) (coe v16) (coe v4))
                                                                    (coe
-                                                                      du_updateCDep_4690 (coe v0)
+                                                                      du_updateCDep_4694 (coe v0)
                                                                       (coe v40) (coe v16) (coe v5))
                                                                    (coe
                                                                       MAlonzo.Code.Data.Product.Base.du_map_128
@@ -24933,7 +24917,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                 (coe
                                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                    (coe
-                                                                      du_castCERTS''_4716 (coe v0)
+                                                                      du_castCERTS''_4720 (coe v0)
                                                                       (coe v1) (coe v17)
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -25052,11 +25036,11 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                                                   (coe v3)))))
                                                                       (coe
-                                                                         du_updateCDep_4690 (coe v0)
+                                                                         du_updateCDep_4694 (coe v0)
                                                                          (coe v40) (coe v16)
                                                                          (coe v4))
                                                                       (coe
-                                                                         du_updateCDep_4690 (coe v0)
+                                                                         du_updateCDep_4694 (coe v0)
                                                                          (coe v40) (coe v16)
                                                                          (coe v5))
                                                                       (coe
@@ -25098,7 +25082,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                 (coe
                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                    (coe
-                                                      du_castCERTS''_4716 (coe v0) (coe v1)
+                                                      du_castCERTS''_4720 (coe v0) (coe v1)
                                                       (coe v17)
                                                       (coe
                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -25169,7 +25153,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                       (coe
                                                          MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                          (coe
-                                                            du_castCERTS''_4716 (coe v0) (coe v1)
+                                                            du_castCERTS''_4720 (coe v0) (coe v1)
                                                             (coe v17)
                                                             (coe
                                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -25906,7 +25890,7 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
                                                          (coe
                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                             (coe
-                                                               du_castCERTS''_4716 (coe v0) (coe v1)
+                                                               du_castCERTS''_4720 (coe v0) (coe v1)
                                                                (coe v17)
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
@@ -25981,9 +25965,9 @@ du_castCERTS''_4716 v0 v1 v2 v3 v4 v5 v6 v7
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.castCERTS
-d_castCERTS_4940 ::
+d_castCERTS_4944 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
@@ -25994,9 +25978,9 @@ d_castCERTS_4940 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_castCERTS_4940 v0 ~v1 v2 v3 v4 ~v5 v6 v7 ~v8 v9 v10
-  = du_castCERTS_4940 v0 v2 v3 v4 v6 v7 v9 v10
-du_castCERTS_4940 ::
+d_castCERTS_4944 v0 ~v1 v2 v3 v4 ~v5 v6 v7 ~v8 v9 v10
+  = du_castCERTS_4944 v0 v2 v3 v4 v6 v7 v9 v10
+du_castCERTS_4944 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
@@ -26006,7 +25990,7 @@ du_castCERTS_4940 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Interface.STS.T_RunTraceAfter_148 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_castCERTS_4940 v0 v1 v2 v3 v4 v5 v6 v7
+du_castCERTS_4944 v0 v1 v2 v3 v4 v5 v6 v7
   = case coe v7 of
       MAlonzo.Code.Interface.STS.C_run_154 v10 v13
         -> case coe v13 of
@@ -26020,7 +26004,7 @@ du_castCERTS_4940 v0 v1 v2 v3 v4 v5 v6 v7
                                   (coe
                                      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                      (coe
-                                        du_castCERTS''_4716 (coe v0) (coe v1) (coe v2)
+                                        du_castCERTS''_4720 (coe v0) (coe v1) (coe v2)
                                         (coe
                                            MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
                                            (coe
@@ -26454,7 +26438,7 @@ du_castCERTS_4940 v0 v1 v2 v3 v4 v5 v6 v7
                                         (coe
                                            MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                            (coe
-                                              du_castCERTS''_4716 (coe v0) (coe v1) (coe v2)
+                                              du_castCERTS''_4720 (coe v0) (coe v1) (coe v2)
                                               (coe
                                                  MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
                                                  (coe
@@ -27131,7 +27115,7 @@ du_castCERTS_4940 v0 v1 v2 v3 v4 v5 v6 v7
                                               (coe
                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                  (coe
-                                                    du_castCERTS''_4716 (coe v0) (coe v1) (coe v2)
+                                                    du_castCERTS''_4720 (coe v0) (coe v1) (coe v2)
                                                     (coe
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.C_'10214'_'44'_'44'_'10215''7580''738'_1480
                                                        (coe
@@ -27588,51 +27572,51 @@ du_castCERTS_4940 v0 v1 v2 v3 v4 v5 v6 v7
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence._⊢_⇀⦇_,GOVn⦈_
-d__'8866'_'8640''10631'_'44'GOVn'10632'__4960 ::
+d__'8866'_'8640''10631'_'44'GOVn'10632'__4964 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> ()
-d__'8866'_'8640''10631'_'44'GOVn'10632'__4960 = erased
+d__'8866'_'8640''10631'_'44'GOVn'10632'__4964 = erased
 -- Ledger.Conway.Conformance.Equivalence.castLEDGER
-d_castLEDGER_4978 ::
+d_castLEDGER_4982 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_castLEDGER_4978 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 v9 v10
-  = du_castLEDGER_4978 v0 v2 v3 v4 v5 v6 v7 v8 v9 v10
-du_castLEDGER_4978 ::
+d_castLEDGER_4982 v0 ~v1 v2 v3 v4 v5 v6 v7 v8 v9 v10
+  = du_castLEDGER_4982 v0 v2 v3 v4 v5 v6 v7 v8 v9 v10
+du_castLEDGER_4982 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
+du_castLEDGER_4982 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
   = case coe v9 of
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2852 v13 v16
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2856 v13 v16
         -> case coe v4 of
              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000 v17 v18 v19
                -> case coe v16 of
                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v20 v21
                       -> case coe v2 of
-                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676 v22 v23 v24 v25 v26
+                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680 v22 v23 v24 v25 v26
                              -> case coe v21 of
                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v27 v28
                                     -> case coe v28 of
@@ -27642,7 +27626,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                 (coe
                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                    (coe
-                                                      du_castCERTS_4940 (coe v0)
+                                                      du_castCERTS_4944 (coe v0)
                                                       (coe
                                                          MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                          (coe
@@ -27655,7 +27639,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                   (coe v0))
                                                                (let v31
                                                                       = coe
-                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                           (coe
                                                                              MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                              (coe
@@ -27686,7 +27670,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                      (coe
                                                                                                         (MAlonzo.RTE.QName
-                                                                                                           (2720 ::
+                                                                                                           (2722 ::
                                                                                                               Integer)
                                                                                                            (16262344046643431141 ::
                                                                                                               Integer)
@@ -27706,7 +27690,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                      (coe
                                                                                                         (MAlonzo.RTE.QName
-                                                                                                           (2182 ::
+                                                                                                           (2184 ::
                                                                                                               Integer)
                                                                                                            (16262344046643431141 ::
                                                                                                               Integer)
@@ -27738,7 +27722,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2720 ::
+                                                                                                              (2722 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -27758,7 +27742,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2138 ::
+                                                                                                              (2140 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -27790,7 +27774,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2720 ::
+                                                                                                                 (2722 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -27810,7 +27794,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2286 ::
+                                                                                                                 (2288 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -27823,7 +27807,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                (coe
                                                                                                   MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                              (coe
                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                 (coe
@@ -29789,7 +29773,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         (coe
                                                                                                            v5)))))))))))
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                              (coe v22) (coe v23)
                                                                              (coe v24)
                                                                              (coe
@@ -31741,13 +31725,13 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                 coe
                                                                   (MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_slot_2972
                                                                      (coe
-                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                         (coe v31)))))
                                                             (coe
                                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                (let v31
                                                                       = coe
-                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                           (coe
                                                                              MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                              (coe
@@ -31778,7 +31762,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                      (coe
                                                                                                         (MAlonzo.RTE.QName
-                                                                                                           (2720 ::
+                                                                                                           (2722 ::
                                                                                                               Integer)
                                                                                                            (16262344046643431141 ::
                                                                                                               Integer)
@@ -31798,7 +31782,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                      (coe
                                                                                                         (MAlonzo.RTE.QName
-                                                                                                           (2182 ::
+                                                                                                           (2184 ::
                                                                                                               Integer)
                                                                                                            (16262344046643431141 ::
                                                                                                               Integer)
@@ -31830,7 +31814,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2720 ::
+                                                                                                              (2722 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -31850,7 +31834,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2138 ::
+                                                                                                              (2140 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -31882,7 +31866,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2720 ::
+                                                                                                                 (2722 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -31902,7 +31886,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2286 ::
+                                                                                                                 (2288 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -31915,7 +31899,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                (coe
                                                                                                   MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                              (coe
                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                 (coe
@@ -33881,7 +33865,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         (coe
                                                                                                            v5)))))))))))
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                              (coe v22) (coe v23)
                                                                              (coe v24)
                                                                              (coe
@@ -35834,13 +35818,13 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                   (coe
                                                                      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
                                                                      (coe
-                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                         (coe v31))))
                                                                (coe
                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                   (let v31
                                                                          = coe
-                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                              (coe
                                                                                 MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                 (coe
@@ -35871,7 +35855,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2720 ::
+                                                                                                              (2722 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -35891,7 +35875,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2182 ::
+                                                                                                              (2184 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -35923,7 +35907,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2720 ::
+                                                                                                                 (2722 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -35943,7 +35927,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2138 ::
+                                                                                                                 (2140 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -35975,7 +35959,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -35995,7 +35979,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2286 ::
+                                                                                                                    (2288 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -36008,7 +35992,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                   (coe
                                                                                                      MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                       (coe
-                                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                 (coe
                                                                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                    (coe
@@ -37974,7 +37958,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            (coe
                                                                                                               v5)))))))))))
                                                                              (coe
-                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                 (coe v22) (coe v23)
                                                                                 (coe v24)
                                                                                 (coe
@@ -39925,17 +39909,17 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                              (coe v18) in
                                                                    coe
                                                                      (coe
-                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                                                                         (coe
-                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                               (coe v31)))))
                                                                   (coe
                                                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                      (let v31
                                                                             = coe
-                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                    (coe
@@ -39966,7 +39950,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2720 ::
+                                                                                                                 (2722 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -39986,7 +39970,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2182 ::
+                                                                                                                 (2184 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -40018,7 +40002,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -40038,7 +40022,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2138 ::
+                                                                                                                    (2140 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -40070,7 +40054,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -40090,7 +40074,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2286 ::
+                                                                                                                       (2288 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -40103,7 +40087,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                          (coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                    (coe
                                                                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                       (coe
@@ -42070,7 +42054,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               (coe
                                                                                                                  v5)))))))))))
                                                                                 (coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                    (coe v22)
                                                                                    (coe v23)
                                                                                    (coe v24)
@@ -44023,17 +44007,17 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                 (coe v18) in
                                                                       coe
                                                                         (coe
-                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                                  (coe v31)))))
                                                                      (coe
-                                                                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+                                                                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
                                                                         (let v31
                                                                                = coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                    (coe
                                                                                       MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                       (coe
@@ -44064,7 +44048,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -44084,7 +44068,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2182 ::
+                                                                                                                    (2184 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -44116,7 +44100,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -44136,7 +44120,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2138 ::
+                                                                                                                       (2140 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -44168,7 +44152,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -44188,7 +44172,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2286 ::
+                                                                                                                          (2288 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -44201,7 +44185,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                       (coe
                                                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                          (coe
@@ -46169,7 +46153,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  (coe
                                                                                                                     v5)))))))))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                       (coe v22)
                                                                                       (coe v23)
                                                                                       (coe v24)
@@ -48123,13 +48107,13 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                    (coe v18) in
                                                                          coe
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45's_9551
+                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45's_9559
                                                                                  (coe v31))))
                                                                         (let v31
                                                                                = coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                    (coe
                                                                                       MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                       (coe
@@ -48160,7 +48144,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -48180,7 +48164,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2182 ::
+                                                                                                                    (2184 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -48212,7 +48196,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -48232,7 +48216,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2138 ::
+                                                                                                                       (2140 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -48264,7 +48248,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -48284,7 +48268,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2286 ::
+                                                                                                                          (2288 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -48297,7 +48281,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                       (coe
                                                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                          (coe
@@ -50265,7 +50249,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  (coe
                                                                                                                     v5)))))))))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                       (coe v22)
                                                                                       (coe v23)
                                                                                       (coe v24)
@@ -52221,11 +52205,11 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                            (coe
                                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_enactState_2978
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                                  (coe v31))))))))))
                                                       (let v31
                                                              = coe
-                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                  (coe
                                                                     MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                     (coe
@@ -52256,7 +52240,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                             (coe
                                                                                                (MAlonzo.RTE.QName
-                                                                                                  (2720 ::
+                                                                                                  (2722 ::
                                                                                                      Integer)
                                                                                                   (16262344046643431141 ::
                                                                                                      Integer)
@@ -52276,7 +52260,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                             (coe
                                                                                                (MAlonzo.RTE.QName
-                                                                                                  (2182 ::
+                                                                                                  (2184 ::
                                                                                                      Integer)
                                                                                                   (16262344046643431141 ::
                                                                                                      Integer)
@@ -52308,7 +52292,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                (coe
                                                                                                   (MAlonzo.RTE.QName
-                                                                                                     (2720 ::
+                                                                                                     (2722 ::
                                                                                                         Integer)
                                                                                                      (16262344046643431141 ::
                                                                                                         Integer)
@@ -52328,7 +52312,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                (coe
                                                                                                   (MAlonzo.RTE.QName
-                                                                                                     (2138 ::
+                                                                                                     (2140 ::
                                                                                                         Integer)
                                                                                                      (16262344046643431141 ::
                                                                                                         Integer)
@@ -52360,7 +52344,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                   (coe
                                                                                                      (MAlonzo.RTE.QName
-                                                                                                        (2720 ::
+                                                                                                        (2722 ::
                                                                                                            Integer)
                                                                                                         (16262344046643431141 ::
                                                                                                            Integer)
@@ -52380,7 +52364,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                   (coe
                                                                                                      (MAlonzo.RTE.QName
-                                                                                                        (2286 ::
+                                                                                                        (2288 ::
                                                                                                            Integer)
                                                                                                         (16262344046643431141 ::
                                                                                                            Integer)
@@ -52393,7 +52377,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                       (coe
                                                                                          MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                     (coe
                                                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                        (coe
@@ -54358,7 +54342,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                (coe
                                                                                                   v5)))))))))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                     (coe v22) (coe v23) (coe v24)
                                                                     (coe
                                                                        MAlonzo.Code.Agda.Builtin.Bool.C_true_10)
@@ -56302,11 +56286,11 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                  (coe v18) in
                                                        coe
                                                          (coe
-                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                                                             (coe
-                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                (coe
-                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                   (coe v31)))))
                                                       (coe
                                                          MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2998
@@ -56319,7 +56303,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                       (coe
                                                          MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                          (coe
-                                                            du_castCERTS_4940 (coe v0)
+                                                            du_castCERTS_4944 (coe v0)
                                                             (coe
                                                                MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                (coe
@@ -56332,7 +56316,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                         (coe v0))
                                                                      (let v31
                                                                             = coe
-                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                    (coe
@@ -56363,7 +56347,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2720 ::
+                                                                                                                 (2722 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -56383,7 +56367,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2182 ::
+                                                                                                                 (2184 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -56415,7 +56399,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -56435,7 +56419,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2138 ::
+                                                                                                                    (2140 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -56467,7 +56451,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -56487,7 +56471,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2286 ::
+                                                                                                                       (2288 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -56500,7 +56484,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                          (coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                    (coe
                                                                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                       (coe
@@ -58467,7 +58451,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               (coe
                                                                                                                  v5)))))))))))
                                                                                 (coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                    (coe v22)
                                                                                    (coe v23)
                                                                                    (coe v24)
@@ -60421,13 +60405,13 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                       coe
                                                                         (MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_slot_2972
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                               (coe v31)))))
                                                                   (coe
                                                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                      (let v31
                                                                             = coe
-                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                    (coe
@@ -60458,7 +60442,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2720 ::
+                                                                                                                 (2722 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -60478,7 +60462,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                            (coe
                                                                                                               (MAlonzo.RTE.QName
-                                                                                                                 (2182 ::
+                                                                                                                 (2184 ::
                                                                                                                     Integer)
                                                                                                                  (16262344046643431141 ::
                                                                                                                     Integer)
@@ -60510,7 +60494,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -60530,7 +60514,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2138 ::
+                                                                                                                    (2140 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -60562,7 +60546,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -60582,7 +60566,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2286 ::
+                                                                                                                       (2288 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -60595,7 +60579,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                          (coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                    (coe
                                                                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                       (coe
@@ -62562,7 +62546,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               (coe
                                                                                                                  v5)))))))))))
                                                                                 (coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                    (coe v22)
                                                                                    (coe v23)
                                                                                    (coe v24)
@@ -64517,13 +64501,13 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                         (coe
                                                                            MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                               (coe v31))))
                                                                      (coe
                                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                         (let v31
                                                                                = coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                    (coe
                                                                                       MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                       (coe
@@ -64554,7 +64538,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -64574,7 +64558,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2182 ::
+                                                                                                                    (2184 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -64606,7 +64590,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -64626,7 +64610,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2138 ::
+                                                                                                                       (2140 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -64658,7 +64642,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -64678,7 +64662,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2286 ::
+                                                                                                                          (2288 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -64691,7 +64675,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                       (coe
                                                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                          (coe
@@ -66659,7 +66643,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  (coe
                                                                                                                     v5)))))))))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                       (coe v22)
                                                                                       (coe v23)
                                                                                       (coe v24)
@@ -68613,17 +68597,17 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                    (coe v18) in
                                                                          coe
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                                     (coe v31)))))
                                                                         (coe
                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                            (let v31
                                                                                   = coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                       (coe
                                                                                          MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                          (coe
@@ -68654,7 +68638,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -68674,7 +68658,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2182 ::
+                                                                                                                       (2184 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -68706,7 +68690,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -68726,7 +68710,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2138 ::
+                                                                                                                          (2140 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -68758,7 +68742,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2720 ::
+                                                                                                                             (2722 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -68778,7 +68762,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2286 ::
+                                                                                                                             (2288 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -68791,7 +68775,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                            (coe
                                                                                                               MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                (coe
-                                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                          (coe
                                                                                             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                             (coe
@@ -70759,7 +70743,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     (coe
                                                                                                                        v5)))))))))))
                                                                                       (coe
-                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                          (coe v22)
                                                                                          (coe v23)
                                                                                          (coe v24)
@@ -72713,17 +72697,17 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                       (coe v18) in
                                                                             coe
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                                        (coe v31)))))
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
                                                                               (let v31
                                                                                      = coe
-                                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                          (coe
                                                                                             MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                             (coe
@@ -72754,7 +72738,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -72774,7 +72758,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2182 ::
+                                                                                                                          (2184 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -72806,7 +72790,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2720 ::
+                                                                                                                             (2722 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -72826,7 +72810,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2138 ::
+                                                                                                                             (2140 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -72858,7 +72842,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2720 ::
+                                                                                                                                (2722 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -72878,7 +72862,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2286 ::
+                                                                                                                                (2288 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -72891,7 +72875,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               (coe
                                                                                                                  MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                   (coe
-                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                             (coe
                                                                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                (coe
@@ -74859,7 +74843,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        (coe
                                                                                                                           v5)))))))))))
                                                                                          (coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                             (coe
                                                                                                v22)
                                                                                             (coe
@@ -76818,13 +76802,13 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                             v18) in
                                                                                coe
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45's_9551
+                                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45's_9559
                                                                                        (coe v31))))
                                                                               (let v31
                                                                                      = coe
-                                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                          (coe
                                                                                             MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                             (coe
@@ -76855,7 +76839,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -76875,7 +76859,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2182 ::
+                                                                                                                          (2184 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -76907,7 +76891,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2720 ::
+                                                                                                                             (2722 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -76927,7 +76911,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2138 ::
+                                                                                                                             (2140 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -76959,7 +76943,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2720 ::
+                                                                                                                                (2722 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -76979,7 +76963,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2286 ::
+                                                                                                                                (2288 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -76992,7 +76976,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               (coe
                                                                                                                  MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                   (coe
-                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                             (coe
                                                                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                (coe
@@ -78960,7 +78944,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        (coe
                                                                                                                           v5)))))))))))
                                                                                          (coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                             (coe
                                                                                                v22)
                                                                                             (coe
@@ -80921,12 +80905,12 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                  (coe
                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_enactState_2978
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                                        (coe
                                                                                           v31))))))))))
                                                             (let v31
                                                                    = coe
-                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                        (coe
                                                                           MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                           (coe
@@ -80957,7 +80941,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                   (coe
                                                                                                      (MAlonzo.RTE.QName
-                                                                                                        (2720 ::
+                                                                                                        (2722 ::
                                                                                                            Integer)
                                                                                                         (16262344046643431141 ::
                                                                                                            Integer)
@@ -80977,7 +80961,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                   (coe
                                                                                                      (MAlonzo.RTE.QName
-                                                                                                        (2182 ::
+                                                                                                        (2184 ::
                                                                                                            Integer)
                                                                                                         (16262344046643431141 ::
                                                                                                            Integer)
@@ -81009,7 +80993,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                      (coe
                                                                                                         (MAlonzo.RTE.QName
-                                                                                                           (2720 ::
+                                                                                                           (2722 ::
                                                                                                               Integer)
                                                                                                            (16262344046643431141 ::
                                                                                                               Integer)
@@ -81029,7 +81013,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                      (coe
                                                                                                         (MAlonzo.RTE.QName
-                                                                                                           (2138 ::
+                                                                                                           (2140 ::
                                                                                                               Integer)
                                                                                                            (16262344046643431141 ::
                                                                                                               Integer)
@@ -81061,7 +81045,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2720 ::
+                                                                                                              (2722 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -81081,7 +81065,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                         (coe
                                                                                                            (MAlonzo.RTE.QName
-                                                                                                              (2286 ::
+                                                                                                              (2288 ::
                                                                                                                  Integer)
                                                                                                               (16262344046643431141 ::
                                                                                                                  Integer)
@@ -81094,7 +81078,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                             (coe
                                                                                                MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                 (coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                           (coe
                                                                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                              (coe
@@ -83060,7 +83044,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      (coe
                                                                                                         v5)))))))))))
                                                                        (coe
-                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                           (coe v22) (coe v23)
                                                                           (coe v24)
                                                                           (coe
@@ -85010,18 +84994,18 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                        (coe v18) in
                                                              coe
                                                                (coe
-                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                      (coe
-                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                         (coe v31)))))
                                                             (coe
                                                                MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2998
                                                                (coe v3))
                                                             (coe v5) (coe v6) (coe v8) (coe v29))))
                                                    (coe
-                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2852
+                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'V_2856
                                                       v13
                                                       (coe
                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -85036,7 +85020,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                   (coe
                                                                      MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                      (coe
-                                                                        du_castCERTS_4940 (coe v0)
+                                                                        du_castCERTS_4944 (coe v0)
                                                                         (coe
                                                                            MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                            (coe
@@ -85049,7 +85033,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                     (coe v0))
                                                                                  (let v31
                                                                                         = coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                             (coe
                                                                                                MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                (coe
@@ -85080,7 +85064,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2720 ::
+                                                                                                                             (2722 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -85100,7 +85084,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2182 ::
+                                                                                                                             (2184 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -85132,7 +85116,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2720 ::
+                                                                                                                                (2722 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -85152,7 +85136,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2138 ::
+                                                                                                                                (2140 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -85184,7 +85168,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2720 ::
+                                                                                                                                   (2722 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -85204,7 +85188,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2286 ::
+                                                                                                                                   (2288 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -85217,7 +85201,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  (coe
                                                                                                                     MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                      (coe
-                                                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                                (coe
                                                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                   (coe
@@ -87185,7 +87169,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           (coe
                                                                                                                              v5)))))))))))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                                (coe
                                                                                                   v22)
                                                                                                (coe
@@ -89146,14 +89130,14 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                   coe
                                                                                     (MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_slot_2972
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                                           (coe
                                                                                              v31)))))
                                                                               (coe
                                                                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                  (let v31
                                                                                         = coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                             (coe
                                                                                                MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                (coe
@@ -89184,7 +89168,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2720 ::
+                                                                                                                             (2722 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -89204,7 +89188,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                        (coe
                                                                                                                           (MAlonzo.RTE.QName
-                                                                                                                             (2182 ::
+                                                                                                                             (2184 ::
                                                                                                                                 Integer)
                                                                                                                              (16262344046643431141 ::
                                                                                                                                 Integer)
@@ -89236,7 +89220,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2720 ::
+                                                                                                                                (2722 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -89256,7 +89240,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2138 ::
+                                                                                                                                (2140 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -89288,7 +89272,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2720 ::
+                                                                                                                                   (2722 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -89308,7 +89292,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2286 ::
+                                                                                                                                   (2288 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -89321,7 +89305,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  (coe
                                                                                                                     MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                      (coe
-                                                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                                (coe
                                                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                   (coe
@@ -91289,7 +91273,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           (coe
                                                                                                                              v5)))))))))))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                                (coe
                                                                                                   v22)
                                                                                                (coe
@@ -93251,14 +93235,14 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                     (coe
                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_pparams_2976
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                                           (coe
                                                                                              v31))))
                                                                                  (coe
                                                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                     (let v31
                                                                                            = coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                                (coe
                                                                                                   MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                   (coe
@@ -93289,7 +93273,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2720 ::
+                                                                                                                                (2722 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -93309,7 +93293,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                           (coe
                                                                                                                              (MAlonzo.RTE.QName
-                                                                                                                                (2182 ::
+                                                                                                                                (2184 ::
                                                                                                                                    Integer)
                                                                                                                                 (16262344046643431141 ::
                                                                                                                                    Integer)
@@ -93341,7 +93325,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2720 ::
+                                                                                                                                   (2722 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -93361,7 +93345,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2138 ::
+                                                                                                                                   (2140 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -93393,7 +93377,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2720 ::
+                                                                                                                                      (2722 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -93413,7 +93397,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2286 ::
+                                                                                                                                      (2288 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -93426,7 +93410,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     (coe
                                                                                                                        MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                         (coe
-                                                                                                           MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                           MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                                   (coe
                                                                                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                      (coe
@@ -95394,7 +95378,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              (coe
                                                                                                                                 v5)))))))))))
                                                                                                (coe
-                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                                   (coe
                                                                                                      v22)
                                                                                                   (coe
@@ -97355,18 +97339,18 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                   v18) in
                                                                                      coe
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3514
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3518
                                                                                           (coe
-                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                              (coe
-                                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                                                 (coe
                                                                                                    v31)))))
                                                                                     (coe
                                                                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                        (let v31
                                                                                               = coe
-                                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                                   (coe
                                                                                                      MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                      (coe
@@ -97397,7 +97381,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2720 ::
+                                                                                                                                   (2722 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -97417,7 +97401,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                              (coe
                                                                                                                                 (MAlonzo.RTE.QName
-                                                                                                                                   (2182 ::
+                                                                                                                                   (2184 ::
                                                                                                                                       Integer)
                                                                                                                                    (16262344046643431141 ::
                                                                                                                                       Integer)
@@ -97449,7 +97433,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2720 ::
+                                                                                                                                      (2722 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -97469,7 +97453,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2138 ::
+                                                                                                                                      (2140 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -97501,7 +97485,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                    (coe
                                                                                                                                       (MAlonzo.RTE.QName
-                                                                                                                                         (2720 ::
+                                                                                                                                         (2722 ::
                                                                                                                                             Integer)
                                                                                                                                          (16262344046643431141 ::
                                                                                                                                             Integer)
@@ -97521,7 +97505,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                    (coe
                                                                                                                                       (MAlonzo.RTE.QName
-                                                                                                                                         (2286 ::
+                                                                                                                                         (2288 ::
                                                                                                                                             Integer)
                                                                                                                                          (16262344046643431141 ::
                                                                                                                                             Integer)
@@ -97534,7 +97518,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                        (coe
                                                                                                                           MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                            (coe
-                                                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                         (coe
@@ -99502,7 +99486,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 (coe
                                                                                                                                    v5)))))))))))
                                                                                                   (coe
-                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                                      (coe
                                                                                                         v22)
                                                                                                      (coe
@@ -101463,18 +101447,18 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                      v18) in
                                                                                         coe
                                                                                           (coe
-                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3506
+                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3510
                                                                                              (coe
-                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                 (coe
-                                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                                                    (coe
                                                                                                       v31)))))
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3120
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_allColdCreds_3122
                                                                                           (let v31
                                                                                                  = coe
-                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                         (coe
@@ -101505,7 +101489,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2720 ::
+                                                                                                                                      (2722 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -101525,7 +101509,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2182 ::
+                                                                                                                                      (2184 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -101557,7 +101541,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                    (coe
                                                                                                                                       (MAlonzo.RTE.QName
-                                                                                                                                         (2720 ::
+                                                                                                                                         (2722 ::
                                                                                                                                             Integer)
                                                                                                                                          (16262344046643431141 ::
                                                                                                                                             Integer)
@@ -101577,7 +101561,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                    (coe
                                                                                                                                       (MAlonzo.RTE.QName
-                                                                                                                                         (2138 ::
+                                                                                                                                         (2140 ::
                                                                                                                                             Integer)
                                                                                                                                          (16262344046643431141 ::
                                                                                                                                             Integer)
@@ -101609,7 +101593,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                       (coe
                                                                                                                                          (MAlonzo.RTE.QName
-                                                                                                                                            (2720 ::
+                                                                                                                                            (2722 ::
                                                                                                                                                Integer)
                                                                                                                                             (16262344046643431141 ::
                                                                                                                                                Integer)
@@ -101629,7 +101613,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                       (coe
                                                                                                                                          (MAlonzo.RTE.QName
-                                                                                                                                            (2286 ::
+                                                                                                                                            (2288 ::
                                                                                                                                                Integer)
                                                                                                                                             (16262344046643431141 ::
                                                                                                                                                Integer)
@@ -101642,7 +101626,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           (coe
                                                                                                                              MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                            (coe
@@ -103610,7 +103594,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    (coe
                                                                                                                                       v5)))))))))))
                                                                                                      (coe
-                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                                         (coe
                                                                                                            v22)
                                                                                                         (coe
@@ -105571,14 +105555,14 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         v18) in
                                                                                            coe
                                                                                              (coe
-                                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                                                                                 (coe
-                                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45's_9551
+                                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45's_9559
                                                                                                    (coe
                                                                                                       v31))))
                                                                                           (let v31
                                                                                                  = coe
-                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                         (coe
@@ -105609,7 +105593,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2720 ::
+                                                                                                                                      (2722 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -105629,7 +105613,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                 (coe
                                                                                                                                    (MAlonzo.RTE.QName
-                                                                                                                                      (2182 ::
+                                                                                                                                      (2184 ::
                                                                                                                                          Integer)
                                                                                                                                       (16262344046643431141 ::
                                                                                                                                          Integer)
@@ -105661,7 +105645,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                    (coe
                                                                                                                                       (MAlonzo.RTE.QName
-                                                                                                                                         (2720 ::
+                                                                                                                                         (2722 ::
                                                                                                                                             Integer)
                                                                                                                                          (16262344046643431141 ::
                                                                                                                                             Integer)
@@ -105681,7 +105665,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                    (coe
                                                                                                                                       (MAlonzo.RTE.QName
-                                                                                                                                         (2138 ::
+                                                                                                                                         (2140 ::
                                                                                                                                             Integer)
                                                                                                                                          (16262344046643431141 ::
                                                                                                                                             Integer)
@@ -105713,7 +105697,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                       (coe
                                                                                                                                          (MAlonzo.RTE.QName
-                                                                                                                                            (2720 ::
+                                                                                                                                            (2722 ::
                                                                                                                                                Integer)
                                                                                                                                             (16262344046643431141 ::
                                                                                                                                                Integer)
@@ -105733,7 +105717,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                                       (coe
                                                                                                                                          (MAlonzo.RTE.QName
-                                                                                                                                            (2286 ::
+                                                                                                                                            (2288 ::
                                                                                                                                                Integer)
                                                                                                                                             (16262344046643431141 ::
                                                                                                                                                Integer)
@@ -105746,7 +105730,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                           (coe
                                                                                                                              MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                            (coe
@@ -107714,7 +107698,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                                    (coe
                                                                                                                                       v5)))))))))))
                                                                                                      (coe
-                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                                         (coe
                                                                                                            v22)
                                                                                                         (coe
@@ -109677,12 +109661,12 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                              (coe
                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_enactState_2978
                                                                                                 (coe
-                                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9555
+                                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'Γ_9563
                                                                                                    (coe
                                                                                                       v31))))))))))
                                                                         (let v31
                                                                                = coe
-                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9565
+                                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_mkGeneralizeTel_9573
                                                                                    (coe
                                                                                       MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                       (coe
@@ -109713,7 +109697,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2720 ::
+                                                                                                                    (2722 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -109733,7 +109717,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                               (coe
                                                                                                                  (MAlonzo.RTE.QName
-                                                                                                                    (2182 ::
+                                                                                                                    (2184 ::
                                                                                                                        Integer)
                                                                                                                     (16262344046643431141 ::
                                                                                                                        Integer)
@@ -109765,7 +109749,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2720 ::
+                                                                                                                       (2722 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -109785,7 +109769,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                  (coe
                                                                                                                     (MAlonzo.RTE.QName
-                                                                                                                       (2138 ::
+                                                                                                                       (2140 ::
                                                                                                                           Integer)
                                                                                                                        (16262344046643431141 ::
                                                                                                                           Integer)
@@ -109817,7 +109801,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2720 ::
+                                                                                                                          (2722 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -109837,7 +109821,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                                                     (coe
                                                                                                                        (MAlonzo.RTE.QName
-                                                                                                                          (2286 ::
+                                                                                                                          (2288 ::
                                                                                                                              Integer)
                                                                                                                           (16262344046643431141 ::
                                                                                                                              Integer)
@@ -109850,7 +109834,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                                                                                       (coe
                                                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                          (coe
@@ -111818,7 +111802,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                                                  (coe
                                                                                                                     v5)))))))))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3676
+                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3680
                                                                                       (coe v22)
                                                                                       (coe v23)
                                                                                       (coe v24)
@@ -113772,11 +113756,11 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                                                                                    (coe v18) in
                                                                          coe
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9553
+                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_'46'generalizedField'45'tx_9561
                                                                                     (coe v31)))))
                                                                         (coe
                                                                            MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2998
@@ -113789,7 +113773,7 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                            _ -> MAlonzo.RTE.mazUnreachableError
                     _ -> MAlonzo.RTE.mazUnreachableError
              _ -> MAlonzo.RTE.mazUnreachableError
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2930 v14
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2936 v14
         -> case coe v14 of
              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v15 v16
                -> coe
@@ -113797,28 +113781,28 @@ du_castLEDGER_4978 v0 v1 v2 v3 v4 v5 v6 v7 v8 v9
                     (coe
                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v8)
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2930
+                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_LEDGER'45'I_2936
                           (coe
                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased (coe v16))))
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence._∼_
-d__'8764'__5018 ::
+d__'8764'__5022 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2986 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 -> ()
-d__'8764'__5018 = erased
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 -> ()
+d__'8764'__5022 = erased
 -- Ledger.Conway.Conformance.Equivalence.bisimilarityProof
-d_bisimilarityProof_5024 ::
+d_bisimilarityProof_5028 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Bisimilarity.T_Bisimilar_22
-d_bisimilarityProof_5024 v0 ~v1 = du_bisimilarityProof_5024 v0
-du_bisimilarityProof_5024 ::
+d_bisimilarityProof_5028 v0 ~v1 = du_bisimilarityProof_5028 v0
+du_bisimilarityProof_5028 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Bisimilarity.T_Bisimilar_22
-du_bisimilarityProof_5024 v0
+du_bisimilarityProof_5028 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Bisimilarity.C_constructor_96
       (\ v1 v2 v3 v4 v5 v6 ->
@@ -113858,7 +113842,7 @@ du_bisimilarityProof_5024 v0
                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                   (coe
                                                      (MAlonzo.RTE.QName
-                                                        (2720 :: Integer)
+                                                        (2722 :: Integer)
                                                         (16262344046643431141 :: Integer)
                                                         "Ledger.Conway.Conformance.Ledger.LState"
                                                         (MAlonzo.RTE.Fixity
@@ -113873,7 +113857,7 @@ du_bisimilarityProof_5024 v0
                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                   (coe
                                                      (MAlonzo.RTE.QName
-                                                        (2182 :: Integer)
+                                                        (2184 :: Integer)
                                                         (16262344046643431141 :: Integer)
                                                         "Ledger.Conway.Conformance.Ledger._.UTxOState"
                                                         (MAlonzo.RTE.Fixity
@@ -113903,7 +113887,7 @@ du_bisimilarityProof_5024 v0
                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                      (coe
                                                         (MAlonzo.RTE.QName
-                                                           (2720 :: Integer)
+                                                           (2722 :: Integer)
                                                            (16262344046643431141 :: Integer)
                                                            "Ledger.Conway.Conformance.Ledger.LState"
                                                            (MAlonzo.RTE.Fixity
@@ -113918,7 +113902,7 @@ du_bisimilarityProof_5024 v0
                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                      (coe
                                                         (MAlonzo.RTE.QName
-                                                           (2138 :: Integer)
+                                                           (2140 :: Integer)
                                                            (16262344046643431141 :: Integer)
                                                            "Ledger.Conway.Conformance.Ledger._.GovState"
                                                            (MAlonzo.RTE.Fixity
@@ -113948,7 +113932,7 @@ du_bisimilarityProof_5024 v0
                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                         (coe
                                                            (MAlonzo.RTE.QName
-                                                              (2720 :: Integer)
+                                                              (2722 :: Integer)
                                                               (16262344046643431141 :: Integer)
                                                               "Ledger.Conway.Conformance.Ledger.LState"
                                                               (MAlonzo.RTE.Fixity
@@ -113963,7 +113947,7 @@ du_bisimilarityProof_5024 v0
                                                         MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                         (coe
                                                            (MAlonzo.RTE.QName
-                                                              (2286 :: Integer)
+                                                              (2288 :: Integer)
                                                               (16262344046643431141 :: Integer)
                                                               "Ledger.Conway.Conformance.Ledger._.CertState"
                                                               (MAlonzo.RTE.Fixity
@@ -113973,7 +113957,7 @@ du_bisimilarityProof_5024 v0
                                                            MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                             (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                 (coe
-                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                           (coe
                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                              (coe
@@ -114698,12 +114682,12 @@ du_bisimilarityProof_5024 v0
                                                      (coe
                                                         MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                         (coe
-                                                           du_castLEDGER_4978 (coe v0) (coe v1)
+                                                           du_castLEDGER_4982 (coe v0) (coe v1)
                                                            (coe v2)
                                                            (coe
                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                                               (coe
-                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                  (coe v5))
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -114720,7 +114704,7 @@ du_bisimilarityProof_5024 v0
                                                                        (coe
                                                                           MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                              (coe v5))))
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -114760,7 +114744,7 @@ du_bisimilarityProof_5024 v0
                                                                        (coe
                                                                           MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                              (coe v5))))
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -114783,7 +114767,7 @@ du_bisimilarityProof_5024 v0
                                                            (coe
                                                               du_certDepositsC_4134
                                                               (coe
-                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                  (coe v5)))
                                                            (coe
                                                               MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -115993,12 +115977,12 @@ du_bisimilarityProof_5024 v0
                                                      (coe
                                                         MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                         (coe
-                                                           du_castLEDGER_4978 (coe v0) (coe v1)
+                                                           du_castLEDGER_4982 (coe v0) (coe v1)
                                                            (coe v2)
                                                            (coe
                                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                                               (coe
-                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                  (coe v5))
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -116015,7 +115999,7 @@ du_bisimilarityProof_5024 v0
                                                                        (coe
                                                                           MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                              (coe v5))))
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -116055,7 +116039,7 @@ du_bisimilarityProof_5024 v0
                                                                        (coe
                                                                           MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                              (coe v5))))
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -116078,7 +116062,7 @@ du_bisimilarityProof_5024 v0
                                                            (coe
                                                               du_certDepositsC_4134
                                                               (coe
-                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                 MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                  (coe v5)))
                                                            (coe
                                                               MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -116128,11 +116112,11 @@ du_bisimilarityProof_5024 v0
                                                  (coe
                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                     (coe
-                                                       du_castLEDGER_4978 (coe v0) (coe v1) (coe v2)
+                                                       du_castLEDGER_4982 (coe v0) (coe v1) (coe v2)
                                                        (coe
                                                           MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                              (coe v5))
                                                           (coe
                                                              MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -116149,7 +116133,7 @@ du_bisimilarityProof_5024 v0
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                          (coe v5))))
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -116188,7 +116172,7 @@ du_bisimilarityProof_5024 v0
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                          (coe v5))))
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -116210,7 +116194,7 @@ du_bisimilarityProof_5024 v0
                                                        (coe
                                                           du_certDepositsC_4134
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                              (coe v5)))
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -116306,12 +116290,12 @@ du_bisimilarityProof_5024 v0
                                                     (coe
                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                        (coe
-                                                          du_castLEDGER_4978 (coe v0) (coe v1)
+                                                          du_castLEDGER_4982 (coe v0) (coe v1)
                                                           (coe v2)
                                                           (coe
                                                              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                 (coe v5))
                                                              (coe
                                                                 MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -116328,7 +116312,7 @@ du_bisimilarityProof_5024 v0
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                             (coe v5))))
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -116368,7 +116352,7 @@ du_bisimilarityProof_5024 v0
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                             (coe v5))))
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -116391,7 +116375,7 @@ du_bisimilarityProof_5024 v0
                                                           (coe
                                                              du_certDepositsC_4134
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                 (coe v5)))
                                                           (coe
                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -116436,11 +116420,11 @@ du_bisimilarityProof_5024 v0
                                                  (coe
                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                     (coe
-                                                       du_castLEDGER_4978 (coe v0) (coe v1) (coe v2)
+                                                       du_castLEDGER_4982 (coe v0) (coe v1) (coe v2)
                                                        (coe
                                                           MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                              (coe v5))
                                                           (coe
                                                              MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -116457,7 +116441,7 @@ du_bisimilarityProof_5024 v0
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                          (coe v5))))
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -116496,7 +116480,7 @@ du_bisimilarityProof_5024 v0
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                          (coe v5))))
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -116518,7 +116502,7 @@ du_bisimilarityProof_5024 v0
                                                        (coe
                                                           du_certDepositsC_4134
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                              (coe v5)))
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -116614,12 +116598,12 @@ du_bisimilarityProof_5024 v0
                                                     (coe
                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                        (coe
-                                                          du_castLEDGER_4978 (coe v0) (coe v1)
+                                                          du_castLEDGER_4982 (coe v0) (coe v1)
                                                           (coe v2)
                                                           (coe
                                                              MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                 (coe v5))
                                                              (coe
                                                                 MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -116636,7 +116620,7 @@ du_bisimilarityProof_5024 v0
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                             (coe v5))))
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -116676,7 +116660,7 @@ du_bisimilarityProof_5024 v0
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                            MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                             (coe v5))))
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -116699,7 +116683,7 @@ du_bisimilarityProof_5024 v0
                                                           (coe
                                                              du_certDepositsC_4134
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                 (coe v5)))
                                                           (coe
                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -116738,11 +116722,11 @@ du_bisimilarityProof_5024 v0
                              (coe
                                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                 (coe
-                                   du_castLEDGER_4978 (coe v0) (coe v1) (coe v2)
+                                   du_castLEDGER_4982 (coe v0) (coe v1) (coe v2)
                                    (coe
                                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.C_'10214'_'44'_'44'_'10215''737'_3000
                                       (coe
-                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                          (coe v5))
                                       (coe
                                          MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2996
@@ -116758,7 +116742,7 @@ du_bisimilarityProof_5024 v0
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                      (coe v5))))
                                             (coe
                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
@@ -116792,7 +116776,7 @@ du_bisimilarityProof_5024 v0
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                      (coe v5))))
                                             (coe
                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -116812,7 +116796,7 @@ du_bisimilarityProof_5024 v0
                                    (coe
                                       du_certDepositsC_4134
                                       (coe
-                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                          (coe v5)))
                                    (coe
                                       MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
@@ -116855,31 +116839,31 @@ du_bisimilarityProof_5024 v0
                           (coe
                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                              (coe
-                                du_wf''_5074 (coe v0) (coe v1) (coe v2) (coe v4) (coe v7) (coe v9))
+                                du_wf''_5078 (coe v0) (coe v1) (coe v2) (coe v4) (coe v7) (coe v9))
                              erased)
                           (coe
                              MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
                              (coe
                                 du_LEDGERFromConf_4358 (coe v0) (coe v1) (coe v4) (coe v2)
                                 (coe v5))
-                             (coe du_wf_5072 (coe v7)) v9)))
+                             (coe du_wf_5076 (coe v7)) v9)))
            _ -> MAlonzo.RTE.mazUnreachableError)
 -- Ledger.Conway.Conformance.Equivalence._.wf
-d_wf_5072 ::
+d_wf_5076 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_wf_5072 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 v6 ~v7 = du_wf_5072 v6
-du_wf_5072 ::
+d_wf_5076 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 v6 ~v7 = du_wf_5076 v6
+du_wf_5076 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_wf_5072 v0
+du_wf_5076 v0
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
       (let v1 = MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v0) in
@@ -116897,34 +116881,34 @@ du_wf_5072 v0
                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v3) (coe v2)
             _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence._.wf'
-d_wf''_5074 ::
+d_wf''_5078 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_wf''_5074 v0 ~v1 v2 v3 v4 ~v5 v6 v7
-  = du_wf''_5074 v0 v2 v3 v4 v6 v7
-du_wf''_5074 ::
+d_wf''_5078 v0 ~v1 v2 v3 v4 ~v5 v6 v7
+  = du_wf''_5078 v0 v2 v3 v4 v6 v7
+du_wf''_5078 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2960 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2754 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T__'8866'_'8640''10631'_'44'LEDGER'10632'__2756 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_wf''_5074 v0 v1 v2 v3 v4 v5
+du_wf''_5078 v0 v1 v2 v3 v4 v5
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
       (let v6
              = MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                  (coe
-                    du_lemWellformed_4548 (coe v0) (coe v1) (coe v3) (coe v2)
-                    (coe du_wf_5072 (coe v4)) (coe v5)) in
+                    du_lemWellformed_4550 (coe v0) (coe v1) (coe v3) (coe v2)
+                    (coe du_wf_5076 (coe v4)) (coe v5)) in
        coe
          (case coe v6 of
             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v7 v8
@@ -116934,8 +116918,8 @@ du_wf''_5074 v0 v1 v2 v3 v4 v5
       (let v6
              = MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                  (coe
-                    du_lemWellformed_4548 (coe v0) (coe v1) (coe v3) (coe v2)
-                    (coe du_wf_5072 (coe v4)) (coe v5)) in
+                    du_lemWellformed_4550 (coe v0) (coe v1) (coe v3) (coe v2)
+                    (coe du_wf_5076 (coe v4)) (coe v5)) in
        coe
          (case coe v6 of
             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v7 v8
@@ -116943,32 +116927,32 @@ du_wf''_5074 v0 v1 v2 v3 v4 v5
                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v8) (coe v7)
             _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.bisimilarityLEDGERS
-d_bisimilarityLEDGERS_5078 ::
+d_bisimilarityLEDGERS_5082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Bisimilarity.T_Bisimilar_22
-d_bisimilarityLEDGERS_5078 v0 ~v1 = du_bisimilarityLEDGERS_5078 v0
-du_bisimilarityLEDGERS_5078 ::
+d_bisimilarityLEDGERS_5082 v0 ~v1 = du_bisimilarityLEDGERS_5082 v0
+du_bisimilarityLEDGERS_5082 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Bisimilarity.T_Bisimilar_22
-du_bisimilarityLEDGERS_5078 v0
+du_bisimilarityLEDGERS_5082 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Bisimilarity.du_bisimilarity'42'_110
-      (coe du_bisimilarityProof_5024 (coe v0))
+      (coe du_bisimilarityProof_5028 (coe v0))
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,CERT⦈_
-d__'8866'_'8640''10631'_'44'CERT'10632'__8039 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'CERT'10632'__8037 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,PRE-CERT⦈_
-d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__8041 a0 a1 a2 a3 a4
+d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__8039 a0 a1 a2 a3 a4
                                                      a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,DELEG⦈_
-d__'8866'_'8640''10631'_'44'DELEG'10632'__8043 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'DELEG'10632'__8041 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.C._._⊢_⇀⦇_,GOVCERT⦈_
-d__'8866'_'8640''10631'_'44'GOVCERT'10632'__8045 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'GOVCERT'10632'__8043 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.CertState
-d_CertState_8047 a0 a1 = ()
+d_CertState_8045 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.C._.GState
-d_GState_8049 a0 a1 = ()
+d_GState_8047 a0 a1 = ()

@@ -47,57 +47,57 @@ d_Epoch_190 ::
   ()
 d_Epoch_190 = erased
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._._⊢_⇀⦇_,POOLREAP⦈_
-d__'8866'_'8640''10631'_'44'POOLREAP'10632'__2050 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'POOLREAP'10632'__2052 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.PoolReapState
-d_PoolReapState_2060 a0 a1 = ()
+d_PoolReapState_2062 a0 a1 = ()
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.PoolReapState.acnt
-d_acnt_2072 ::
+d_acnt_2074 ::
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190
-d_acnt_2072 v0
+d_acnt_2074 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_acnt_2648
       (coe v0)
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.PoolReapState.dState
-d_dState_2074 ::
+d_dState_2076 ::
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422
-d_dState_2074 v0
+d_dState_2076 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_dState_2650
       (coe v0)
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.PoolReapState.pState
-d_pState_2076 ::
+d_pState_2078 ::
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438
-d_pState_2076 v0
+d_pState_2078 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
       (coe v0)
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.PoolReapState.utxoSt
-d_utxoSt_2078 ::
+d_utxoSt_2080 ::
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
-d_utxoSt_2078 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
+d_utxoSt_2080 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
       (coe v0)
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.POOLREAP-total
-d_POOLREAP'45'total_2110 ::
+d_POOLREAP'45'total_2112 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_POOLREAP'45'total_2110 v0 ~v1 v2 v3
-  = du_POOLREAP'45'total_2110 v0 v2 v3
-du_POOLREAP'45'total_2110 ::
+d_POOLREAP'45'total_2112 v0 ~v1 v2 v3
+  = du_POOLREAP'45'total_2112 v0 v2 v3
+du_POOLREAP'45'total_2112 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_POOLREAP'45'total_2110 v0 v1 v2
+du_POOLREAP'45'total_2112 v0 v1 v2
   = coe
       MAlonzo.Code.Data.Product.Base.du_'45''44'__92
       (coe
@@ -107,30 +107,30 @@ du_POOLREAP'45'total_2110 v0 v1 v2
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532
+               MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534
                (coe
-                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                   (let v3
                          = coe
-                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                              (coe v2) (coe v1) in
                    coe
                      (coe
                         MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                            (coe v3)))))
                (coe
-                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                   (let v3
                          = coe
-                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                              (coe v2) (coe v1) in
                    coe
                      (coe
                         MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                            (coe v3)))))
                (let v3
                       = MAlonzo.Code.Ledger.Conway.Specification.Certs.d_DecEq'45'DepositPurpose_1222
@@ -149,16 +149,16 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
                         erased v3)
                      (coe
-                        MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                        MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                         (let v4
                                = coe
-                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                    (coe v2) (coe v1) in
                          coe
                            (coe
                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
                               (coe
-                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                  (coe v4)))))
                      (let v4
                             = MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8 in
@@ -188,26 +188,26 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                     (let v6
                                            = coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                (coe v2) (coe v1) in
                                      coe
                                        (coe
                                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                              (coe v6)))))
                                  (coe v1)))))))
                (coe
-                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                   (let v3
                          = coe
-                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                              (coe v2) (coe v1) in
                    coe
                      (coe
                         MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                            (coe v3))))))
             (coe
                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -339,13 +339,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pools_1446
                                                                    (let v7
                                                                           = coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                                               (coe v2) (coe v1) in
                                                                     coe
                                                                       (coe
                                                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                                             (coe v7)))))
                                                                 (let v7
                                                                        = MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Epoch_82
@@ -367,29 +367,29 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                                                          (let v8
                                                                                 = coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                                                    MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                                                     (coe v2)
                                                                                     (coe v1) in
                                                                           coe
                                                                             (coe
                                                                                MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                                                   (coe v8)))))
                                                                       (coe v1)))) in
                                                    coe (coe v5 v6)) in
                                         coe (coe v4 v5 erased))))
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                     (let v4
                                            = coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                (coe v2) (coe v1) in
                                      coe
                                        (coe
                                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                              (coe v4))))))
                               (coe
                                  MAlonzo.Code.Class.IsSet.du_dom_588
@@ -402,37 +402,37 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_rewards_1434
                                     (let v4
                                            = coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                (coe v2) (coe v1) in
                                      coe
                                        (coe
                                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_dState_2650
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                              (coe v4)))))))))
                      (coe
                         MAlonzo.Code.Ledger.Conway.Specification.PParams.d_treasury_196
                         (let v3
                                = coe
-                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                    (coe v2) (coe v1) in
                          coe
                            (coe
                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_acnt_2648
                               (coe
-                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                  (coe v3))))))
                   (coe
                      MAlonzo.Code.Ledger.Conway.Specification.PParams.d_reserves_198
                      (let v3
                             = coe
-                                MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                 (coe v2) (coe v1) in
                       coe
                         (coe
                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_acnt_2648
                            (coe
-                              MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                              MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                               (coe v3))))))
                (coe
                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -446,13 +446,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                            MAlonzo.Code.Ledger.Conway.Specification.Certs.d_voteDelegs_1430
                            (let v3
                                   = coe
-                                      MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                      MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                       (coe v2) (coe v1) in
                             coe
                               (coe
                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_dState_2650
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                    MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                     (coe v3)))))
                         (coe
                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -478,13 +478,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
                                     (let v4
                                            = coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                (coe v2) (coe v1) in
                                      coe
                                        (coe
                                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_dState_2650
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                              (coe v4)))))
                                  (let v4
                                         = MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Epoch_82
@@ -506,13 +506,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                           MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                           (let v5
                                                  = coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                      (coe v2) (coe v1) in
                                            coe
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                    (coe v5)))))
                                        (coe v1)))))
                            (coe
@@ -536,13 +536,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                               (MAlonzo.Code.Ledger.Conway.Specification.Certs.d_rewards_1434
                                  (let v3
                                         = coe
-                                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                             (coe v2) (coe v1) in
                                   coe
                                     (coe
                                        MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_dState_2650
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                           (coe v3)))))
                               (let v3
                                      = coe
@@ -644,14 +644,14 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pools_1446
                                                                          (let v7
                                                                                 = coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                                                    MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                                                     (coe v2)
                                                                                     (coe v1) in
                                                                           coe
                                                                             (coe
                                                                                MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                                                   (coe v7)))))
                                                                       (let v7
                                                                              = MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Epoch_82
@@ -673,7 +673,7 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                                                                (let v8
                                                                                       = coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                                                           (coe v2)
                                                                                           (coe
                                                                                              v1) in
@@ -681,22 +681,22 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                                                                   (coe
                                                                                      MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                                                      (coe
-                                                                                        MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                                                        MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                                                         (coe v8)))))
                                                                             (coe v1)))) in
                                                          coe (coe v5 v6)) in
                                               coe (coe v4 v5 erased))))
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                           (let v4
                                                  = coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                      (coe v2) (coe v1) in
                                            coe
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_utxoSt_2646
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                    (coe v4))))))
                                     (coe
                                        MAlonzo.Code.Class.IsSet.du_dom_588
@@ -709,13 +709,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                           MAlonzo.Code.Ledger.Conway.Specification.Certs.d_rewards_1434
                                           (let v4
                                                  = coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                      (coe v2) (coe v1) in
                                            coe
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_dState_2650
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                    (coe v4))))))))))))
                   (coe
                      MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
@@ -745,13 +745,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                  MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pools_1446
                                  (let v4
                                         = coe
-                                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                            MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                             (coe v2) (coe v1) in
                                   coe
                                     (coe
                                        MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                           (coe v4)))))
                               (let v4
                                      = MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Epoch_82
@@ -773,13 +773,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                        (let v5
                                               = coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                  MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                   (coe v2) (coe v1) in
                                         coe
                                           (coe
                                              MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                              (coe
-                                                MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                 (coe v5)))))
                                     (coe v1)))))
                         (coe
@@ -806,13 +806,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_fPools_1448
                                     (let v4
                                            = coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                (coe v2) (coe v1) in
                                      coe
                                        (coe
                                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                              (coe v4)))))
                                  (let v4
                                         = MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Epoch_82
@@ -834,13 +834,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                           MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                           (let v5
                                                  = coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                      (coe v2) (coe v1) in
                                            coe
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                    (coe v5)))))
                                        (coe v1)))))
                            (let v3
@@ -865,13 +865,13 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                     (let v4
                                            = coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                               MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                (coe v2) (coe v1) in
                                      coe
                                        (coe
                                           MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                             MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                              (coe v4)))))
                                  (let v4
                                         = MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Epoch_82
@@ -893,32 +893,32 @@ du_POOLREAP'45'total_2110 v0 v1 v2
                                           MAlonzo.Code.Ledger.Conway.Specification.Certs.d_retiring_1450
                                           (let v5
                                                  = coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12253
+                                                     MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_mkGeneralizeTel_12251
                                                      (coe v2) (coe v1) in
                                            coe
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_pState_2652
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12247
+                                                   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.d_'46'generalizedField'45'poolReapState_12245
                                                    (coe v5)))))
                                        (coe v1))))))))))))
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.PoolReap.C_POOLREAP_2702
          v2)
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.POOLREAP-complete
-d_POOLREAP'45'complete_2114 ::
+d_POOLREAP'45'complete_2116 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T__'8866'_'8640''10631'_'44'POOLREAP'10632'__2668 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_POOLREAP'45'complete_2114 = erased
+d_POOLREAP'45'complete_2116 = erased
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational._.POOLREAP-deterministic
-d_POOLREAP'45'deterministic_2122 ::
+d_POOLREAP'45'deterministic_2124 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
@@ -926,11 +926,11 @@ d_POOLREAP'45'deterministic_2122 ::
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T__'8866'_'8640''10631'_'44'POOLREAP'10632'__2668 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T__'8866'_'8640''10631'_'44'POOLREAP'10632'__2668 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_POOLREAP'45'deterministic_2122 = erased
+d_POOLREAP'45'deterministic_2124 = erased
 -- Ledger.Conway.Specification.PoolReap.Properties.Computational.POOLREAP-deterministic-≡
-d_POOLREAP'45'deterministic'45''8801'_2136 ::
+d_POOLREAP'45'deterministic'45''8801'_2138 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T_PoolReapState_2636 ->
   AgdaAny ->
@@ -942,4 +942,4 @@ d_POOLREAP'45'deterministic'45''8801'_2136 ::
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T__'8866'_'8640''10631'_'44'POOLREAP'10632'__2668 ->
   MAlonzo.Code.Ledger.Conway.Specification.PoolReap.T__'8866'_'8640''10631'_'44'POOLREAP'10632'__2668 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_POOLREAP'45'deterministic'45''8801'_2136 = erased
+d_POOLREAP'45'deterministic'45''8801'_2138 = erased

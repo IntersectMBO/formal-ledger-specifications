@@ -138,7 +138,7 @@ d_fut_38 v0
 -- Ledger.Conway.Foreign.NewEpoch._.EpochState.ls
 d_ls_40 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Epoch.T_EpochState_4826 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722
 d_ls_40 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842 (coe v0)
@@ -517,16 +517,16 @@ d_Conv'45'NewEpochState_74
                                                             MAlonzo.Code.Ledger.Conway.Foreign.Transaction.d_Conv'45'HSPlutusScript_22))))))))
                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                 (coe v4)))))))
                               (coe
-                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                     (coe
                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                        (coe v4))))
@@ -544,16 +544,16 @@ d_Conv'45'NewEpochState_74
                                              MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                           (coe
-                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                             MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                 (coe v4)))))))
                               (coe
-                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                     (coe
                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                        (coe v4)))))
@@ -572,7 +572,7 @@ d_Conv'45'NewEpochState_74
                                           MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                                     (coe
                                        MAlonzo.Code.Ledger.Conway.Foreign.Gov.d_Conv'45'GovActionState_898)))
-                              (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                              (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                  (coe
                                     MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                     (coe v4))))
@@ -598,7 +598,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -620,7 +620,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -642,7 +642,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -664,7 +664,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4)))))))))
@@ -688,7 +688,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -710,7 +710,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -732,7 +732,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4)))))))))
@@ -756,7 +756,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -780,7 +780,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4))))))))
@@ -802,7 +802,7 @@ d_Conv'45'NewEpochState_74
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                   MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                    (coe
                                                       MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                       (coe v4)))))))))))
@@ -1473,14 +1473,14 @@ d_Conv'45'NewEpochState_74
                                                                               MAlonzo.Code.Ledger.Conway.Foreign.Transaction.d_Conv'45'HSPlutusScript_22))))))))
                                                       (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                          (coe
-                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                             (coe
-                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                (coe v10))))))
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                                                    (coe
-                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                       (coe v10)))
                                                 (coe
                                                    MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1496,14 +1496,14 @@ d_Conv'45'NewEpochState_74
                                                                MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                                       (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                          (coe
-                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                                             (coe
-                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                (coe v10))))))
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                                                    (coe
-                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                       (coe v10))))
                                              (coe
                                                 MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1520,7 +1520,7 @@ d_Conv'45'NewEpochState_74
                                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                                                       (coe
                                                          MAlonzo.Code.Ledger.Conway.Foreign.Gov.d_Conv'45'GovActionState_898)))
-                                                (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                                                (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                                    (coe v10)))
                                              (coe
                                                 MAlonzo.Code.Ledger.Conway.Foreign.Certs.C_MkCertState_28431
@@ -1544,7 +1544,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1564,7 +1564,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1584,7 +1584,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1604,7 +1604,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10))))))))
                                                 (coe
                                                    MAlonzo.Code.Ledger.Conway.Foreign.Certs.C_MkPState_6147
@@ -1626,7 +1626,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1646,7 +1646,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1666,7 +1666,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10))))))))
                                                 (coe
                                                    MAlonzo.Code.Ledger.Conway.Foreign.Certs.C_MkGState_24955
@@ -1688,7 +1688,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1710,7 +1710,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10)))))))
                                                    (coe
                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1730,7 +1730,7 @@ d_Conv'45'NewEpochState_74
                                                                (coe
                                                                   MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                      (coe v10))))))))))
                                           (coe
                                              MAlonzo.Code.Ledger.Conway.Foreign.Enact.C_MkEnactState_161
@@ -2930,7 +2930,7 @@ d_Conv'45'NewEpochState_74
                                                 (coe
                                                    (\ v13 ->
                                                       case coe v13 of
-                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734 v14 v15 v16
+                                                        MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736 v14 v15 v16
                                                           -> coe
                                                                MAlonzo.Code.Ledger.Conway.Foreign.Ledger.C_MkLState_2827
                                                                (coe
@@ -2981,10 +2981,10 @@ d_Conv'45'NewEpochState_74
                                                                                                 MAlonzo.Code.Ledger.Conway.Foreign.Transaction.d_Conv'45'HSPlutusScript_22))))))))
                                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                               (coe v14)))))
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                                                                      (coe v14))
                                                                   (coe
                                                                      MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -3000,10 +3000,10 @@ d_Conv'45'NewEpochState_74
                                                                                  MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                                                               (coe v14)))))
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                                                                      (coe v14)))
                                                                (coe
                                                                   MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -3217,7 +3217,7 @@ d_Conv'45'NewEpochState_74
                                                       case coe v13 of
                                                         MAlonzo.Code.Ledger.Conway.Foreign.Ledger.C_MkLState_2827 v14 v15 v16
                                                           -> coe
-                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734
+                                                               MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736
                                                                (coe
                                                                   MAlonzo.Code.Class.Convertible.Core.d_from_22
                                                                   (coe
@@ -3225,7 +3225,7 @@ d_Conv'45'NewEpochState_74
                                                                      (coe
                                                                         (\ v17 ->
                                                                            case coe v17 of
-                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532 v18 v19 v20 v21
+                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534 v18 v19 v20 v21
                                                                                -> coe
                                                                                     MAlonzo.Code.Ledger.Conway.Foreign.Utxo.C_MkUTxOState_1155
                                                                                     (coe
@@ -3298,7 +3298,7 @@ d_Conv'45'NewEpochState_74
                                                                            case coe v17 of
                                                                              MAlonzo.Code.Ledger.Conway.Foreign.Utxo.C_MkUTxOState_1155 v18 v19 v20 v21
                                                                                -> coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532
+                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534
                                                                                     (coe
                                                                                        MAlonzo.Code.Axiom.Set.Map.du_fromList'7504'_612
                                                                                        (coe
@@ -5369,7 +5369,7 @@ du_newepoch'45'step_76 ::
 du_newepoch'45'step_76 v0 v1
   = let v2
           = coe
-              MAlonzo.Code.Ledger.Conway.Specification.Epoch.Properties.Computational.du_NEWEPOCH'45'total_3454
+              MAlonzo.Code.Ledger.Conway.Specification.Epoch.Properties.Computational.du_NEWEPOCH'45'total_3456
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -5672,16 +5672,16 @@ du_newepoch'45'step_76 v0 v1
                                                                              MAlonzo.Code.Ledger.Conway.Foreign.Transaction.d_Conv'45'HSPlutusScript_22))))))))
                                                      (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                         (coe
-                                                           MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                           MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                            (coe
-                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                  (coe v6)))))))
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                      (coe
                                                         MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                         (coe v6))))
@@ -5699,16 +5699,16 @@ du_newepoch'45'step_76 v0 v1
                                                               MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                                      (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                         (coe
-                                                           MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                                           MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                                            (coe
-                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                              MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                  (coe v6)))))))
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                     MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                      (coe
                                                         MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                         (coe v6)))))
@@ -5727,7 +5727,7 @@ du_newepoch'45'step_76 v0 v1
                                                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                                                      (coe
                                                         MAlonzo.Code.Ledger.Conway.Foreign.Gov.d_Conv'45'GovActionState_898)))
-                                               (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                                               (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                                   (coe
                                                      MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                      (coe v6))))
@@ -5753,7 +5753,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5775,7 +5775,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5797,7 +5797,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5819,7 +5819,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6)))))))))
@@ -5843,7 +5843,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5865,7 +5865,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5887,7 +5887,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6)))))))))
@@ -5911,7 +5911,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5935,7 +5935,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6))))))))
@@ -5957,7 +5957,7 @@ du_newepoch'45'step_76 v0 v1
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Conway.Conformance.Epoch.d_ls_4842
                                                                        (coe v6)))))))))))
@@ -6653,14 +6653,14 @@ du_newepoch'45'step_76 v0 v1
                                                                                                MAlonzo.Code.Ledger.Conway.Foreign.Transaction.d_Conv'45'HSPlutusScript_22))))))))
                                                                        (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                              (coe
-                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                                 (coe v12))))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                                                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                                                                     (coe
-                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                        (coe v12)))
                                                                  (coe
                                                                     MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -6676,14 +6676,14 @@ du_newepoch'45'step_76 v0 v1
                                                                                 MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                                                        (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                                                              (coe
-                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                                 (coe v12))))))
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                                                                    MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                                                                     (coe
-                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+                                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
                                                                        (coe v12))))
                                                               (coe
                                                                  MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -6700,7 +6700,7 @@ du_newepoch'45'step_76 v0 v1
                                                                              MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                                                                        (coe
                                                                           MAlonzo.Code.Ledger.Conway.Foreign.Gov.d_Conv'45'GovActionState_898)))
-                                                                 (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730
+                                                                 (MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732
                                                                     (coe v12)))
                                                               (coe
                                                                  MAlonzo.Code.Ledger.Conway.Foreign.Certs.C_MkCertState_28431
@@ -6724,7 +6724,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6745,7 +6745,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6766,7 +6766,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6787,7 +6787,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12))))))))
                                                                  (coe
@@ -6810,7 +6810,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6831,7 +6831,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6852,7 +6852,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12))))))))
                                                                  (coe
@@ -6875,7 +6875,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6898,7 +6898,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12)))))))
                                                                     (coe
@@ -6919,7 +6919,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                 (coe
                                                                                    MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+                                                                                      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
                                                                                       (coe
                                                                                          v12))))))))))
                                                            (coe
@@ -8159,7 +8159,7 @@ du_newepoch'45'step_76 v0 v1
                                                                  (coe
                                                                     (\ v15 ->
                                                                        case coe v15 of
-                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734 v16 v17 v18
+                                                                         MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736 v16 v17 v18
                                                                            -> coe
                                                                                 MAlonzo.Code.Ledger.Conway.Foreign.Ledger.C_MkLState_2827
                                                                                 (coe
@@ -8210,11 +8210,11 @@ du_newepoch'45'step_76 v0 v1
                                                                                                                  MAlonzo.Code.Ledger.Conway.Foreign.Transaction.d_Conv'45'HSPlutusScript_22))))))))
                                                                                          (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                (coe
                                                                                                   v16)))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2526
+                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_fees_2528
                                                                                       (coe v16))
                                                                                    (coe
                                                                                       MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -8230,11 +8230,11 @@ du_newepoch'45'step_76 v0 v1
                                                                                                   MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                                                                          (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                                             (coe
-                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2528
+                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_deposits_2530
                                                                                                (coe
                                                                                                   v16)))))
                                                                                    (coe
-                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2530
+                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_donations_2532
                                                                                       (coe v16)))
                                                                                 (coe
                                                                                    MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -8459,7 +8459,7 @@ du_newepoch'45'step_76 v0 v1
                                                                        case coe v15 of
                                                                          MAlonzo.Code.Ledger.Conway.Foreign.Ledger.C_MkLState_2827 v16 v17 v18
                                                                            -> coe
-                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734
+                                                                                MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736
                                                                                 (coe
                                                                                    MAlonzo.Code.Class.Convertible.Core.d_from_22
                                                                                    (coe
@@ -8468,7 +8468,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                          (\ v19 ->
                                                                                             case coe
                                                                                                    v19 of
-                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532 v20 v21 v22 v23
+                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534 v20 v21 v22 v23
                                                                                                 -> coe
                                                                                                      MAlonzo.Code.Ledger.Conway.Foreign.Utxo.C_MkUTxOState_1155
                                                                                                      (coe
@@ -8544,7 +8544,7 @@ du_newepoch'45'step_76 v0 v1
                                                                                                    v19 of
                                                                                               MAlonzo.Code.Ledger.Conway.Foreign.Utxo.C_MkUTxOState_1155 v20 v21 v22 v23
                                                                                                 -> coe
-                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2532
+                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.C_'10214'_'44'_'44'_'44'_'10215''7512'_2534
                                                                                                      (coe
                                                                                                         MAlonzo.Code.Axiom.Set.Map.du_fromList'7504'_612
                                                                                                         (coe

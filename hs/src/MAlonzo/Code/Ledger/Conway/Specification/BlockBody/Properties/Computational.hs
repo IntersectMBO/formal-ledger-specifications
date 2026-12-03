@@ -43,70 +43,70 @@ import qualified MAlonzo.Code.Relation.Nullary.Decidable.Core
 import qualified MAlonzo.Code.Relation.Nullary.Reflects
 
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._._⊢_⇀⦇_,BBODY⦈_
-d__'8866'_'8640''10631'_'44'BBODY'10632'__2050 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'BBODY'10632'__2052 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.BBodyEnv
-d_BBodyEnv_2054 ::
+d_BBodyEnv_2056 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_BBodyEnv_2054 = erased
+d_BBodyEnv_2056 = erased
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.BBodyState
-d_BBodyState_2056 ::
+d_BBodyState_2058 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_BBodyState_2056 = erased
+d_BBodyState_2058 = erased
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block
-d_Block_2066 a0 a1 = ()
+d_Block_2068 a0 a1 = ()
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block.bBodyHash
-d_bBodyHash_2096 ::
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
+d_bBodyHash_2098 ::
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
   AgdaAny
-d_bBodyHash_2096 v0
+d_bBodyHash_2098 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bBodyHash_2390
+      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bBodyHash_2392
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block.bBodySize
-d_bBodySize_2098 ::
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
+d_bBodySize_2100 ::
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
   Integer
-d_bBodySize_2098 v0
+d_bBodySize_2100 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bBodySize_2388
+      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bBodySize_2390
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block.bheader
-d_bheader_2100 ::
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_BHeader_2358
-d_bheader_2100 v0
+d_bheader_2102 ::
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_BHeader_2360
+d_bheader_2102 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bheader_2384
+      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bheader_2386
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block.ts
-d_ts_2102 ::
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
-  [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654]
-d_ts_2102 v0
+d_ts_2104 ::
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
+  [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658]
+d_ts_2104 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2386
+      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2388
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block.≡-bBodyHash
-d_'8801''45'bBodyHash_2104 ::
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
+d_'8801''45'bBodyHash_2106 ::
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_'8801''45'bBodyHash_2104 = erased
+d_'8801''45'bBodyHash_2106 = erased
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Block.≡-bBodySize
-d_'8801''45'bBodySize_2106 ::
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
+d_'8801''45'bBodySize_2108 ::
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_'8801''45'bBodySize_2106 = erased
+d_'8801''45'bBodySize_2108 = erased
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational._.Computational-LEDGER
-d_Computational'45'LEDGER_2196 ::
+d_Computational'45'LEDGER_2198 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
-d_Computational'45'LEDGER_2196 v0 v1
+d_Computational'45'LEDGER_2198 v0 v1
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ledger.Properties.Computational.d_Computational'45'LEDGER_3008
       (coe v0) (coe v1)
@@ -133,10 +133,10 @@ d_computeProof_2410 v0
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational.BBODY-computeProof
 d_BBODY'45'computeProof_2430 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
 d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
   = case coe v3 of
@@ -158,9 +158,9 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
                                     (coe v0))))
                            (coe
-                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2480
+                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2482
                               (coe v0))
-                           (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2386
+                           (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2388
                               (coe v4)))
                         (MAlonzo.Code.Ledger.Conway.Specification.PParams.d_maxBlockExUnits_368
                            (coe
@@ -199,11 +199,11 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
                                            (coe
                                               MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                               (coe
-                                                 MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_slot_2350
+                                                 MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_slot_2352
                                                  (coe
-                                                    MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bhbody_2364
+                                                    MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bhbody_2366
                                                     (coe
-                                                       MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bheader_2384
+                                                       MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bheader_2386
                                                        (coe v4))))
                                               (coe
                                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -235,7 +235,7 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
                                                           (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                              (coe v2))))))))
                                         v5
-                                        (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2386
+                                        (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2388
                                            (coe v4)))
                                      (\ v11 ->
                                         case coe v11 of
@@ -248,7 +248,7 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
                                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                        (coe v12)
                                                        (coe
-                                                          MAlonzo.Code.Ledger.Conway.Specification.BlockBody.du_incrBlocks_2402
+                                                          MAlonzo.Code.Ledger.Conway.Specification.BlockBody.du_incrBlocks_2404
                                                           (coe v0)
                                                           (coe
                                                              MAlonzo.Code.Interface.TypeClasses.Hashable.d_hash_18
@@ -258,15 +258,15 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
                                                                       (coe v0))))
-                                                             (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bvkcold_2346
+                                                             (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bvkcold_2348
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bhbody_2364
+                                                                   MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bhbody_2366
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bheader_2384
+                                                                      MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_bheader_2386
                                                                       (coe v4)))))
                                                           (coe v6)))
                                                     (coe
-                                                       MAlonzo.Code.Ledger.Conway.Specification.BlockBody.C_BBODY'45'Block'45'Body_2434
+                                                       MAlonzo.Code.Ledger.Conway.Specification.BlockBody.C_BBODY'45'Block'45'Body_2436
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                           erased
@@ -304,9 +304,9 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
                                                       (coe v0))))
                                              (coe
-                                                MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2480
+                                                MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2482
                                                 (coe v0))
-                                             (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2386
+                                             (MAlonzo.Code.Ledger.Conway.Specification.BlockBody.d_ts_2388
                                                 (coe v4))))
                                        (coe
                                           MAlonzo.Code.Data.String.Base.d__'43''43'__20
@@ -335,18 +335,18 @@ d_BBODY'45'computeProof_2430 v0 v1 v2 v3 v4
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational.BBODY-completeness
 d_BBODY'45'completeness_2474 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2370 ->
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T_Block_2372 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T__'8866'_'8640''10631'_'44'BBODY'10632'__2408 ->
+  MAlonzo.Code.Ledger.Conway.Specification.BlockBody.T__'8866'_'8640''10631'_'44'BBODY'10632'__2410 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_BBODY'45'completeness_2474 = erased
 -- Ledger.Conway.Specification.BlockBody.Properties.Computational.Computational-BBODY
 d_Computational'45'BBODY_2532 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
 d_Computational'45'BBODY_2532 v0 v1
   = coe
