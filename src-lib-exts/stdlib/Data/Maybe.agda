@@ -2,7 +2,7 @@
 module stdlib.Data.Maybe where
 
 open import Data.Empty using (⊥-elim)
-open import Data.Maybe using (Maybe; just; nothing; Is-just; Is-nothing)
+open import Data.Maybe using (Maybe; just; nothing; Is-just; Is-nothing; _>>=_; maybe)
 open import Data.Maybe.Relation.Unary.Any using (just)
 open import Data.Maybe.Relation.Unary.All using (just; nothing)
 open import Data.Product using (_,_)
@@ -26,3 +26,21 @@ open import Relation.Nullary using (¬_)
     to∘from≡id : ∀ m → Inverseˡ _≡_ _≡_ (to m) (from m)
     to∘from≡id (just x) {just ()} refl
     to∘from≡id nothing {nothing} refl = refl
+
+-- `_>>=_` returns `nothing` when its left argument is `nothing`, or when its
+-- continuation returns `nothing` on every value (compare `map-nothing` in
+-- `Data.Maybe.Properties`).
+>>=-nothingˡ : ∀ {A B : Set} {ma : Maybe A} {f : A → Maybe B}
+  → ma ≡ nothing → (ma >>= f) ≡ nothing
+>>=-nothingˡ refl = refl
+
+>>=-nothingʳ : ∀ {A B : Set} (ma : Maybe A) {f : A → Maybe B}
+  → (∀ a → f a ≡ nothing) → (ma >>= f) ≡ nothing
+>>=-nothingʳ nothing  _ = refl
+>>=-nothingʳ (just a) h = h a
+
+-- The same for `maybe` with the default `nothing`.
+maybe-nothing : ∀ {A B : Set} (ma : Maybe A) {f : A → Maybe B}
+  → (∀ a → f a ≡ nothing) → maybe {B = λ _ → Maybe B} f nothing ma ≡ nothing
+maybe-nothing nothing  _ = refl
+maybe-nothing (just a) h = h a
