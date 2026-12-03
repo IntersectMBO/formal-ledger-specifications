@@ -94,7 +94,7 @@ failTx : Tx
 failTx = record { body = record
                          { txIns = Ledger.Prelude.fromList ((6 , 6) ∷ [])
                          ; refInputs = ∅
-                         ; txOuts = ∅
+                         ; txOuts = []
                          ; txFee = 10
                          ; mint = 0
                          ; txVldt = nothing , nothing
@@ -179,7 +179,7 @@ opaque
   withoutRedeemers = record mismatch
     { body = record body
       { txIns = ❴ (5 , 5) ❵
-      ; txOuts = TxBody.txOuts body ∣ ❴ 5 ❵
+      ; txOuts = drop 1 (TxBody.txOuts body)  -- the change output
       }
     ; wits = record wits { scripts = ∅ ; txrdmrs = ∅ }
     }

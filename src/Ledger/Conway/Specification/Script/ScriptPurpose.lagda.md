@@ -30,7 +30,7 @@ data ScriptPurpose : Type where
 
 record TxInfo : Type where
   field realizedInputs : UTxO
-        txOuts         : Ix ⇀ TxOut
+        txOuts         : List TxOut
         fee            : Value
         mint           : Value
         txCerts        : List DCert

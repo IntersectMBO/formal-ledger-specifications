@@ -42,7 +42,7 @@ private variable
 ```agda
 UsesBootstrapAddress : UTxO → Tx ℓ → Type
 UsesBootstrapAddress utxo tx
-  = ∃[ o ∈ (range txOuts) ∪ range (utxo ∣ (txIns ∪ referenceInputs)) ] IsBootstrapAddr (proj₁ o)
+  = ∃[ o ∈ fromList txOuts ∪ range (utxo ∣ (txIns ∪ referenceInputs)) ] IsBootstrapAddr (proj₁ o)
   where
     open Tx tx; open TxBody txBody
 
@@ -55,7 +55,7 @@ HasDataHash txout = Is-just (txOutToDataHash txout)
 module _ (tx : TopLevelTx) where
   module _ (utxo : UTxO) where
     UsesV2Features : Type
-    UsesV2Features = ∃[ o ∈ (range (TxOutsOf tx)) ∪ range (utxo ∣ (SpendInputsOf tx ∪ ReferenceInputsOf tx)) ] HasInlineDatum o
+    UsesV2Features = ∃[ o ∈ fromList (TxOutsOf tx) ∪ range (utxo ∣ (SpendInputsOf tx ∪ ReferenceInputsOf tx)) ] HasInlineDatum o
 
   data UsesV3Features : Set where
     hasVotes       : ¬ (Is-[] (ListOfGovVotesOf tx))      → UsesV3Features
@@ -149,7 +149,7 @@ allowedLanguagesLegacy tx utxo =
       else ∅
   )
   where
-    os = range (TxOutsOf tx) ∪ range (utxo ∣ (SpendInputsOf tx ∪ ReferenceInputsOf tx))
+    os = fromList (TxOutsOf tx) ∪ range (utxo ∣ (SpendInputsOf tx ∪ ReferenceInputsOf tx))
 
     usesBootstrapAddr = ∃[ (a , _) ∈ os ] IsBootstrapAddr a
 
@@ -349,7 +349,7 @@ data _⊢_⇀⦇_,SUBUTXOW⦈_ : SubUTxOEnv → UTxOState → SubLevelTx → UTx
                    (range (utxo₀ ∣ txIns))
 
       dataHashesOutputs : ℙ DataHash
-      dataHashesOutputs = mapPartial txOutToDataHash (range txOuts)
+      dataHashesOutputs = mapPartial txOutToDataHash (fromList txOuts)
 
       dataHashesReferenceInputs : ℙ DataHash
       dataHashesReferenceInputs = mapPartial txOutToDataHash (range (UTxOOf Γ ∣ referenceInputs))
@@ -567,7 +567,7 @@ since no certificate in the batch is applied.
                       isInj₂ x) (range (utxo₀ ∣ txIns))
 
       dataHashesOutputs : ℙ DataHash
-      dataHashesOutputs = mapPartial txOutToDataHash (range txOuts)
+      dataHashesOutputs = mapPartial txOutToDataHash (fromList txOuts)
 
       dataHashesReferenceInputs : ℙ DataHash
       dataHashesReferenceInputs = mapPartial txOutToDataHash (range (utxo₀ ∣ referenceInputs))
