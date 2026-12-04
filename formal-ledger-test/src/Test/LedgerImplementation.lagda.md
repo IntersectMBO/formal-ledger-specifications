@@ -190,6 +190,8 @@ open import Ledger.Conway.Conformance.Certs it hiding (StakePoolParams; DCert)
 SVTransactionStructure : TransactionStructure
 SVTransactionStructure = record
   { Implementation
+  ; natToIx        = id
+  ; natToIx-injective = id
   ; POSIXTimeRange = ⊤
   ; epochStructure  = SVEpochStructure
   ; globalConstants = SVGlobalConstants

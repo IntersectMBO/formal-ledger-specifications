@@ -47,7 +47,7 @@ record TxBodySub : Type where
   field
     txIns                : ℙ TxIn
     referenceInputs      : ℙ TxIn
-    txOuts               : Ix ⇀ TxOut
+    txOuts               : List TxOut
     txId                 : TxId
     txCerts              : List DCert
     txWithdrawals        : Withdrawals
@@ -117,7 +117,7 @@ record TxBodyTop : Type where
     txIns                    : ℙ TxIn
     referenceInputs          : ℙ TxIn
     collateralInputs         : ℙ TxIn
-    txOuts                   : Ix ⇀ TxOut
+    txOuts                   : List TxOut
     txId                     : TxId
     txCerts                  : List DCert
     txFee                    : Fees

@@ -43,8 +43,8 @@ Here are some key components of the transaction body.
 +  `txIns`{.AgdaField} denotes a set of transaction inputs; each input consists of a
    transaction id and an index that points to a unique output from a previous transaction.
 
-+  `txOuts`{.AgdaField} denotes an indexed collection of transaction outputs; each output
-   consists of an address and a coin value.
++  `txOuts`{.AgdaField} denotes the list of transaction outputs; an output's index is its
+   position in the list, and each output consists of an address and a coin value.
 
 +  `txFee`{.AgdaField} denotes a transaction fee to be added to the fee pot.
 
@@ -71,10 +71,16 @@ record TransactionStructure : Type₁ where
   field
 ```
 
-*Abstract types*
+*Abstract types and output index conversion*
 ```agda
     Ix TxId AuxiliaryData POSIXTimeRange : Type
+
+    natToIx           : ℕ → Ix
+    natToIx-injective : Injective _≡_ _≡_ natToIx
 ```
+
+`natToIx`{.AgdaField} turns an output's position into its index; it is injective,
+so no two outputs of a transaction share an index.
 
 <!--
 ```agda
@@ -159,7 +165,7 @@ record TransactionStructure : Type₁ where
       refInputs            : ℙ TxIn
       collateralInputs     : ℙ TxIn
       totalCollateral      : Maybe Coin
-      txOuts               : Ix ⇀ TxOut
+      txOuts               : List TxOut
       txId                 : TxId
       txCerts              : List DCert
       txFee                : Fees

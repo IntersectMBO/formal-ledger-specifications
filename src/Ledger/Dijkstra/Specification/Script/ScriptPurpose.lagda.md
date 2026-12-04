@@ -47,7 +47,7 @@ mutual
     inductive
     field
       realizedInputs      : UTxO
-      txOuts              : Ix ⇀ TxOut
+      txOuts              : List TxOut
       txFee               : Maybe Fees
       mint                : Value
       txCerts             : List DCert

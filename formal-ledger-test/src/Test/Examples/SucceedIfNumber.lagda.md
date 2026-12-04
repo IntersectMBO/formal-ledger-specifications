@@ -121,7 +121,7 @@ failTx : Tx
 failTx = record { body = record
                          { txIns = Ledger.Prelude.fromList ((6 , 6) ∷ [])
                          ; refInputs = ∅
-                         ; txOuts = ∅
+                         ; txOuts = []
                          ; txFee = 10
                          ; mint = 0
                          ; txVldt = nothing , nothing

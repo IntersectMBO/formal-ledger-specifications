@@ -89,6 +89,8 @@ instance
   HSTransactionStructure = record
     { TxId                      = ℕ
     ; Ix                        = ℕ
+    ; natToIx                   = id
+    ; natToIx-injective         = id
     ; AuxiliaryData             = ℕ
     ; epochStructure            = it
     ; globalConstants           = it

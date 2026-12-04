@@ -6,6 +6,7 @@ source_path: src/Test/SymbolicData.lagda.md
 {-# OPTIONS --safe #-}
 
 open import Ledger.Prelude
+import Data.List as L
 
 module Test.SymbolicData
   (SD : Set) {{DecEq-Data : DecEq SD}} {{Show-Data : Show SD}} where
@@ -67,7 +68,7 @@ txInfoToSymbolic txinfo =
   in
     record
       { realizedInputs = UTxOToSymbolic realizedInputs
-      ; txouts = map (\ x → (proj₁ x , TxOutToSymbolic (proj₂ x))) (setToList (txOuts ˢ))
+      ; txouts = L.zip (L.upTo (length txOuts)) (map TxOutToSymbolic txOuts)
       ; fee = fee
       ; mint = mint
       ; txwdrls = map (\ x → (RwdAddrToSymbolic (proj₁ x) , proj₂ x)) (setToList (txWithdrawals ˢ))
