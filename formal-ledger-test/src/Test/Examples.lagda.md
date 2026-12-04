@@ -47,11 +47,11 @@ before enough signatories can be gathered.
 
 All examples after and including this one use the same structure:
 
-A "Datum" file that defines the types of the Input and Redeemer for
+A "Datum" file that defines the Datum and Redeemer types of
 our validator script. The Datum stores most of the stateful information
 in our smart contract. In the case of MultiSig, that would include
 if a payment is trying to be made, who the payment is for, and
-who has already signed off on said payment. The Inputs, on the other hand,
+who has already signed off on said payment. The Redeemers, on the other hand,
 are the "actions" that the script is allowed to take. This would include
 proposing a payment, signing on a payment, cancelling the payment after
 the deadline is passed, etc.
@@ -105,8 +105,8 @@ as a list of pairs linking a Public Key Hash to its associated Value.
 
 It is meant to have the generic abilities required of such a simulation:
 opening/closing an account, depositing/withdrawing value from/to your account,
-transferring value to some other account, and a cleanup function when there
-are no accounts left to remove the UTxO from the blockchain.
+transferring value to some other account, and a Stop action that removes the
+UTxO from the blockchain when there are no accounts left.
 
 The example traces attempt to test every individual endpoint at least once,
 as well as a simple failing trace where we try to withdraw more than an
