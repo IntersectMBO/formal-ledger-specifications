@@ -191,6 +191,7 @@ SVTransactionStructure : TransactionStructure
 SVTransactionStructure = record
   { Implementation
   ; natToIx        = id
+  ; natToIx-injective = id
   ; POSIXTimeRange = ⊤
   ; epochStructure  = SVEpochStructure
   ; globalConstants = SVGlobalConstants

@@ -105,6 +105,7 @@ record TransactionStructure : Type₁ where
   field
     Ix TxId AuxiliaryData  : Type
     natToIx                : ℕ → Ix
+    natToIx-injective      : Injective _≡_ _≡_ natToIx
     adHashingScheme        : isHashableSet AuxiliaryData
     globalConstants        : GlobalConstants
     cryptoStructure        : CryptoStructure

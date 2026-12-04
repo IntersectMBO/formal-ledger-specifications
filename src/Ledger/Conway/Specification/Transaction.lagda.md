@@ -75,8 +75,12 @@ record TransactionStructure : Type₁ where
 ```agda
     Ix TxId AuxiliaryData POSIXTimeRange : Type
 
-    natToIx : ℕ → Ix
+    natToIx           : ℕ → Ix
+    natToIx-injective : Injective _≡_ _≡_ natToIx
 ```
+
+`natToIx`{.AgdaField} turns an output's position into its index; it is injective,
+so no two outputs of a transaction share an index.
 
 <!--
 ```agda
