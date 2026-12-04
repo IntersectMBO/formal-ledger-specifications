@@ -165,6 +165,7 @@ so no two outputs of a transaction share an index.
       refInputs            : ℙ TxIn
       collateralInputs     : ℙ TxIn
       totalCollateral      : Maybe Coin
+      collateralReturn     : Maybe TxOut
       txOuts               : List TxOut
       txId                 : TxId
       txCerts              : List DCert
