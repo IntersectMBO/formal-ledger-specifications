@@ -197,10 +197,7 @@ module _ (let open Tx; open TxBody; open TxWitnesses) where opaque
 ```
 
 `collateralOuts`{.AgdaFunction} puts the collateral return, if present, at the
-index after the ordinary outputs.  Values have no subtraction, so
-`collateralBalance`{.AgdaFunction} says that the collateral inputs hold the
-return plus the ADA-only charge `collateralFees`{.AgdaFunction}; every native
-token in the collateral goes to the return.
+index after the ordinary outputs.
 
 ```agda
   collateralOuts : TxBody → UTxO
@@ -210,7 +207,13 @@ token in the collateral goes to the return.
   collateralFees : TxBody → UTxO → Coin
   collateralFees txb utxo =
     cbalance (utxo ∣ txb .collateralInputs) ∸ cbalance (collateralOuts txb)
+```
 
+The `collateralBalance`{.AgdaFunction} equation: the value of the collateral
+inputs equals the value of the collateral return plus the (Ada-only) collateral
+fees, so every native token in the collateral goes to the return.
+
+```agda
   collateralBalance : TxBody → UTxO → Type
   collateralBalance txb utxo =
     balance (utxo ∣ txb .collateralInputs)
