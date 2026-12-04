@@ -320,229 +320,229 @@ d_treasuryCut_1504 v0
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_treasuryCut_386
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._._⊢_⇀⦇_,CERT⦈_
-d__'8866'_'8640''10631'_'44'CERT'10632'__2048 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'CERT'10632'__2050 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._._⊢_⇀⦇_,DELEG⦈_
-d__'8866'_'8640''10631'_'44'DELEG'10632'__2050 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'DELEG'10632'__2052 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._._⊢_⇀⦇_,GOVCERT⦈_
-d__'8866'_'8640''10631'_'44'GOVCERT'10632'__2052 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'GOVCERT'10632'__2054 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._._⊢_⇀⦇_,POOL⦈_
-d__'8866'_'8640''10631'_'44'POOL'10632'__2054 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'POOL'10632'__2056 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._._⊢_⇀⦇_,PRE-CERT⦈_
-d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__2056 a0 a1 a2 a3 a4
+d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__2058 a0 a1 a2 a3 a4
                                                      a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.CertState
-d_CertState_2074 a0 a1 = ()
+d_CertState_2076 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.DCert
-d_DCert_2082 a0 a1 = ()
+d_DCert_2084 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.DState
-d_DState_2092 a0 a1 = ()
+d_DState_2094 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.DepositPurpose
-d_DepositPurpose_2108 a0 a1 = ()
+d_DepositPurpose_2110 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.Deposits
-d_Deposits_2110 ::
+d_Deposits_2112 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   ()
-d_Deposits_2110 = erased
+d_Deposits_2112 = erased
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.GState
-d_GState_2120 a0 a1 = ()
+d_GState_2122 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.CertState.dState
-d_dState_2336 ::
+d_dState_2338 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422
-d_dState_2336 v0
+d_dState_2338 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.CertState.gState
-d_gState_2338 ::
+d_gState_2340 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_GState_1454
-d_gState_2338 v0
+d_gState_2340 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.CertState.pState
-d_pState_2340 ::
+d_pState_2342 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438
-d_pState_2340 v0
+d_pState_2342 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pState_1476
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.DState.rewards
-d_rewards_2362 ::
+d_rewards_2364 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_rewards_2362 v0
+d_rewards_2364 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_rewards_1434
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.DState.stakeDelegs
-d_stakeDelegs_2364 ::
+d_stakeDelegs_2366 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_stakeDelegs_2364 v0
+d_stakeDelegs_2366 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_stakeDelegs_1432
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.DState.voteDelegs
-d_voteDelegs_2366 ::
+d_voteDelegs_2368 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_voteDelegs_2366 v0
+d_voteDelegs_2368 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_voteDelegs_1430
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.GState.ccHotKeys
-d_ccHotKeys_2388 ::
+d_ccHotKeys_2390 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_GState_1454 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_ccHotKeys_2388 v0
+d_ccHotKeys_2390 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.L._.GState.dreps
-d_dreps_2390 ::
+d_dreps_2392 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_GState_1454 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_dreps_2390 v0
+d_dreps_2392 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dreps_1460
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._._⊢_⇀⦇_,CERT⦈_
-d__'8866'_'8640''10631'_'44'CERT'10632'__2462 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'CERT'10632'__2464 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._._⊢_⇀⦇_,DELEG⦈_
-d__'8866'_'8640''10631'_'44'DELEG'10632'__2464 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'DELEG'10632'__2466 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._._⊢_⇀⦇_,GOVCERT⦈_
-d__'8866'_'8640''10631'_'44'GOVCERT'10632'__2466 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'GOVCERT'10632'__2468 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._._⊢_⇀⦇_,POOL⦈_
-d__'8866'_'8640''10631'_'44'POOL'10632'__2468 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'POOL'10632'__2470 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._._⊢_⇀⦇_,PRE-CERT⦈_
-d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__2470 a0 a1 a2 a3 a4
+d__'8866'_'8640''10631'_'44'PRE'45'CERT'10632'__2472 a0 a1 a2 a3 a4
                                                      a5
   = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.CertState
-d_CertState_2496 a0 a1 = ()
+d_CertState_2498 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.DState
-d_DState_2520 a0 a1 = ()
+d_DState_2522 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.GState
-d_GState_2554 a0 a1 = ()
+d_GState_2556 a0 a1 = ()
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.updateCertDeposit
-d_updateCertDeposit_2720 ::
+d_updateCertDeposit_2722 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_updateCertDeposit_2720 v0 ~v1 = du_updateCertDeposit_2720 v0
-du_updateCertDeposit_2720 ::
+d_updateCertDeposit_2722 v0 ~v1 = du_updateCertDeposit_2722 v0
+du_updateCertDeposit_2722 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_updateCertDeposit_2720 v0
+du_updateCertDeposit_2722 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
          (coe v0))
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.CertState.dState
-d_dState_2780 ::
+d_dState_2782 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582
-d_dState_2780 v0
+d_dState_2782 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.CertState.gState
-d_gState_2782 ::
+d_gState_2784 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_GState_1602
-d_gState_2782 v0
+d_gState_2784 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.CertState.pState
-d_pState_2784 ::
+d_pState_2786 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438
-d_pState_2784 v0
+d_pState_2786 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_pState_1628 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.DState.deposits
-d_deposits_2806 ::
+d_deposits_2808 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deposits_2806 v0
+d_deposits_2808 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_deposits_1598
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.DState.rewards
-d_rewards_2808 ::
+d_rewards_2810 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_rewards_2808 v0
+d_rewards_2810 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_rewards_1596
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.DState.stakeDelegs
-d_stakeDelegs_2810 ::
+d_stakeDelegs_2812 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_stakeDelegs_2810 v0
+d_stakeDelegs_2812 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_stakeDelegs_1594
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.DState.voteDelegs
-d_voteDelegs_2812 ::
+d_voteDelegs_2814 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_voteDelegs_2812 v0
+d_voteDelegs_2814 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_voteDelegs_1592
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.GState.ccHotKeys
-d_ccHotKeys_2834 ::
+d_ccHotKeys_2836 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_GState_1602 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_ccHotKeys_2834 v0
+d_ccHotKeys_2836 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_ccHotKeys_1612
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.GState.deposits
-d_deposits_2836 ::
+d_deposits_2838 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_GState_1602 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deposits_2836 v0
+d_deposits_2838 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_deposits_1614
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._.GState.dreps
-d_dreps_2838 ::
+d_dreps_2840 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_GState_1602 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_dreps_2838 v0
+d_dreps_2840 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dreps_1610 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.DStateToConf
-d_DStateToConf_2904 ::
+d_DStateToConf_2906 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_DStateToConf_2904 ~v0 ~v1 = du_DStateToConf_2904
-du_DStateToConf_2904 ::
+d_DStateToConf_2906 ~v0 ~v1 = du_DStateToConf_2906
+du_DStateToConf_2906 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_DStateToConf_2904
+du_DStateToConf_2906
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -1051,14 +1051,14 @@ du_DStateToConf_2904
                           (coe v1))
                        (coe v0))))))
 -- Ledger.Conway.Conformance.Equivalence.Certs.DStateFromConf
-d_DStateFromConf_2918 ::
+d_DStateFromConf_2920 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_DStateFromConf_2918 ~v0 ~v1 = du_DStateFromConf_2918
-du_DStateFromConf_2918 ::
+d_DStateFromConf_2920 ~v0 ~v1 = du_DStateFromConf_2920
+du_DStateFromConf_2920 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_DStateFromConf_2918
+du_DStateFromConf_2920
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -1200,14 +1200,14 @@ du_DStateFromConf_2918
                        MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_rewards_1596
                        (coe v1))))))
 -- Ledger.Conway.Conformance.Equivalence.Certs.GStateToConf
-d_GStateToConf_2932 ::
+d_GStateToConf_2934 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_GStateToConf_2932 ~v0 ~v1 = du_GStateToConf_2932
-du_GStateToConf_2932 ::
+d_GStateToConf_2934 ~v0 ~v1 = du_GStateToConf_2934
+du_GStateToConf_2934 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_GStateToConf_2932
+du_GStateToConf_2934
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -2308,14 +2308,14 @@ du_GStateToConf_2932
                        (coe v1))
                     (coe v0)))))
 -- Ledger.Conway.Conformance.Equivalence.Certs.GStateFromConf
-d_GStateFromConf_2944 ::
+d_GStateFromConf_2946 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_GStateFromConf_2944 ~v0 ~v1 = du_GStateFromConf_2944
-du_GStateFromConf_2944 ::
+d_GStateFromConf_2946 ~v0 ~v1 = du_GStateFromConf_2946
+du_GStateFromConf_2946 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_GStateFromConf_2944
+du_GStateFromConf_2946
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -3060,93 +3060,93 @@ du_GStateFromConf_2944
                     MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_ccHotKeys_1612
                     (coe v1)))))
 -- Ledger.Conway.Conformance.Equivalence.Certs.ValidDepsᵈ
-d_ValidDeps'7496'_2962 a0 a1 a2 a3 a4 = ()
-data T_ValidDeps'7496'_2962
-  = C_'91''93'_2968 | C_delegate_2980 T_ValidDeps'7496'_2962 |
-    C_dereg_2990 Integer
+d_ValidDeps'7496'_2964 a0 a1 a2 a3 a4 = ()
+data T_ValidDeps'7496'_2964
+  = C_'91''93'_2970 | C_delegate_2982 T_ValidDeps'7496'_2964 |
+    C_dereg_2992 Integer
                  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
-                 MAlonzo.Code.Data.Sum.Base.T__'8846'__30 T_ValidDeps'7496'_2962 |
-    C_regdrep_3000 T_ValidDeps'7496'_2962 |
-    C_deregdrep_3008 T_ValidDeps'7496'_2962 |
-    C_regpool_3016 T_ValidDeps'7496'_2962 |
-    C_retirepool_3024 T_ValidDeps'7496'_2962 |
-    C_ccreghot_3032 T_ValidDeps'7496'_2962 |
-    C_reg_3040 T_ValidDeps'7496'_2962
+                 MAlonzo.Code.Data.Sum.Base.T__'8846'__30 T_ValidDeps'7496'_2964 |
+    C_regdrep_3002 T_ValidDeps'7496'_2964 |
+    C_deregdrep_3010 T_ValidDeps'7496'_2964 |
+    C_regpool_3018 T_ValidDeps'7496'_2964 |
+    C_retirepool_3026 T_ValidDeps'7496'_2964 |
+    C_ccreghot_3034 T_ValidDeps'7496'_2964 |
+    C_reg_3042 T_ValidDeps'7496'_2964
 -- Ledger.Conway.Conformance.Equivalence.Certs.ValidDepsᵍ
-d_ValidDeps'7501'_3046 a0 a1 a2 a3 a4 = ()
-data T_ValidDeps'7501'_3046
-  = C_'91''93'_3052 | C_regdrep_3062 T_ValidDeps'7501'_3046 |
-    C_deregdrep_3070 MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
-                     T_ValidDeps'7501'_3046 |
-    C_delegate_3082 T_ValidDeps'7501'_3046 |
-    C_dereg_3090 T_ValidDeps'7501'_3046 |
-    C_regpool_3098 T_ValidDeps'7501'_3046 |
-    C_retirepool_3106 T_ValidDeps'7501'_3046 |
-    C_ccreghot_3114 T_ValidDeps'7501'_3046 |
-    C_reg_3122 T_ValidDeps'7501'_3046
+d_ValidDeps'7501'_3048 a0 a1 a2 a3 a4 = ()
+data T_ValidDeps'7501'_3048
+  = C_'91''93'_3054 | C_regdrep_3064 T_ValidDeps'7501'_3048 |
+    C_deregdrep_3072 MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+                     T_ValidDeps'7501'_3048 |
+    C_delegate_3084 T_ValidDeps'7501'_3048 |
+    C_dereg_3092 T_ValidDeps'7501'_3048 |
+    C_regpool_3100 T_ValidDeps'7501'_3048 |
+    C_retirepool_3108 T_ValidDeps'7501'_3048 |
+    C_ccreghot_3116 T_ValidDeps'7501'_3048 |
+    C_reg_3124 T_ValidDeps'7501'_3048
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertDeps*
-d_CertDeps'42'_3128 a0 a1 a2 a3 = ()
-data T_CertDeps'42'_3128
-  = C_'10214'_'44'_'44'_'44'_'10215''42'_3150 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_CertDeps'42'_3130 a0 a1 a2 a3 = ()
+data T_CertDeps'42'_3130
+  = C_'10214'_'44'_'44'_'44'_'10215''42'_3152 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
                                               MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-                                              T_ValidDeps'7496'_2962 T_ValidDeps'7501'_3046
+                                              T_ValidDeps'7496'_2964 T_ValidDeps'7501'_3048
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertDeps*.depsᵈ
-d_deps'7496'_3142 ::
-  T_CertDeps'42'_3128 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deps'7496'_3142 v0
+d_deps'7496'_3144 ::
+  T_CertDeps'42'_3130 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_deps'7496'_3144 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4 -> coe v1
+      C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertDeps*.depsᵍ
-d_deps'7501'_3144 ::
-  T_CertDeps'42'_3128 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deps'7501'_3144 v0
+d_deps'7501'_3146 ::
+  T_CertDeps'42'_3130 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_deps'7501'_3146 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4 -> coe v2
+      C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertDeps*.validᵈ
-d_valid'7496'_3146 :: T_CertDeps'42'_3128 -> T_ValidDeps'7496'_2962
-d_valid'7496'_3146 v0
+d_valid'7496'_3148 :: T_CertDeps'42'_3130 -> T_ValidDeps'7496'_2964
+d_valid'7496'_3148 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4 -> coe v3
+      C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertDeps*.validᵍ
-d_valid'7501'_3148 :: T_CertDeps'42'_3128 -> T_ValidDeps'7501'_3046
-d_valid'7501'_3148 v0
+d_valid'7501'_3150 :: T_CertDeps'42'_3130 -> T_ValidDeps'7501'_3048
+d_valid'7501'_3150 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4 -> coe v4
+      C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.Certs.getCertDeps*
-d_getCertDeps'42'_3210 ::
-  T_CertDeps'42'_3128 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_getCertDeps'42'_3210 v0
+d_getCertDeps'42'_3212 ::
+  T_CertDeps'42'_3130 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_getCertDeps'42'_3212 v0
   = coe
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-      (coe d_deps'7496'_3142 (coe v0)) (coe d_deps'7501'_3144 (coe v0))
+      (coe d_deps'7496'_3144 (coe v0)) (coe d_deps'7501'_3146 (coe v0))
 -- Ledger.Conway.Conformance.Equivalence.Certs.updateCertDeps
-d_updateCertDeps_3220 ::
+d_updateCertDeps_3222 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
-  T_CertDeps'42'_3128 -> T_CertDeps'42'_3128
-d_updateCertDeps_3220 v0 ~v1 v2 v3 ~v4 v5
-  = du_updateCertDeps_3220 v0 v2 v3 v5
-du_updateCertDeps_3220 ::
+  T_CertDeps'42'_3130 -> T_CertDeps'42'_3130
+d_updateCertDeps_3222 v0 ~v1 v2 v3 ~v4 v5
+  = du_updateCertDeps_3222 v0 v2 v3 v5
+du_updateCertDeps_3222 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
-  T_CertDeps'42'_3128 -> T_CertDeps'42'_3128
-du_updateCertDeps_3220 v0 v1 v2 v3
+  T_CertDeps'42'_3130 -> T_CertDeps'42'_3130
+du_updateCertDeps_3222 v0 v1 v2 v3
   = case coe v3 of
-      C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v4 v5 v6 v7
+      C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v4 v5 v6 v7
         -> case coe v6 of
-             C_delegate_2980 v13
+             C_delegate_2982 v13
                -> case coe v7 of
-                    C_delegate_3082 v19
+                    C_delegate_3084 v19
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152
                            (coe
                               MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
                               (coe
@@ -3155,11 +3155,11 @@ du_updateCertDeps_3220 v0 v1 v2 v3
                               (coe v1) (coe v2) (coe v4))
                            (coe v5) (coe v13) (coe v19)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_dereg_2990 v10 v12 v13 v14
+             C_dereg_2992 v10 v12 v13 v14
                -> case coe v7 of
-                    C_dereg_3090 v18
+                    C_dereg_3092 v18
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152
                            (coe
                               MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
                               (coe
@@ -3168,11 +3168,11 @@ du_updateCertDeps_3220 v0 v1 v2 v3
                               (coe v1) (coe v2) (coe v4))
                            (coe v5) (coe v14) (coe v18)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_regdrep_3000 v12
+             C_regdrep_3002 v12
                -> case coe v7 of
-                    C_regdrep_3062 v17
+                    C_regdrep_3064 v17
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150 (coe v4)
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152 (coe v4)
                            (coe
                               MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
                               (coe
@@ -3181,11 +3181,11 @@ du_updateCertDeps_3220 v0 v1 v2 v3
                               (coe v1) (coe v2) (coe v5))
                            (coe v12) (coe v17)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_deregdrep_3008 v11
+             C_deregdrep_3010 v11
                -> case coe v7 of
-                    C_deregdrep_3070 v15 v16
+                    C_deregdrep_3072 v15 v16
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150 (coe v4)
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152 (coe v4)
                            (coe
                               MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
                               (coe
@@ -3194,32 +3194,32 @@ du_updateCertDeps_3220 v0 v1 v2 v3
                               (coe v1) (coe v2) (coe v5))
                            (coe v11) (coe v16)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_regpool_3016 v11
+             C_regpool_3018 v11
                -> case coe v7 of
-                    C_regpool_3098 v15
+                    C_regpool_3100 v15
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150 (coe v4) (coe v5)
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152 (coe v4) (coe v5)
                            (coe v11) (coe v15)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_retirepool_3024 v11
+             C_retirepool_3026 v11
                -> case coe v7 of
-                    C_retirepool_3106 v15
+                    C_retirepool_3108 v15
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150 (coe v4) (coe v5)
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152 (coe v4) (coe v5)
                            (coe v11) (coe v15)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_ccreghot_3032 v11
+             C_ccreghot_3034 v11
                -> case coe v7 of
-                    C_ccreghot_3114 v15
+                    C_ccreghot_3116 v15
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150 (coe v4) (coe v5)
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152 (coe v4) (coe v5)
                            (coe v11) (coe v15)
                     _ -> MAlonzo.RTE.mazUnreachableError
-             C_reg_3040 v11
+             C_reg_3042 v11
                -> case coe v7 of
-                    C_reg_3122 v15
+                    C_reg_3124 v15
                       -> coe
-                           C_'10214'_'44'_'44'_'44'_'10215''42'_3150
+                           C_'10214'_'44'_'44'_'44'_'10215''42'_3152
                            (coe
                               MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
                               (coe
@@ -3231,36 +3231,36 @@ du_updateCertDeps_3220 v0 v1 v2 v3
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.Certs.updateCertDeps*
-d_updateCertDeps'42'_3258 ::
+d_updateCertDeps'42'_3260 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
-  T_CertDeps'42'_3128 -> T_CertDeps'42'_3128
-d_updateCertDeps'42'_3258 v0 ~v1 v2 v3 v4
-  = du_updateCertDeps'42'_3258 v0 v2 v3 v4
-du_updateCertDeps'42'_3258 ::
+  T_CertDeps'42'_3130 -> T_CertDeps'42'_3130
+d_updateCertDeps'42'_3260 v0 ~v1 v2 v3 v4
+  = du_updateCertDeps'42'_3260 v0 v2 v3 v4
+du_updateCertDeps'42'_3260 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
-  T_CertDeps'42'_3128 -> T_CertDeps'42'_3128
-du_updateCertDeps'42'_3258 v0 v1 v2 v3
+  T_CertDeps'42'_3130 -> T_CertDeps'42'_3130
+du_updateCertDeps'42'_3260 v0 v1 v2 v3
   = case coe v2 of
       [] -> coe v3
       (:) v4 v5
         -> coe
-             du_updateCertDeps'42'_3258 (coe v0) (coe v1) (coe v5)
-             (coe du_updateCertDeps_3220 (coe v0) (coe v1) (coe v4) (coe v3))
+             du_updateCertDeps'42'_3260 (coe v0) (coe v1) (coe v5)
+             (coe du_updateCertDeps_3222 (coe v0) (coe v1) (coe v4) (coe v3))
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertStToConf
-d_CertStToConf_3268 ::
+d_CertStToConf_3270 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CertStToConf_3268 ~v0 ~v1 = du_CertStToConf_3268
-du_CertStToConf_3268 ::
+d_CertStToConf_3270 ~v0 ~v1 = du_CertStToConf_3270
+du_CertStToConf_3270 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CertStToConf_3268
+du_CertStToConf_3270
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -5123,14 +5123,14 @@ du_CertStToConf_3268
                                          (coe v2)))))))
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.CertStFromConf
-d_CertStFromConf_3284 ::
+d_CertStFromConf_3286 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CertStFromConf_3284 ~v0 ~v1 = du_CertStFromConf_3284
-du_CertStFromConf_3284 ::
+d_CertStFromConf_3286 ~v0 ~v1 = du_CertStFromConf_3286
+du_CertStFromConf_3286 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CertStFromConf_3284
+du_CertStFromConf_3286
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -5262,7 +5262,7 @@ du_CertStFromConf_3284
                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                  (coe
                     MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                    (coe du_DStateFromConf_2918)
+                    (coe du_DStateFromConf_2920)
                     (coe
                        MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_dState_1626
                        (coe v1)))
@@ -5273,23 +5273,23 @@ du_CertStFromConf_3284
                        (coe v1))
                     (coe
                        MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                       (coe du_GStateFromConf_2944)
+                       (coe du_GStateFromConf_2946)
                        (coe
                           MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_gState_1630
                           (coe v1)))))))
 -- Ledger.Conway.Conformance.Equivalence.Certs.PRE-CERTToConf
-d_PRE'45'CERTToConf_3306 ::
+d_PRE'45'CERTToConf_3308 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_PRE'45'CERTToConf_3306 ~v0 ~v1 ~v2 ~v3 ~v4
-  = du_PRE'45'CERTToConf_3306
-du_PRE'45'CERTToConf_3306 ::
+d_PRE'45'CERTToConf_3308 ~v0 ~v1 ~v2 ~v3 ~v4
+  = du_PRE'45'CERTToConf_3308
+du_PRE'45'CERTToConf_3308 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_PRE'45'CERTToConf_3306
+du_PRE'45'CERTToConf_3308
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -5300,45 +5300,45 @@ du_PRE'45'CERTToConf_3306
                      MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'pre_2118 v13
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs._.pparams
-d_pparams_3328 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+d_pparams_3330 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DelegEnv_1482 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pparams_3328 ~v0 v1 ~v2 ~v3 ~v4 ~v5 = du_pparams_3328 v1
-du_pparams_3328 ::
+d_pparams_3330 ~v0 v1 ~v2 ~v3 ~v4 ~v5 = du_pparams_3330 v1
+du_pparams_3330 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DelegEnv_1482 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pparams_3328 v0
+du_pparams_3330 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pparams_1490
       (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.DELEGToConf
-d_DELEGToConf_3334 ::
+d_DELEGToConf_3336 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DelegEnv_1482 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DState_1422 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_DELEGToConf_3334 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6
-  = du_DELEGToConf_3334
-du_DELEGToConf_3334 ::
+d_DELEGToConf_3336 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6
+  = du_DELEGToConf_3336
+du_DELEGToConf_3336 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_DELEGToConf_3334
+du_DELEGToConf_3336
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
          (\ v0 ->
             case coe v0 of
-              C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4
+              C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4
                 -> case coe v3 of
-                     C_delegate_2980 v10
+                     C_delegate_2982 v10
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5349,7 +5349,7 @@ du_DELEGToConf_3334
                                            MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_DELEG'45'delegate_1864
                                            v22
                                     _ -> MAlonzo.RTE.mazUnreachableError))
-                     C_dereg_2990 v7 v9 v10 v11
+                     C_dereg_2992 v7 v9 v10 v11
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5365,14 +5365,14 @@ du_DELEGToConf_3334
                                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                  (coe v9) (coe v10)))
                                     _ -> MAlonzo.RTE.mazUnreachableError))
-                     C_regdrep_3000 v9 -> coe (\ v10 -> MAlonzo.RTE.mazUnreachableError)
-                     C_deregdrep_3008 v8
+                     C_regdrep_3002 v9 -> coe (\ v10 -> MAlonzo.RTE.mazUnreachableError)
+                     C_deregdrep_3010 v8
                        -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
-                     C_regpool_3016 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
-                     C_retirepool_3024 v8
+                     C_regpool_3018 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
+                     C_retirepool_3026 v8
                        -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
-                     C_ccreghot_3032 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
-                     C_reg_3040 v8
+                     C_ccreghot_3034 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
+                     C_reg_3042 v8
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5386,18 +5386,18 @@ du_DELEGToConf_3334
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.POOLToConf
-d_POOLToConf_3354 ::
+d_POOLToConf_3356 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_PState_1438 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_POOLToConf_3354 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 = du_POOLToConf_3354
-du_POOLToConf_3354 ::
+d_POOLToConf_3356 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 = du_POOLToConf_3356
+du_POOLToConf_3356 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_POOLToConf_3354
+du_POOLToConf_3356
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -5411,48 +5411,48 @@ du_POOLToConf_3354
                      MAlonzo.Code.Ledger.Conway.Specification.Certs.C_POOL'45'retirepool_1728
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs._.pp
-d_pp_3368 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+d_pp_3370 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pp_3368 ~v0 v1 ~v2 ~v3 ~v4 ~v5 = du_pp_3368 v1
-du_pp_3368 ::
+d_pp_3370 ~v0 v1 ~v2 ~v3 ~v4 ~v5 = du_pp_3370 v1
+du_pp_3370 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pp_3368 v0
+du_pp_3370 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.GOVCERTToConf
-d_GOVCERTToConf_3374 ::
+d_GOVCERTToConf_3376 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_GOVCERTToConf_3374 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6
-  = du_GOVCERTToConf_3374
-du_GOVCERTToConf_3374 ::
+d_GOVCERTToConf_3376 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6
+  = du_GOVCERTToConf_3376
+du_GOVCERTToConf_3376 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_GOVCERTToConf_3374
+du_GOVCERTToConf_3376
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
          (\ v0 ->
             case coe v0 of
-              C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4
+              C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4
                 -> case coe v3 of
-                     C_delegate_2980 v10
+                     C_delegate_2982 v10
                        -> coe (\ v11 -> MAlonzo.RTE.mazUnreachableError)
-                     C_dereg_2990 v7 v9 v10 v11
+                     C_dereg_2992 v7 v9 v10 v11
                        -> coe (\ v12 -> MAlonzo.RTE.mazUnreachableError)
-                     C_regdrep_3000 v9
+                     C_regdrep_3002 v9
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5463,9 +5463,9 @@ du_GOVCERTToConf_3374
                                            MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_GOVCERT'45'regdrep_2022
                                            v23
                                     _ -> MAlonzo.RTE.mazUnreachableError))
-                     C_deregdrep_3008 v8
+                     C_deregdrep_3010 v8
                        -> case coe v4 of
-                            C_deregdrep_3070 v12 v13
+                            C_deregdrep_3072 v12 v13
                               -> coe
                                    (\ v14 ->
                                       case coe v14 of
@@ -5477,10 +5477,10 @@ du_GOVCERTToConf_3374
                                                   (coe v28) (coe v12))
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
-                     C_regpool_3016 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
-                     C_retirepool_3024 v8
+                     C_regpool_3018 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
+                     C_retirepool_3026 v8
                        -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
-                     C_ccreghot_3032 v8
+                     C_ccreghot_3034 v8
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5491,49 +5491,49 @@ du_GOVCERTToConf_3374
                                            MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_GOVCERT'45'ccreghot_2026
                                            v21
                                     _ -> MAlonzo.RTE.mazUnreachableError))
-                     C_reg_3040 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
+                     C_reg_3042 v8 -> coe (\ v9 -> MAlonzo.RTE.mazUnreachableError)
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs._.pp
-d_pp_3396 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+d_pp_3398 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pp_3396 ~v0 v1 ~v2 ~v3 ~v4 ~v5 = du_pp_3396 v1
-du_pp_3396 ::
+d_pp_3398 ~v0 v1 ~v2 ~v3 ~v4 ~v5 = du_pp_3398 v1
+du_pp_3398 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pp_3396 v0
+du_pp_3398 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.CERTToConf
-d_CERTToConf_3402 ::
+d_CERTToConf_3404 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CERTToConf_3402 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 = du_CERTToConf_3402
-du_CERTToConf_3402 ::
+d_CERTToConf_3404 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 ~v6 = du_CERTToConf_3404
+du_CERTToConf_3404 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CERTToConf_3402
+du_CERTToConf_3404
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
          (\ v0 ->
             case coe v0 of
-              C_'10214'_'44'_'44'_'44'_'10215''42'_3150 v1 v2 v3 v4
+              C_'10214'_'44'_'44'_'44'_'10215''42'_3152 v1 v2 v3 v4
                 -> case coe v3 of
-                     C_delegate_2980 v10
+                     C_delegate_2982 v10
                        -> case coe v4 of
-                            C_delegate_3082 v16
+                            C_delegate_3084 v16
                               -> coe
                                    (\ v17 ->
                                       case coe v17 of
@@ -5542,17 +5542,17 @@ du_CERTToConf_3402
                                                MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'deleg_2030
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                                  (coe du_DELEGToConf_3334)
+                                                  (coe du_DELEGToConf_3336)
                                                   (coe
-                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3150
-                                                     (coe v1) (coe v2) (coe C_delegate_2980 v10)
-                                                     (coe C_delegate_3082 v16))
+                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3152
+                                                     (coe v1) (coe v2) (coe C_delegate_2982 v10)
+                                                     (coe C_delegate_3084 v16))
                                                   v28)
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
-                     C_dereg_2990 v7 v9 v10 v11
+                     C_dereg_2992 v7 v9 v10 v11
                        -> case coe v4 of
-                            C_dereg_3090 v15
+                            C_dereg_3092 v15
                               -> coe
                                    (\ v16 ->
                                       case coe v16 of
@@ -5561,18 +5561,18 @@ du_CERTToConf_3402
                                                MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'deleg_2030
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                                  (coe du_DELEGToConf_3334)
+                                                  (coe du_DELEGToConf_3336)
                                                   (coe
-                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3150
+                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3152
                                                      (coe v1) (coe v2)
-                                                     (coe C_dereg_2990 v7 v9 v10 v11)
-                                                     (coe C_dereg_3090 v15))
+                                                     (coe C_dereg_2992 v7 v9 v10 v11)
+                                                     (coe C_dereg_3092 v15))
                                                   v27)
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
-                     C_regdrep_3000 v9
+                     C_regdrep_3002 v9
                        -> case coe v4 of
-                            C_regdrep_3062 v14
+                            C_regdrep_3064 v14
                               -> coe
                                    (\ v15 ->
                                       case coe v15 of
@@ -5581,17 +5581,17 @@ du_CERTToConf_3402
                                                MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'vdel_2034
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                                  (coe du_GOVCERTToConf_3374)
+                                                  (coe du_GOVCERTToConf_3376)
                                                   (coe
-                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3150
-                                                     (coe v1) (coe v2) (coe C_regdrep_3000 v9)
-                                                     (coe C_regdrep_3062 v14))
+                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3152
+                                                     (coe v1) (coe v2) (coe C_regdrep_3002 v9)
+                                                     (coe C_regdrep_3064 v14))
                                                   v20)
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
-                     C_deregdrep_3008 v8
+                     C_deregdrep_3010 v8
                        -> case coe v4 of
-                            C_deregdrep_3070 v12 v13
+                            C_deregdrep_3072 v12 v13
                               -> coe
                                    (\ v14 ->
                                       case coe v14 of
@@ -5600,15 +5600,15 @@ du_CERTToConf_3402
                                                MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'vdel_2034
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                                  (coe du_GOVCERTToConf_3374)
+                                                  (coe du_GOVCERTToConf_3376)
                                                   (coe
-                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3150
-                                                     (coe v1) (coe v2) (coe C_deregdrep_3008 v8)
-                                                     (coe C_deregdrep_3070 v12 v13))
+                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3152
+                                                     (coe v1) (coe v2) (coe C_deregdrep_3010 v8)
+                                                     (coe C_deregdrep_3072 v12 v13))
                                                   v19)
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
-                     C_regpool_3016 v8
+                     C_regpool_3018 v8
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5619,9 +5619,9 @@ du_CERTToConf_3402
                                            MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'pool_2032
                                            (coe
                                               MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                                              (coe du_POOLToConf_3354) (coe v20))
+                                              (coe du_POOLToConf_3356) (coe v20))
                                     _ -> MAlonzo.RTE.mazUnreachableError))
-                     C_retirepool_3024 v8
+                     C_retirepool_3026 v8
                        -> coe
                             seq (coe v4)
                             (coe
@@ -5632,11 +5632,11 @@ du_CERTToConf_3402
                                            MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'pool_2032
                                            (coe
                                               MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                                              (coe du_POOLToConf_3354) (coe v20))
+                                              (coe du_POOLToConf_3356) (coe v20))
                                     _ -> MAlonzo.RTE.mazUnreachableError))
-                     C_ccreghot_3032 v8
+                     C_ccreghot_3034 v8
                        -> case coe v4 of
-                            C_ccreghot_3114 v12
+                            C_ccreghot_3116 v12
                               -> coe
                                    (\ v13 ->
                                       case coe v13 of
@@ -5645,17 +5645,17 @@ du_CERTToConf_3402
                                                MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'vdel_2034
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                                  (coe du_GOVCERTToConf_3374)
+                                                  (coe du_GOVCERTToConf_3376)
                                                   (coe
-                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3150
-                                                     (coe v1) (coe v2) (coe C_ccreghot_3032 v8)
-                                                     (coe C_ccreghot_3114 v12))
+                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3152
+                                                     (coe v1) (coe v2) (coe C_ccreghot_3034 v8)
+                                                     (coe C_ccreghot_3116 v12))
                                                   v18)
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
-                     C_reg_3040 v8
+                     C_reg_3042 v8
                        -> case coe v4 of
-                            C_reg_3122 v12
+                            C_reg_3124 v12
                               -> coe
                                    (\ v13 ->
                                       case coe v13 of
@@ -5664,48 +5664,48 @@ du_CERTToConf_3402
                                                MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'deleg_2030
                                                (coe
                                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                                  (coe du_DELEGToConf_3334)
+                                                  (coe du_DELEGToConf_3336)
                                                   (coe
-                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3150
-                                                     (coe v1) (coe v2) (coe C_reg_3040 v8)
-                                                     (coe C_reg_3122 v12))
+                                                     C_'10214'_'44'_'44'_'44'_'10215''42'_3152
+                                                     (coe v1) (coe v2) (coe C_reg_3042 v8)
+                                                     (coe C_reg_3124 v12))
                                                   v24)
                                         _ -> MAlonzo.RTE.mazUnreachableError)
                             _ -> MAlonzo.RTE.mazUnreachableError
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs._.pp
-d_pp_3450 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+d_pp_3452 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pp_3450 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_3450 v1
-du_pp_3450 ::
+d_pp_3452 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_3452 v1
+du_pp_3452 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pp_3450 v0
+du_pp_3452 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.CERT*ToConf
-d_CERT'42'ToConf_3460 ::
+d_CERT'42'ToConf_3462 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CERT'42'ToConf_3460 v0 ~v1 v2 ~v3 v4 ~v5
-  = du_CERT'42'ToConf_3460 v0 v2 v4
-du_CERT'42'ToConf_3460 ::
+d_CERT'42'ToConf_3462 v0 ~v1 v2 ~v3 v4 ~v5
+  = du_CERT'42'ToConf_3462 v0 v2 v4
+du_CERT'42'ToConf_3462 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CERT'42'ToConf_3460 v0 v1 v2
+du_CERT'42'ToConf_3462 v0 v1 v2
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -6421,9 +6421,9 @@ du_CERT'42'ToConf_3460 v0 v1 v2
                                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
                                                     (coe v8)))
                                               (coe
-                                                 d_deps'7496'_3142
+                                                 d_deps'7496'_3144
                                                  (coe
-                                                    du_updateCertDeps_3220 (coe v0)
+                                                    du_updateCertDeps_3222 (coe v0)
                                                     (coe
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412
                                                        (coe v1))
@@ -7592,21 +7592,21 @@ du_CERT'42'ToConf_3460 v0 v1 v2
                                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                     (coe v8)))
                                               (coe
-                                                 d_deps'7501'_3144
+                                                 d_deps'7501'_3146
                                                  (coe
-                                                    du_updateCertDeps_3220 (coe v0)
+                                                    du_updateCertDeps_3222 (coe v0)
                                                     (coe
                                                        MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412
                                                        (coe v1))
                                                     (coe v13) (coe v3)))))))))
                             (coe
                                MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                               (coe du_CERTToConf_3402) v3 v11)
+                               (coe du_CERTToConf_3404) v3 v11)
                             (coe
                                MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                               (coe du_CERT'42'ToConf_3460 (coe v0) (coe v1) (coe v14))
+                               (coe du_CERT'42'ToConf_3462 (coe v0) (coe v1) (coe v14))
                                (coe
-                                  du_updateCertDeps_3220 (coe v0)
+                                  du_updateCertDeps_3222 (coe v0)
                                   (coe
                                      MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412
                                      (coe v1))
@@ -7615,37 +7615,37 @@ du_CERT'42'ToConf_3460 v0 v1 v2
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs._.pp
-d_pp_3484 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+d_pp_3486 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-d_pp_3484 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_3484 v1
-du_pp_3484 ::
+d_pp_3486 ~v0 v1 ~v2 ~v3 ~v4 = du_pp_3486 v1
+du_pp_3486 ::
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288
-du_pp_3484 v0
+du_pp_3486 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pp_1412 (coe v0)
 -- Ledger.Conway.Conformance.Equivalence.Certs.CERTSToConf
-d_CERTSToConf_3494 ::
+d_CERTSToConf_3496 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CERTSToConf_3494 v0 ~v1 v2 ~v3 v4 ~v5
-  = du_CERTSToConf_3494 v0 v2 v4
-du_CERTSToConf_3494 ::
+d_CERTSToConf_3496 v0 ~v1 v2 ~v3 v4 ~v5
+  = du_CERTSToConf_3496 v0 v2 v4
+du_CERTSToConf_3496 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CERTSToConf_3494 v0 v1 v2
+du_CERTSToConf_3496 v0 v1 v2
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -8354,7 +8354,7 @@ du_CERTSToConf_3494 v0 v1 v2
                                                  (coe
                                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
                                                     (coe v7)))
-                                              (coe d_deps'7496'_3142 (coe v3))))))
+                                              (coe d_deps'7496'_3144 (coe v3))))))
                                   (coe
                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                      (coe
@@ -9518,36 +9518,36 @@ du_CERTSToConf_3494 v0 v1 v2
                                                  (coe
                                                     MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                     (coe v7)))
-                                              (coe d_deps'7501'_3144 (coe v3))))))))
+                                              (coe d_deps'7501'_3146 (coe v3))))))))
                             (coe
                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                (coe
                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                  (coe du_PRE'45'CERTToConf_3306)
+                                  (coe du_PRE'45'CERTToConf_3308)
                                   (coe
                                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                                     (coe d_deps'7496'_3142 (coe v3))
-                                     (coe d_deps'7501'_3144 (coe v3)))
+                                     (coe d_deps'7496'_3144 (coe v3))
+                                     (coe d_deps'7501'_3146 (coe v3)))
                                   v11)
                                (coe
                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.d_conv'8305'_34
-                                  (coe du_CERT'42'ToConf_3460 (coe v0) (coe v1) (coe v2)) v3 v12))
+                                  (coe du_CERT'42'ToConf_3462 (coe v0) (coe v1) (coe v2)) v3 v12))
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.DELEGFromConf
-d_DELEGFromConf_3510 ::
+d_DELEGFromConf_3512 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DelegEnv_1482 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_DState_1582 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_DELEGFromConf_3510 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5
-  = du_DELEGFromConf_3510
-du_DELEGFromConf_3510 ::
+d_DELEGFromConf_3512 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5
+  = du_DELEGFromConf_3512
+du_DELEGFromConf_3512 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_DELEGFromConf_3510
+du_DELEGFromConf_3512
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -9570,19 +9570,19 @@ du_DELEGFromConf_3510
                      v11
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.GOVCERTFromConf
-d_GOVCERTFromConf_3526 ::
+d_GOVCERTFromConf_3528 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_GOVCERTFromConf_3526 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5
-  = du_GOVCERTFromConf_3526
-du_GOVCERTFromConf_3526 ::
+d_GOVCERTFromConf_3528 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5
+  = du_GOVCERTFromConf_3528
+du_GOVCERTFromConf_3528 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_GOVCERTFromConf_3526
+du_GOVCERTFromConf_3528
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -9605,18 +9605,18 @@ du_GOVCERTFromConf_3526
                      v14
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.CERTFromConf
-d_CERTFromConf_3542 ::
+d_CERTFromConf_3544 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CERTFromConf_3542 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 = du_CERTFromConf_3542
-du_CERTFromConf_3542 ::
+d_CERTFromConf_3544 ~v0 ~v1 ~v2 ~v3 ~v4 ~v5 = du_CERTFromConf_3544
+du_CERTFromConf_3544 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CERTFromConf_3542
+du_CERTFromConf_3544
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -9627,33 +9627,33 @@ du_CERTFromConf_3542
                      MAlonzo.Code.Ledger.Conway.Specification.Certs.C_CERT'45'deleg_1740
                      (coe
                         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                        (coe du_DELEGFromConf_3510) (coe v12))
+                        (coe du_DELEGFromConf_3512) (coe v12))
               MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'pool_2032 v12
                 -> coe
                      MAlonzo.Code.Ledger.Conway.Specification.Certs.C_CERT'45'pool_1742
                      (coe
                         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                        (coe du_POOLToConf_3354) (coe v12))
+                        (coe du_POOLToConf_3356) (coe v12))
               MAlonzo.Code.Ledger.Conway.Conformance.Certs.C_CERT'45'vdel_2034 v6
                 -> coe
                      MAlonzo.Code.Ledger.Conway.Specification.Certs.C_CERT'45'vdel_1744
                      (coe
                         MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                        (coe du_GOVCERTFromConf_3526) (coe v6))
+                        (coe du_GOVCERTFromConf_3528) (coe v6))
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.PRE-CERTFromConf
-d_PRE'45'CERTFromConf_3556 ::
+d_PRE'45'CERTFromConf_3558 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_PRE'45'CERTFromConf_3556 ~v0 ~v1 ~v2 ~v3 ~v4
-  = du_PRE'45'CERTFromConf_3556
-du_PRE'45'CERTFromConf_3556 ::
+d_PRE'45'CERTFromConf_3558 ~v0 ~v1 ~v2 ~v3 ~v4
+  = du_PRE'45'CERTFromConf_3558
+du_PRE'45'CERTFromConf_3558 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_PRE'45'CERTFromConf_3556
+du_PRE'45'CERTFromConf_3558
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -9665,20 +9665,20 @@ du_PRE'45'CERTFromConf_3556
                      v15
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.CERT*FromConf
-d_CERT'42'FromConf_3568 ::
+d_CERT'42'FromConf_3570 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CERT'42'FromConf_3568 ~v0 ~v1 ~v2 ~v3 v4 ~v5
-  = du_CERT'42'FromConf_3568 v4
-du_CERT'42'FromConf_3568 ::
+d_CERT'42'FromConf_3570 ~v0 ~v1 ~v2 ~v3 v4 ~v5
+  = du_CERT'42'FromConf_3570 v4
+du_CERT'42'FromConf_3570 ::
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CERT'42'FromConf_3568 v0
+du_CERT'42'FromConf_3570 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -9697,30 +9697,30 @@ du_CERT'42'FromConf_3568 v0
                             MAlonzo.Code.Interface.STS.C_BS'45'ind_84
                             (coe
                                MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                               (coe du_CertStFromConf_3284) (coe v6))
+                               (coe du_CertStFromConf_3286) (coe v6))
                             (coe
                                MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                               (coe du_CERTFromConf_3542) (coe v9))
+                               (coe du_CERTFromConf_3544) (coe v9))
                             (coe
                                MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                               (coe du_CERT'42'FromConf_3568 (coe v12)) (coe v10))
+                               (coe du_CERT'42'FromConf_3570 (coe v12)) (coe v10))
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.CERTSFromConf
-d_CERTSFromConf_3582 ::
+d_CERTSFromConf_3584 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2518 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertEnv_1398 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_CERTSFromConf_3582 ~v0 ~v1 ~v2 ~v3 v4 ~v5
-  = du_CERTSFromConf_3582 v4
-du_CERTSFromConf_3582 ::
+d_CERTSFromConf_3584 ~v0 ~v1 ~v2 ~v3 v4 ~v5
+  = du_CERTSFromConf_3584 v4
+du_CERTSFromConf_3584 ::
   [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358] ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_CERTSFromConf_3582 v0
+du_CERTSFromConf_3584 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -9733,17 +9733,17 @@ du_CERTSFromConf_3582 v0
                             MAlonzo.Code.Interface.STS.C_run_154
                             (coe
                                MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                               (coe du_CertStFromConf_3284) (coe v5))
+                               (coe du_CertStFromConf_3286) (coe v5))
                             (coe
                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                (coe
                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                                  (coe du_PRE'45'CERTFromConf_3556) (coe v9))
+                                  (coe du_PRE'45'CERTFromConf_3558) (coe v9))
                                (coe
                                   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                                  (coe du_CERT'42'FromConf_3568 (coe v0)) (coe v10)))
+                                  (coe du_CERT'42'FromConf_3570 (coe v0)) (coe v10)))
                      _ -> MAlonzo.RTE.mazUnreachableError
               _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Conway.Conformance.Equivalence.Certs.C._._⊢_⇀⦇_,GOVCERT⦈_
-d__'8866'_'8640''10631'_'44'GOVCERT'10632'__5223 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'GOVCERT'10632'__5225 a0 a1 a2 a3 a4 a5
   = ()
