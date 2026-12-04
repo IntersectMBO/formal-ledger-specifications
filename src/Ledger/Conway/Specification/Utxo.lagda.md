@@ -29,11 +29,9 @@ design. (See also [Corduan22](#adr3).)
 open import Algebra              using (CommutativeMonoid)
 open import Data.Nat             using (_∸_)
 open import Data.Nat.Properties  using (+-0-monoid)
-import Data.List as L
-import Data.Maybe as M
+open import Data.List            using (upTo) renaming (zip to zipˡ)
+open import Data.Maybe           using (maybe′)
 import Data.Sum.Relation.Unary.All as Sum
-import Data.Integer as ℤ
-import Data.Rational as ℚ
 
 open import Ledger.Prelude
 open import Ledger.Conway.Specification.Abstract
@@ -176,10 +174,10 @@ module _ (let open Tx; open TxBody; open TxWitnesses) where opaque
 
 ```agda
   outs : TxBody → UTxO
-  outs tx = mapKeys (tx .txId ,_) (fromListᵐ (L.zip indices (tx .txOuts)))
+  outs tx = mapKeys (tx .txId ,_) (fromListᵐ (zipˡ indices (tx .txOuts)))
     where
       indices : List ℕ
-      indices = L.upTo (length (tx .txOuts))
+      indices = upTo (length (tx .txOuts))
 
   balance : UTxO → Value
   balance utxo = ∑[ x ← mapValues txOutHash utxo ] getValueʰ x
@@ -197,20 +195,23 @@ module _ (let open Tx; open TxBody; open TxWitnesses) where opaque
 ```
 
 `collateralOuts`{.AgdaFunction} puts the collateral return, if present, at the
-index after the ordinary outputs.  Values have no subtraction, so
-`collateralBalance`{.AgdaFunction} says that the collateral inputs hold the
-return plus the ADA-only charge `collateralFees`{.AgdaFunction}; every native
-token in the collateral goes to the return.
+index after the ordinary outputs.
 
 ```agda
   collateralOuts : TxBody → UTxO
   collateralOuts txb =
-    M.maybe′ (singletonᵐ (txb .txId , length (txb .txOuts))) ∅ᵐ (txb .collateralReturn)
+    maybe′ (singletonᵐ (txb .txId , length (txb .txOuts))) ∅ᵐ (txb .collateralReturn)
 
   collateralFees : TxBody → UTxO → Coin
   collateralFees txb utxo =
     cbalance (utxo ∣ txb .collateralInputs) ∸ cbalance (collateralOuts txb)
+```
 
+The `collateralBalance`{.AgdaFunction} equation: the value of the collateral
+inputs equals the value of the collateral return plus the (Ada-only) collateral
+fees, so every native token in the collateral goes to the return.
+
+```agda
   collateralBalance : TxBody → UTxO → Type
   collateralBalance txb utxo =
     balance (utxo ∣ txb .collateralInputs)
@@ -596,8 +597,8 @@ data _⊢_⇀⦇_,UTXO⦈_ where
         serSize (getValueʰ txout) ≤ maxValSize pp
     ∙ ∀[ (a , _) ∈ txOutsʰ ]
         Sum.All (const ⊤) (λ a → a .BootstrapAddr.attrsSize ≤ 64) a
-    ∙ ∀[ (a , _) ∈ txOutsʰ ]  netId a        ≡ NetworkId
-    ∙ ∀[ a ∈ dom txWithdrawals ]    NetworkIdOf a  ≡ NetworkId
+    ∙ ∀[ (a , _) ∈ txOutsʰ ] netId a ≡ NetworkId
+    ∙ ∀[ a ∈ dom txWithdrawals ] NetworkIdOf a ≡ NetworkId
     ∙ txNetworkId  ~ just NetworkId
     ∙ currentTreasury  ~ just treasury
     ∙ Γ ⊢ s ⇀⦇ tx ,UTXOS⦈ s'
