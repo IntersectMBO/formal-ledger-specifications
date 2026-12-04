@@ -134,6 +134,29 @@ failState = (collectP2ScriptsWithContext (UTxOEnv.pparams initEnv) failTx initSt
 evalFailScript : Bool
 evalFailScript = evalP2Scripts failState
 
+-- A collateral return: succeedTx with failTx's failing redeemer, declared
+-- invalid, so that only its collateral of 1,000,000 ADA is spent.
+returnTo : ℕ → Coin → TxOut
+returnTo n c = inj₁ (record { net = n ; pay = KeyHashObj 5 ; stake = just (KeyHashObj 5) })
+             , c , nothing , nothing
+
+failingWith : Maybe TxOut → Maybe Coin → Tx
+failingWith output total = record succeedTx
+  { body = record (Tx.body succeedTx) { collateralReturn = output ; totalCollateral = total }
+  ; wits = record (Tx.wits succeedTx)
+      { txrdmrs = fromListᵐ (((Spend , 6) , "Hello World!" , (5 , 5)) ∷ []) }
+  ; isValid = false
+  }
+
+feesOf : ComputationResult String UTxOState → Maybe Coin
+feesOf (success s) = just (UTxOState.fees s)
+feesOf (failure _) = nothing
+
+-- The return's key pairs the transaction ID with the number of ordinary outputs.
+returnOf : ComputationResult String UTxOState → Maybe TxOut
+returnOf (success s) = lookupᵐ? (UTxOState.utxo s) (7 , 2)
+returnOf (failure _) = nothing
+
 opaque
   unfolding Computational-UTXO
   unfolding collectP2ScriptsWithContext
@@ -191,6 +214,39 @@ opaque
       open Tx mismatch using (body; wits)
 
   _ : isSuccess (runExample withoutRedeemers) ≡ true
+  _ = refl
+
+  -- A return of 900,000 ADA: the fees grow by the other 100,000 ADA.
+  _ : feesOf (runExample (failingWith (just (returnTo 0 900000000000)) nothing)) ≡ just 100000000000
+  _ = refl
+
+  _ : returnOf (runExample (failingWith (just (returnTo 0 900000000000)) nothing))
+      ≡ just (returnTo 0 900000000000)
+  _ = refl
+
+  -- Without a return, the whole collateral is collected.
+  _ : feesOf (runExample (failingWith nothing nothing)) ≡ just 1000000000000
+  _ = refl
+
+  -- A return worth more than the collateral is rejected.
+  _ : isFailure (runExample (failingWith (just (returnTo 0 1000000000001)) nothing))
+  _ = _ , refl
+
+  -- A declared total must equal the net charge, not the gross collateral.
+  _ : isSuccess (runExample (failingWith (just (returnTo 0 900000000000)) (just 100000000000))) ≡ true
+  _ = refl
+
+  _ : isFailure (runExample (failingWith (just (returnTo 0 900000000000)) (just 1000000000000)))
+  _ = _ , refl
+
+  -- The output checks cover the return: a return to another network is rejected.
+  _ : isFailure (runExample (failingWith (just (returnTo 1 900000000000)) nothing))
+  _ = _ , refl
+
+  -- On the valid path the return is not created.
+  _ : returnOf (runExample (record succeedTx
+        { body = record (Tx.body succeedTx) { collateralReturn = just (returnTo 0 900000000000) } }))
+      ≡ nothing
   _ = refl
 
   -- Compute the result of running the UTXO rules on the failTx transaction
