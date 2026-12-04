@@ -57,399 +57,399 @@ d_THash_424 ::
   ()
 d_THash_424 = erased
 -- _.Acnt.reserves
-d_reserves_890 ::
+d_reserves_892 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190 ->
   Integer
-d_reserves_890 v0
+d_reserves_892 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_reserves_198
       (coe v0)
 -- _.Acnt.treasury
-d_treasury_892 ::
+d_treasury_894 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190 ->
   Integer
-d_treasury_892 v0
+d_treasury_894 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_treasury_196
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.EnactState
-d_EnactState_2066 a0 a1 = ()
+d_EnactState_2068 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch._.EnactState.cc
-d_cc_2116 ::
+d_cc_2118 ::
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_cc_2116 v0
+d_cc_2118 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Enact.d_cc_1198 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.EnactState.constitution
-d_constitution_2118 ::
+d_constitution_2120 ::
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_constitution_2118 v0
+d_constitution_2120 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Enact.d_constitution_1200
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.EnactState.pparams
-d_pparams_2120 ::
+d_pparams_2122 ::
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pparams_2120 v0
+d_pparams_2122 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Enact.d_pparams_1204
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.EnactState.pv
-d_pv_2122 ::
+d_pv_2124 ::
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pv_2122 v0
+d_pv_2124 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Enact.d_pv_1202 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.EnactState.withdrawals
-d_withdrawals_2124 ::
+d_withdrawals_2126 ::
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_withdrawals_2124 v0
+d_withdrawals_2126 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Enact.d_withdrawals_1206
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.LState
-d_LState_3786 a0 a1 = ()
+d_LState_3788 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch._.LState.certState
-d_certState_3818 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+d_certState_3820 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Certs.T_CertState_1618
-d_certState_3818 v0
+d_certState_3820 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2732
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_certState_2734
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.LState.govSt
-d_govSt_3820 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
+d_govSt_3822 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_govSt_3820 v0
+d_govSt_3822 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2730 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_govSt_2732 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.LState.utxoSt
-d_utxoSt_3822 ::
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514
-d_utxoSt_3822 v0
+d_utxoSt_3824 ::
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516
+d_utxoSt_3824 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2728
+      MAlonzo.Code.Ledger.Conway.Conformance.Ledger.d_utxoSt_2730
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RatifyState
-d_RatifyState_3860 a0 a1 = ()
+d_RatifyState_3862 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch._.RatifyState.delay
-d_delay_3996 ::
+d_delay_3998 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902 ->
   Bool
-d_delay_3996 v0
+d_delay_3998 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.d_delay_1914
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RatifyState.es
-d_es_3998 ::
+d_es_4000 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186
-d_es_3998 v0
+d_es_4000 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.d_es_1910 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RatifyState.removed
-d_removed_4000 ::
+d_removed_4002 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_removed_4000 v0
+d_removed_4002 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.d_removed_1912
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.BlocksMade
-d_BlocksMade_4458 ::
+d_BlocksMade_4460 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   ()
-d_BlocksMade_4458 = erased
+d_BlocksMade_4460 = erased
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate
-d_RewardUpdate_4476 a0 a1 = ()
+d_RewardUpdate_4478 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch._.Snapshots
-d_Snapshots_4488 a0 a1 = ()
+d_Snapshots_4490 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.flowConservation
-d_flowConservation_4528 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_flowConservation_4530 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_flowConservation_4528 = erased
+d_flowConservation_4530 = erased
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.rs
-d_rs_4530 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_rs_4532 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_rs_4530 v0
+d_rs_4532 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_rs_3044 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_rs_3046 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.Δf
-d_Δf_4532 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_Δf_4534 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   Integer
-d_Δf_4532 v0
+d_Δf_4534 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δf_3042 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δf_3044 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.Δf-nonpositive
-d_Δf'45'nonpositive_4534 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_Δf'45'nonpositive_4536 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   MAlonzo.Code.Data.Integer.Base.T__'8804'__48
-d_Δf'45'nonpositive_4534 v0
+d_Δf'45'nonpositive_4536 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δf'45'nonpositive_3052
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δf'45'nonpositive_3054
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.Δr
-d_Δr_4536 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_Δr_4538 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   Integer
-d_Δr_4536 v0
+d_Δr_4538 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δr_3040 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δr_3042 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.Δt
-d_Δt_4538 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_Δt_4540 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   Integer
-d_Δt_4538 v0
+d_Δt_4540 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δt_3038 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δt_3040 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.RewardUpdate.Δt-nonnegative
-d_Δt'45'nonnegative_4540 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020 ->
+d_Δt'45'nonnegative_4542 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022 ->
   MAlonzo.Code.Data.Integer.Base.T__'8804'__48
-d_Δt'45'nonnegative_4540 v0
+d_Δt'45'nonnegative_4542 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δt'45'nonnegative_3050
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_Δt'45'nonnegative_3052
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.Snapshots.feeSS
-d_feeSS_4552 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114 ->
+d_feeSS_4554 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
   Integer
-d_feeSS_4552 v0
+d_feeSS_4554 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_feeSS_3130
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_feeSS_3132
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.Snapshots.go
-d_go_4554 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3056
-d_go_4554 v0
+d_go_4556 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3058
+d_go_4556 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_go_3128 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_go_3130 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.Snapshots.mark
-d_mark_4556 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3056
-d_mark_4556 v0
+d_mark_4558 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3058
+d_mark_4558 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_mark_3124
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_mark_3126
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.Snapshots.set
-d_set_4558 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3056
-d_set_4558 v0
+d_set_4560 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3058
+d_set_4560 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_set_3126
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_set_3128
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.EpochState
-d_EpochState_4568 a0 a1 = ()
+d_EpochState_4570 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState
-d_NewEpochState_4650 a0 a1 = ()
+d_NewEpochState_4652 a0 a1 = ()
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.EpochState.acnt
-d_acnt_4706 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3298 ->
+d_acnt_4708 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3300 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190
-d_acnt_4706 v0
+d_acnt_4708 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_acnt_3310 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_acnt_3312 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.EpochState.es
-d_es_4708 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3298 ->
+d_es_4710 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3300 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186
-d_es_4708 v0
+d_es_4710 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_es_3316 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_es_3318 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.EpochState.fut
-d_fut_4710 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3298 ->
+d_fut_4712 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3300 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902
-d_fut_4710 v0
+d_fut_4712 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_fut_3318 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_fut_3320 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.EpochState.ls
-d_ls_4712 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3298 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2976
-d_ls_4712 v0
+d_ls_4714 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3300 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978
+d_ls_4714 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.EpochState.ss
-d_ss_4714 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3298 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114
-d_ss_4714 v0
+d_ss_4716 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3300 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116
+d_ss_4716 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ss_3312 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ss_3314 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState.bcur
-d_bcur_4750 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3370 ->
+d_bcur_4752 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3372 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_bcur_4750 v0
+d_bcur_4752 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bcur_3388 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bcur_3390 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState.bprev
-d_bprev_4752 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3370 ->
+d_bprev_4754 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3372 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_bprev_4752 v0
+d_bprev_4754 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3386
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3388
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState.epochState
-d_epochState_4754 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3370 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3298
-d_epochState_4754 v0
+d_epochState_4756 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3372 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_EpochState_3300
+d_epochState_4756 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3390
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3392
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState.lastEpoch
-d_lastEpoch_4756 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3370 ->
+d_lastEpoch_4758 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3372 ->
   AgdaAny
-d_lastEpoch_4756 v0
+d_lastEpoch_4758 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_lastEpoch_3384
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_lastEpoch_3386
       (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState.pd
-d_pd_4758 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3370 ->
+d_pd_4760 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3372 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pd_4758 v0
+d_pd_4760 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_pd_3394 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_pd_3396 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochSpec.NewEpochState.ru
-d_ru_4760 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3370 ->
+d_ru_4762 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Epoch.T_NewEpochState_3372 ->
   Maybe
-    MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020
-d_ru_4760 v0
+    MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022
+d_ru_4762 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ru_3392 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ru_3394 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochState
-d_EpochState_4816 a0 a1 = ()
-data T_EpochState_4816
-  = C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838 MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190
-                                                       MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114
-                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720
+d_EpochState_4818 a0 a1 = ()
+data T_EpochState_4818
+  = C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840 MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190
+                                                       MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116
+                                                       MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722
                                                        MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186
                                                        MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902
 -- Ledger.Conway.Conformance.Epoch.EpochState.acnt
-d_acnt_4828 ::
-  T_EpochState_4816 ->
+d_acnt_4830 ::
+  T_EpochState_4818 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190
-d_acnt_4828 v0
+d_acnt_4830 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838 v1 v2 v3 v4 v5
+      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840 v1 v2 v3 v4 v5
         -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.EpochState.ss
-d_ss_4830 ::
-  T_EpochState_4816 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114
-d_ss_4830 v0
+d_ss_4832 ::
+  T_EpochState_4818 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116
+d_ss_4832 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838 v1 v2 v3 v4 v5
+      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840 v1 v2 v3 v4 v5
         -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.EpochState.ls
-d_ls_4832 ::
-  T_EpochState_4816 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720
-d_ls_4832 v0
+d_ls_4834 ::
+  T_EpochState_4818 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722
+d_ls_4834 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838 v1 v2 v3 v4 v5
+      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840 v1 v2 v3 v4 v5
         -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.EpochState.es
-d_es_4834 ::
-  T_EpochState_4816 ->
+d_es_4836 ::
+  T_EpochState_4818 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186
-d_es_4834 v0
+d_es_4836 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838 v1 v2 v3 v4 v5
+      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840 v1 v2 v3 v4 v5
         -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.EpochState.fut
-d_fut_4836 ::
-  T_EpochState_4816 ->
+d_fut_4838 ::
+  T_EpochState_4818 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902
-d_fut_4836 v0
+d_fut_4838 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838 v1 v2 v3 v4 v5
+      C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840 v1 v2 v3 v4 v5
         -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.NewEpochState
-d_NewEpochState_4840 a0 a1 = ()
-data T_NewEpochState_4840
-  = C_constructor_4866 AgdaAny MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-                       MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 T_EpochState_4816
+d_NewEpochState_4842 a0 a1 = ()
+data T_NewEpochState_4842
+  = C_constructor_4868 AgdaAny MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+                       MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 T_EpochState_4818
                        (Maybe
-                          MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020)
+                          MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022)
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 -- Ledger.Conway.Conformance.Epoch.NewEpochState.lastEpoch
-d_lastEpoch_4854 :: T_NewEpochState_4840 -> AgdaAny
-d_lastEpoch_4854 v0
+d_lastEpoch_4856 :: T_NewEpochState_4842 -> AgdaAny
+d_lastEpoch_4856 v0
   = case coe v0 of
-      C_constructor_4866 v1 v2 v3 v4 v5 v6 -> coe v1
+      C_constructor_4868 v1 v2 v3 v4 v5 v6 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.NewEpochState.bprev
-d_bprev_4856 ::
-  T_NewEpochState_4840 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_bprev_4856 v0
+d_bprev_4858 ::
+  T_NewEpochState_4842 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_bprev_4858 v0
   = case coe v0 of
-      C_constructor_4866 v1 v2 v3 v4 v5 v6 -> coe v2
+      C_constructor_4868 v1 v2 v3 v4 v5 v6 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.NewEpochState.bcur
-d_bcur_4858 ::
-  T_NewEpochState_4840 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_bcur_4858 v0
+d_bcur_4860 ::
+  T_NewEpochState_4842 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_bcur_4860 v0
   = case coe v0 of
-      C_constructor_4866 v1 v2 v3 v4 v5 v6 -> coe v3
+      C_constructor_4868 v1 v2 v3 v4 v5 v6 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.NewEpochState.epochState
-d_epochState_4860 :: T_NewEpochState_4840 -> T_EpochState_4816
-d_epochState_4860 v0
+d_epochState_4862 :: T_NewEpochState_4842 -> T_EpochState_4818
+d_epochState_4862 v0
   = case coe v0 of
-      C_constructor_4866 v1 v2 v3 v4 v5 v6 -> coe v4
+      C_constructor_4868 v1 v2 v3 v4 v5 v6 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.NewEpochState.ru
-d_ru_4862 ::
-  T_NewEpochState_4840 ->
+d_ru_4864 ::
+  T_NewEpochState_4842 ->
   Maybe
-    MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020
-d_ru_4862 v0
+    MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022
+d_ru_4864 v0
   = case coe v0 of
-      C_constructor_4866 v1 v2 v3 v4 v5 v6 -> coe v5
+      C_constructor_4868 v1 v2 v3 v4 v5 v6 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.NewEpochState.pd
-d_pd_4864 ::
-  T_NewEpochState_4840 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pd_4864 v0
+d_pd_4866 ::
+  T_NewEpochState_4842 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_pd_4866 v0
   = case coe v0 of
-      C_constructor_4866 v1 v2 v3 v4 v5 v6 -> coe v6
+      C_constructor_4868 v1 v2 v3 v4 v5 v6 -> coe v6
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Conformance.Epoch.HasCast-EpochState
-d_HasCast'45'EpochState_4868 ::
+d_HasCast'45'EpochState_4870 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'EpochState_4868 ~v0 ~v1
-  = du_HasCast'45'EpochState_4868
-du_HasCast'45'EpochState_4868 ::
+d_HasCast'45'EpochState_4870 ~v0 ~v1
+  = du_HasCast'45'EpochState_4870
+du_HasCast'45'EpochState_4870 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'EpochState_4868
+du_HasCast'45'EpochState_4870
   = coe
       MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.C_constructor_30
       (coe
@@ -475,7 +475,7 @@ du_HasCast'45'EpochState_4868
                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                            (coe
                               (MAlonzo.RTE.QName
-                                 (4816 :: Integer) (11290226015743492707 :: Integer)
+                                 (4818 :: Integer) (11290226015743492707 :: Integer)
                                  "Ledger.Conway.Conformance.Epoch.EpochState"
                                  (MAlonzo.RTE.Fixity MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))
@@ -508,7 +508,7 @@ du_HasCast'45'EpochState_4868
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (4816 :: Integer) (11290226015743492707 :: Integer)
+                                    (4818 :: Integer) (11290226015743492707 :: Integer)
                                     "Ledger.Conway.Conformance.Epoch.EpochState"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -520,7 +520,7 @@ du_HasCast'45'EpochState_4868
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (4488 :: Integer) (11290226015743492707 :: Integer)
+                                    (4490 :: Integer) (11290226015743492707 :: Integer)
                                     "Ledger.Conway.Conformance.Epoch._.Snapshots"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -544,7 +544,7 @@ du_HasCast'45'EpochState_4868
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (4816 :: Integer) (11290226015743492707 :: Integer)
+                                       (4818 :: Integer) (11290226015743492707 :: Integer)
                                        "Ledger.Conway.Conformance.Epoch.EpochState"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -556,7 +556,7 @@ du_HasCast'45'EpochState_4868
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (3786 :: Integer) (11290226015743492707 :: Integer)
+                                       (3788 :: Integer) (11290226015743492707 :: Integer)
                                        "Ledger.Conway.Conformance.Epoch._.LState"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -581,7 +581,7 @@ du_HasCast'45'EpochState_4868
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (4816 :: Integer) (11290226015743492707 :: Integer)
+                                          (4818 :: Integer) (11290226015743492707 :: Integer)
                                           "Ledger.Conway.Conformance.Epoch.EpochState"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -593,7 +593,7 @@ du_HasCast'45'EpochState_4868
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (2066 :: Integer) (11290226015743492707 :: Integer)
+                                          (2068 :: Integer) (11290226015743492707 :: Integer)
                                           "Ledger.Conway.Conformance.Epoch._.EnactState"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -618,7 +618,7 @@ du_HasCast'45'EpochState_4868
                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                        (coe
                                           (MAlonzo.RTE.QName
-                                             (4816 :: Integer) (11290226015743492707 :: Integer)
+                                             (4818 :: Integer) (11290226015743492707 :: Integer)
                                              "Ledger.Conway.Conformance.Epoch.EpochState"
                                              (MAlonzo.RTE.Fixity
                                                 MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -630,23 +630,23 @@ du_HasCast'45'EpochState_4868
                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                        (coe
                                           (MAlonzo.RTE.QName
-                                             (3860 :: Integer) (11290226015743492707 :: Integer)
+                                             (3862 :: Integer) (11290226015743492707 :: Integer)
                                              "Ledger.Conway.Conformance.Epoch._.RatifyState"
                                              (MAlonzo.RTE.Fixity
                                                 MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                                        (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
-         (coe C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838))
+         (coe C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840))
 -- Ledger.Conway.Conformance.Epoch.HasCast-NewEpochState
-d_HasCast'45'NewEpochState_4870 ::
+d_HasCast'45'NewEpochState_4872 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'NewEpochState_4870 ~v0 ~v1
-  = du_HasCast'45'NewEpochState_4870
-du_HasCast'45'NewEpochState_4870 ::
+d_HasCast'45'NewEpochState_4872 ~v0 ~v1
+  = du_HasCast'45'NewEpochState_4872
+du_HasCast'45'NewEpochState_4872 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'NewEpochState_4870
+du_HasCast'45'NewEpochState_4872
   = coe
       MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.C_constructor_30
       (coe
@@ -672,7 +672,7 @@ du_HasCast'45'NewEpochState_4870
                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                            (coe
                               (MAlonzo.RTE.QName
-                                 (4840 :: Integer) (11290226015743492707 :: Integer)
+                                 (4842 :: Integer) (11290226015743492707 :: Integer)
                                  "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                  (MAlonzo.RTE.Fixity MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))
@@ -705,7 +705,7 @@ du_HasCast'45'NewEpochState_4870
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (4840 :: Integer) (11290226015743492707 :: Integer)
+                                    (4842 :: Integer) (11290226015743492707 :: Integer)
                                     "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -717,7 +717,7 @@ du_HasCast'45'NewEpochState_4870
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (4458 :: Integer) (11290226015743492707 :: Integer)
+                                    (4460 :: Integer) (11290226015743492707 :: Integer)
                                     "Ledger.Conway.Conformance.Epoch._.BlocksMade"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -741,7 +741,7 @@ du_HasCast'45'NewEpochState_4870
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (4840 :: Integer) (11290226015743492707 :: Integer)
+                                       (4842 :: Integer) (11290226015743492707 :: Integer)
                                        "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -753,7 +753,7 @@ du_HasCast'45'NewEpochState_4870
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (4458 :: Integer) (11290226015743492707 :: Integer)
+                                       (4460 :: Integer) (11290226015743492707 :: Integer)
                                        "Ledger.Conway.Conformance.Epoch._.BlocksMade"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -778,7 +778,7 @@ du_HasCast'45'NewEpochState_4870
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (4840 :: Integer) (11290226015743492707 :: Integer)
+                                          (4842 :: Integer) (11290226015743492707 :: Integer)
                                           "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -790,7 +790,7 @@ du_HasCast'45'NewEpochState_4870
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (4816 :: Integer) (11290226015743492707 :: Integer)
+                                          (4818 :: Integer) (11290226015743492707 :: Integer)
                                           "Ledger.Conway.Conformance.Epoch.EpochState"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -815,7 +815,7 @@ du_HasCast'45'NewEpochState_4870
                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                        (coe
                                           (MAlonzo.RTE.QName
-                                             (4840 :: Integer) (11290226015743492707 :: Integer)
+                                             (4842 :: Integer) (11290226015743492707 :: Integer)
                                              "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                              (MAlonzo.RTE.Fixity
                                                 MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -874,7 +874,7 @@ du_HasCast'45'NewEpochState_4870
                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                    (coe
                                                       (MAlonzo.RTE.QName
-                                                         (4476 :: Integer)
+                                                         (4478 :: Integer)
                                                          (11290226015743492707 :: Integer)
                                                          "Ledger.Conway.Conformance.Epoch._.RewardUpdate"
                                                          (MAlonzo.RTE.Fixity
@@ -905,7 +905,7 @@ du_HasCast'45'NewEpochState_4870
                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                           (coe
                                              (MAlonzo.RTE.QName
-                                                (4840 :: Integer) (11290226015743492707 :: Integer)
+                                                (4842 :: Integer) (11290226015743492707 :: Integer)
                                                 "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                                 (MAlonzo.RTE.Fixity
                                                    MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -976,16 +976,16 @@ du_HasCast'45'NewEpochState_4870
                                                 (coe
                                                    MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
                               (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16))))))))
-         (coe C_constructor_4866))
+         (coe C_constructor_4868))
 -- Ledger.Conway.Conformance.Epoch.EpochStateFromConf
-d_EpochStateFromConf_4872 ::
+d_EpochStateFromConf_4874 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_EpochStateFromConf_4872 ~v0 ~v1 = du_EpochStateFromConf_4872
-du_EpochStateFromConf_4872 ::
+d_EpochStateFromConf_4874 ~v0 ~v1 = du_EpochStateFromConf_4874
+du_EpochStateFromConf_4874 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_EpochStateFromConf_4872
+du_EpochStateFromConf_4874
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -1018,7 +1018,7 @@ du_EpochStateFromConf_4872
                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                       (coe
                                          (MAlonzo.RTE.QName
-                                            (3298 :: Integer) (4112555248803407823 :: Integer)
+                                            (3300 :: Integer) (4112555248803407823 :: Integer)
                                             "Ledger.Conway.Specification.Epoch.EpochState"
                                             (MAlonzo.RTE.Fixity
                                                MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1055,7 +1055,7 @@ du_EpochStateFromConf_4872
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (3298 :: Integer) (4112555248803407823 :: Integer)
+                                               (3300 :: Integer) (4112555248803407823 :: Integer)
                                                "Ledger.Conway.Specification.Epoch.EpochState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1067,7 +1067,7 @@ du_EpochStateFromConf_4872
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (3028 :: Integer) (4112555248803407823 :: Integer)
+                                               (3030 :: Integer) (4112555248803407823 :: Integer)
                                                "Ledger.Conway.Specification.Epoch._.Snapshots"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1093,7 +1093,7 @@ du_EpochStateFromConf_4872
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (3298 :: Integer) (4112555248803407823 :: Integer)
+                                                  (3300 :: Integer) (4112555248803407823 :: Integer)
                                                   "Ledger.Conway.Specification.Epoch.EpochState"
                                                   (MAlonzo.RTE.Fixity
                                                      MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1105,7 +1105,7 @@ du_EpochStateFromConf_4872
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (2736 :: Integer) (4112555248803407823 :: Integer)
+                                                  (2738 :: Integer) (4112555248803407823 :: Integer)
                                                   "Ledger.Conway.Specification.Epoch._.LState"
                                                   (MAlonzo.RTE.Fixity
                                                      MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1132,7 +1132,7 @@ du_EpochStateFromConf_4872
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (3298 :: Integer)
+                                                     (3300 :: Integer)
                                                      (4112555248803407823 :: Integer)
                                                      "Ledger.Conway.Specification.Epoch.EpochState"
                                                      (MAlonzo.RTE.Fixity
@@ -1146,7 +1146,7 @@ du_EpochStateFromConf_4872
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (2478 :: Integer)
+                                                     (2480 :: Integer)
                                                      (4112555248803407823 :: Integer)
                                                      "Ledger.Conway.Specification.Epoch._.EnactState"
                                                      (MAlonzo.RTE.Fixity
@@ -1176,7 +1176,7 @@ du_EpochStateFromConf_4872
                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                   (coe
                                                      (MAlonzo.RTE.QName
-                                                        (3298 :: Integer)
+                                                        (3300 :: Integer)
                                                         (4112555248803407823 :: Integer)
                                                         "Ledger.Conway.Specification.Epoch.EpochState"
                                                         (MAlonzo.RTE.Fixity
@@ -1191,7 +1191,7 @@ du_EpochStateFromConf_4872
                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                   (coe
                                                      (MAlonzo.RTE.QName
-                                                        (2848 :: Integer)
+                                                        (2850 :: Integer)
                                                         (4112555248803407823 :: Integer)
                                                         "Ledger.Conway.Specification.Epoch._.RatifyState"
                                                         (MAlonzo.RTE.Fixity
@@ -1201,68 +1201,68 @@ du_EpochStateFromConf_4872
                                                      MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                       (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_3320)))
+                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_3322)))
               (coe
                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                 (coe d_acnt_4828 (coe v1))
+                 (coe d_acnt_4830 (coe v1))
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                    (coe d_ss_4830 (coe v1))
+                    (coe d_ss_4832 (coe v1))
                     (coe
                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                        (coe
                           MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
                           (coe
-                             MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.du_LStateFromConf_4112)
-                          (coe d_ls_4832 (coe v1)))
+                             MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.du_LStateFromConf_4114)
+                          (coe d_ls_4834 (coe v1)))
                        (coe
                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                          (coe d_es_4834 (coe v1)) (coe d_fut_4836 (coe v1))))))))
+                          (coe d_es_4836 (coe v1)) (coe d_fut_4838 (coe v1))))))))
 -- Ledger.Conway.Conformance.Epoch._.acnt
-d_acnt_4878 ::
-  T_EpochState_4816 ->
+d_acnt_4880 ::
+  T_EpochState_4818 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190
-d_acnt_4878 v0 = coe d_acnt_4828 (coe v0)
+d_acnt_4880 v0 = coe d_acnt_4830 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.es
-d_es_4880 ::
-  T_EpochState_4816 ->
+d_es_4882 ::
+  T_EpochState_4818 ->
   MAlonzo.Code.Ledger.Conway.Specification.Enact.T_EnactState_1186
-d_es_4880 v0 = coe d_es_4834 (coe v0)
+d_es_4882 v0 = coe d_es_4836 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.fut
-d_fut_4882 ::
-  T_EpochState_4816 ->
+d_fut_4884 ::
+  T_EpochState_4818 ->
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyState_1902
-d_fut_4882 v0 = coe d_fut_4836 (coe v0)
+d_fut_4884 v0 = coe d_fut_4838 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.ls
-d_ls_4884 ::
-  T_EpochState_4816 ->
-  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2720
-d_ls_4884 v0 = coe d_ls_4832 (coe v0)
+d_ls_4886 ::
+  T_EpochState_4818 ->
+  MAlonzo.Code.Ledger.Conway.Conformance.Ledger.T_LState_2722
+d_ls_4886 v0 = coe d_ls_4834 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.ss
-d_ss_4886 ::
-  T_EpochState_4816 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3114
-d_ss_4886 v0 = coe d_ss_4830 (coe v0)
+d_ss_4888 ::
+  T_EpochState_4818 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116
+d_ss_4888 v0 = coe d_ss_4832 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.EpochStateToConf
-d_EpochStateToConf_4888 ::
+d_EpochStateToConf_4890 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_EpochStateToConf_4888 ~v0 ~v1 = du_EpochStateToConf_4888
-du_EpochStateToConf_4888 ::
+d_EpochStateToConf_4890 ~v0 ~v1 = du_EpochStateToConf_4890
+du_EpochStateToConf_4890 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_EpochStateToConf_4888
+du_EpochStateToConf_4890
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
          (\ v0 v1 ->
             coe
-              C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4838
+              C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4840
               (coe
-                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_acnt_3310
+                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_acnt_3312
                  (coe v1))
               (coe
-                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ss_3312 (coe v1))
+                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ss_3314 (coe v1))
               (coe
                  MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                  (coe
@@ -1291,7 +1291,7 @@ du_EpochStateToConf_4888
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (2720 :: Integer) (16262344046643431141 :: Integer)
+                                               (2722 :: Integer) (16262344046643431141 :: Integer)
                                                "Ledger.Conway.Conformance.Ledger.LState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1303,7 +1303,7 @@ du_EpochStateToConf_4888
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (2182 :: Integer) (16262344046643431141 :: Integer)
+                                               (2184 :: Integer) (16262344046643431141 :: Integer)
                                                "Ledger.Conway.Conformance.Ledger._.UTxOState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1329,7 +1329,7 @@ du_EpochStateToConf_4888
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (2720 :: Integer)
+                                                  (2722 :: Integer)
                                                   (16262344046643431141 :: Integer)
                                                   "Ledger.Conway.Conformance.Ledger.LState"
                                                   (MAlonzo.RTE.Fixity
@@ -1342,7 +1342,7 @@ du_EpochStateToConf_4888
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (2138 :: Integer)
+                                                  (2140 :: Integer)
                                                   (16262344046643431141 :: Integer)
                                                   "Ledger.Conway.Conformance.Ledger._.GovState"
                                                   (MAlonzo.RTE.Fixity
@@ -1370,7 +1370,7 @@ du_EpochStateToConf_4888
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (2720 :: Integer)
+                                                     (2722 :: Integer)
                                                      (16262344046643431141 :: Integer)
                                                      "Ledger.Conway.Conformance.Ledger.LState"
                                                      (MAlonzo.RTE.Fixity
@@ -1384,7 +1384,7 @@ du_EpochStateToConf_4888
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (2286 :: Integer)
+                                                     (2288 :: Integer)
                                                      (16262344046643431141 :: Integer)
                                                      "Ledger.Conway.Conformance.Ledger._.CertState"
                                                      (MAlonzo.RTE.Fixity
@@ -1394,19 +1394,19 @@ du_EpochStateToConf_4888
                                                   MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                    (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2734)))
+                          MAlonzo.Code.Ledger.Conway.Conformance.Ledger.C_'10214'_'44'_'44'_'10215''737'_2736)))
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2984
+                       MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2986
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314 (coe v1)))
+                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316 (coe v1)))
                     (coe
                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2986
+                          MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2988
                           (coe
-                             MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314 (coe v1)))
+                             MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316 (coe v1)))
                        (coe
                           MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                           (coe
@@ -2085,9 +2085,9 @@ du_EpochStateToConf_4888
                                       (coe
                                          MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
                                          (coe
-                                            MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
+                                            MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                               MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                (coe v1)))))
                                    (coe
                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -2096,9 +2096,9 @@ du_EpochStateToConf_4888
                                          (coe
                                             MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
+                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                   (coe v1)))))
                                       (coe
                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -2107,25 +2107,25 @@ du_EpochStateToConf_4888
                                             (coe
                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.d_dState_1474
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                                     MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                      (coe v1)))))
                                          (coe
                                             MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certDeposits_4220
+                                               MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certDeposits_4222
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                   (coe v1))))))))
                              (coe
                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                 (coe
                                    MAlonzo.Code.Ledger.Conway.Specification.Certs.d_pState_1476
                                    (coe
-                                      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
+                                      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
                                       (coe
-                                         MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                         MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                          (coe v1))))
                                 (coe
                                    MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
@@ -3273,9 +3273,9 @@ du_EpochStateToConf_4888
                                          (coe
                                             MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
+                                               MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                   (coe v1)))))
                                       (coe
                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
@@ -3284,32 +3284,32 @@ du_EpochStateToConf_4888
                                             (coe
                                                MAlonzo.Code.Ledger.Conway.Specification.Certs.d_gState_1478
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                                     MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                      (coe v1)))))
                                          (coe
                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certDeposits_4220
+                                               MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Deposits.du_certDeposits_4222
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3314
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ls_3316
                                                   (coe v1)))))))))))))
               (coe
-                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_es_3316 (coe v1))
+                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_es_3318 (coe v1))
               (coe
-                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_fut_3318
+                 MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_fut_3320
                  (coe v1))))
 -- Ledger.Conway.Conformance.Epoch.NewEpochStateFromConf
-d_NewEpochStateFromConf_4906 ::
+d_NewEpochStateFromConf_4908 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_NewEpochStateFromConf_4906 ~v0 ~v1
-  = du_NewEpochStateFromConf_4906
-du_NewEpochStateFromConf_4906 ::
+d_NewEpochStateFromConf_4908 ~v0 ~v1
+  = du_NewEpochStateFromConf_4908
+du_NewEpochStateFromConf_4908 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_NewEpochStateFromConf_4906
+du_NewEpochStateFromConf_4908
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -3342,7 +3342,7 @@ du_NewEpochStateFromConf_4906
                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                       (coe
                                          (MAlonzo.RTE.QName
-                                            (3370 :: Integer) (4112555248803407823 :: Integer)
+                                            (3372 :: Integer) (4112555248803407823 :: Integer)
                                             "Ledger.Conway.Specification.Epoch.NewEpochState"
                                             (MAlonzo.RTE.Fixity
                                                MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3379,7 +3379,7 @@ du_NewEpochStateFromConf_4906
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (3370 :: Integer) (4112555248803407823 :: Integer)
+                                               (3372 :: Integer) (4112555248803407823 :: Integer)
                                                "Ledger.Conway.Specification.Epoch.NewEpochState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3391,7 +3391,7 @@ du_NewEpochStateFromConf_4906
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (3000 :: Integer) (4112555248803407823 :: Integer)
+                                               (3002 :: Integer) (4112555248803407823 :: Integer)
                                                "Ledger.Conway.Specification.Epoch._.BlocksMade"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3417,7 +3417,7 @@ du_NewEpochStateFromConf_4906
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (3370 :: Integer) (4112555248803407823 :: Integer)
+                                                  (3372 :: Integer) (4112555248803407823 :: Integer)
                                                   "Ledger.Conway.Specification.Epoch.NewEpochState"
                                                   (MAlonzo.RTE.Fixity
                                                      MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3429,7 +3429,7 @@ du_NewEpochStateFromConf_4906
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (3000 :: Integer) (4112555248803407823 :: Integer)
+                                                  (3002 :: Integer) (4112555248803407823 :: Integer)
                                                   "Ledger.Conway.Specification.Epoch._.BlocksMade"
                                                   (MAlonzo.RTE.Fixity
                                                      MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3456,7 +3456,7 @@ du_NewEpochStateFromConf_4906
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (3370 :: Integer)
+                                                     (3372 :: Integer)
                                                      (4112555248803407823 :: Integer)
                                                      "Ledger.Conway.Specification.Epoch.NewEpochState"
                                                      (MAlonzo.RTE.Fixity
@@ -3470,7 +3470,7 @@ du_NewEpochStateFromConf_4906
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (3298 :: Integer)
+                                                     (3300 :: Integer)
                                                      (4112555248803407823 :: Integer)
                                                      "Ledger.Conway.Specification.Epoch.EpochState"
                                                      (MAlonzo.RTE.Fixity
@@ -3500,7 +3500,7 @@ du_NewEpochStateFromConf_4906
                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                   (coe
                                                      (MAlonzo.RTE.QName
-                                                        (3370 :: Integer)
+                                                        (3372 :: Integer)
                                                         (4112555248803407823 :: Integer)
                                                         "Ledger.Conway.Specification.Epoch.NewEpochState"
                                                         (MAlonzo.RTE.Fixity
@@ -3565,7 +3565,7 @@ du_NewEpochStateFromConf_4906
                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                               (coe
                                                                  (MAlonzo.RTE.QName
-                                                                    (3018 :: Integer)
+                                                                    (3020 :: Integer)
                                                                     (4112555248803407823 :: Integer)
                                                                     "Ledger.Conway.Specification.Epoch._.RewardUpdate"
                                                                     (MAlonzo.RTE.Fixity
@@ -3597,7 +3597,7 @@ du_NewEpochStateFromConf_4906
                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                      (coe
                                                         (MAlonzo.RTE.QName
-                                                           (3370 :: Integer)
+                                                           (3372 :: Integer)
                                                            (4112555248803407823 :: Integer)
                                                            "Ledger.Conway.Specification.Epoch.NewEpochState"
                                                            (MAlonzo.RTE.Fixity
@@ -3612,7 +3612,7 @@ du_NewEpochStateFromConf_4906
                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                      (coe
                                                         (MAlonzo.RTE.QName
-                                                           (3368 :: Integer)
+                                                           (3370 :: Integer)
                                                            (4112555248803407823 :: Integer)
                                                            "Ledger.Conway.Specification.Epoch.PoolDelegatedStake"
                                                            (MAlonzo.RTE.Fixity
@@ -3622,57 +3622,57 @@ du_NewEpochStateFromConf_4906
                                                         MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                          (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16))))))))
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.C_constructor_3396)))
+                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.C_constructor_3398)))
               (coe
                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                 (coe d_lastEpoch_4854 (coe v1))
+                 (coe d_lastEpoch_4856 (coe v1))
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                    (coe d_bprev_4856 (coe v1))
+                    (coe d_bprev_4858 (coe v1))
                     (coe
                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                       (coe d_bcur_4858 (coe v1))
+                       (coe d_bcur_4860 (coe v1))
                        (coe
                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                           (coe
                              MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                             (coe du_EpochStateFromConf_4872) (coe d_epochState_4860 (coe v1)))
+                             (coe du_EpochStateFromConf_4874) (coe d_epochState_4862 (coe v1)))
                           (coe
                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                             (coe d_ru_4862 (coe v1)) (coe d_pd_4864 (coe v1)))))))))
+                             (coe d_ru_4864 (coe v1)) (coe d_pd_4866 (coe v1)))))))))
 -- Ledger.Conway.Conformance.Epoch._.bcur
-d_bcur_4912 ::
-  T_NewEpochState_4840 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_bcur_4912 v0 = coe d_bcur_4858 (coe v0)
+d_bcur_4914 ::
+  T_NewEpochState_4842 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_bcur_4914 v0 = coe d_bcur_4860 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.bprev
-d_bprev_4914 ::
-  T_NewEpochState_4840 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_bprev_4914 v0 = coe d_bprev_4856 (coe v0)
+d_bprev_4916 ::
+  T_NewEpochState_4842 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_bprev_4916 v0 = coe d_bprev_4858 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.epochState
-d_epochState_4916 :: T_NewEpochState_4840 -> T_EpochState_4816
-d_epochState_4916 v0 = coe d_epochState_4860 (coe v0)
+d_epochState_4918 :: T_NewEpochState_4842 -> T_EpochState_4818
+d_epochState_4918 v0 = coe d_epochState_4862 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.lastEpoch
-d_lastEpoch_4918 :: T_NewEpochState_4840 -> AgdaAny
-d_lastEpoch_4918 v0 = coe d_lastEpoch_4854 (coe v0)
+d_lastEpoch_4920 :: T_NewEpochState_4842 -> AgdaAny
+d_lastEpoch_4920 v0 = coe d_lastEpoch_4856 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.pd
-d_pd_4920 ::
-  T_NewEpochState_4840 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pd_4920 v0 = coe d_pd_4864 (coe v0)
+d_pd_4922 ::
+  T_NewEpochState_4842 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_pd_4922 v0 = coe d_pd_4866 (coe v0)
 -- Ledger.Conway.Conformance.Epoch._.ru
-d_ru_4922 ::
-  T_NewEpochState_4840 ->
+d_ru_4924 ::
+  T_NewEpochState_4842 ->
   Maybe
-    MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3020
-d_ru_4922 v0 = coe d_ru_4862 (coe v0)
+    MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_RewardUpdate_3022
+d_ru_4924 v0 = coe d_ru_4864 (coe v0)
 -- Ledger.Conway.Conformance.Epoch.NewEpochStateToConf
-d_NewEpochStateToConf_4924 ::
+d_NewEpochStateToConf_4926 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-d_NewEpochStateToConf_4924 ~v0 ~v1 = du_NewEpochStateToConf_4924
-du_NewEpochStateToConf_4924 ::
+d_NewEpochStateToConf_4926 ~v0 ~v1 = du_NewEpochStateToConf_4926
+du_NewEpochStateToConf_4926 ::
   MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.T__'8866'_'11078''8305'__16
-du_NewEpochStateToConf_4924
+du_NewEpochStateToConf_4926
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.C_constructor_36
       (coe
@@ -3705,7 +3705,7 @@ du_NewEpochStateToConf_4924
                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                       (coe
                                          (MAlonzo.RTE.QName
-                                            (4840 :: Integer) (11290226015743492707 :: Integer)
+                                            (4842 :: Integer) (11290226015743492707 :: Integer)
                                             "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                             (MAlonzo.RTE.Fixity
                                                MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3742,7 +3742,7 @@ du_NewEpochStateToConf_4924
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (4840 :: Integer) (11290226015743492707 :: Integer)
+                                               (4842 :: Integer) (11290226015743492707 :: Integer)
                                                "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3754,7 +3754,7 @@ du_NewEpochStateToConf_4924
                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                          (coe
                                             (MAlonzo.RTE.QName
-                                               (4458 :: Integer) (11290226015743492707 :: Integer)
+                                               (4460 :: Integer) (11290226015743492707 :: Integer)
                                                "Ledger.Conway.Conformance.Epoch._.BlocksMade"
                                                (MAlonzo.RTE.Fixity
                                                   MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -3780,7 +3780,7 @@ du_NewEpochStateToConf_4924
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (4840 :: Integer)
+                                                  (4842 :: Integer)
                                                   (11290226015743492707 :: Integer)
                                                   "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                                   (MAlonzo.RTE.Fixity
@@ -3793,7 +3793,7 @@ du_NewEpochStateToConf_4924
                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                             (coe
                                                (MAlonzo.RTE.QName
-                                                  (4458 :: Integer)
+                                                  (4460 :: Integer)
                                                   (11290226015743492707 :: Integer)
                                                   "Ledger.Conway.Conformance.Epoch._.BlocksMade"
                                                   (MAlonzo.RTE.Fixity
@@ -3821,7 +3821,7 @@ du_NewEpochStateToConf_4924
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (4840 :: Integer)
+                                                     (4842 :: Integer)
                                                      (11290226015743492707 :: Integer)
                                                      "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                                      (MAlonzo.RTE.Fixity
@@ -3835,7 +3835,7 @@ du_NewEpochStateToConf_4924
                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                (coe
                                                   (MAlonzo.RTE.QName
-                                                     (4816 :: Integer)
+                                                     (4818 :: Integer)
                                                      (11290226015743492707 :: Integer)
                                                      "Ledger.Conway.Conformance.Epoch.EpochState"
                                                      (MAlonzo.RTE.Fixity
@@ -3865,7 +3865,7 @@ du_NewEpochStateToConf_4924
                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                   (coe
                                                      (MAlonzo.RTE.QName
-                                                        (4840 :: Integer)
+                                                        (4842 :: Integer)
                                                         (11290226015743492707 :: Integer)
                                                         "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                                         (MAlonzo.RTE.Fixity
@@ -3930,7 +3930,7 @@ du_NewEpochStateToConf_4924
                                                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                               (coe
                                                                  (MAlonzo.RTE.QName
-                                                                    (4476 :: Integer)
+                                                                    (4478 :: Integer)
                                                                     (11290226015743492707 ::
                                                                        Integer)
                                                                     "Ledger.Conway.Conformance.Epoch._.RewardUpdate"
@@ -3963,7 +3963,7 @@ du_NewEpochStateToConf_4924
                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                      (coe
                                                         (MAlonzo.RTE.QName
-                                                           (4840 :: Integer)
+                                                           (4842 :: Integer)
                                                            (11290226015743492707 :: Integer)
                                                            "Ledger.Conway.Conformance.Epoch.NewEpochState"
                                                            (MAlonzo.RTE.Fixity
@@ -4042,34 +4042,34 @@ du_NewEpochStateToConf_4924
                                                            (coe
                                                               MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
                                          (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16))))))))
-                    (coe C_constructor_4866)))
+                    (coe C_constructor_4868)))
               (coe
                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                  (coe
-                    MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_lastEpoch_3384
+                    MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_lastEpoch_3386
                     (coe v1))
                  (coe
                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                     (coe
-                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bcur_3388
+                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bcur_3390
                        (coe v1))
                     (coe
                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                        (coe
-                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3386
+                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3388
                           (coe v1))
                        (coe
                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                           (coe
                              MAlonzo.Code.Ledger.Conway.Conformance.Equivalence.Convert.du_conv_86
-                             (coe du_EpochStateToConf_4888)
+                             (coe du_EpochStateToConf_4890)
                              (coe
-                                MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3390
+                                MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3392
                                 (coe v1)))
                           (coe
                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                              (coe
-                                MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ru_3392 (coe v1))
+                                MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ru_3394 (coe v1))
                              (coe
-                                MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_pd_3394
+                                MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_pd_3396
                                 (coe v1)))))))))

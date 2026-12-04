@@ -95,7 +95,7 @@ d_preoEpoch_476 ::
   MAlonzo.Code.Class.HasOrder.Core.T_HasPreorder_28
 d_preoEpoch_476 v0
   = let v1
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
               (coe v0) in
     coe
       (coe
@@ -458,7 +458,7 @@ d_hasParent'63'''_1018 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.d_hasParent'63'''_2266
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
          (coe v0))
 -- Ledger.Conway.Specification.Gov.Properties.Computational._.isRegistered
 d_isRegistered_1026 ::
@@ -623,7 +623,7 @@ d_expired'8263'_1476 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.d_expired'8263'_2542
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
          (coe v0))
 -- Ledger.Conway.Specification.Gov.Properties.Computational.lookupActionId
 d_lookupActionId_1600 ::
@@ -647,7 +647,7 @@ d_lookupActionId_1600 v0 v1 v2 v3 v4
                     MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
                     (coe
                        MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4 () erased () erased
-                       (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                       (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                           (coe v0))
                        MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
                     (coe v3) (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v5))))
@@ -662,7 +662,7 @@ d_lookupActionId_1600 v0 v1 v2 v3 v4
                              MAlonzo.Code.Class.Decidable.Instances.d_Dec'45''8868'_10))
                        (coe
                           MAlonzo.Code.Ledger.Conway.Specification.Ratify.d_threshold_1688
-                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
                              (coe v0))
                           v1 (coe MAlonzo.Code.Agda.Builtin.Maybe.C_nothing_18)
                           (MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_action_1152
@@ -675,7 +675,7 @@ d_lookupActionId_1600 v0 v1 v2 v3 v4
                        (coe
                           MAlonzo.Code.Ledger.Conway.Specification.Ratify.d_expired'8263'_2542
                           (coe
-                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
                              (coe v0))
                           (coe v4) (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v5))))
                     (coe
@@ -1114,7 +1114,7 @@ d_validHFAction'63'_1720 v0 v1 v2 v3
                                                        MAlonzo.Code.Relation.Nullary.Decidable.Core.du__'215''63'__84
                                                        (coe
                                                           MAlonzo.Code.Class.DecEq.Core.d__'8799'__16
-                                                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                              (coe v0))
                                                           (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                              (coe v18))
@@ -1148,7 +1148,7 @@ d_validHFAction'63'_1720 v0 v1 v2 v3
                                                                   MAlonzo.Code.Relation.Nullary.Decidable.Core.du__'215''63'__84
                                                                   (coe
                                                                      MAlonzo.Code.Class.DecEq.Core.d__'8799'__16
-                                                                     (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                                     (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                                         (coe v0))
                                                                      (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                                                         (coe
@@ -1314,13 +1314,13 @@ d_isRegistered'63'_1812 v0 v1 v2
                                         (coe
                                            MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                            (coe
-                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                               (coe v0))) in
                               coe
                                 (let v6
                                        = MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                            (coe
-                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                               (coe v0)) in
                                  coe
                                    (coe
@@ -1355,12 +1355,12 @@ d_isRegistered'63'_1812 v0 v1 v2
                                             (coe
                                                MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                (coe
-                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                   (coe v0))))
                                          (coe
                                             MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                (coe v0)))))
                                    (coe
                                       MAlonzo.Code.Ledger.Conway.Specification.Certs.d_ccHotKeys_1462
@@ -1390,13 +1390,13 @@ d_isRegistered'63'_1812 v0 v1 v2
                                      (coe
                                         MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                         (coe
-                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                            (coe v0))) in
                            coe
                              (let v6
                                     = MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                         (coe
-                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                            (coe v0)) in
                               coe
                                 (coe
@@ -1434,7 +1434,7 @@ d_isRegistered'63'_1812 v0 v1 v2
                              (coe
                                 MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                 (coe
-                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                    (coe v0)))))
                        (coe v4)
                        (coe
@@ -1533,7 +1533,7 @@ d_computeProof_1858 v0 v1 v2 v3
                                                                                                    (coe
                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Gov.d_addVote_2004
                                                                                                       (coe
-                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
                                                                                                          (coe
                                                                                                             v0))
                                                                                                       (coe
@@ -1630,7 +1630,7 @@ du_Dec'45'actionWellFormed_2058 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.d_actionWellFormed'63'_2508
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
          (coe v0))
 -- Ledger.Conway.Specification.Gov.Properties.Computational._.Go.GoProp.Dec-actionValid
 d_Dec'45'actionValid_2060 ::
@@ -1658,7 +1658,7 @@ du_Dec'45'actionValid_2060 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.d_actionValid'63'_2504
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
          (coe v0))
 -- Ledger.Conway.Specification.Gov.Properties.Computational._.Go.GoProp.H
 d_H_2062 ::
@@ -1725,7 +1725,7 @@ d_H_2062 v0 v1 v2 v3
                         (coe
                            MAlonzo.Code.Ledger.Conway.Specification.Gov.d_hasParent'63'''_2266
                            (coe
-                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
                               (coe v0))
                            (coe
                               MAlonzo.Code.Ledger.Conway.Specification.Gov.d_enactState_1898
@@ -1748,7 +1748,7 @@ d_H_2062 v0 v1 v2 v3
                               (coe
                                  MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Netw_332
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1380
+                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1384
                                     (coe v0)))
                               (coe
                                  MAlonzo.Code.Ledger.Core.Specification.Address.d_net_122
@@ -1758,7 +1758,7 @@ d_H_2062 v0 v1 v2 v3
                               (coe
                                  MAlonzo.Code.Ledger.Core.Specification.Epoch.d_NetworkId_352
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1380
+                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1384
                                     (coe v0)))))
                         (coe
                            MAlonzo.Code.Class.Decidable.Core.d_dec_16
@@ -1771,13 +1771,13 @@ d_H_2062 v0 v1 v2 v3
                                          (coe
                                             MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                (coe v0))) in
                                coe
                                  (let v5
                                         = MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                             (coe
-                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                (coe v0)) in
                                   coe
                                     (coe
@@ -1867,14 +1867,14 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                                     MAlonzo.Code.Class.HasOrder.Core.d_dec'45''60'_274
                                                                                                                                                                     (MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecPo'45'Slot_88
                                                                                                                                                                        (coe
-                                                                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1800
+                                                                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1804
                                                                                                                                                                           (coe
                                                                                                                                                                              v0)))
                                                                                                                                                                     (coe
                                                                                                                                                                        MAlonzo.Code.Function.Base.du__'45''10216'_'8739'_306
                                                                                                                                                                        (MAlonzo.Code.Ledger.Core.Specification.Epoch.d_firstSlot_94
                                                                                                                                                                           (coe
-                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1800
+                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1804
                                                                                                                                                                              (coe
                                                                                                                                                                                 v0)))
                                                                                                                                                                        (\ v42
@@ -1893,7 +1893,7 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                                           v43)
                                                                                                                                                                        (MAlonzo.Code.Ledger.Core.Specification.Epoch.d_firstSlot_94
                                                                                                                                                                           (coe
-                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1800
+                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1804
                                                                                                                                                                              (coe
                                                                                                                                                                                 v0)))
                                                                                                                                                                        (MAlonzo.Code.Ledger.Conway.Specification.Gov.d_epoch_1892
@@ -1919,14 +1919,14 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                                                           (coe
                                                                                                                                                                                              MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                                                                                                                                              (coe
-                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                                 (coe
                                                                                                                                                                                                    v0))) in
                                                                                                                                                                                 coe
                                                                                                                                                                                   (let v44
                                                                                                                                                                                          = MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                                                                                                                              (coe
-                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                                 (coe
                                                                                                                                                                                                    v0)) in
                                                                                                                                                                                    coe
@@ -1961,13 +1961,13 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                                                    (coe
                                                                                                                                                                                       MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v0))))
                                                                                                                                                                                 (coe
                                                                                                                                                                                    MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v0)))))
                                                                                                                                                                           (coe
@@ -1997,14 +1997,14 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                                                           (coe
                                                                                                                                                                                              MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                                                                                                                                              (coe
-                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                                 (coe
                                                                                                                                                                                                    v0))) in
                                                                                                                                                                                 coe
                                                                                                                                                                                   (let v44
                                                                                                                                                                                          = MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                                                                                                                              (coe
-                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                                 (coe
                                                                                                                                                                                                    v0)) in
                                                                                                                                                                                    coe
@@ -2033,13 +2033,13 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                                                            (coe
                                                                                                                                                                                               MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                                                                                                                                               (coe
-                                                                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     v0))))
                                                                                                                                                                                         (coe
                                                                                                                                                                                            MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                                                                                                                            (coe
-                                                                                                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                                                                                                                               (coe
                                                                                                                                                                                                  v0)))))
                                                                                                                                                                                   (coe
@@ -2090,7 +2090,7 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                                                              (coe
                                                                                                                                                                 v2)
                                                                                                                                                              (let v43
-                                                                                                                                                                    = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+                                                                                                                                                                    = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
                                                                                                                                                                         (coe
                                                                                                                                                                            v0) in
                                                                                                                                                               coe
@@ -2223,7 +2223,7 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                                          (coe
                                                                                                                             MAlonzo.Code.Ledger.Core.Specification.Epoch.d_suc'7497'_102
                                                                                                                             (coe
-                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1800
+                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_epochStructure_1804
                                                                                                                                (coe
                                                                                                                                   v0)))
                                                                                                                          (coe
@@ -2385,7 +2385,7 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                     (coe
                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Gov.d_hasParent'63'''_2266
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2678
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2682
                                                                                           (coe v0))
                                                                                        (coe
                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Gov.d_enactState_1898
@@ -2420,7 +2420,7 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                  (coe
                                                                                                     MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Netw_332
                                                                                                     (coe
-                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1380
+                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1384
                                                                                                        (coe
                                                                                                           v0)))
                                                                                                  (coe
@@ -2432,7 +2432,7 @@ d_computeProof_2064 v0 v1 v2 v3
                                                                                                  (coe
                                                                                                     MAlonzo.Code.Ledger.Core.Specification.Epoch.d_NetworkId_352
                                                                                                     (coe
-                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1380
+                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1384
                                                                                                        (coe
                                                                                                           v0))))
                                                                                               erased in

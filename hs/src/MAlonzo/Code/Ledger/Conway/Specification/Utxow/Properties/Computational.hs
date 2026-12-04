@@ -53,65 +53,65 @@ import qualified MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory
 import qualified MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError
 
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._._⊢_⇀⦇_,UTXOW⦈_
-d__'8866'_'8640''10631'_'44'UTXOW'10632'__2050 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'UTXOW'10632'__2052 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Dec-HasDataHash
-d_Dec'45'HasDataHash_2052 ::
+d_Dec'45'HasDataHash_2054 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-d_Dec'45'HasDataHash_2052 ~v0 ~v1 = du_Dec'45'HasDataHash_2052
-du_Dec'45'HasDataHash_2052 ::
+d_Dec'45'HasDataHash_2054 ~v0 ~v1 = du_Dec'45'HasDataHash_2054
+du_Dec'45'HasDataHash_2054 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-du_Dec'45'HasDataHash_2052
+du_Dec'45'HasDataHash_2054
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasDataHash_2708
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasDataHash_2710
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Dec-HasInlineDatum
-d_Dec'45'HasInlineDatum_2054 ::
+d_Dec'45'HasInlineDatum_2056 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-d_Dec'45'HasInlineDatum_2054 ~v0 ~v1
-  = du_Dec'45'HasInlineDatum_2054
-du_Dec'45'HasInlineDatum_2054 ::
+d_Dec'45'HasInlineDatum_2056 ~v0 ~v1
+  = du_Dec'45'HasInlineDatum_2056
+du_Dec'45'HasInlineDatum_2056 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
-du_Dec'45'HasInlineDatum_2054
+du_Dec'45'HasInlineDatum_2056
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasInlineDatum_2692
+      MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasInlineDatum_2694
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._._⊢_⇀⦇_,UTXO⦈_
-d__'8866'_'8640''10631'_'44'UTXO'10632'__2126 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'UTXO'10632'__2128 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Conway.Specification.Utxow.Properties.Computational.Computational-UTXOW
-d_Computational'45'UTXOW_2326 ::
+d_Computational'45'UTXOW_2328 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
-d_Computational'45'UTXOW_2326 v0 v1
+d_Computational'45'UTXOW_2328 v0 v1
   = coe
       MAlonzo.Code.Interface.ComputationalRelation.C_MkComputational_486
-      (d_computeProof_2402 (coe v0) (coe v1))
+      (d_computeProof_2404 (coe v0) (coe v1))
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Go.lift-step
-d_lift'45'step_2366 ::
+d_lift'45'step_2368 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXO'10632'__2568 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3004
-d_lift'45'step_2366 ~v0 ~v1 ~v2 ~v3 ~v4 v5 ~v6
-  = du_lift'45'step_2366 v5
-du_lift'45'step_2366 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXO'10632'__2570 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3006
+d_lift'45'step_2368 ~v0 ~v1 ~v2 ~v3 ~v4 v5 ~v6
+  = du_lift'45'step_2368 v5
+du_lift'45'step_2368 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXO'10632'__2568 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3004
-du_lift'45'step_2366 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXO'10632'__2570 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3006
+du_lift'45'step_2368 v0
   = case coe v0 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v1 v2
         -> case coe v2 of
@@ -137,7 +137,7 @@ du_lift'45'step_2366 v0
                                                                               -> coe
                                                                                    (\ v23 ->
                                                                                       coe
-                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxow.C_UTXOW'45'inductive_3114
+                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxow.C_UTXOW'45'inductive_3116
                                                                                         (coe
                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                            (coe v1)
@@ -199,15 +199,15 @@ du_lift'45'step_2366 v0
              _ -> MAlonzo.RTE.mazUnreachableError
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Go.computeProofH
-d_computeProofH_2394 ::
+d_computeProofH_2396 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProofH_2394 v0 v1 v2 v3 v4 v5
+d_computeProofH_2396 v0 v1 v2 v3 v4 v5
   = case coe v5 of
       MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v6 v7
         -> if coe v6
@@ -221,10 +221,10 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                            (coe
                               MAlonzo.Code.Class.Bifunctor.du_map'8322''8242'_56
                               (coe MAlonzo.Code.Class.Bifunctor.d_Bifunctor'45'Σ_76) (coe ())
-                              (coe ()) (coe ()) (\ v9 -> coe du_lift'45'step_2366 (coe v8)))
+                              (coe ()) (coe ()) (\ v9 -> coe du_lift'45'step_2368 (coe v8)))
                            (coe
                               MAlonzo.Code.Interface.ComputationalRelation.d_computeProof_346
-                              (MAlonzo.Code.Ledger.Conway.Specification.Utxo.Properties.Computational.d_Computational'45'UTXO_3106
+                              (MAlonzo.Code.Ledger.Conway.Specification.Utxo.Properties.Computational.d_Computational'45'UTXO_3108
                                  (coe v0) (coe v1))
                               v2 v3 v4)
                     _ -> MAlonzo.RTE.mazUnreachableError
@@ -245,23 +245,23 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                              MAlonzo.Code.Ledger.Core.Specification.Crypto.d_Dec'45'isSigned_120
                                              (MAlonzo.Code.Ledger.Core.Specification.Crypto.d_pkk_192
                                                 (coe
-                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                    (coe v0)))
                                              (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v8))
                                              (coe
-                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txidBytes_2674
+                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txidBytes_2678
                                                 v0
-                                                (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txId_3500
+                                                (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txId_3504
                                                    (coe
-                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                       (coe v4))))
                                              (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v8))))
                                      (coe
                                         MAlonzo.Code.Axiom.Set.Map.du__'738'_580
                                         (coe
-                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3642
+                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3646
                                            (coe
-                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                               (coe v4)))))
                                   erased in
                         coe
@@ -290,7 +290,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                           (coe
                                                              MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                 (coe v0)))
                                                           (coe
                                                              MAlonzo.Code.Interface.TypeClasses.Hashable.d_hash_18
@@ -298,7 +298,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_p1s_312
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                       (coe v0))))
                                                              v10)
                                                           (coe
@@ -313,19 +313,19 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                      MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                      (coe v11)))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                 (coe v0)
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                    (coe v3))
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                    (coe v4)))))
                                                        (coe
                                                           MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_Dec'45'validP1Script_126
                                                           (MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_p1s_312
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                 (coe v0)))
                                                           (coe
                                                              MAlonzo.Code.Axiom.Set.du_map_426
@@ -338,7 +338,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                          (coe v0)))))
                                                              (coe
                                                                 MAlonzo.Code.Class.IsSet.du_dom_588
@@ -349,13 +349,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                 (coe
                                                                    MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3642
+                                                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3646
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                      MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                       (coe v4)))))
-                                                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txVldt_3508
+                                                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txVldt_3512
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                 (coe v4)))
                                                           v10)))
                                                (coe
@@ -365,10 +365,10 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                   (coe
                                                      MAlonzo.Code.Ledger.Conway.Specification.Script.Base.du_toP1Script_424)
-                                                  (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txscripts_3786
+                                                  (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txscripts_3790
                                                      (coe v0) (coe v4)
                                                      (coe
-                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                         (coe v3)))))
                                             erased in
                                   coe
@@ -397,7 +397,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                     (coe
                                                                        MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                        (coe
-                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                           (coe v0))))
                                                                  (coe v12)
                                                                  (coe
@@ -411,7 +411,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                           (coe
                                                                              MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                                              (coe
-                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                 (coe v0)))))
                                                                     (coe
                                                                        MAlonzo.Code.Class.IsSet.du_dom_588
@@ -422,9 +422,9 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                        (coe
                                                                           MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                        (coe
-                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3642
+                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3646
                                                                           (coe
-                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                              (coe v4)))))))
                                                          (coe
                                                             MAlonzo.Code.Axiom.Set.du__'8746'__708
@@ -444,13 +444,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                        (coe v12)))
                                                                (coe
-                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                   (coe v0)
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                      (coe v3))
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                      (coe v4))))
                                                             (coe
                                                                MAlonzo.Code.Axiom.Set.du__'8746'__708
@@ -459,9 +459,9 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                   (coe
                                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                (coe
-                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_reqSignerHashes_3524
+                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_reqSignerHashes_3528
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                      (coe v4)))
                                                                (coe
                                                                   MAlonzo.Code.Axiom.Set.du_concatMap'738'_536
@@ -470,7 +470,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                      (coe
                                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                   (coe
-                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_poolOwners_2930)
+                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_poolOwners_2932)
                                                                   (coe
                                                                      MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                      (coe
@@ -478,9 +478,9 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                         (coe
                                                                            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                      (coe
-                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3502
+                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3506
                                                                         (coe
-                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                            (coe v4))))))))
                                                       erased in
                                             coe
@@ -509,7 +509,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                               (coe
                                                                                  MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                     (coe v0)))
                                                                               (coe v14)
                                                                               (coe
@@ -521,12 +521,12 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                     (coe
                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Script.Base.du_Hashable'45'Script_410
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                           (coe
                                                                                              v0))))
-                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scripts_3644
+                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scripts_3648
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                                        (coe v4))))))
                                                                       (coe
                                                                          MAlonzo.Code.Axiom.Set.du__'65340'__758
@@ -540,7 +540,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                             erased
                                                                             (MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                   (coe v0))))
                                                                          (coe
                                                                             MAlonzo.Code.Axiom.Set.du_mapPartial_604
@@ -554,13 +554,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
                                                                                     (coe v14)))
                                                                             (coe
-                                                                               MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                               MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                                (coe v0)
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                   (coe v3))
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                   (coe v4))))
                                                                          (coe
                                                                             MAlonzo.Code.Axiom.Set.du_map_426
@@ -571,12 +571,12 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                (coe
                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Script.Base.du_Hashable'45'Script_410
                                                                                   (coe
-                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                      (coe v0))))
-                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refScripts_3736
+                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refScripts_3740
                                                                                (coe v0) (coe v4)
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                   (coe v3))))))
                                                                    (coe
                                                                       MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
@@ -591,7 +591,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                               (coe
                                                                                  MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                     (coe v0)))
                                                                               (coe v14)
                                                                               (coe
@@ -606,7 +606,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                     erased
                                                                                     (MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1422
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1426
                                                                                           (coe
                                                                                              v0))))
                                                                                  (coe
@@ -622,13 +622,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                             (coe
                                                                                                v15)))
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                                        (coe v0)
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                           (coe v3))
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                           (coe
                                                                                              v4))))
                                                                                  (coe
@@ -640,14 +640,14 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                        (coe
                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Script.Base.du_Hashable'45'Script_410
                                                                                           (coe
-                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                              (coe
                                                                                                 v0))))
-                                                                                    (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refScripts_3736
+                                                                                    (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refScripts_3740
                                                                                        (coe v0)
                                                                                        (coe v4)
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                           (coe
                                                                                              v3)))))))
                                                                       (coe
@@ -659,11 +659,11 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                             (coe
                                                                                MAlonzo.Code.Ledger.Conway.Specification.Script.Base.du_Hashable'45'Script_410
                                                                                (coe
-                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                   (coe v0))))
-                                                                         (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scripts_3644
+                                                                         (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scripts_3648
                                                                             (coe
-                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                                (coe v4))))))
                                                                 erased in
                                                       coe
@@ -696,7 +696,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                               (coe
                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                  (coe
-                                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                     (coe
                                                                                                        v0))))))
                                                                                      (coe v16)
@@ -715,12 +715,12 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                     (coe
                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                        (coe
-                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                           (coe
                                                                                                              v0)))))))
-                                                                                        (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txdats_3646
+                                                                                        (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txdats_3650
                                                                                            (coe
-                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                                               (coe
                                                                                                  v4))))))
                                                                              (coe
@@ -734,10 +734,10 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                      (coe
                                                                                         MAlonzo.Code.Class.ToBool.du_ToBool'45'Maybe_100)
                                                                                      (coe
-                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2924
+                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2926
                                                                                         (coe v0)
                                                                                         (coe
-                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                            (coe v3))
                                                                                         (coe v4)
                                                                                         (coe v16))
@@ -748,7 +748,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                      (coe
                                                                                         (\ v17 ->
                                                                                            coe
-                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2908
+                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2910
                                                                                              (coe
                                                                                                 v16)))
                                                                                      (coe
@@ -779,19 +779,19 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                             erased
                                                                                             MAlonzo.Code.Agda.Primitive.d_lzero_20
                                                                                             erased
-                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                                                                (coe
                                                                                                   v0))
-                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                (coe
                                                                                                   v0))))
                                                                                       (coe
-                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                          (coe v3))
                                                                                       (coe
-                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3490
+                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3494
                                                                                          (coe
-                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                             (coe
                                                                                                v4)))))))
                                                                           erased in
@@ -825,7 +825,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                            (coe
-                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                               (coe
                                                                                                                  v0))))))
                                                                                                (coe
@@ -847,11 +847,11 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                           (coe
                                                                                                              MAlonzo.Code.Class.ToBool.du_ToBool'45'Maybe_100)
                                                                                                           (coe
-                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2924
+                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2926
                                                                                                              (coe
                                                                                                                 v0)
                                                                                                              (coe
-                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                 (coe
                                                                                                                    v3))
                                                                                                              (coe
@@ -865,7 +865,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                           (coe
                                                                                                              (\ v20 ->
                                                                                                                 coe
-                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2908
+                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2910
                                                                                                                   (coe
                                                                                                                      v19)))
                                                                                                           (coe
@@ -896,20 +896,20 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                  erased
                                                                                                                  MAlonzo.Code.Agda.Primitive.d_lzero_20
                                                                                                                  erased
-                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                                                                                     (coe
                                                                                                                        v0))
-                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                                     (coe
                                                                                                                        v0))))
                                                                                                            (coe
-                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                               (coe
                                                                                                                  v3))
                                                                                                            (coe
-                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3490
+                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3494
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                  (coe
                                                                                                                     v4))))))
                                                                                                   (coe
@@ -924,7 +924,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                            (coe
                                                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                         (coe
-                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2908)
+                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2910)
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                            (coe
@@ -932,9 +932,9 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                               (coe
                                                                                                                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                            (coe
-                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txOuts_3498
+                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txOuts_3502
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                  (coe
                                                                                                                     v4)))))
                                                                                                      (coe
@@ -943,7 +943,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                            (coe
                                                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                         (coe
-                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2908)
+                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToDataHash_2910)
                                                                                                         (coe
                                                                                                            MAlonzo.Code.Class.IsSet.du_range_590
                                                                                                            (coe
@@ -968,20 +968,20 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                     erased
                                                                                                                     MAlonzo.Code.Agda.Primitive.d_lzero_20
                                                                                                                     erased
-                                                                                                                    (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                                                                                    (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                                                                                        (coe
                                                                                                                           v0))
-                                                                                                                    (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                                                    (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                                        (coe
                                                                                                                           v0))))
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                  (coe
                                                                                                                     v3))
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refInputs_3492
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refInputs_3496
                                                                                                                  (coe
-                                                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                     (coe
                                                                                                                        v4))))))))))
                                                                                        (coe
@@ -999,12 +999,12 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                       (coe
                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                          (coe
-                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                             (coe
                                                                                                                v0)))))))
-                                                                                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txdats_3646
+                                                                                          (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txdats_3650
                                                                                              (coe
-                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                                                 (coe
                                                                                                    v4)))))
                                                                                     erased in
@@ -1038,7 +1038,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                ()
                                                                                                                erased
                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Tag_22
-                                                                                                               (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                                               (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                                   (coe
                                                                                                                      v0)))
                                                                                                             (coe
@@ -1054,11 +1054,11 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                     (coe
                                                                                                                        MAlonzo.Code.Class.ToBool.du_ToBool'45'Maybe_100)
                                                                                                                     (coe
-                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credentialToP2Script_2912
+                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credentialToP2Script_2914
                                                                                                                        (coe
                                                                                                                           v0)
                                                                                                                        (coe
-                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                           (coe
                                                                                                                              v3))
                                                                                                                        (coe
@@ -1073,13 +1073,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                           MAlonzo.Code.Agda.Builtin.Unit.C_tt_8))
                                                                                                                     (coe
                                                                                                                        (\ v22 ->
-                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.d_rdptr_2578
+                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.d_rdptr_2580
                                                                                                                             (coe
                                                                                                                                v0)
                                                                                                                             (coe
                                                                                                                                v1)
                                                                                                                             (coe
-                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                                (coe
                                                                                                                                   v4))
                                                                                                                             (coe
@@ -1091,15 +1091,15 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                           coe
                                                                                                                             MAlonzo.Code.Agda.Builtin.Maybe.C_nothing_18)))
                                                                                                                (coe
-                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                                                                   (coe
                                                                                                                      v0)
                                                                                                                   (coe
-                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                      (coe
                                                                                                                         v3))
                                                                                                                   (coe
-                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                      (coe
                                                                                                                         v4))))))
                                                                                                     (coe
@@ -1111,9 +1111,9 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                        (coe
                                                                                                           MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                                                        (coe
-                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txrdmrs_3648
+                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txrdmrs_3652
                                                                                                           (coe
-                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                                                              (coe
                                                                                                                 v4)))))
                                                                                                  (coe
@@ -1133,7 +1133,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                ()
                                                                                                                erased
                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Tag_22
-                                                                                                               (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                                               (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                                   (coe
                                                                                                                      v0)))
                                                                                                             (coe
@@ -1147,9 +1147,9 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                (coe
                                                                                                                   MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                                                                (coe
-                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txrdmrs_3648
+                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txrdmrs_3652
                                                                                                                   (coe
-                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3668
+                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3672
                                                                                                                      (coe
                                                                                                                         v4))))))
                                                                                                     (coe
@@ -1163,11 +1163,11 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                             (coe
                                                                                                                MAlonzo.Code.Class.ToBool.du_ToBool'45'Maybe_100)
                                                                                                             (coe
-                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credentialToP2Script_2912
+                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credentialToP2Script_2914
                                                                                                                (coe
                                                                                                                   v0)
                                                                                                                (coe
-                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                   (coe
                                                                                                                      v3))
                                                                                                                (coe
@@ -1182,13 +1182,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                   MAlonzo.Code.Agda.Builtin.Unit.C_tt_8))
                                                                                                             (coe
                                                                                                                (\ v21 ->
-                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.d_rdptr_2578
+                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.d_rdptr_2580
                                                                                                                     (coe
                                                                                                                        v0)
                                                                                                                     (coe
                                                                                                                        v1)
                                                                                                                     (coe
-                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                        (coe
                                                                                                                           v4))
                                                                                                                     (coe
@@ -1200,15 +1200,15 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                   coe
                                                                                                                     MAlonzo.Code.Agda.Builtin.Maybe.C_nothing_18)))
                                                                                                        (coe
-                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                                                           (coe
                                                                                                              v0)
                                                                                                           (coe
-                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                              (coe
                                                                                                                 v3))
                                                                                                           (coe
-                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                              (coe
                                                                                                                 v4))))))
                                                                                               erased in
@@ -1239,7 +1239,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                       (coe
                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                          (coe
-                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                             (coe
                                                                                                                                v0))))
                                                                                                                    (coe
@@ -1258,7 +1258,7 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                             (coe
                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                (coe
-                                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                   (coe
                                                                                                                                      v0)))))
                                                                                                                       (coe
@@ -1272,31 +1272,31 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                          (coe
                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.PParams.du_costmdls_430
                                                                                                                             (coe
-                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                (coe
                                                                                                                                   v0))
                                                                                                                             (coe
-                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2508
+                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_pparams_2510
                                                                                                                                (coe
                                                                                                                                   v2))))
                                                                                                                       (coe
-                                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_allowedLanguages_2864
+                                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_allowedLanguages_2866
                                                                                                                          (coe
                                                                                                                             v0)
                                                                                                                          (coe
                                                                                                                             v4)
                                                                                                                          (coe
-                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                             (coe
                                                                                                                                v3))))))
                                                                                                            (coe
-                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_languages_2854
+                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_languages_2856
                                                                                                               (coe
                                                                                                                  v0)
                                                                                                               (coe
                                                                                                                  v4)
                                                                                                               (coe
-                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                  (coe
                                                                                                                     v3))
                                                                                                               (coe
@@ -1312,15 +1312,15 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                          (coe
                                                                                                                             v22)))
                                                                                                                  (coe
-                                                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2838
+                                                                                                                    MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_credsNeeded_2840
                                                                                                                     (coe
                                                                                                                        v0)
                                                                                                                     (coe
-                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                        (coe
                                                                                                                           v3))
                                                                                                                     (coe
-                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                        (coe
                                                                                                                           v4))))))
                                                                                                         erased in
@@ -1355,14 +1355,14 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                            (coe
                                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                               (coe
-                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                                  (coe
                                                                                                                                                     v0))))
                                                                                                                                         (coe
                                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_language_282
                                                                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                               (coe
-                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                                  (coe
                                                                                                                                                     v0)))
                                                                                                                                            v25)
@@ -1371,19 +1371,19 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                            (coe
                                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                               (coe
-                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                                  (coe
                                                                                                                                                     v0)))))
                                                                                                                                      (coe
-                                                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasDataHash_2708
+                                                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasDataHash_2710
                                                                                                                                         (coe
                                                                                                                                            v24))))
                                                                                                                              (coe
-                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2924
+                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2926
                                                                                                                                 (coe
                                                                                                                                    v0)
                                                                                                                                 (coe
-                                                                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                                   MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                                    (coe
                                                                                                                                       v3))
                                                                                                                                 (coe
@@ -1414,20 +1414,20 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                  erased
                                                                                                                                  MAlonzo.Code.Agda.Primitive.d_lzero_20
                                                                                                                                  erased
-                                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                                                                                                     (coe
                                                                                                                                        v0))
-                                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                                                                 (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                                                     (coe
                                                                                                                                        v0))))
                                                                                                                            (coe
-                                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                               (coe
                                                                                                                                  v3))
                                                                                                                            (coe
-                                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3490
+                                                                                                                              MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3494
                                                                                                                               (coe
-                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                                  (coe
                                                                                                                                     v4))))))
                                                                                                                   erased in
@@ -1462,14 +1462,14 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                                      (coe
                                                                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                                         (coe
-                                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                                            (coe
                                                                                                                                                               v0))))
                                                                                                                                                   (coe
                                                                                                                                                      MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_language_282
                                                                                                                                                      (MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                                         (coe
-                                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                                            (coe
                                                                                                                                                               v0)))
                                                                                                                                                      v27)
@@ -1478,25 +1478,25 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                                      (coe
                                                                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.Script.Base.d_ps_334
                                                                                                                                                         (coe
-                                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2072
+                                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptStructure_2076
                                                                                                                                                            (coe
                                                                                                                                                               v0)))))
                                                                                                                                                (coe
                                                                                                                                                   MAlonzo.Code.Class.Decidable.Instances.du_Dec'45''8846'_16
                                                                                                                                                   (coe
-                                                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasDataHash_2708
+                                                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasDataHash_2710
                                                                                                                                                      (coe
                                                                                                                                                         v26))
                                                                                                                                                   (coe
-                                                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasInlineDatum_2692
+                                                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Utxow.du_Dec'45'HasInlineDatum_2694
                                                                                                                                                      (coe
                                                                                                                                                         v26)))))
                                                                                                                                        (coe
-                                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2924
+                                                                                                                                          MAlonzo.Code.Ledger.Conway.Specification.Script.Validation.du_txOutToP2Script_2926
                                                                                                                                           (coe
                                                                                                                                              v0)
                                                                                                                                           (coe
-                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                                              (coe
                                                                                                                                                 v3))
                                                                                                                                           (coe
@@ -1527,20 +1527,20 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                            erased
                                                                                                                                            MAlonzo.Code.Agda.Primitive.d_lzero_20
                                                                                                                                            erased
-                                                                                                                                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1364
+                                                                                                                                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'TxId_1368
                                                                                                                                               (coe
                                                                                                                                                  v0))
-                                                                                                                                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1362
+                                                                                                                                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_DecEq'45'Ix_1366
                                                                                                                                               (coe
                                                                                                                                                  v0))))
                                                                                                                                      (coe
-                                                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2524
+                                                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Utxo.d_utxo_2526
                                                                                                                                         (coe
                                                                                                                                            v3))
                                                                                                                                      (coe
-                                                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3490
+                                                                                                                                        MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3494
                                                                                                                                         (coe
-                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                                            (coe
                                                                                                                                               v4))))))
                                                                                                                             erased in
@@ -1563,13 +1563,13 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                             (coe
                                                                                                                                                MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'THash_26
                                                                                                                                                (coe
-                                                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_adHashingScheme_1366
+                                                                                                                                                  MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_adHashingScheme_1370
                                                                                                                                                   (coe
                                                                                                                                                      v0))))
                                                                                                                                          (coe
-                                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txADhash_3510
+                                                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txADhash_3514
                                                                                                                                             (coe
-                                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3666
+                                                                                                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3670
                                                                                                                                                (coe
                                                                                                                                                   v4)))
                                                                                                                                          (coe
@@ -1583,10 +1583,10 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                                                                                                                                                (coe
                                                                                                                                                   MAlonzo.Code.Ledger.Core.Specification.Crypto.d_T'45'Hashable_32
                                                                                                                                                   (coe
-                                                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_adHashingScheme_1366
+                                                                                                                                                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_adHashingScheme_1370
                                                                                                                                                      (coe
                                                                                                                                                         v0))))
-                                                                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txAD_3674
+                                                                                                                                            (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txAD_3678
                                                                                                                                                (coe
                                                                                                                                                   v4))))
                                                                                                                                       erased in
@@ -1616,43 +1616,43 @@ d_computeProofH_2394 v0 v1 v2 v3 v4 v5
                              _ -> MAlonzo.RTE.mazUnreachableError)))
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Go.computeProof
-d_computeProof_2402 ::
+d_computeProof_2404 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof_2402 v0 v1 v2 v3 v4
+d_computeProof_2404 v0 v1 v2 v3 v4
   = coe
-      d_computeProofH_2394 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
+      d_computeProofH_2396 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4)
       (coe
          MAlonzo.Code.Class.Decidable.Core.d_dec_16
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Utxow.d_UTXOW'45'inductive'45'premises_3148
+               MAlonzo.Code.Ledger.Conway.Specification.Utxow.d_UTXOW'45'inductive'45'premises_3150
                (coe v0) (coe v1) (coe v4) (coe v3) (coe v2))))
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Go.completenessH
-d_completenessH_2408 ::
+d_completenessH_2410 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3004 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3006 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_completenessH_2408 = erased
+d_completenessH_2410 = erased
 -- Ledger.Conway.Specification.Utxow.Properties.Computational._.Go.completeness
-d_completeness_2448 ::
+d_completeness_2450 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2520 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2498 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3654 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2514 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3004 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2522 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOEnv_2500 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3658 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxow.T__'8866'_'8640''10631'_'44'UTXOW'10632'__3006 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_completeness_2448 = erased
+d_completeness_2450 = erased
