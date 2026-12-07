@@ -3286,7 +3286,7 @@ du_Δt'45'nonneg_4510 v0 v1 v2 v3
                MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_treasuryCut_460
                (coe du_prevPp_4400 (coe v3)))))
       (coe
-         MAlonzo.Code.Ledger.Prelude.Numeric.UnitInterval.du_UnitInterval'45''42''45'0'8804'_176
+         MAlonzo.Code.Ledger.Prelude.Numeric.UnitInterval.du_UnitInterval'45''42''45'0'8804'_182
          (coe
             MAlonzo.Code.Data.Rational.Literals.d_fromℤ_6
             (coe du_rewardPot_4426 (coe v0) (coe v1) (coe v2) (coe v3)))
