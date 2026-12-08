@@ -84,7 +84,6 @@ module Implementation where
   Prices       = ⊤
 
   TxId            = ℕ
-  Ix              = ℕ
   AuxiliaryData   = ℕ
   DocHash         = ℕ
   tokenAlgebra    = Coin-TokenAlgebra
@@ -190,7 +189,6 @@ open import Ledger.Conway.Conformance.Certs it hiding (StakePoolParams; DCert)
 SVTransactionStructure : TransactionStructure
 SVTransactionStructure = record
   { Implementation
-  ; natToIx        = id
   ; POSIXTimeRange = ⊤
   ; epochStructure  = SVEpochStructure
   ; globalConstants = SVGlobalConstants
@@ -215,6 +213,6 @@ open TransactionStructure it
 ```
 -->
 ```agda
-indexOfTxInImp : TxIn → ℙ TxIn → Maybe Ix
+indexOfTxInImp : TxIn → ℙ TxIn → Maybe ℕ
 indexOfTxInImp x y = lookupᵐ? (fromListᵐ (setToList y)) (proj₁ x)
 ```

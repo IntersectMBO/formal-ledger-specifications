@@ -71,16 +71,13 @@ record TransactionStructure : Type₁ where
   field
 ```
 
-*Abstract types and output index conversion*
+*Abstract types*
 ```agda
-    Ix TxId AuxiliaryData POSIXTimeRange : Type
-
-    natToIx : ℕ → Ix
+    TxId AuxiliaryData POSIXTimeRange : Type
 ```
 
 <!--
 ```agda
-    ⦃ DecEq-Ix   ⦄ : DecEq Ix
     ⦃ DecEq-TxId ⦄ : DecEq TxId
     adHashingScheme : isHashableSet AuxiliaryData
   open isHashableSet adHashingScheme renaming (THash to ADHash) public
@@ -112,7 +109,7 @@ record TransactionStructure : Type₁ where
     ⦃ Hashable-ScriptIntegrity ⦄ :
         Hashable
           ( ℙ Datum
-          × ((Tag × Ix) ⇀ (Redeemer × ExUnits))
+          × ((Tag × ℕ) ⇀ (Redeemer × ExUnits))
           × ℙ LangDepView
           )
           ScriptHash
@@ -137,10 +134,10 @@ record TransactionStructure : Type₁ where
 
 *Derived types*
 ```agda
-  TxIn               = TxId × Ix
+  TxIn               = TxId × ℕ
   TxOut              = Addr × Value × Maybe (Datum ⊎ DataHash) × Maybe Script
   UTxO               = TxIn ⇀ TxOut
-  RdmrPtr            = Tag × Ix
+  RdmrPtr            = Tag × ℕ
   ProposedPPUpdates  = KeyHash ⇀ PParamsUpdate
   Update             = ProposedPPUpdates × Epoch
 ```

@@ -88,8 +88,6 @@ instance
   HSTransactionStructure : TransactionStructure
   HSTransactionStructure = record
     { TxId                      = ℕ
-    ; Ix                        = ℕ
-    ; natToIx                   = id
     ; AuxiliaryData             = ℕ
     ; epochStructure            = it
     ; globalConstants           = it

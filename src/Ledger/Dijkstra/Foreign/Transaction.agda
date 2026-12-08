@@ -188,7 +188,6 @@ instance
 
 unquoteDecl = do
   hsTypeAlias TxId
-  hsTypeAlias Ix
   hsTypeAlias TxIn
   hsTypeAlias ExUnits
   hsTypeAlias P1Script

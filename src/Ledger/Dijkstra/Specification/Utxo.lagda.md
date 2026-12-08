@@ -238,8 +238,8 @@ private
 outs : Tx ℓ  → UTxO
 outs tx = mapKeys (TxIdOf tx ,_) (fromListᵐ (L.zip indices (TxOutsOf tx)))
   where
-    indices : List Ix
-    indices = L.applyUpTo natToIx (length (TxOutsOf tx))
+    indices : List ℕ
+    indices = L.upTo (length (TxOutsOf tx))
 
 balance : UTxO → Value
 balance utxo = ∑[ x ← mapValues txOutToValue utxo ] x

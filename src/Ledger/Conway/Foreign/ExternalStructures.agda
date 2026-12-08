@@ -66,8 +66,6 @@ instance
   HSTransactionStructure : TransactionStructure
   HSTransactionStructure = record
     { TxId            = ℕ
-    ; Ix              = ℕ
-    ; natToIx         = id
     ; AuxiliaryData   = ℕ
     ; POSIXTimeRange  = ⊤
     ; epochStructure  = it

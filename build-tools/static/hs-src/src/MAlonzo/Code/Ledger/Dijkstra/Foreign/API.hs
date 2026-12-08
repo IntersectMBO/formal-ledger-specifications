@@ -12,7 +12,7 @@ import MAlonzo.Code.Ledger.Dijkstra.Foreign.PParams           as X
 import MAlonzo.Code.Ledger.Dijkstra.Foreign.Transaction       as X
   ( TxBodyTop(..), TxTop(..), TxBodySub(..), TxSub(..)
   , Tag(..), TxWitnesses(..)
-  , TxId, Ix, TxIn, ExUnits, P1Script, P2Script
+  , TxId, TxIn, ExUnits, P1Script, P2Script
   , Script, Datum, DataHash, Value, TxOut, ScriptHash, AuxiliaryData, Withdrawals
   , Redeemer, RedeemerPtr
   , NativeScript(..), HSNativeScript (..), HSPlutusScript (..))

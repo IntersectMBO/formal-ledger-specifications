@@ -107,7 +107,7 @@ fromList' : List (TxIn × TxOut) → UTxO
 fromList' = fromListᵐ
 
 -- An output's index is its position in the list, so the indices given here are dropped.
-fromListIx : List (Implementation.Ix × TxOut) → List TxOut
+fromListIx : List (ℕ × TxOut) → List TxOut
 fromListIx = map proj₂
 
 applyScript : (Maybe D → Maybe D → Bool) → List D → Bool

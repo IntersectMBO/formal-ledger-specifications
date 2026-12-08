@@ -103,8 +103,7 @@ unquoteDecl DecEq-Tag = derive-DecEq ((quote Tag , DecEq-Tag) ∷ [])
 ```agda
 record TransactionStructure : Type₁ where
   field
-    Ix TxId AuxiliaryData  : Type
-    natToIx                : ℕ → Ix
+    TxId AuxiliaryData     : Type
     adHashingScheme        : isHashableSet AuxiliaryData
     globalConstants        : GlobalConstants
     cryptoStructure        : CryptoStructure
@@ -113,7 +112,6 @@ record TransactionStructure : Type₁ where
 ```
 <!--
 ```agda
-    ⦃ DecEq-Ix   ⦄ : DecEq Ix
     ⦃ DecEq-TxId ⦄ : DecEq TxId
   open isHashableSet adHashingScheme renaming (THash to ADHash) public
   open GlobalConstants globalConstants public
@@ -146,7 +144,7 @@ record TransactionStructure : Type₁ where
     ⦃ Hashable-ScriptIntegrity ⦄ :
         Hashable
           ( ℙ Datum
-          × ((Tag × Ix) ⇀ (Redeemer × ExUnits))
+          × ((Tag × ℕ) ⇀ (Redeemer × ExUnits))
           × ℙ LangDepView
           )
           ScriptHash
@@ -179,7 +177,7 @@ record TransactionStructure : Type₁ where
 -->
 ```agda
   TxIn : Type
-  TxIn = TxId × Ix
+  TxIn = TxId × ℕ
 
   TxOut : Type
   TxOut = Addr × Value × Maybe (Datum ⊎ DataHash) × Maybe Script
@@ -188,7 +186,7 @@ record TransactionStructure : Type₁ where
   UTxO = TxIn ⇀ TxOut
 
   RedeemerPtr : Type
-  RedeemerPtr = Tag × Ix
+  RedeemerPtr = Tag × ℕ
 
   ProposedPPUpdates : Type
   ProposedPPUpdates = KeyHash ⇀ PParamsUpdate

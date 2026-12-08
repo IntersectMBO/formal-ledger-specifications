@@ -21,12 +21,12 @@ open import Ledger.Conway.Specification.Script.ScriptPurpose txs
 ```agda
 record indexOf : Type where
   field
-    indexOfDCert          : DCert          → List DCert        → Maybe Ix
-    indexOfRewardAddress  : RewardAddress  → Withdrawals       → Maybe Ix
-    indexOfTxIn           : TxIn           → ℙ TxIn            → Maybe Ix
-    indexOfPolicyId       : ScriptHash     → ℙ ScriptHash      → Maybe Ix
-    indexOfVote           : GovVoter       → List GovVoter     → Maybe Ix
-    indexOfProposal       : GovProposal    → List GovProposal  → Maybe Ix
+    indexOfDCert          : DCert          → List DCert        → Maybe ℕ
+    indexOfRewardAddress  : RewardAddress  → Withdrawals       → Maybe ℕ
+    indexOfTxIn           : TxIn           → ℙ TxIn            → Maybe ℕ
+    indexOfPolicyId       : ScriptHash     → ℙ ScriptHash      → Maybe ℕ
+    indexOfVote           : GovVoter       → List GovVoter     → Maybe ℕ
+    indexOfProposal       : GovProposal    → List GovProposal  → Maybe ℕ
 
 ValidityInterval = Maybe Slot × Maybe Slot
 ```
