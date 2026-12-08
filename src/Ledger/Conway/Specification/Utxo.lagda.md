@@ -64,13 +64,6 @@ totExUnits tx = ∑[ (_ , eu) ← tx .wits .txrdmrs ] eu
 ```agda
   where open Tx; open TxWitnesses
 
--- utxoEntrySizeWithoutVal = 27 words (8 bytes)
-utxoEntrySizeWithoutVal : MemoryEstimate
-utxoEntrySizeWithoutVal = 8
-
-utxoEntrySize : TxOutʰ → MemoryEstimate
-utxoEntrySize o = utxoEntrySizeWithoutVal + size (getValueʰ o)
-
 open PParams
 ```
 -->
@@ -173,11 +166,11 @@ module _ (let open Tx; open TxBody; open TxWitnesses) where opaque
 -->
 
 ```agda
+  ixTxOuts : List TxOut → List (ℕ × TxOut)
+  ixTxOuts txOuts = zipˡ (upTo (length txOuts)) txOuts
+
   outs : TxBody → UTxO
-  outs tx = mapKeys (tx .txId ,_) (fromListᵐ (zipˡ indices (tx .txOuts)))
-    where
-      indices : List ℕ
-      indices = upTo (length (tx .txOuts))
+  outs txb = mapKeys (txb .txId ,_) (fromListᵐ (ixTxOuts (txb .txOuts)))
 
   balance : UTxO → Value
   balance utxo = ∑[ x ← mapValues txOutHash utxo ] getValueʰ x
@@ -239,8 +232,8 @@ return, if present; the output checks of the `UTXO`{.AgdaDatatype} rule apply
 to all of them.
 
 ```agda
-allOuts : TxBody → ℙ TxOut
-allOuts txb = fromList txOuts ∪ maybe ❴_❵ ∅ collateralReturn
+allOuts : TxBody → List TxOut
+allOuts txb = txOuts ++ maybe [_] [] collateralReturn
   where open TxBody txb
 ```
 
@@ -582,8 +575,9 @@ data _⊢_⇀⦇_,UTXO⦈_ where
 ```
 -->
 ```agda
-        allOutsʰ  = mapˢ txOutHash (allOuts txb)
-        overhead  = 160
+        overhead    = 160
+        allTxOuts   = fromList (allOuts txb)
+        allIxTxOuts = fromList (ixTxOuts (allOuts txb))
     in
     ∙ txIns ≢ ∅
     ∙ txIns ∪ refInputs ∪ collateralInputs ⊆ dom utxo
@@ -599,13 +593,13 @@ data _⊢_⇀⦇_,UTXO⦈_ where
     ∙ txsize ≤ maxTxSize pp
     ∙ refScriptsSize utxo tx ≤ pp .maxRefScriptSizePerTx
     ∙ totExUnits tx ≤ᵉᵘ pp .maxTxExUnits
-    ∙ ∀[ txout ∈ allOutsʰ ]
-        inject ((overhead + utxoEntrySize txout) * coinsPerUTxOByte pp) ≤ᵗ getValueʰ txout
-    ∙ ∀[ txout ∈ allOutsʰ ]
-        serSize (getValueʰ txout) ≤ maxValSize pp
-    ∙ ∀[ (a , _) ∈ allOutsʰ ]
+    ∙ ∀[ (ix , out) ∈ allIxTxOuts ]
+        inject ((overhead + serSizeTxOut tx ix) * coinsPerUTxOByte pp) ≤ᵗ getValue out
+    ∙ ∀[ txout ∈ allTxOuts ]
+        size (getValue txout) ≤ maxValSize pp
+    ∙ ∀[ (a , _) ∈ allTxOuts ]
         Sum.All (const ⊤) (λ a → a .BootstrapAddr.attrsSize ≤ 64) a
-    ∙ ∀[ (a , _) ∈ allOutsʰ ] netId a ≡ NetworkId
+    ∙ ∀[ (a , _) ∈ allTxOuts ] netId a ≡ NetworkId
     ∙ ∀[ a ∈ dom txWithdrawals ] NetworkIdOf a ≡ NetworkId
     ∙ txNetworkId  ~ just NetworkId
     ∙ currentTreasury  ~ just treasury

@@ -48,7 +48,7 @@ instance
       computeProof-aux
         : Dec H
         → ComputationResult String (∃[ s₁ ] Γ ⊢ s₀ ⇀⦇ txSub ,SUBUTXO⦈ s₁)
-      computeProof-aux (no ¬p) = failure "SUBUTXO"
+      computeProof-aux (no ¬p) = failure (genErrors ¬p)
       computeProof-aux (yes (p₀ , p₁ , p₂ , p₃ , p₄ , p₅ , p₆ , p₇ , p₈ , p₉ , p₁₀ , p₁₁))
         = success (-, SUBUTXO (p₀ , p₁ , p₂ , p₃ , p₄ , p₅ , p₆ , p₇ , p₈ , p₉ , p₁₀ , p₁₁))
 

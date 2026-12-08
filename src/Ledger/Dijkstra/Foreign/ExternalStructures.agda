@@ -19,7 +19,7 @@ open import Ledger.Core.Foreign.Crypto externalFunctions
 open import Ledger.Dijkstra.Specification.Crypto using (LeiosCryptoStructure)
 open import Ledger.Dijkstra.Foreign.Script externalFunctions public
 
-open ExternalFunctions externalFunctions using (extIsSigned; extIsValidPoP)
+open ExternalFunctions externalFunctions using (extIsSigned; extIsValidPoP; extTxOutSize)
 
 instance
   _ = HSCryptoStructure
@@ -103,7 +103,6 @@ instance
 
 open TransactionStructure HSTransactionStructure public
 open import Ledger.Dijkstra.Specification.Certs govStructure public
--- open import Ledger.Dijkstra.Specification.Account govStructure public
 
 open import Ledger.Dijkstra.Specification.Abstract it
 
@@ -111,7 +110,7 @@ instance
   HSAbstractFunctions : AbstractFunctions
   HSAbstractFunctions = record
     { txScriptFee    = λ tt y → 0
-    ; serializedSize = λ v → 0
+    ; serSizeTxOut   = λ tx  ix → extTxOutSize (TxIdOf tx) ix
     ; txRefHash      = λ _ → 0
     ; ebSize         = λ _ → 0
     ; indexOfImp  = record

@@ -26,10 +26,10 @@ record indexOf : Type where
 
 record AbstractFunctions : Type where
   field txScriptFee     : Prices → ExUnits → Fees
-        serializedSize  : Value → MemoryEstimate
+        serSizeTxOut    : ∀ {ℓ} → Tx ℓ → ℕ → MemoryEstimate
         getLanguageView : PParams → Language → LangDepView
         indexOfImp      : indexOf
-        scriptSize      : Script → ℕ
+        scriptSize      : Script → MemoryEstimate
         valContext      : TxInfo → ScriptPurpose → Data
         txRefHash       : TopLevelTx → TxRefHash
         ebSize          : EndorserBlock → ℕ
@@ -38,5 +38,5 @@ record AbstractFunctions : Type where
 The last two serve Leios: `txRefHash`{.AgdaField} is the hash of a transaction's
 complete bytes, the identity an endorser block's references carry, and
 `ebSize`{.AgdaField} the serialized size of an endorser block; both stay abstract
-like `serializedSize`{.AgdaField}, since the specification pins no byte-exact
+like `serSize`{.AgdaField}, since the specification pins no byte-exact
 serialization.

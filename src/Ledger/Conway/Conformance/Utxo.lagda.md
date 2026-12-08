@@ -89,8 +89,9 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Type
     let open Tx tx renaming (body to txb); open TxBody txb; open TxWitnesses wits
         open UTxOEnv Γ renaming (pparams to pp)
         open UTxOState s
-        allOutsʰ = mapˢ txOutHash (L.allOuts txb)
-        overhead = 160
+        allTxOuts   = fromList (L.allOuts txb)
+        allIxTxOuts = fromList (L.ixTxOuts (L.allOuts txb))
+        overhead    = 160
     in
     ∙ txIns ≢ ∅
     ∙ txIns ∪ refInputs ∪ collateralInputs ⊆ dom utxo
@@ -106,13 +107,13 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Type
     ∙ txsize ≤ maxTxSize pp
     ∙ L.refScriptsSize utxo tx ≤ pp .maxRefScriptSizePerTx
     ∙ L.totExUnits tx ≤ᵉᵘ pp .maxTxExUnits
-    ∙ ∀[ txout ∈ allOutsʰ ]
-        inject ((overhead + L.utxoEntrySize txout) * coinsPerUTxOByte pp) ≤ᵗ getValueʰ txout
-    ∙ ∀[ txout ∈ allOutsʰ ]
-        serSize (getValueʰ txout) ≤ maxValSize pp
-    ∙ ∀[ (a , _) ∈ allOutsʰ ]
+    ∙ ∀[ (ix , out) ∈ allIxTxOuts ]
+        inject ((overhead + serSizeTxOut tx ix) * coinsPerUTxOByte pp) ≤ᵗ getValue out
+    ∙ ∀[ txout ∈ allTxOuts ]
+        size (getValue txout) ≤ maxValSize pp
+    ∙ ∀[ (a , _) ∈ allTxOuts ]
         Sum.All (const ⊤) (λ a → a .BootstrapAddr.attrsSize ≤ 64) a
-    ∙ ∀[ (a , _) ∈ allOutsʰ ]  netId a         ≡ NetworkId
+    ∙ ∀[ (a , _) ∈ allTxOuts ] netId a ≡ NetworkId
     ∙ ∀[ a ∈ dom txWithdrawals ]    NetworkIdOf a   ≡ NetworkId
     ∙ txNetworkId ~ just NetworkId
     ∙ currentTreasury ~ just treasury

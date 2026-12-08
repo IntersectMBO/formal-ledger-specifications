@@ -46,7 +46,7 @@ record AbstractFunctions : Type₁ where
   field UTCTime      : Type
         ⦃ DecEq-UTCTime ⦄ : DecEq UTCTime
         txscriptfee  : Prices → ExUnits → Coin
-        serSize      : Value → MemoryEstimate
+        serSizeTxOut : Tx → ℕ → MemoryEstimate
         indexOfImp   : indexOf
         scriptSize   : Script → ℕ
         valContext   : TxInfo → ScriptPurpose → Data
