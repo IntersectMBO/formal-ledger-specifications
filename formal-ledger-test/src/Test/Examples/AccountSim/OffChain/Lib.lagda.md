@@ -26,6 +26,7 @@ defaultTxBody = record
                   ; refInputs = ∅
                   ; collateralInputs = ∅
                   ; totalCollateral = nothing
+                  ; collateralReturn = nothing
                   ; txOuts =  []
                   ; txFee = 10000000000
                   ; mint = 0

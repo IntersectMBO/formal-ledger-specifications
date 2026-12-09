@@ -36,6 +36,7 @@
 
 ## Conway spec
 
+- Add the optional collateral return output `collateralReturn` to the transaction body, and define its accounting
 - Make `txOuts` a `List TxOut` instead of a map from `Ix`; an output's index is its position in the list
 - Replace the abstract index type `Ix` with `ℕ`
 - Check the optional total collateral amount when the transaction has redeemers
