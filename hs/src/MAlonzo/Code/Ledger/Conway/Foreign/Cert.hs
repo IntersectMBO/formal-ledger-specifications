@@ -53,7 +53,7 @@ d_Computational'45'CERT_10
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.Properties.d_Computational'45'CERT_2120
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
             MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
             (coe
@@ -65,7 +65,7 @@ d_Computational'45'CERTS_12
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.Properties.d_Computational'45'CERTS_2572
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
             MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
             (coe
@@ -140,7 +140,7 @@ d_DStateOf_80 v0
 d_DecEq'45'DCert_82 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DCert_82
   = let v0
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -154,7 +154,7 @@ d_DecEq'45'DepositPurpose_84 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DepositPurpose_84
   = let v0
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -168,7 +168,7 @@ d_DecEq'45'StakePoolParams_86 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'StakePoolParams_86
   = let v0
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -260,7 +260,7 @@ d_HasCoin'45'CertState_142 ::
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
 d_HasCoin'45'CertState_142
   = let v0
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -485,7 +485,7 @@ d_isPoolRegistered_264 ::
     MAlonzo.Code.Ledger.Conway.Specification.Certs.T_StakePoolParams_1166
 d_isPoolRegistered_264
   = let v0
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -500,7 +500,7 @@ d_rewardsBalance_274 ::
   Integer
 d_rewardsBalance_274
   = let v0
-          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+          = MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
               (coe
                  MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                  (coe
@@ -519,7 +519,7 @@ d_updateCertDeposit_276
   = coe
       MAlonzo.Code.Ledger.Conway.Conformance.Certs.d_updateCertDeposit_1662
       (coe
-         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+         MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
             MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
             (coe
@@ -928,7 +928,7 @@ d_certs'45'step_474 v0
          (coe
             MAlonzo.Code.Ledger.Conway.Conformance.Certs.Properties.d_Computational'45'CERTS_2572
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
                (coe
                   MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                   (coe
@@ -972,7 +972,7 @@ d_cert'45'step_476 v0
          (coe
             MAlonzo.Code.Ledger.Conway.Conformance.Certs.Properties.d_Computational'45'CERT_2120
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2674
+               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
                (coe
                   MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
                   (coe

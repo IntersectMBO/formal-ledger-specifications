@@ -62,12 +62,11 @@ data HSPlutusScript = MkHSPlutusScript {psScriptHash :: Integer, psScriptSize ::
   deriving (Show, Eq, Generic)
 data TxWitnesses = MkTxWitnesses {vkSigs :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSMap MAlonzo.Code.Ledger.Core.Foreign.Crypto.Base.HSVKey Integer), scripts :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Either MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSTimelock MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSPlutusScript)), txdats :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet Integer), txrdmrs :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSMap (MAlonzo.Code.Ledger.Conway.Foreign.Transaction.Tag, Integer) (Integer, (Integer, Integer)))}
   deriving (Show, Eq, Generic)
-data TxBody = MkTxBody {txIns :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Integer, Integer)), refInputs :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Integer, Integer)), collateralInputs :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Integer, Integer)), totalCollateral :: (Maybe Integer), txOuts :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSMap Integer ((Either MAlonzo.Code.Ledger.Core.Foreign.Address.BaseAddr MAlonzo.Code.Ledger.Core.Foreign.Address.BootstrapAddr), (Integer, ((Maybe (Either Integer Integer)), (Maybe (Either MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSTimelock MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSPlutusScript)))))), txId :: Integer, txCerts :: [MAlonzo.Code.Ledger.Conway.Foreign.Certs.DCert], txFee :: Integer, txWithdrawals :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSMap MAlonzo.Code.Ledger.Core.Foreign.Address.RewardAddress Integer), txVldt :: ((Maybe Integer), (Maybe Integer)), txADhash :: (Maybe Integer), txDonation :: Integer, txGovVotes :: [MAlonzo.Code.Ledger.Conway.Foreign.Gov.Core.GovVote], txGovProposals :: [MAlonzo.Code.Ledger.Conway.Foreign.Gov.GovProposal], txNetworkId :: (Maybe Integer), currentTreasury :: (Maybe Integer), mint :: Integer, reqSignerHashes :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet Integer), scriptIntegrityHash :: (Maybe Integer)}
+data TxBody = MkTxBody {txIns :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Integer, Integer)), refInputs :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Integer, Integer)), collateralInputs :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet (Integer, Integer)), totalCollateral :: (Maybe Integer), txOuts :: [((Either MAlonzo.Code.Ledger.Core.Foreign.Address.BaseAddr MAlonzo.Code.Ledger.Core.Foreign.Address.BootstrapAddr), (Integer, ((Maybe (Either Integer Integer)), (Maybe (Either MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSTimelock MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSPlutusScript)))))], txId :: Integer, txCerts :: [MAlonzo.Code.Ledger.Conway.Foreign.Certs.DCert], txFee :: Integer, txWithdrawals :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSMap MAlonzo.Code.Ledger.Core.Foreign.Address.RewardAddress Integer), txVldt :: ((Maybe Integer), (Maybe Integer)), txADhash :: (Maybe Integer), txDonation :: Integer, txGovVotes :: [MAlonzo.Code.Ledger.Conway.Foreign.Gov.Core.GovVote], txGovProposals :: [MAlonzo.Code.Ledger.Conway.Foreign.Gov.GovProposal], txNetworkId :: (Maybe Integer), currentTreasury :: (Maybe Integer), mint :: Integer, reqSignerHashes :: (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.HSSet Integer), scriptIntegrityHash :: (Maybe Integer)}
   deriving (Show, Eq, Generic)
 data Tx = MkTx {body :: MAlonzo.Code.Ledger.Conway.Foreign.Transaction.TxBody, wits :: MAlonzo.Code.Ledger.Conway.Foreign.Transaction.TxWitnesses, txsize :: Integer, isValid :: Bool, txAD :: (Maybe Integer)}
   deriving (Show, Eq, Generic)
 type TxId = Integer
-type Ix = Integer
 type TxIn = (Integer, Integer)
 type ExUnits = (Integer, Integer)
 type P1Script = MAlonzo.Code.Ledger.Conway.Foreign.Transaction.HSTimelock
@@ -286,7 +285,7 @@ d_Conv'45'TxWitnessess_26
       (coe
          (\ v0 ->
             case coe v0 of
-              MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3648 v1 v2 v3 v4
+              MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3640 v1 v2 v3 v4
                 -> coe
                      C_MkTxWitnesses_4155
                      (coe
@@ -347,7 +346,7 @@ d_Conv'45'TxWitnessess_26
             case coe v0 of
               C_MkTxWitnesses_4155 v1 v2 v3 v4
                 -> coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3648
+                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3640
                      (coe
                         MAlonzo.Code.Axiom.Set.Map.du_fromList'7504'_612
                         (coe
@@ -461,7 +460,7 @@ d_Conv'45'TxBody_30
       (coe
          (\ v0 ->
             case coe v0 of
-              MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3524 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
+              MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3516 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
                 -> coe
                      C_MkTxBody_12213
                      (coe
@@ -505,43 +504,38 @@ d_Conv'45'TxBody_30
                            (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                         v4)
                      (coe
-                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
-                        (coe
-                           MAlonzo.Code.Class.Convertible.Core.d_to_20
+                        MAlonzo.Code.Class.Functor.Core.du_fmap_24
+                        MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92 () erased
+                        () erased
+                        (MAlonzo.Code.Class.Convertible.Core.d_to_20
                            (coe
-                              MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'List_22
+                              MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                              (coe
+                                 MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                 (coe
+                                    MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
+                                 (coe
+                                    MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
                               (coe
                                  MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
                                  (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
                                  (coe
                                     MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
                                     (coe
-                                       MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                       MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
                                        (coe
-                                          MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
-                                       (coe
-                                          MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
+                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                          (coe
+                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                          (coe
+                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                     (coe
-                                       MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                       MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
                                        (coe
-                                          MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                       (coe
-                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                          (coe
-                                             MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                             (coe
-                                                MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                (coe
-                                                   MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                (coe
-                                                   MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                                          (coe
-                                             MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                             (coe
-                                                MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                (coe d_Conv'45'HSTimelock_18)
-                                                (coe d_Conv'45'HSPlutusScript_22))))))))
-                           (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v5))))
+                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                          (coe d_Conv'45'HSTimelock_18)
+                                          (coe d_Conv'45'HSPlutusScript_22)))))))
+                        v5)
                      (coe v6)
                      (coe
                         MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -641,7 +635,7 @@ d_Conv'45'TxBody_30
             case coe v0 of
               C_MkTxBody_12213 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19
                 -> coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3524
+                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3516
                      (coe
                         MAlonzo.Code.Axiom.Set.du_fromList_456
                         (coe
@@ -695,59 +689,38 @@ d_Conv'45'TxBody_30
                            (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                         v4)
                      (coe
-                        MAlonzo.Code.Axiom.Set.Map.du_fromList'7504'_612
-                        (coe
-                           MAlonzo.Code.Axiom.Set.d_th_1516
+                        MAlonzo.Code.Class.Functor.Core.du_fmap_24
+                        MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92 () erased
+                        () erased
+                        (MAlonzo.Code.Class.Convertible.Core.d_from_22
                            (coe
-                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-                        (coe MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
-                        (coe
-                           MAlonzo.Code.Class.Functor.Core.du_fmap_24
-                           MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92 () erased
-                           () erased
-                           (\ v20 ->
-                              coe
-                                MAlonzo.Code.Data.Product.Base.du_map_128
-                                (coe
-                                   MAlonzo.Code.Class.Convertible.Core.d_from_22
-                                   (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                                (coe
-                                   (\ v21 ->
-                                      MAlonzo.Code.Class.Convertible.Core.d_from_22
-                                        (coe
-                                           MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                           (coe
-                                              MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                              (coe
-                                                 MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
-                                              (coe
-                                                 MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
-                                           (coe
-                                              MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                              (coe
-                                                 MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                              (coe
-                                                 MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                                 (coe
-                                                    MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                    (coe
-                                                       MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                       (coe
-                                                          MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                       (coe
-                                                          MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                                                 (coe
-                                                    MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                    (coe
-                                                       MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                       (coe d_Conv'45'HSTimelock_18)
-                                                       (coe d_Conv'45'HSPlutusScript_22))))))))
-                                (coe
-                                   MAlonzo.Code.Foreign.Haskell.Coerce.d_coerce_44 () erased ()
-                                   erased (coe MAlonzo.Code.Foreign.Haskell.Coerce.C_TrustMe_40)
-                                   v20))
-                           (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_assocList_60
-                              (coe v5))))
+                              MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                              (coe
+                                 MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                 (coe
+                                    MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
+                                 (coe
+                                    MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
+                              (coe
+                                 MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                 (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                 (coe
+                                    MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                    (coe
+                                       MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
+                                       (coe
+                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                          (coe
+                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                          (coe
+                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
+                                    (coe
+                                       MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
+                                       (coe
+                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                          (coe d_Conv'45'HSTimelock_18)
+                                          (coe d_Conv'45'HSPlutusScript_22)))))))
+                        v5)
                      (coe v6)
                      (coe
                         MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -775,19 +748,19 @@ d_Conv'45'TxBody_30
                                  (coe
                                     MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Netw_332
                                     (coe
-                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1376
+                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1368
                                        (coe v21)))
                                  (coe
                                     MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'THash_26
                                     (coe
                                        MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1418
+                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1410
                                           (coe v21))))
                                  (coe
                                     MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                     (coe
-                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1418
+                                       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1410
                                        (coe v21))))))
                         (coe
                            MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -900,9 +873,9 @@ d_Conv'45'Tx_34
       (coe
          (\ v0 ->
             case coe v0 of
-              MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3672 v1 v2 v3 v4 v5
+              MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3664 v1 v2 v3 v4 v5
                 -> coe
-                     C_MkTx_102745
+                     C_MkTx_87945
                      (coe
                         C_MkTxBody_12213
                         (coe
@@ -916,7 +889,7 @@ d_Conv'45'Tx_34
                                     (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
                                     (coe
                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3486
+                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txIns_3478
                                  (coe v1))))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSSet_74
@@ -929,7 +902,7 @@ d_Conv'45'Tx_34
                                     (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
                                     (coe
                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refInputs_3488
+                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_refInputs_3480
                                  (coe v1))))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSSet_74
@@ -942,7 +915,7 @@ d_Conv'45'Tx_34
                                     (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
                                     (coe
                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_collateralInputs_3490
+                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_collateralInputs_3482
                                  (coe v1))))
                         (coe
                            MAlonzo.Code.Class.Convertible.Core.d_to_20
@@ -950,51 +923,44 @@ d_Conv'45'Tx_34
                               MAlonzo.Code.Class.Convertible.Core.du_Functor'8658'Convertible_62
                               (coe MAlonzo.Code.Class.Functor.Instances.d_Functor'45'Maybe_6)
                               (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_totalCollateral_3492
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_totalCollateral_3484
                               (coe v1)))
                         (coe
-                           MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
-                           (coe
-                              MAlonzo.Code.Class.Convertible.Core.d_to_20
+                           MAlonzo.Code.Class.Functor.Core.du_fmap_24
+                           MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92 () erased
+                           () erased
+                           (MAlonzo.Code.Class.Convertible.Core.d_to_20
                               (coe
-                                 MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'List_22
+                                 MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                 (coe
+                                    MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                    (coe
+                                       MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
+                                    (coe
+                                       MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
                                  (coe
                                     MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
                                     (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
                                     (coe
                                        MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
                                        (coe
-                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                          MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
                                           (coe
-                                             MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
-                                          (coe
-                                             MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
+                                             MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                             (coe
+                                                MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                             (coe
+                                                MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                        (coe
-                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                          MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
                                           (coe
-                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                          (coe
-                                             MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                             (coe
-                                                MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                (coe
-                                                   MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                   (coe
-                                                      MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                   (coe
-                                                      MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                                             (coe
-                                                MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                (coe
-                                                   MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                   (coe d_Conv'45'HSTimelock_18)
-                                                   (coe d_Conv'45'HSPlutusScript_22))))))))
-                              (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
-                                 (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txOuts_3494
-                                    (coe v1)))))
+                                             MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                             (coe d_Conv'45'HSTimelock_18)
+                                             (coe d_Conv'45'HSPlutusScript_22)))))))
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txOuts_3486
+                              (coe v1)))
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txId_3496
+                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txId_3488
                            (coe v1))
                         (coe
                            MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1002,10 +968,10 @@ d_Conv'45'Tx_34
                            () erased
                            (MAlonzo.Code.Class.Convertible.Core.d_to_20
                               (coe MAlonzo.Code.Ledger.Conway.Foreign.Certs.d_Conv'45'DCert_164))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3498
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txCerts_3490
                               (coe v1)))
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txFee_3500
+                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txFee_3492
                            (coe v1))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1021,7 +987,7 @@ d_Conv'45'Tx_34
                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3502
+                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txWithdrawals_3494
                                     (coe v1)))))
                         (coe
                            MAlonzo.Code.Foreign.Haskell.Coerce.d_coerce_44 () erased () erased
@@ -1042,7 +1008,7 @@ d_Conv'45'Tx_34
                                          (coe
                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))))
                               (coe
-                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txVldt_3504
+                                 MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txVldt_3496
                                  (coe v1))))
                         (coe
                            MAlonzo.Code.Class.Convertible.Core.d_to_20
@@ -1050,10 +1016,10 @@ d_Conv'45'Tx_34
                               MAlonzo.Code.Class.Convertible.Core.du_Functor'8658'Convertible_62
                               (coe MAlonzo.Code.Class.Functor.Instances.d_Functor'45'Maybe_6)
                               (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txADhash_3506
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txADhash_3498
                               (coe v1)))
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txDonation_3508
+                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txDonation_3500
                            (coe v1))
                         (coe
                            MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1062,7 +1028,7 @@ d_Conv'45'Tx_34
                            (MAlonzo.Code.Class.Convertible.Core.d_to_20
                               (coe
                                  MAlonzo.Code.Ledger.Conway.Foreign.Gov.Core.d_Conv'45'GovVote_120))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3510
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovVotes_3502
                               (coe v1)))
                         (coe
                            MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1071,7 +1037,7 @@ d_Conv'45'Tx_34
                            (MAlonzo.Code.Class.Convertible.Core.d_to_20
                               (coe
                                  MAlonzo.Code.Ledger.Conway.Foreign.Gov.d_Conv'45'GovProposal_894))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovProposals_3512
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txGovProposals_3504
                               (coe v1)))
                         (coe
                            MAlonzo.Code.Class.Convertible.Core.d_to_20
@@ -1079,7 +1045,7 @@ d_Conv'45'Tx_34
                               MAlonzo.Code.Class.Convertible.Core.du_Functor'8658'Convertible_62
                               (coe MAlonzo.Code.Class.Functor.Instances.d_Functor'45'Maybe_6)
                               (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txNetworkId_3514
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txNetworkId_3506
                               (coe v1)))
                         (coe
                            MAlonzo.Code.Class.Convertible.Core.d_to_20
@@ -1087,10 +1053,10 @@ d_Conv'45'Tx_34
                               MAlonzo.Code.Class.Convertible.Core.du_Functor'8658'Convertible_62
                               (coe MAlonzo.Code.Class.Functor.Instances.d_Functor'45'Maybe_6)
                               (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_currentTreasury_3516
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_currentTreasury_3508
                               (coe v1)))
                         (coe
-                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_mint_3518
+                           MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_mint_3510
                            (coe v1))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSSet_74
@@ -1099,7 +1065,7 @@ d_Conv'45'Tx_34
                               (coe
                                  MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'List_22
                                  (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_reqSignerHashes_3520
+                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_reqSignerHashes_3512
                                  (coe v1))))
                         (coe
                            MAlonzo.Code.Class.Convertible.Core.d_to_20
@@ -1107,7 +1073,7 @@ d_Conv'45'Tx_34
                               MAlonzo.Code.Class.Convertible.Core.du_Functor'8658'Convertible_62
                               (coe MAlonzo.Code.Class.Functor.Instances.d_Functor'45'Maybe_6)
                               (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptIntegrityHash_3522
+                           (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scriptIntegrityHash_3514
                               (coe v1))))
                      (coe
                         C_MkTxWitnesses_4155
@@ -1125,7 +1091,7 @@ d_Conv'45'Tx_34
                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3638
+                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_vkSigs_3630
                                     (coe v2)))))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSSet_74
@@ -1137,7 +1103,7 @@ d_Conv'45'Tx_34
                                     MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
                                     (coe d_Conv'45'HSTimelock_18)
                                     (coe d_Conv'45'HSPlutusScript_22)))
-                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scripts_3640
+                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_scripts_3632
                                  (coe v2))))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSSet_74
@@ -1146,7 +1112,7 @@ d_Conv'45'Tx_34
                               (coe
                                  MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'List_22
                                  (coe MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txdats_3642
+                              (MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txdats_3634
                                  (coe v2))))
                         (coe
                            MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
@@ -1173,7 +1139,7 @@ d_Conv'45'Tx_34
                                              MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))))
                               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
                                  (coe
-                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txrdmrs_3644
+                                    MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txrdmrs_3636
                                     (coe v2))))))
                      (coe v3) (coe v4)
                      (coe
@@ -1187,9 +1153,9 @@ d_Conv'45'Tx_34
       (coe
          (\ v0 ->
             case coe v0 of
-              C_MkTx_102745 v1 v2 v3 v4 v5
+              C_MkTx_87945 v1 v2 v3 v4 v5
                 -> coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3672
+                     MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3664
                      (coe
                         MAlonzo.Code.Class.Convertible.Core.d_from_22
                         (coe
@@ -1197,7 +1163,7 @@ d_Conv'45'Tx_34
                            (coe
                               (\ v6 ->
                                  case coe v6 of
-                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3524 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25
+                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3516 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25
                                      -> coe
                                           C_MkTxBody_12213
                                           (coe
@@ -1249,11 +1215,18 @@ d_Conv'45'Tx_34
                                                    MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                                              v10)
                                           (coe
-                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.C_MkHSMap_62
-                                             (coe
-                                                MAlonzo.Code.Class.Convertible.Core.d_to_20
+                                             MAlonzo.Code.Class.Functor.Core.du_fmap_24
+                                             MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92
+                                             () erased () erased
+                                             (MAlonzo.Code.Class.Convertible.Core.d_to_20
                                                 (coe
-                                                   MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'List_22
+                                                   MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                                   (coe
+                                                      MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                      (coe
+                                                         MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
+                                                      (coe
+                                                         MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
                                                    (coe
                                                       MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
                                                       (coe
@@ -1261,34 +1234,21 @@ d_Conv'45'Tx_34
                                                       (coe
                                                          MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
                                                          (coe
-                                                            MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                            MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
                                                             (coe
-                                                               MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
-                                                            (coe
-                                                               MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
+                                                               MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                               (coe
+                                                                  MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                                               (coe
+                                                                  MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
                                                          (coe
-                                                            MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                                            MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
                                                             (coe
-                                                               MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                            (coe
-                                                               MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                                               MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                               (coe d_Conv'45'HSTimelock_18)
                                                                (coe
-                                                                  MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                                  (coe
-                                                                     MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                                     (coe
-                                                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                                     (coe
-                                                                        MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                                                               (coe
-                                                                  MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                                  (coe
-                                                                     MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                                     (coe d_Conv'45'HSTimelock_18)
-                                                                     (coe
-                                                                        d_Conv'45'HSPlutusScript_22))))))))
-                                                (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
-                                                   (coe v11))))
+                                                                  d_Conv'45'HSPlutusScript_22)))))))
+                                             v11)
                                           (coe v12)
                                           (coe
                                              MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1403,7 +1363,7 @@ d_Conv'45'Tx_34
                                  case coe v6 of
                                    C_MkTxBody_12213 v7 v8 v9 v10 v11 v12 v13 v14 v15 v16 v17 v18 v19 v20 v21 v22 v23 v24 v25
                                      -> coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3524
+                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3516
                                           (coe
                                              MAlonzo.Code.Axiom.Set.du_fromList_456
                                              (coe
@@ -1468,65 +1428,40 @@ d_Conv'45'Tx_34
                                                    MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
                                              v10)
                                           (coe
-                                             MAlonzo.Code.Axiom.Set.Map.du_fromList'7504'_612
-                                             (coe
-                                                MAlonzo.Code.Axiom.Set.d_th_1516
+                                             MAlonzo.Code.Class.Functor.Core.du_fmap_24
+                                             MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92
+                                             () erased () erased
+                                             (MAlonzo.Code.Class.Convertible.Core.d_from_22
                                                 (coe
-                                                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-                                             (coe
-                                                MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
-                                             (coe
-                                                MAlonzo.Code.Class.Functor.Core.du_fmap_24
-                                                MAlonzo.Code.Class.Functor.Instances.d_Functor'45'List_92
-                                                () erased () erased
-                                                (\ v26 ->
-                                                   coe
-                                                     MAlonzo.Code.Data.Product.Base.du_map_128
-                                                     (coe
-                                                        MAlonzo.Code.Class.Convertible.Core.d_from_22
-                                                        (coe
-                                                           MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10))
-                                                     (coe
-                                                        (\ v27 ->
-                                                           MAlonzo.Code.Class.Convertible.Core.d_from_22
-                                                             (coe
-                                                                MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                                                (coe
-                                                                   MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                                   (coe
-                                                                      MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
-                                                                   (coe
-                                                                      MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
-                                                                (coe
-                                                                   MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                                                   (coe
-                                                                      MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                                   (coe
-                                                                      MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
-                                                                      (coe
-                                                                         MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                                         (coe
-                                                                            MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                                            (coe
-                                                                               MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
-                                                                            (coe
-                                                                               MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
-                                                                      (coe
-                                                                         MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
-                                                                         (coe
-                                                                            MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
-                                                                            (coe
-                                                                               d_Conv'45'HSTimelock_18)
-                                                                            (coe
-                                                                               d_Conv'45'HSPlutusScript_22))))))))
-                                                     (coe
-                                                        MAlonzo.Code.Foreign.Haskell.Coerce.d_coerce_44
-                                                        () erased () erased
-                                                        (coe
-                                                           MAlonzo.Code.Foreign.Haskell.Coerce.C_TrustMe_40)
-                                                        v26))
-                                                (MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_assocList_60
-                                                   (coe v11))))
+                                                   MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                                   (coe
+                                                      MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                      (coe
+                                                         MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BaseAddr_222)
+                                                      (coe
+                                                         MAlonzo.Code.Ledger.Core.Foreign.Address.d_Conv'45'BootstrapAddr_226))
+                                                   (coe
+                                                      MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                                      (coe
+                                                         MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                                      (coe
+                                                         MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Pair_6
+                                                         (coe
+                                                            MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
+                                                            (coe
+                                                               MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                               (coe
+                                                                  MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)
+                                                               (coe
+                                                                  MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.d_iConvNat_10)))
+                                                         (coe
+                                                            MAlonzo.Code.Class.Convertible.Instances.du_Convertible'45'Maybe_16
+                                                            (coe
+                                                               MAlonzo.Code.Class.Convertible.Foreign.du_Convertible'45'Either_10
+                                                               (coe d_Conv'45'HSTimelock_18)
+                                                               (coe
+                                                                  d_Conv'45'HSPlutusScript_22)))))))
+                                             v11)
                                           (coe v12)
                                           (coe
                                              MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1555,19 +1490,19 @@ d_Conv'45'Tx_34
                                                       (coe
                                                          MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Netw_332
                                                          (coe
-                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1376
+                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_globalConstants_1368
                                                             (coe v27)))
                                                       (coe
                                                          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'THash_26
                                                          (coe
                                                             MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
                                                             (coe
-                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1418
+                                                               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1410
                                                                (coe v27))))
                                                       (coe
                                                          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                          (coe
-                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1418
+                                                            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1410
                                                             (coe v27))))))
                                              (coe
                                                 MAlonzo.Code.Class.Functor.Core.du_fmap_24
@@ -1691,7 +1626,7 @@ d_Conv'45'Tx_34
                            (coe
                               (\ v6 ->
                                  case coe v6 of
-                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3648 v7 v8 v9 v10
+                                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3640 v7 v8 v9 v10
                                      -> coe
                                           C_MkTxWitnesses_4155
                                           (coe
@@ -1759,7 +1694,7 @@ d_Conv'45'Tx_34
                                  case coe v6 of
                                    C_MkTxWitnesses_4155 v7 v8 v9 v10
                                      -> coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3648
+                                          MAlonzo.Code.Ledger.Conway.Specification.Transaction.C_constructor_3640
                                           (coe
                                              MAlonzo.Code.Axiom.Set.Map.du_fromList'7504'_612
                                              (coe
@@ -2074,8 +2009,8 @@ check_MkTxBody_12213 ::
     (MAlonzo.Code.Foreign.Haskell.Pair.T_Pair_22
        () () Integer Integer) ->
   MAlonzo.Code.Agda.Builtin.Maybe.T_Maybe_10 () Integer ->
-  MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.T_HSMap_52
-    Integer
+  MAlonzo.Code.Agda.Builtin.List.T_List_10
+    ()
     (MAlonzo.Code.Foreign.Haskell.Pair.T_Pair_22
        () ()
        (MAlonzo.Code.Foreign.Haskell.Either.T_Either_22
@@ -2121,18 +2056,17 @@ cover_TxBody_12211 x
   = case x of
       MkTxBody _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -> ()
 -- Ledger.Conway.Foreign.Transaction.Tx
-d_Tx_102743 = ()
-type T_Tx_102743 = Tx
-pattern C_MkTx_102745 a0 a1 a2 a3 a4 = MkTx a0 a1 a2 a3 a4
-check_MkTx_102745 ::
+d_Tx_87943 = ()
+type T_Tx_87943 = Tx
+pattern C_MkTx_87945 a0 a1 a2 a3 a4 = MkTx a0 a1 a2 a3 a4
+check_MkTx_87945 ::
   T_TxBody_12211 ->
   T_TxWitnesses_4153 ->
   Integer ->
   Bool ->
-  MAlonzo.Code.Agda.Builtin.Maybe.T_Maybe_10 () Integer ->
-  T_Tx_102743
-check_MkTx_102745 = MkTx
-cover_Tx_102743 :: Tx -> ()
-cover_Tx_102743 x
+  MAlonzo.Code.Agda.Builtin.Maybe.T_Maybe_10 () Integer -> T_Tx_87943
+check_MkTx_87945 = MkTx
+cover_Tx_87943 :: Tx -> ()
+cover_Tx_87943 x
   = case x of
       MkTx _ _ _ _ _ -> ()
