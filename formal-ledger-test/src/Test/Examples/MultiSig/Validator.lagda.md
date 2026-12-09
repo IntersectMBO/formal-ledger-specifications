@@ -109,16 +109,16 @@ getPaymentCredential (inj₁ record { net = net ; pay = (ScriptObj x) ; stake = 
 getPaymentCredential (inj₂ record { net = net ; pay = (KeyHashObj x) ; attrsSize = attrsSize } , snd) = x
 getPaymentCredential (inj₂ record { net = net ; pay = (ScriptObj x) ; attrsSize = attrsSize } , snd) = x
 
-getScriptCredential' : ℕ → SUTxO → Maybe ℕ
-getScriptCredential' ix [] = nothing
-getScriptCredential' ix (((txid' , ix') , txout) ∷ utxos) with ix ≟ ix'
-... | no ¬a = getScriptCredential' ix utxos
+getScriptCredential' : ℕ × ℕ → SUTxO → Maybe ℕ
+getScriptCredential' txin [] = nothing
+getScriptCredential' txin ((txin' , txout) ∷ utxos) with txin ≟ txin'
+... | no ¬a = getScriptCredential' txin utxos
 ... | yes a = just (getPaymentCredential txout)
 
 getScriptCredential : ScriptContext → Maybe ℕ
 getScriptCredential (fst , Rwrd x) = nothing
 getScriptCredential (fst , Mint x) = nothing
-getScriptCredential (txinfo , Spend (txid , ix)) = getScriptCredential' ix (STxInfo.realizedInputs txinfo)
+getScriptCredential (txinfo , Spend txin) = getScriptCredential' txin (STxInfo.realizedInputs txinfo)
 getScriptCredential (fst , Empty) = nothing
 
 balanceSTxOut : List STxOut → Value

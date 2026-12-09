@@ -58,7 +58,6 @@ module Implementation where
   Prices       = ⊤
 
   TxId            = ℕ
-  Ix              = ℕ
   AuxiliaryData   = ℕ
   DocHash         = ℕ
   tokenAlgebra    = Coin-TokenAlgebra
