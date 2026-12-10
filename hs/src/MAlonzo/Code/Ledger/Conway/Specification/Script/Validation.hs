@@ -1434,28 +1434,8 @@ du_txOutToP2Script_2928 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Address.du_payCred_254
          (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v3)))
--- Ledger.Conway.Specification.Script.Validation.collectP2ScriptsWithContext
-d_collectP2ScriptsWithContext_2934 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
-  MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
-  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
-  [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_collectP2ScriptsWithContext_2934 v0 v1 v2 v3 v4
-  = coe
-      MAlonzo.Code.Axiom.Set.du_mapPartial_604
-      (MAlonzo.Code.Axiom.Set.d_th_1516
-         (coe
-            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-      (d_toScriptInput_2946 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4))
-      (coe
-         du_credsNeeded_2840 (coe v0) (coe v4)
-         (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3658
-            (coe v3)))
--- Ledger.Conway.Specification.Script.Validation._.toScriptInput
-d_toScriptInput_2946 ::
+-- Ledger.Conway.Specification.Script.Validation.toScriptInput
+d_toScriptInput_2934 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
@@ -1463,7 +1443,7 @@ d_toScriptInput_2946 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_toScriptInput_2946 v0 v1 v2 v3 v4 v5
+d_toScriptInput_2934 v0 v1 v2 v3 v4 v5
   = case coe v5 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v6 v7
         -> coe
@@ -1568,16 +1548,36 @@ d_toScriptInput_2946 v0 v1 v2 v3 v4 v5
                                                (coe v12)))))
                           _ -> MAlonzo.RTE.mazUnreachableError)))
       _ -> MAlonzo.RTE.mazUnreachableError
+-- Ledger.Conway.Specification.Script.Validation.collectP2ScriptsWithContext
+d_collectP2ScriptsWithContext_2958 ::
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
+  MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+d_collectP2ScriptsWithContext_2958 v0 v1 v2 v3 v4
+  = coe
+      MAlonzo.Code.Axiom.Set.du_mapPartial_604
+      (MAlonzo.Code.Axiom.Set.d_th_1516
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+      (d_toScriptInput_2934 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4))
+      (coe
+         du_credsNeeded_2840 (coe v0) (coe v4)
+         (coe
+            MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3658
+            (coe v3)))
 -- Ledger.Conway.Specification.Script.Validation.evalP2Scripts
-d_evalP2Scripts_2964 ::
+d_evalP2Scripts_2966 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> Bool
-d_evalP2Scripts_2964 v0 ~v1 = du_evalP2Scripts_2964 v0
-du_evalP2Scripts_2964 ::
+d_evalP2Scripts_2966 v0 ~v1 = du_evalP2Scripts_2966 v0
+du_evalP2Scripts_2966 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> Bool
-du_evalP2Scripts_2964 v0
+du_evalP2Scripts_2966 v0
   = coe
       MAlonzo.Code.Data.Bool.ListAction.du_all_18
       (coe

@@ -133,7 +133,7 @@ du_Computational'45'RUPD_2368 v0
                                                   (coe
                                                      MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
                                                      (coe
-                                                        MAlonzo.Code.Ledger.Conway.Specification.Epoch.du_createRUpd_3474
+                                                        MAlonzo.Code.Ledger.Conway.Specification.Epoch.du_createRUpd_3472
                                                         (coe v0)
                                                         (coe
                                                            MAlonzo.Code.Ledger.Core.Specification.Epoch.d_SlotsPerEpoch'7580'_336
@@ -203,12 +203,12 @@ du_Computational'45'TICK_2448 v0
                         (coe
                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                            (coe
-                              MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3390
+                              MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3388
                               (coe v2))
                            (coe
-                              MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3394
+                              MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3392
                               (coe v2)))
-                        (MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ru_3396 (coe v5))
+                        (MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_ru_3394 (coe v5))
                         v3)
                      (\ v7 ->
                         case coe v7 of
@@ -218,22 +218,22 @@ du_Computational'45'TICK_2448 v0
                                  (coe
                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                     (coe
-                                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.C_constructor_3400
+                                       MAlonzo.Code.Ledger.Conway.Specification.Epoch.C_constructor_3398
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_lastEpoch_3388
+                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_lastEpoch_3386
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3390
+                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bprev_3388
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bcur_3392
+                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_bcur_3390
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3394
+                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_epochState_3392
                                           (coe v5))
                                        (coe v8)
                                        (coe
-                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_pd_3398
+                                          MAlonzo.Code.Ledger.Conway.Specification.Epoch.d_pd_3396
                                           (coe v5)))
                                     (coe
                                        MAlonzo.Code.Ledger.Conway.Specification.RewardUpdate.C_TICK_2442

@@ -34,27 +34,27 @@ import qualified MAlonzo.Code.Ledger.Prelude.Base
 d_LState_2096 a0 a1 = ()
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.LState.certState
 d_certState_2134 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466
 d_certState_2134 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2992
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2990
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.LState.govSt
 d_govSt_2136 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 d_govSt_2136 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2990
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2988
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.LState.utxoSt
 d_utxoSt_2138 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2510
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2512
 d_utxoSt_2138 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2988
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2986
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._._⊢_⇀⦇_,SNAP⦈_
 d__'8866'_'8640''10631'_'44'SNAP'10632'__2142 a0 a1 a2 a3 a4 a5
@@ -63,34 +63,34 @@ d__'8866'_'8640''10631'_'44'SNAP'10632'__2142 a0 a1 a2 a3 a4 a5
 d_Snapshots_2172 a0 a1 = ()
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.Snapshots.feeSS
 d_feeSS_2236 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
   Integer
 d_feeSS_2236 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_feeSS_3134
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_feeSS_3132
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.Snapshots.go
 d_go_2238 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3060
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3058
 d_go_2238 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_go_3132 (coe v0)
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_go_3130 (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.Snapshots.mark
 d_mark_2240 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3060
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3058
 d_mark_2240 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_mark_3128
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_mark_3126
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.Snapshots.set
 d_set_2242 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3060
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshot_3058
 d_set_2242 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_set_3130
+      MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_set_3128
       (coe v0)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.completeness
 d_completeness_2246 ::
@@ -116,14 +116,14 @@ d_computeProof_2252 v0
 d_SNAP'45'total_2274 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_SNAP'45'total_2274 v0 ~v1 v2 v3 = du_SNAP'45'total_2274 v0 v2 v3
 du_SNAP'45'total_2274 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 du_SNAP'45'total_2274 v0 v1 v2
   = coe
@@ -131,63 +131,63 @@ du_SNAP'45'total_2274 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
          (coe
-            MAlonzo.Code.Ledger.Conway.Specification.Rewards.du_HasCast'45'Snapshots_3160)
+            MAlonzo.Code.Ledger.Conway.Specification.Rewards.du_HasCast'45'Snapshots_3158)
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Rewards.du_stakeDistr_3088
+               MAlonzo.Code.Ledger.Conway.Specification.Rewards.du_stakeDistr_3086
                (coe v0)
                (coe
                   MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_UTxOOf_3430
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasUTxO'45'LState_3018)
+                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasUTxO'45'LState_3016)
                   v1)
                (coe
                   MAlonzo.Code.Ledger.Conway.Specification.Certs.d_DStateOf_1510
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDState'45'LState_3030)
+                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasDState'45'LState_3028)
                   v1)
                (coe
                   MAlonzo.Code.Ledger.Conway.Specification.Certs.d_PStateOf_1530
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasPState'45'LState_3032)
+                     MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasPState'45'LState_3030)
                   v1))
             (coe
                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                (coe
-                  MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_mark_3128
+                  MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_mark_3126
                   (coe v2))
                (coe
                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                   (coe
-                     MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_set_3130
+                     MAlonzo.Code.Ledger.Conway.Specification.Rewards.d_set_3128
                      (coe v2))
                   (coe
                      MAlonzo.Code.Ledger.Prelude.Base.d_FeesOf_58
                      (coe
-                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasFees'45'LState_3038)
+                        MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasFees'45'LState_3036)
                      v1)))))
-      (coe MAlonzo.Code.Ledger.Conway.Specification.Rewards.C_SNAP_3176)
+      (coe MAlonzo.Code.Ledger.Conway.Specification.Rewards.C_SNAP_3174)
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.SNAP-complete
 d_SNAP'45'complete_2278 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T__'8866'_'8640''10631'_'44'SNAP'10632'__3172 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T__'8866'_'8640''10631'_'44'SNAP'10632'__3170 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_SNAP'45'complete_2278 = erased
 -- Ledger.Conway.Specification.Rewards.Properties.Computational._.SNAP-deterministic
 d_SNAP'45'deterministic_2286 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2980 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3118 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T__'8866'_'8640''10631'_'44'SNAP'10632'__3172 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T__'8866'_'8640''10631'_'44'SNAP'10632'__3172 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2978 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T_Snapshots_3116 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T__'8866'_'8640''10631'_'44'SNAP'10632'__3170 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Rewards.T__'8866'_'8640''10631'_'44'SNAP'10632'__3170 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_SNAP'45'deterministic_2286 = erased
 -- Ledger.Conway.Specification.Rewards.Properties.Computational.Computational-SNAP
