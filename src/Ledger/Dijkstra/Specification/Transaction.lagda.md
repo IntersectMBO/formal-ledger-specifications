@@ -213,6 +213,11 @@ Of particular note in the Dijkstra era are
    this field contains the collateral inputs provided to cover script execution
    costs in case of script failure;
 
++  `totalCollateral`{.AgdaField} and `collateralReturn`{.AgdaField}: only present
+   in top-level transactions, these optional fields declare the amount of
+   collateral the batch forfeits if a script fails, and an output that receives
+   the rest of the collateral in that case;
+
 +  `txFee`{.AgdaField}: only present in top-level transactions,
    this field contains the fee paid for processing the transaction;
 
@@ -259,6 +264,8 @@ Of particular note in the Dijkstra era are
         txIns                : ℙ TxIn
         referenceInputs      : ℙ TxIn
         collateralInputs     : InTopLevel txLevel (ℙ TxIn)
+        totalCollateral      : InTopLevel txLevel (Maybe Coin)
+        collateralReturn     : InTopLevel txLevel (Maybe TxOut)
         txOuts               : List TxOut
         txId                 : TxId
         txCerts              : List DCert
@@ -337,6 +344,14 @@ could be either of them.
   record HasCollateralInputs {txLevel} {a} (A : Type a) : Type a where
     field CollateralInputsOf : A → InTopLevel txLevel (ℙ TxIn)
   open HasCollateralInputs ⦃...⦄ public
+
+  record HasTotalCollateral {txLevel} {a} (A : Type a) : Type a where
+    field TotalCollateralOf : A → InTopLevel txLevel (Maybe Coin)
+  open HasTotalCollateral ⦃...⦄ public
+
+  record HasCollateralReturn {txLevel} {a} (A : Type a) : Type a where
+    field CollateralReturnOf : A → InTopLevel txLevel (Maybe TxOut)
+  open HasCollateralReturn ⦃...⦄ public
 
   record HasTxFees {txLevel} {a} (A : Type a) : Type a where
     field TxFeesOf : A → InTopLevel txLevel Fees
@@ -455,6 +470,12 @@ could be either of them.
 
     HasCollateralInputs-TopLevelTx : HasCollateralInputs TopLevelTx
     HasCollateralInputs-TopLevelTx .CollateralInputsOf = TxBody.collateralInputs ∘ TxBodyOf
+
+    HasTotalCollateral-TopLevelTx : HasTotalCollateral TopLevelTx
+    HasTotalCollateral-TopLevelTx .TotalCollateralOf = TxBody.totalCollateral ∘ TxBodyOf
+
+    HasCollateralReturn-TopLevelTx : HasCollateralReturn TopLevelTx
+    HasCollateralReturn-TopLevelTx .CollateralReturnOf = TxBody.collateralReturn ∘ TxBodyOf
 
     HasTxFees-TopLevelTx : HasTxFees TopLevelTx
     HasTxFees-TopLevelTx .TxFeesOf = TxBody.txFee ∘ TxBodyOf
