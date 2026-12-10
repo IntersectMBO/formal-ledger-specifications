@@ -36,6 +36,10 @@
 
 ## Conway spec
 
+- On phase-2 failure, create the collateral return and collect only the net collateral; check the total collateral and the minimum collateral percentage against the net amount; let the collateral hold native tokens when the return carries all of them; apply the output checks and the supplemental-datum allowance to the return
+- Add the optional collateral return output `collateralReturn` to the transaction body, and define its accounting
+- Make `txOuts` a `List TxOut` instead of a map from `Ix`; an output's index is its position in the list
+- Replace the abstract index type `Ix` with `ℕ`
 - Check the optional total collateral amount when the transaction has redeemers
 - Remove POST-CERT; delegated stake for voting is now removed by GOVCERT at the moment of deregistration
 - Move `txIns ∩ refInputs ≡ ∅` precondition to `allowedLanguages` to allow non-disjoint tx and ref. inputs for Plutus V1-V2

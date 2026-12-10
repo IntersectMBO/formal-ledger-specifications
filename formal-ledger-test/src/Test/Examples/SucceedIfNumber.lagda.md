@@ -100,6 +100,7 @@ succeedTx = record { body = record
                          ; txId = 7
                          ; collateralInputs = Ledger.Prelude.fromList ((5 , 5) ∷ [])
                          ; totalCollateral = nothing
+                         ; collateralReturn = nothing
                          ; reqSignerHashes = ∅
                          ; scriptIntegrityHash = nothing
                          } ;
@@ -121,7 +122,7 @@ failTx : Tx
 failTx = record { body = record
                          { txIns = Ledger.Prelude.fromList ((6 , 6) ∷ [])
                          ; refInputs = ∅
-                         ; txOuts = ∅
+                         ; txOuts = []
                          ; txFee = 10
                          ; mint = 0
                          ; txVldt = nothing , nothing
@@ -136,6 +137,7 @@ failTx = record { body = record
                          ; txId = 7
                          ; collateralInputs = ∅
                          ; totalCollateral = nothing
+                         ; collateralReturn = nothing
                          ; reqSignerHashes = ∅
                          ; scriptIntegrityHash = nothing
                          } ;

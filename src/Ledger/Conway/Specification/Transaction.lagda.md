@@ -43,8 +43,8 @@ Here are some key components of the transaction body.
 +  `txIns`{.AgdaField} denotes a set of transaction inputs; each input consists of a
    transaction id and an index that points to a unique output from a previous transaction.
 
-+  `txOuts`{.AgdaField} denotes an indexed collection of transaction outputs; each output
-   consists of an address and a coin value.
++  `txOuts`{.AgdaField} denotes the list of transaction outputs; an output's index is its
+   position in the list, and each output consists of an address and a coin value.
 
 +  `txFee`{.AgdaField} denotes a transaction fee to be added to the fee pot.
 
@@ -73,12 +73,11 @@ record TransactionStructure : Type₁ where
 
 *Abstract types*
 ```agda
-    Ix TxId AuxiliaryData POSIXTimeRange : Type
+    TxId AuxiliaryData POSIXTimeRange : Type
 ```
 
 <!--
 ```agda
-    ⦃ DecEq-Ix   ⦄ : DecEq Ix
     ⦃ DecEq-TxId ⦄ : DecEq TxId
     adHashingScheme : isHashableSet AuxiliaryData
   open isHashableSet adHashingScheme renaming (THash to ADHash) public
@@ -110,7 +109,7 @@ record TransactionStructure : Type₁ where
     ⦃ Hashable-ScriptIntegrity ⦄ :
         Hashable
           ( ℙ Datum
-          × ((Tag × Ix) ⇀ (Redeemer × ExUnits))
+          × ((Tag × ℕ) ⇀ (Redeemer × ExUnits))
           × ℙ LangDepView
           )
           ScriptHash
@@ -135,10 +134,10 @@ record TransactionStructure : Type₁ where
 
 *Derived types*
 ```agda
-  TxIn               = TxId × Ix
+  TxIn               = TxId × ℕ
   TxOut              = Addr × Value × Maybe (Datum ⊎ DataHash) × Maybe Script
   UTxO               = TxIn ⇀ TxOut
-  RdmrPtr            = Tag × Ix
+  RdmrPtr            = Tag × ℕ
   ProposedPPUpdates  = KeyHash ⇀ PParamsUpdate
   Update             = ProposedPPUpdates × Epoch
 ```
@@ -159,7 +158,8 @@ record TransactionStructure : Type₁ where
       refInputs            : ℙ TxIn
       collateralInputs     : ℙ TxIn
       totalCollateral      : Maybe Coin
-      txOuts               : Ix ⇀ TxOut
+      collateralReturn     : Maybe TxOut
+      txOuts               : List TxOut
       txId                 : TxId
       txCerts              : List DCert
       txFee                : Fees

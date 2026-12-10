@@ -74,8 +74,8 @@ data _⊢_⇀⦇_,UTXOS⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Typ
         ∙ evalP2Scripts p2Scripts ≡ isValid
         ∙ isValid ≡ false
           ────────────────────────────────
-          Γ ⊢ s ⇀⦇ tx ,UTXOS⦈  ⟦ utxo ∣ collateralInputs ᶜ
-                              , fees + L.cbalance (utxo ∣ collateralInputs)
+          Γ ⊢ s ⇀⦇ tx ,UTXOS⦈  ⟦ (utxo ∣ collateralInputs ᶜ) ∪ˡ L.collateralOuts txb
+                              , fees + L.collateralFees txb utxo
                               , deposits
                               , donations
                               ⟧
@@ -89,7 +89,7 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Type
     let open Tx tx renaming (body to txb); open TxBody txb; open TxWitnesses wits
         open UTxOEnv Γ renaming (pparams to pp)
         open UTxOState s
-        txOutsʰ = (mapValues txOutHash txOuts)
+        allOutsʰ = mapˢ txOutHash (L.allOuts txb)
         overhead = 160
     in
     ∙ txIns ≢ ∅
@@ -106,13 +106,13 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Type
     ∙ txsize ≤ maxTxSize pp
     ∙ L.refScriptsSize utxo tx ≤ pp .maxRefScriptSizePerTx
     ∙ L.totExUnits tx ≤ᵉᵘ pp .maxTxExUnits
-    ∙ ∀[ (_ , txout) ∈ ∣ txOutsʰ ∣ ]
+    ∙ ∀[ txout ∈ allOutsʰ ]
         inject ((overhead + L.utxoEntrySize txout) * coinsPerUTxOByte pp) ≤ᵗ getValueʰ txout
-    ∙ ∀[ (_ , txout) ∈ ∣ txOutsʰ ∣ ]
+    ∙ ∀[ txout ∈ allOutsʰ ]
         serSize (getValueʰ txout) ≤ maxValSize pp
-    ∙ ∀[ (a , _) ∈ range txOutsʰ ]
+    ∙ ∀[ (a , _) ∈ allOutsʰ ]
         Sum.All (const ⊤) (λ a → a .BootstrapAddr.attrsSize ≤ 64) a
-    ∙ ∀[ (a , _) ∈ range txOutsʰ ]  netId a         ≡ NetworkId
+    ∙ ∀[ (a , _) ∈ allOutsʰ ]  netId a         ≡ NetworkId
     ∙ ∀[ a ∈ dom txWithdrawals ]    NetworkIdOf a   ≡ NetworkId
     ∙ txNetworkId ~ just NetworkId
     ∙ currentTreasury ~ just treasury

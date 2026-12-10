@@ -18,6 +18,7 @@ open import Prelude; open Equivalence
 open import Ledger.Prelude hiding (≤-trans; ≤-antisym; All); open Properties
 open import Ledger.Conway.Specification.Certs govStructure
 open import Ledger.Conway.Specification.Utxo txs abs
+open import Ledger.Conway.Specification.Script.Validation txs abs
 
 open import Tactic.EquationalReasoning using (module ≡-Reasoning)
 open import Tactic.Cong using (cong!)
@@ -31,6 +32,8 @@ open import Data.Integer.Properties as Int
         ; m-n≡m⊖n; +-inverseˡ)
 
 open import Relation.Binary             using (IsEquivalence)
+open import stdlib.Data.List using (all-false⇒∃∈)
+open import stdlib.Data.Maybe using (>>=-nothingˡ; >>=-nothingʳ; maybe-nothing)
 
 open import Algebra.Morphism              using (module MonoidMorphisms; IsMagmaHomomorphism)
 open import Algebra.Definitions.RawMagma +-rawMagma using () renaming (_,_ to _,≤_)
@@ -169,6 +172,111 @@ module _ {utxo utxo' : UTxO} where
       where open Tactic.EquationalReasoning.≡-Reasoning {A = ℕ} (solve-macro (quoteTerm +-0-monoid))
 
 
+split-balance : ∀ {utxo : UTxO} keys
+  → cbalance utxo ≡ cbalance (utxo ∣ keys ᶜ) + cbalance (utxo ∣ keys)
+split-balance {utxo} keys = begin
+  cbalance utxo
+    ≡˘⟨ balance-cong-coin {utxo = (utxo ∣ keys ᶜ) ∪ˡ (utxo ∣ keys)} {utxo}
+      $ disjoint-∪ˡ-∪ (disjoint-sym res-ex-disjoint)
+      ≡ᵉ-∘ ∪-sym
+      ≡ᵉ-∘ res-ex-∪ (_∈? keys) ⟩
+  cbalance ((utxo ∣ keys ᶜ) ∪ˡ (utxo ∣ keys))
+    ≡⟨ balance-∪ {utxo ∣ keys ᶜ} {utxo ∣ keys} (flip res-ex-disjoint) ⟩
+  cbalance (utxo ∣ keys ᶜ) + cbalance (utxo ∣ keys)
+    ∎
+  where
+  open Prelude.≡-Reasoning
+  open IsEquivalence ≡ᵉ-isEquivalence renaming (trans to infixl 4 _≡ᵉ-∘_)
+
+module _ {txb : TxBody} {utxo : UTxO} where
+
+  opaque
+    unfolding collateralOuts
+
+    collateralOuts-disjoint : txb .TxBody.txId ∉ mapˢ proj₁ (dom utxo)
+      → disjoint (dom utxo) (dom (collateralOuts txb))
+    collateralOuts-disjoint fresh = go (txb .TxBody.collateralReturn)
+      where
+      go : ∀ {ix : ℕ} (r : Maybe TxOut)
+         → disjoint (dom utxo) (dom (maybe′ (singletonᵐ (txb .TxBody.txId , ix)) ∅ᵐ r))
+      go nothing _ key∈ = ∉-∅ (proj₂ (from dom∈ key∈))
+      go (just _) key∈ returnKey∈ =
+        fresh (to ∈-map (-, sym (cong proj₁ (from ∈-dom-singleton-pair returnKey∈)) , key∈))
+
+  opaque
+    unfolding collateralBalance
+
+    collateralBalance-coin : collateralBalance txb utxo
+      → cbalance (utxo ∣ txb .TxBody.collateralInputs)
+        ≡ cbalance (collateralOuts txb) + collateralFees txb utxo
+    collateralBalance-coin eq =
+      trans (cong coin eq) $
+      coin-inject-lemma {val = balance (collateralOuts txb)} {c = collateralFees txb utxo}
+
+  collateral-coin-preserved : collateralBalance txb utxo
+    → disjoint (dom (utxo ∣ txb .TxBody.collateralInputs ᶜ)) (dom (collateralOuts txb))
+    → cbalance utxo
+      ≡ cbalance ((utxo ∣ txb .TxBody.collateralInputs ᶜ) ∪ˡ collateralOuts txb)
+        + collateralFees txb utxo
+  collateral-coin-preserved eq disj = begin
+    cbalance utxo
+      ≡⟨ split-balance {utxo} keys ⟩
+    cbalance remaining + cbalance (utxo ∣ keys)
+      ≡⟨ cong (cbalance remaining +_) (collateralBalance-coin eq) ⟩
+    cbalance remaining + (cbalance returned + fee)
+      ≡˘⟨ +-assoc (cbalance remaining) (cbalance returned) fee ⟩
+    cbalance remaining + cbalance returned + fee
+      ≡˘⟨ cong (_+ fee) (balance-∪ {remaining} {returned} disj) ⟩
+    cbalance (remaining ∪ˡ returned) + fee
+      ∎
+    where
+    open Prelude.≡-Reasoning
+    keys = txb .TxBody.collateralInputs
+    remaining = utxo ∣ keys ᶜ
+    returned = collateralOuts txb
+    fee = collateralFees txb utxo
+
+  collateral-coin-preserved-fresh : txb .TxBody.txId ∉ mapˢ proj₁ (dom utxo)
+    → collateralBalance txb utxo
+    → cbalance utxo
+      ≡ cbalance ((utxo ∣ txb .TxBody.collateralInputs ᶜ) ∪ˡ collateralOuts txb)
+        + collateralFees txb utxo
+  collateral-coin-preserved-fresh fresh eq =
+    collateral-coin-preserved eq λ key∈remaining key∈returned →
+      collateralOuts-disjoint fresh (res-comp-domᵐ key∈remaining) key∈returned
+
+-- A transaction whose phase-2 scripts fail has redeemers:
+-- collectP2ScriptsWithContext lists a script to run only when its purpose has
+-- a redeemer, so with no redeemers there is nothing to run, and evaluation
+-- succeeds.
+module _ {tx : Tx} where
+  open Tx tx using (wits); open TxWitnesses wits using (txrdmrs)
+
+  indexedRdmrs-∅ : txrdmrs ˢ ≡ ∅ → ∀ sp → indexedRdmrs tx sp ≡ nothing
+  indexedRdmrs-∅ rdmrs∅ sp =
+    maybe-nothing (rdptr (Tx.body tx) sp) λ ptr →
+      lookupᵐ?-∉ {m = txrdmrs} {x = ptr} λ ptr∈ →
+        ∉-∅ (subst ((ptr , proj₁ (from dom∈ ptr∈)) ∈_) rdmrs∅ (proj₂ (from dom∈ ptr∈)))
+
+module _ {pp : PParams} {tx : Tx} {utxo : UTxO} where
+  open Tx tx using (wits); open TxWitnesses wits using (txrdmrs)
+
+  opaque
+    unfolding toScriptInput
+
+    toScriptInput-∅ : txrdmrs ˢ ≡ ∅ → ∀ a → toScriptInput pp tx utxo a ≡ nothing
+    toScriptInput-∅ rdmrs∅ (sp , c) =
+      >>=-nothingʳ (credentialToP2Script utxo tx c) λ _ →
+        >>=-nothingˡ (indexedRdmrs-∅ {tx = tx} rdmrs∅ sp)
+
+    failed-scripts-have-redeemers :
+      evalP2Scripts (collectP2ScriptsWithContext pp tx utxo) ≡ false → txrdmrs ˢ ≢ ∅
+    failed-scripts-have-redeemers evalFalse rdmrs∅ =
+      let (y , y∈ , _) = all-false⇒∃∈ {xs = collectP2ScriptsWithContext pp tx utxo} evalFalse in
+      let (a , _ , fa≡) = from (∈-mapPartial {f = toScriptInput pp tx utxo}) (from ∈-setToList y∈) in
+      case trans (sym fa≡) (toScriptInput-∅ rdmrs∅ a) of λ ()
+
+
 module _
   {utxo utxo' : UTxO}
   {fees fees' : Fees}
@@ -217,6 +325,18 @@ module _
     noMintAda' (UTXO-inductive⋯ _ _ _ _ _ _ _ _ _ _ x _ _ _ _ _ _ _ _ _ _ _ _) = x
     noMintAda : coin mint ≡ 0
     noMintAda = noMintAda' step
+    collateralCheck' : Γ ⊢ ⟦ utxo  , fees  , deposits  , donations  ⟧ ⇀⦇ tx ,UTXO⦈
+                     ⟦ utxo' , fees' , deposits' , donations' ⟧
+               → TxWitnesses.txrdmrs (Tx.wits tx) ˢ ≢ ∅ → collateralCheck pp tx utxo
+    collateralCheck' (UTXO-inductive⋯ _ _ _ _ _ _ _ x _ _ _ _ _ _ _ _ _ _ _ _ _ _ _) = x
+    evalEq' : ∀ {s'} → Γ ⊢ ⟦ utxo , fees , deposits , donations ⟧ ⇀⦇ tx ,UTXOS⦈ s'
+            → evalP2Scripts (collectP2ScriptsWithContext pp tx utxo) ≡ isValid
+    evalEq' (Scripts-Yes (_ , e , _)) = e
+    evalEq' (Scripts-No (e , _))      = e
+    -- On the failure path the transaction has redeemers, so UTXO checked its collateral.
+    collateralBalance' : isValid ≡ false → collateralBalance txb utxo
+    collateralBalance' invalid = proj₁ $ proj₂ $ collateralCheck' step
+      $ failed-scripts-have-redeemers {pp} {tx} {utxo} (trans (evalEq' stepS) invalid)
     remDepTot : Coin
     remDepTot = getCoin deposits - ref
 
@@ -262,19 +382,6 @@ module _
     (ℤ.+_ dep) ℤ.+ (tot - ref)                ≡⟨ distribʳ-⊖-+-pos dep tot ref ⟩
     (dep + tot) - ref                         ≡⟨ ⊖-≥ (m≤n⇒m≤n+o tot ref≤dep) ⟩
     ℤ.+_ (dep + tot - ref) ∎
-
-  split-balance : ∀ keys → cbalance utxo ≡ cbalance (utxo ∣ keys ᶜ) + cbalance (utxo ∣ keys)
-  split-balance keys = begin
-                      cbalance utxo
-                        ≡˘⟨ balance-cong-coin {utxo = (utxo ∣ keys ᶜ) ∪ˡ (utxo ∣ keys)}{utxo}
-                          $ disjoint-∪ˡ-∪ (disjoint-sym res-ex-disjoint)
-                          ≡ᵉ-∘ ∪-sym
-                          ≡ᵉ-∘ res-ex-∪ (_∈? keys) ⟩
-                      cbalance ((utxo ∣ keys ᶜ) ∪ˡ (utxo ∣ keys))
-                        ≡⟨ balance-∪ {utxo ∣ keys ᶜ} {utxo ∣ keys} $ flip res-ex-disjoint ⟩
-                      cbalance (utxo ∣ keys ᶜ) + cbalance (utxo ∣ keys)
-                        ∎
-    where open IsEquivalence ≡ᵉ-isEquivalence renaming (trans to infixl 4 _≡ᵉ-∘_)
 
   module _ (balanceUtxo balanceIns balanceNoIns balanceOuts balanceUtxo' : Coin)
            (ref txFee txDonation tot : Coin)
@@ -411,16 +518,20 @@ module _
 
   pov-no-scripts :  isValid ≡ false
                     →  cbalance utxo + fees + dep + donations + wdls * χ(isValid)
-                       ≡ cbalance (utxo ∣ collateralInputs ᶜ) + (fees + cbalance (utxo ∣ collateralInputs)) + dep + donations
+                       ≡ cbalance ((utxo ∣ collateralInputs ᶜ) ∪ˡ collateralOuts txb)
+                         + (fees + collateralFees txb utxo) + dep + donations
   pov-no-scripts invalid = begin
     cbalance utxo + fees + dep + donations + wdls * χ(isValid) ≡⟨ cong (λ x → cbalance utxo + fees + dep + donations + wdls * χ x) invalid ⟩
     cbalance utxo + fees + dep + donations + wdls * 0 ≡⟨ cong (cbalance utxo + fees + dep + donations +_ ) (*-zeroʳ wdls) ⟩
     cbalance utxo + fees + dep + donations + 0 ≡⟨ +-identityʳ _ ⟩
     cbalance utxo + fees + dep + donations ≡⟨ cong (λ x → x + dep + donations) $ begin
-      cbalance utxo ℕ.+ fees ≡⟨ cong (_+ fees) (split-balance collateralInputs) ⟩
-      cbalance (utxo ∣ collateralInputs ᶜ) ℕ.+ cbalance (utxo ∣ collateralInputs) ℕ.+ fees ≡t⟨⟩
-      cbalance (utxo ∣ collateralInputs ᶜ) ℕ.+ (cbalance (utxo ∣ collateralInputs) ℕ.+ fees) ≡⟨ cong (cbalance (utxo ∣ collateralInputs ᶜ) +_) (+-comm _ fees) ⟩
-      cbalance (utxo ∣ collateralInputs ᶜ) ℕ.+ (fees ℕ.+ cbalance (utxo ∣ collateralInputs)) ∎ ⟩
-    cbalance (utxo ∣ collateralInputs ᶜ) + (fees + cbalance (utxo ∣ collateralInputs)) + dep + donations
+      cbalance utxo ℕ.+ fees ≡⟨ cong (_+ fees) (collateral-coin-preserved-fresh {txb} {utxo} h' (collateralBalance' invalid)) ⟩
+      cbalance kept ℕ.+ charge ℕ.+ fees ≡t⟨⟩
+      cbalance kept ℕ.+ (charge ℕ.+ fees) ≡⟨ cong (cbalance kept +_) (+-comm charge fees) ⟩
+      cbalance kept ℕ.+ (fees ℕ.+ charge) ∎ ⟩
+    cbalance kept + (fees + charge) + dep + donations
     ∎
+    where
+    kept   = (utxo ∣ collateralInputs ᶜ) ∪ˡ collateralOuts txb
+    charge = collateralFees txb utxo
 ```

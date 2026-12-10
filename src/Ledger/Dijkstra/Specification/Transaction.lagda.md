@@ -103,7 +103,7 @@ unquoteDecl DecEq-Tag = derive-DecEq ((quote Tag , DecEq-Tag) ∷ [])
 ```agda
 record TransactionStructure : Type₁ where
   field
-    Ix TxId AuxiliaryData  : Type
+    TxId AuxiliaryData     : Type
     adHashingScheme        : isHashableSet AuxiliaryData
     globalConstants        : GlobalConstants
     cryptoStructure        : CryptoStructure
@@ -112,7 +112,6 @@ record TransactionStructure : Type₁ where
 ```
 <!--
 ```agda
-    ⦃ DecEq-Ix   ⦄ : DecEq Ix
     ⦃ DecEq-TxId ⦄ : DecEq TxId
   open isHashableSet adHashingScheme renaming (THash to ADHash) public
   open GlobalConstants globalConstants public
@@ -145,7 +144,7 @@ record TransactionStructure : Type₁ where
     ⦃ Hashable-ScriptIntegrity ⦄ :
         Hashable
           ( ℙ Datum
-          × ((Tag × Ix) ⇀ (Redeemer × ExUnits))
+          × ((Tag × ℕ) ⇀ (Redeemer × ExUnits))
           × ℙ LangDepView
           )
           ScriptHash
@@ -178,7 +177,7 @@ record TransactionStructure : Type₁ where
 -->
 ```agda
   TxIn : Type
-  TxIn = TxId × Ix
+  TxIn = TxId × ℕ
 
   TxOut : Type
   TxOut = Addr × Value × Maybe (Datum ⊎ DataHash) × Maybe Script
@@ -187,7 +186,7 @@ record TransactionStructure : Type₁ where
   UTxO = TxIn ⇀ TxOut
 
   RedeemerPtr : Type
-  RedeemerPtr = Tag × Ix
+  RedeemerPtr = Tag × ℕ
 
   ProposedPPUpdates : Type
   ProposedPPUpdates = KeyHash ⇀ PParamsUpdate
@@ -260,7 +259,7 @@ Of particular note in the Dijkstra era are
         txIns                : ℙ TxIn
         referenceInputs      : ℙ TxIn
         collateralInputs     : InTopLevel txLevel (ℙ TxIn)
-        txOuts               : Ix ⇀ TxOut
+        txOuts               : List TxOut
         txId                 : TxId
         txCerts              : List DCert
         txFee                : InTopLevel txLevel Fees
@@ -409,7 +408,7 @@ could be either of them.
   open HasScripts ⦃...⦄ public
 
   record HasTxOuts {a} (A : Type a) : Type a where
-    field TxOutsOf : A → Ix ⇀ TxOut
+    field TxOutsOf : A → List TxOut
   open HasTxOuts ⦃...⦄ public
 
   record HasRequiredSingerHashes {a} (A : Type a) : Type a where
@@ -619,13 +618,13 @@ In the Dijkstra era, we need to talk about which UTxO a helper is parameterised 
 
   --| Outputs
   allOutputs : TopLevelTx → ℙ TxOut
-  allOutputs txTop = foldl (λ acc txSub → acc ∪ (range (TxOutsOf txSub)))
-                           (range (TxOutsOf txTop))
+  allOutputs txTop = foldl (λ acc txSub → acc ∪ fromList (TxOutsOf txSub))
+                           (fromList (TxOutsOf txTop))
                            (SubTransactionsOf txTop)
 
   --| Set of scripts from outputs of a Tx
   outputScripts : Tx txLevel → ℙ Script
-  outputScripts = mapPartial txOutToScript ∘ range ∘ TxOutsOf
+  outputScripts = mapPartial txOutToScript ∘ fromList ∘ TxOutsOf
 
   --| Set of scripts from outputs in a batch
   allOutputScripts : TopLevelTx → ℙ Script

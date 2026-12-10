@@ -244,7 +244,7 @@ data _⊢_⇀⦇_,UTXOW⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Typ
                                                       then txOutToDataHash txout
                                                       else nothing) (range (utxo ∣ txIns))
          refInputsDataHashes = mapPartial txOutToDataHash (range (utxo ∣ refInputs))
-         outputsDataHashes   = mapPartial txOutToDataHash (range txOuts)
+         outputsDataHashes   = mapPartial txOutToDataHash (allOuts txb)
          nativeScripts       = mapPartial toP1Script (txscripts tx utxo)
          scriptRdrptrs       =
            mapPartial
@@ -288,6 +288,10 @@ data _⊢_⇀⦇_,UTXOW⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Typ
    defined by projecting information out of `credsNeeded`{.AgdaFunction}.  Also, the
    last component of the `credsNeeded`{.AgdaFunction} function (defined in the
    [Script Validation][] module) adds the script in the proposal policy only if it is present.
+
++  `outputsDataHashes`{.AgdaBound} collects the datum hashes of
+   `allOuts`{.AgdaFunction}, the ordinary outputs and the collateral return, so a
+   transaction may supply the datum of any output it declares.
 
 <!--
 ```agda

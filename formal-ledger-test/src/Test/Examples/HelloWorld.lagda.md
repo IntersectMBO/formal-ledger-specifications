@@ -77,6 +77,7 @@ succeedTx = record { body = record
                          ; txId = 7
                          ; collateralInputs = Ledger.Prelude.fromList ((5 , 5) ∷ [])
                          ; totalCollateral = nothing
+                         ; collateralReturn = nothing
                          ; reqSignerHashes = ∅
                          ; scriptIntegrityHash = nothing
                          } ;
@@ -94,7 +95,7 @@ failTx : Tx
 failTx = record { body = record
                          { txIns = Ledger.Prelude.fromList ((6 , 6) ∷ [])
                          ; refInputs = ∅
-                         ; txOuts = ∅
+                         ; txOuts = []
                          ; txFee = 10
                          ; mint = 0
                          ; txVldt = nothing , nothing
@@ -109,6 +110,7 @@ failTx = record { body = record
                          ; txId = 7
                          ; collateralInputs = ∅
                          ; totalCollateral = nothing
+                         ; collateralReturn = nothing
                          ; reqSignerHashes = ∅
                          ; scriptIntegrityHash = nothing
                          } ;
@@ -131,6 +133,37 @@ failState = (collectP2ScriptsWithContext (UTxOEnv.pparams initEnv) failTx initSt
 
 evalFailScript : Bool
 evalFailScript = evalP2Scripts failState
+
+-- An output of c to key hash 5 on network n, used as a collateral return.
+returnTo : ℕ → Coin → TxOut
+returnTo n c = inj₁ (record { net = n ; pay = KeyHashObj 5 ; stake = just (KeyHashObj 5) })
+             , c , nothing , nothing
+
+-- succeedTx with failTx's failing redeemer, declared invalid, so that only its
+-- collateral of 1,000,000 ADA is spent; it declares the given collateral return
+-- and total collateral.
+failingWith : Maybe TxOut → Maybe Coin → Tx
+failingWith output total = record succeedTx
+  { body = record (Tx.body succeedTx) { collateralReturn = output ; totalCollateral = total }
+  ; wits = record (Tx.wits succeedTx)
+      { txrdmrs = fromListᵐ (((Spend , 6) , "Hello World!" , (5 , 5)) ∷ []) }
+  ; isValid = false
+  }
+
+-- succeedTx, still valid, declaring a collateral return.
+validWithReturn : Tx
+validWithReturn = record succeedTx
+  { body = record (Tx.body succeedTx) { collateralReturn = just (returnTo 0 900000000000) } }
+
+-- The fees after a successful step.
+feesOf : ComputationResult String UTxOState → Maybe Coin
+feesOf (success s) = just (UTxOState.fees s)
+feesOf (failure _) = nothing
+
+-- The return's key pairs the transaction ID with the number of ordinary outputs.
+returnOf : ComputationResult String UTxOState → Maybe TxOut
+returnOf (success s) = lookupᵐ? (UTxOState.utxo s) (7 , 2)
+returnOf (failure _) = nothing
 
 opaque
   unfolding Computational-UTXO
@@ -179,7 +212,7 @@ opaque
   withoutRedeemers = record mismatch
     { body = record body
       { txIns = ❴ (5 , 5) ❵
-      ; txOuts = TxBody.txOuts body ∣ ❴ 5 ❵
+      ; txOuts = drop 1 (TxBody.txOuts body)  -- the change output
       }
     ; wits = record wits { scripts = ∅ ; txrdmrs = ∅ }
     }
@@ -189,6 +222,49 @@ opaque
       open Tx mismatch using (body; wits)
 
   _ : isSuccess (runExample withoutRedeemers) ≡ true
+  _ = refl
+
+  -- A return of 900,000 ADA: the fees grow by the other 100,000 ADA.
+  _ : feesOf (runExample (failingWith (just (returnTo 0 900000000000)) nothing)) ≡ just 100000000000
+  _ = refl
+
+  _ : returnOf (runExample (failingWith (just (returnTo 0 900000000000)) nothing))
+      ≡ just (returnTo 0 900000000000)
+  _ = refl
+
+  -- Without a return, the whole collateral is collected.
+  _ : feesOf (runExample (failingWith nothing nothing)) ≡ just 1000000000000
+  _ = refl
+
+  -- A return worth more than the collateral is rejected.
+  _ : isFailure (runExample (failingWith (just (returnTo 0 1000000000001)) nothing))
+  _ = _ , refl
+
+  -- A declared total must equal the net charge, not the gross collateral.
+  _ : isSuccess (runExample (failingWith (just (returnTo 0 900000000000)) (just 100000000000))) ≡ true
+  _ = refl
+
+  _ : isFailure (runExample (failingWith (just (returnTo 0 900000000000)) (just 1000000000000)))
+  _ = _ , refl
+
+  -- The minimum collateral percentage is checked against the net charge: a return
+  -- of 985,000 ADA leaves 15,000 ADA, 150% of the 10,000 ADA fee; a return one
+  -- lovelace larger is rejected.
+  _ : isSuccess (runExample (failingWith (just (returnTo 0 985000000000)) nothing)) ≡ true
+  _ = refl
+
+  _ : isFailure (runExample (failingWith (just (returnTo 0 985000000001)) nothing))
+  _ = _ , refl
+
+  -- The output checks cover the return: a return to another network is rejected.
+  _ : isFailure (runExample (failingWith (just (returnTo 1 900000000000)) nothing))
+  _ = _ , refl
+
+  -- On the valid path the transaction is accepted and the return is not created.
+  _ : isSuccess (runExample validWithReturn) ≡ true
+  _ = refl
+
+  _ : returnOf (runExample validWithReturn) ≡ nothing
   _ = refl
 
   -- Compute the result of running the UTXO rules on the failTx transaction
