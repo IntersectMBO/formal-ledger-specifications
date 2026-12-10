@@ -409,7 +409,8 @@ since no certificate in the batch is applied.
 3. Required top-level guards are well-formed.
 
 4. The top-level transaction may provide supplemental datums for reference
-   inputs and transaction outputs of subtransactions.
+   inputs and transaction outputs of subtransactions, and for its collateral
+   return.
 
 ```agda
   UTXOW-normal :
@@ -516,6 +517,9 @@ since no certificate in the batch is applied.
 
 3. Required top-level guards are well-formed.
 
+4. The top-level transaction may provide supplemental datums for its own
+   reference inputs and outputs, and for its collateral return.
+
 ```agda
   UTXOW-legacy :
     let
@@ -567,7 +571,7 @@ since no certificate in the batch is applied.
                       isInj₂ x) (range (utxo₀ ∣ txIns))
 
       dataHashesOutputs : ℙ DataHash
-      dataHashesOutputs = mapPartial txOutToDataHash (fromList txOuts)
+      dataHashesOutputs = mapPartial txOutToDataHash (fromList (allOuts txTop))
 
       dataHashesReferenceInputs : ℙ DataHash
       dataHashesReferenceInputs = mapPartial txOutToDataHash (range (utxo₀ ∣ referenceInputs))
@@ -601,7 +605,7 @@ since no certificate in the batch is applied.
     ∙ allScriptHashesNeeded - (allReferenceScriptHashes ∪ allOutputScriptHashes) ≡ᵉ allWitnessScriptHashes
     ∙ scriptHashesNeeded ⊆ mapˢ hash scriptsProvided
     ∙ dataHashesNeededSpendInputs ⊆ dataHashesProvided
-    ∙ dataHashesProvided ⊆ dataHashesNeededSpendInputs ∪ dataHashesOutputs ∪ dataHashesReferenceInputs
+    ∙ dataHashesProvided ⊆ dataHashesNeededSpendInputs ∪ dataHashesOutputs ∪ dataHashesReferenceInputs -- (4)
     ∙ dom txRedeemers ≡ᵉ scriptRedeemerPtrs
     ∙ languages p2ScriptsNeeded ⊆ dom (PParams.costmdls (PParamsOf Γ)) ∩ allowedLanguagesLegacy txTop utxo₀
     ∙ ∀[ txOut ∈ range (utxo₀ ∣ SpendInputsOf txTop) ] TxOutSpendable-PlutusV1-V2 scriptsProvided txOut

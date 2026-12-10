@@ -608,7 +608,9 @@ In the Dijkstra era, we need to talk about which UTxO a helper is parameterised 
 
 - Script availability is batch-scoped; in the ledger rules, the global
   script universe is computed once per batch (using
-  `getAllScripts`{.AgdaFunction}).
+  `getAllScripts`{.AgdaFunction}).  It includes the scripts of the outputs
+  in the batch and of the collateral return, whether or not the return is
+  created.
 
 - Data is _not_ shared among transactions in a batch.
 
@@ -637,15 +639,20 @@ In the Dijkstra era, we need to talk about which UTxO a helper is parameterised 
                                    (ReferenceInputsOf txTop)
                                    (SubTransactionsOf txTop)
 
-  --| Outputs
+  --| Outputs of a Tx, and the collateral return of a top-level one
+  allOuts : ∀ {ℓ} → Tx ℓ → List TxOut
+  allOuts {TxLevelTop} tx = TxOutsOf tx ++ maybe [_] [] (CollateralReturnOf tx)
+  allOuts {TxLevelSub} tx = TxOutsOf tx
+
+  --| Outputs of a batch
   allOutputs : TopLevelTx → ℙ TxOut
-  allOutputs txTop = foldl (λ acc txSub → acc ∪ fromList (TxOutsOf txSub))
-                           (fromList (TxOutsOf txTop))
+  allOutputs txTop = foldl (λ acc txSub → acc ∪ fromList (allOuts txSub))
+                           (fromList (allOuts txTop))
                            (SubTransactionsOf txTop)
 
-  --| Set of scripts from outputs of a Tx
+  --| Set of scripts from outputs of a Tx (allOuts)
   outputScripts : Tx txLevel → ℙ Script
-  outputScripts = mapPartial txOutToScript ∘ fromList ∘ TxOutsOf
+  outputScripts = mapPartial txOutToScript ∘ fromList ∘ allOuts
 
   --| Set of scripts from outputs in a batch
   allOutputScripts : TopLevelTx → ℙ Script
