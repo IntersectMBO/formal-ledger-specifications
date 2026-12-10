@@ -216,7 +216,9 @@ Of particular note in the Dijkstra era are
 +  `totalCollateral`{.AgdaField} and `collateralReturn`{.AgdaField}: only present
    in top-level transactions, these optional fields declare the amount of
    collateral the batch forfeits if a script fails, and an output that receives
-   the rest of the collateral in that case;
+   the rest of the collateral in that case.  Dijkstra forbids a pointer address in
+   the return, and here none can occur: an address has no pointer form, since the
+   `stake`{.AgdaField} part of a `BaseAddr`{.AgdaRecord} is a `Maybe Credential`;
 
 +  `txFee`{.AgdaField}: only present in top-level transactions,
    this field contains the fee paid for processing the transaction;
