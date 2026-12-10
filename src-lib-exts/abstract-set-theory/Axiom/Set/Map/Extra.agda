@@ -1,7 +1,8 @@
 -- Extensions to `Axiom.Set.Map`
 --
--- This module collects properties of finite maps that aren't yet in the upstream
--- library (`agda-sets`).  This includes extra utilities and candidates for upstreaming.
+-- This module collects properties of finite maps, and of the finite sets they are
+-- built on, that aren't yet in the upstream library (`agda-sets`).  This includes
+-- extra utilities and candidates for upstreaming.
 
 {-# OPTIONS --safe #-}
 
@@ -760,6 +761,13 @@ lookupᵐ?-insert-≢ m {k₀} {k} {v₀} ne ⦃ ⁇ no k∉ins ⦄ ⦃ ⁇ yes 
   in ⊥-elim (k∉ins (Equivalence.to dom∈ (y , ky∈ins)))
 lookupᵐ?-insert-≢ m {k₀} {k} {v₀} ne ⦃ ⁇ no k∉ins ⦄ ⦃ ⁇ no k∉m ⦄ = refl
 
+-- Looking up a key outside the domain gives `nothing`.  We match the `⁇` instance, as
+-- above; its `yes` case contradicts the hypothesis.
+lookupᵐ?-∉ : ∀ {A B : Type} ⦃ _ : DecEq A ⦄ {m : A ⇀ B} {x : A} ⦃ d : (x ∈ dom (m ˢ)) ⁇ ⦄
+  → x ∉ dom (m ˢ) → lookupᵐ? m x ⦃ d ⦄ ≡ nothing
+lookupᵐ?-∉ ⦃ d = ⁇ no _ ⦄  _  = refl
+lookupᵐ?-∉ ⦃ d = ⁇ yes p ⦄ ¬p = ⊥-elim (¬p p)
+
 
 -- Map lemmas: domains of additive unions and pullback maps
 
@@ -783,3 +791,17 @@ dom-pullbackMap-⊆ m ⦃ dec ⦄ f X a∈dom with from dom∈ a∈dom
 ... | _ , ab∈ with ∈-mapMaybeWithKey {f = λ a _ → lookupᵐ? m (f a) ⦃ dec ⦄} ab∈
 ... | _ , _ , aa∈id with from (∈-map {f = λ y → y , y}) aa∈id
 ... | x , eq , x∈X = subst (_∈ X) (sym (proj₁ (×-≡,≡←≡ eq))) x∈X
+
+
+-- Finite sets: membership and `setToList`
+
+-- `setToList X` lists exactly the members of `X` (compare `∈-fromList`).  In the list
+-- model `setToList` is the identity and `finiteness X` is `X , mk⇔ id id`, so the
+-- equivalence is the one `finiteness` carries.  Reason about `setToList` through this
+-- lemma rather than by unfolding it next to a specific set, where unification can run
+-- through the whole list model.
+opaque
+  unfolding setToList
+
+  ∈-setToList : ∀ {A : Type} {X : ℙ A} {a : A} → a ∈ X ⇔ a ∈ˡ setToList X
+  ∈-setToList {X = X} = proj₂ (finiteness X)

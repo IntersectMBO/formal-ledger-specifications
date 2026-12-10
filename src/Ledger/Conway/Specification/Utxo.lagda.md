@@ -234,6 +234,16 @@ instance
 ```
 -->
 
+The outputs a transaction declares are its ordinary outputs and its collateral
+return, if present; the output checks of the `UTXO`{.AgdaDatatype} rule apply
+to all of them.
+
+```agda
+allOuts : TxBody → ℙ TxOut
+allOuts txb = fromList txOuts ∪ maybe ❴_❵ ∅ collateralReturn
+  where open TxBody txb
+```
+
 
 ```agda
 certDeposit : DCert → PParams → Deposits
@@ -426,12 +436,6 @@ instance
                                + (UTxOState.fees s)
                                + getCoin (UTxOState.deposits s)
                                + UTxOState.donations s
-
-coinPolicies : ℙ ScriptHash
-coinPolicies = policies (inject 1)
-
-isAdaOnly : Value → Type
-isAdaOnly v = policies v ≡ᵉ coinPolicies
 ```
 -->
 
@@ -439,13 +443,13 @@ isAdaOnly v = policies v ≡ᵉ coinPolicies
 collateralCheck : PParams → Tx → UTxO → Type
 collateralCheck pp tx utxo =
   All (λ (addr , _) → isVKeyAddr addr) (range (utxo ∣ collateralInputs))
-  × isAdaOnly balance′
-  × coin balance′ * 100 ≥ txFee * pp .collateralPercentage
-  × totalCollateral ~ just (coin balance′)
+  × collateralBalance body utxo
+  × charge * 100 ≥ txFee * pp .collateralPercentage
+  × totalCollateral ~ just charge
   × collateralInputs ≢ ∅
   where
     open Tx tx; open TxBody body
-    balance′ = balance (utxo ∣ collateralInputs)
+    charge = collateralFees body utxo
 ```
 
 <!--
@@ -503,6 +507,10 @@ open UTxOEnv
 ```
 -->
 
+When the phase-2 scripts fail, `Scripts-No`{.AgdaInductiveConstructor} spends the
+collateral inputs, adds the collateral return to the UTxO, and adds
+`collateralFees`{.AgdaFunction} to the fees.
+
 ```agda
 data _⊢_⇀⦇_,UTXOS⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Type where
 
@@ -536,7 +544,7 @@ data _⊢_⇀⦇_,UTXOS⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Typ
         ∙ evalP2Scripts p2Scripts ≡ isValid
         ∙ isValid ≡ false
           ────────────────────────────────
-          Γ ⊢ ⟦ utxo , fees , deposits , donations ⟧ ⇀⦇ tx ,UTXOS⦈ ⟦ utxo ∣ collateralInputs ᶜ , fees + cbalance (utxo ∣ collateralInputs) , deposits , donations ⟧
+          Γ ⊢ ⟦ utxo , fees , deposits , donations ⟧ ⇀⦇ tx ,UTXOS⦈ ⟦ (utxo ∣ collateralInputs ᶜ) ∪ˡ collateralOuts txb , fees + collateralFees txb utxo , deposits , donations ⟧
 ```
 <!--
 ```agda
@@ -574,7 +582,7 @@ data _⊢_⇀⦇_,UTXO⦈_ where
 ```
 -->
 ```agda
-        txOutsʰ   = mapˢ txOutHash (fromList txOuts)
+        allOutsʰ  = mapˢ txOutHash (allOuts txb)
         overhead  = 160
     in
     ∙ txIns ≢ ∅
@@ -591,13 +599,13 @@ data _⊢_⇀⦇_,UTXO⦈_ where
     ∙ txsize ≤ maxTxSize pp
     ∙ refScriptsSize utxo tx ≤ pp .maxRefScriptSizePerTx
     ∙ totExUnits tx ≤ᵉᵘ pp .maxTxExUnits
-    ∙ ∀[ txout ∈ txOutsʰ ]
+    ∙ ∀[ txout ∈ allOutsʰ ]
         inject ((overhead + utxoEntrySize txout) * coinsPerUTxOByte pp) ≤ᵗ getValueʰ txout
-    ∙ ∀[ txout ∈ txOutsʰ ]
+    ∙ ∀[ txout ∈ allOutsʰ ]
         serSize (getValueʰ txout) ≤ maxValSize pp
-    ∙ ∀[ (a , _) ∈ txOutsʰ ]
+    ∙ ∀[ (a , _) ∈ allOutsʰ ]
         Sum.All (const ⊤) (λ a → a .BootstrapAddr.attrsSize ≤ 64) a
-    ∙ ∀[ (a , _) ∈ txOutsʰ ] netId a ≡ NetworkId
+    ∙ ∀[ (a , _) ∈ allOutsʰ ] netId a ≡ NetworkId
     ∙ ∀[ a ∈ dom txWithdrawals ] NetworkIdOf a ≡ NetworkId
     ∙ txNetworkId  ~ just NetworkId
     ∙ currentTreasury  ~ just treasury
