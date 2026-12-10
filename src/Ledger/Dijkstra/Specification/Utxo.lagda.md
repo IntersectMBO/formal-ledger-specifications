@@ -41,7 +41,8 @@ open import Ledger.Dijkstra.Specification.Certs govStructure
 open import Ledger.Dijkstra.Specification.Script.Validation txs abs
 open import Ledger.Dijkstra.Specification.Fees using (scriptsCost)
 
-open import Data.Maybe using (fromMaybe)
+open import Data.Maybe using (fromMaybe; maybe′)
+open import Data.Nat using (_∸_)
 import Data.List as L
 import Data.List.Relation.Unary.All as List
 import Data.List.Relation.Unary.AllPairs as List
@@ -244,6 +245,26 @@ minfee : PParams → TopLevelTx → UTxO → Coin
 minfee pp txTop utxo = pp .a * (SizeOf txTop) + pp .b
                        + txScriptFee (pp .prices) (totalExUnits txTop)
                        + scriptsCost pp (totalRefScriptsSize utxo txTop)
+```
+
+`collateralOuts`{.AgdaFunction}, `collateralFees`{.AgdaFunction} and
+`collateralBalance`{.AgdaFunction} are Conway's
+(see [Functions used in UTxO rules][]), stated for the top-level transaction,
+the only transaction in a batch that has collateral.
+
+```agda
+collateralOuts : TopLevelTx → UTxO
+collateralOuts txTop =
+  maybe′ (singletonᵐ (TxIdOf txTop , length (TxOutsOf txTop))) ∅ᵐ (CollateralReturnOf txTop)
+
+collateralFees : TopLevelTx → UTxO → Coin
+collateralFees txTop utxo =
+  cbalance (utxo ∣ CollateralInputsOf txTop) ∸ cbalance (collateralOuts txTop)
+
+collateralBalance : TopLevelTx → UTxO → Type
+collateralBalance txTop utxo =
+  balance (utxo ∣ CollateralInputsOf txTop)
+    ≡ balance (collateralOuts txTop) + inject (collateralFees txTop utxo)
 ```
 
 <!--
