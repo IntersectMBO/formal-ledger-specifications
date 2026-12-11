@@ -90,10 +90,10 @@ import qualified MAlonzo.Code.Qstdlib.Data.List.Relation.Unary.MOf
 d__'43''7497'__10 :: Integer -> Integer -> Integer
 d__'43''7497'__10
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -105,10 +105,10 @@ d__'43''7497'__10
 d__'43''7497'''__12 :: Integer -> Integer -> Integer
 d__'43''7497'''__12
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -120,10 +120,10 @@ d__'43''7497'''__12
 d__'8729'__14 :: Integer -> Integer -> Integer
 d__'8729'__14
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -171,10 +171,10 @@ d_'43''7497''8801''43''7497'''_32 = erased
 d_0'7497''7512'_34 :: MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_0'7497''7512'_34
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -193,10 +193,10 @@ d_'61''61''45'GovAction_36 ::
   Bool
 d_'61''61''45'GovAction_36
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -210,10 +210,10 @@ d_'61''61''45'GovActionData_38 ::
   AgdaAny -> AgdaAny -> Bool
 d_'61''61''45'GovActionData_38
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -228,10 +228,10 @@ d_'61''61''45'GovProposal_40 ::
   Bool
 d_'61''61''45'GovProposal_40
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -269,10 +269,10 @@ d_Acnt_50 = ()
 d_ActiveSlotCoeff_54 :: MAlonzo.Code.Data.Rational.Base.T_ℚ_6
 d_ActiveSlotCoeff_54
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -445,10 +445,10 @@ d_Data'688'_148 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_HashableSet_36
 d_Data'688'_148
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -470,10 +470,10 @@ d_Dec'45'EvalNativeScript_152 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'EvalNativeScript_152
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -515,10 +515,10 @@ d_Dec'45'isSigned_158 ::
   Integer -> MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'isSigned_158
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -546,10 +546,10 @@ d_Dec'45'validP1Script_162 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'validP1Script_162
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -568,10 +568,10 @@ d_Dec'45'validPlutusScript_164 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'validPlutusScript_164
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -587,10 +587,10 @@ d_Dec'45''8804''7511'_166 ::
   Integer -> MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45''8804''7511'_166
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -602,10 +602,10 @@ d_Dec'45''8804''7511'_166
 d_DecEQ'45'Prices_168 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEQ'45'Prices_168
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -619,10 +619,10 @@ d_DecEQ'45'Prices_168
 d_DecEq'45'Anchor_170 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Anchor_170
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -640,10 +640,10 @@ d_DecEq'45'BalanceInterval_172
 d_DecEq'45'BaseAddr_174 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'BaseAddr_174
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -670,10 +670,10 @@ d_DecEq'45'BootstrapAddr_176 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'BootstrapAddr_176
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -695,10 +695,10 @@ d_DecEq'45'CostModel_178 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'CostModel_178
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -713,10 +713,10 @@ d_DecEq'45'Credential_180 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Credential_180
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -737,14 +737,14 @@ d_DecEq'45'Credential_180
 d_DecEq'45'DCert_182 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'DCert_182
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DecEq'45'DCert_2232
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.DecEq-DrepThresholds
 d_DecEq'45'DrepThresholds_184 ::
@@ -756,10 +756,10 @@ d_DecEq'45'DrepThresholds_184
 d_DecEq'45'Epoch_186 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Epoch_186
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -771,10 +771,10 @@ d_DecEq'45'Epoch_186
 d_DecEq'45'ExUnits_188 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'ExUnits_188
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -799,10 +799,10 @@ d_DecEq'45'GovRole_192
 d_DecEq'45'GovVoter_194 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'GovVoter_194
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -815,7 +815,7 @@ d_DecEq'45'HSNativeScript_196 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'HSNativeScript_196
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_DecEq'45'HSNativeScript_362
@@ -825,10 +825,10 @@ d_DecEq'45'LangDepView_198 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'LangDepView_198
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -842,10 +842,10 @@ d_DecEq'45'LangDepView_198
 d_DecEq'45'Language_200 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Language_200
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -860,10 +860,10 @@ d_DecEq'45'LanguageCostModels_202 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'LanguageCostModels_202
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -876,10 +876,10 @@ d_DecEq'45'NativeScript_204 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'NativeScript_204
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -905,10 +905,10 @@ d_DecEq'45'NeedsHash_206 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'NeedsHash_206
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -920,10 +920,10 @@ d_DecEq'45'NeedsHash_206
 d_DecEq'45'Netw_208 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Netw_208
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -935,10 +935,10 @@ d_DecEq'45'Netw_208
 d_DecEq'45'P1Script_210 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'P1Script_210
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -958,10 +958,10 @@ d_DecEq'45'PParamGroup_212
 d_DecEq'45'PParams_214 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'PParams_214
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -983,10 +983,10 @@ d_DecEq'45'RewardAddress_218 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'RewardAddress_218
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1013,10 +1013,10 @@ d_DecEq'45'ScriptHash_220 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'ScriptHash_220
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1028,10 +1028,10 @@ d_DecEq'45'ScriptHash_220
 d_DecEq'45'Ser_222 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Ser_222
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -1047,10 +1047,10 @@ d_DecEq'45'Ser_222
 d_DecEq'45'Sig_224 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Sig_224
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -1066,10 +1066,10 @@ d_DecEq'45'Sig_224
 d_DecEq'45'Slot_226 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Slot_226
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1082,37 +1082,37 @@ d_DecEq'45'StakePoolParams_228 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'StakePoolParams_228
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DecEq'45'StakePoolParams_2228
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.DecEq-StakePoolState
 d_DecEq'45'StakePoolState_230 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'StakePoolState_230
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DecEq'45'StakePoolState_2230
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.DecEq-T
 d_DecEq'45'T_232 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'T_232
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1124,10 +1124,10 @@ d_DecEq'45'T_232
 d_DecEq'45'T_234 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'T_234
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -1147,10 +1147,10 @@ d_DecEq'45'T_234
 d_DecEq'45'THash_236 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'THash_236
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1162,10 +1162,10 @@ d_DecEq'45'THash_236
 d_DecEq'45'THash_238 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'THash_238
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -1181,10 +1181,10 @@ d_DecEq'45'THash_238
 d_DecEq'45'THash_240 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'THash_240
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -1204,21 +1204,21 @@ d_DecEq'45'THash_240
 d_DecEq'45'TxId_242 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'TxId_242
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_DecEq'45'TxId_1428
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.DecEq-UpdT
 d_DecEq'45'UpdT_244 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'UpdT_244
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1230,10 +1230,10 @@ d_DecEq'45'UpdT_244
 d_DecEq'45'VDeleg_246 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'VDeleg_246
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1245,10 +1245,10 @@ d_DecEq'45'VDeleg_246
 d_DecEq'45'VRF_248 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'VRF_248
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1260,10 +1260,10 @@ d_DecEq'45'VRF_248
 d_DecEq'45'Value_250 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Value_250
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1281,10 +1281,10 @@ d_DecPo'45'Slot_254 ::
   MAlonzo.Code.Class.HasOrder.Core.T_HasDecPartialOrder_262
 d_DecPo'45'Slot_254
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1328,29 +1328,29 @@ d_HSAbstractFunctions_272 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260
 d_HSAbstractFunctions_272
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSAbstractFunctions_3952
+      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSAbstractFunctions_3954
       (coe
-         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)
+         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)
 -- Ledger.Dijkstra.Foreign.HSStructures._.govStructure
 d_govStructure_274 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Base.T_GovStructure_10
 d_govStructure_274
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.HSTransactionStructure
 d_HSTransactionStructure_276 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58
 d_HSTransactionStructure_276
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
       (coe
-         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)
+         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)
 -- Ledger.Dijkstra.Foreign.HSStructures._.Epoch
 d_Epoch_280 :: ()
 d_Epoch_280 = erased
@@ -1369,10 +1369,10 @@ d_ExUnit'45'CommutativeMonoid_286 ::
   MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12
 d_ExUnit'45'CommutativeMonoid_286
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -1507,9 +1507,9 @@ d_HSLeiosCryptoStructure_366 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Crypto.T_LeiosCryptoStructure_10
 d_HSLeiosCryptoStructure_366
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSLeiosCryptoStructure_694
+      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSLeiosCryptoStructure_696
       (coe
-         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)
+         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)
 -- Ledger.Dijkstra.Foreign.HSStructures._.HSNativeScript
 d_HSNativeScript_368 = ()
 -- Ledger.Dijkstra.Foreign.HSStructures._.HSP1ScriptStructure
@@ -1517,7 +1517,7 @@ d_HSP1ScriptStructure_372 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_P1ScriptStructure_324
 d_HSP1ScriptStructure_372
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_HSP1ScriptStructure_364
@@ -1527,7 +1527,7 @@ d_HSP2ScriptStructure_374 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_PlutusStructure_362
 d_HSP2ScriptStructure_374
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_HSP2ScriptStructure_398
@@ -1539,10 +1539,10 @@ d_HSScriptStructure_380 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_ScriptStructure_530
 d_HSScriptStructure_380
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
-         MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_HSScriptStructure_440
+         MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_HSScriptStructure_442
          (coe v0))
 -- Ledger.Dijkstra.Foreign.HSStructures._.HasAccount
 d_HasAccount_382 a0 a1 = ()
@@ -1551,10 +1551,10 @@ d_HasAdd'45'ExUnits_386 ::
   MAlonzo.Code.Class.HasAdd.Core.T_HasAdd_10
 d_HasAdd'45'ExUnits_386
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -1706,26 +1706,26 @@ d_HasCoin'45'CertState_452 ::
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
 d_HasCoin'45'CertState_452
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_HasCoin'45'CertState_2224
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.HasCoin-TxOut
 d_HasCoin'45'TxOut_454 ::
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
 d_HasCoin'45'TxOut_454
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_HasCoin'45'TxOut_4690
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.HasColdCredentials
 d_HasColdCredentials_456 a0 a1 = ()
@@ -2453,10 +2453,10 @@ d_Hashable'45'P1Script_870 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_Hashable'45'P1Script_870
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2471,10 +2471,10 @@ d_Hashable'45'PlutusScript_872 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_Hashable'45'PlutusScript_872
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2489,10 +2489,10 @@ d_Hashable'45'Script_874 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_Hashable'45'Script_874
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2505,21 +2505,21 @@ d_Hashable'45'ScriptIntegrity_876 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_Hashable'45'ScriptIntegrity_876
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_Hashable'45'ScriptIntegrity_2766
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.HsGovParams
 d_HsGovParams_878 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_GovParams_1898
 d_HsGovParams_878
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HsGovParams_648
+      MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HsGovParams_650
       (coe
-         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)
+         MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)
 -- Ledger.Dijkstra.Foreign.HSStructures._.InBalanceInterval
 d_InBalanceInterval_880 a0 a1 = ()
 -- Ledger.Dijkstra.Foreign.HSStructures._.IsBLSUnique
@@ -2536,14 +2536,14 @@ d_IsBLSUnique'63'_886 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_IsBLSUnique'63'_886
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_IsBLSUnique'63'_2276
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.IsBootstrapAddr
 d_IsBootstrapAddr_888 a0 = ()
@@ -2600,14 +2600,14 @@ d_IsValidBLSPoP'63'_920 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_IsValidBLSPoP'63'_920
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_IsValidBLSPoP'63'_2282
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.IsValidFlagOf
 d_IsValidFlagOf_922 ::
@@ -2653,10 +2653,10 @@ d_ListOfGovVotesOf_940 v0
 d_MaxKESEvo'7580'_942 :: Integer
 d_MaxKESEvo'7580'_942
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2668,10 +2668,10 @@ d_MaxKESEvo'7580'_942
 d_MaxLovelaceSupply'7580'_944 :: Integer
 d_MaxLovelaceSupply'7580'_944
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2712,10 +2712,10 @@ d_Network_958 = erased
 d_NetworkId_962 :: Integer
 d_NetworkId_962
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2741,10 +2741,10 @@ d_NonZero'45'ActiveSlotCoeff_972 ::
   MAlonzo.Code.Data.Nat.Base.T_NonZero_112
 d_NonZero'45'ActiveSlotCoeff_972
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2757,10 +2757,10 @@ d_NonZero'45'SlotLength'7580'_974 ::
   MAlonzo.Code.Data.Nat.Base.T_NonZero_112
 d_NonZero'45'SlotLength'7580'_974
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2773,10 +2773,10 @@ d_NonZero'45'SlotsPerEpoch'7580'_976 ::
   MAlonzo.Code.Data.Nat.Base.T_NonZero_112
 d_NonZero'45'SlotsPerEpoch'7580'_976
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2789,10 +2789,10 @@ d_Number'45'Epoch_978 ::
   MAlonzo.Code.Agda.Builtin.FromNat.T_Number_10
 d_Number'45'Epoch_978
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2846,10 +2846,10 @@ d_PlutusV1_1020 ::
   MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Base.T_HSLanguage_10
 d_PlutusV1_1020
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -2866,10 +2866,10 @@ d_PlutusV2_1022 ::
   MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Base.T_HSLanguage_10
 d_PlutusV2_1022
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -2886,10 +2886,10 @@ d_PlutusV3_1024 ::
   MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Base.T_HSLanguage_10
 d_PlutusV3_1024
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -2906,10 +2906,10 @@ d_PlutusV4_1026 ::
   MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Base.T_HSLanguage_10
 d_PlutusV4_1026
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -2957,10 +2957,10 @@ d_Positive'45'ActiveSlotCoeff_1046 ::
   MAlonzo.Code.Data.Integer.Base.T_Positive_174
 d_Positive'45'ActiveSlotCoeff_1046
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2978,10 +2978,10 @@ d_ProposedPPUpdates_1050 = erased
 d_Quorum_1052 :: Integer
 d_Quorum_1052
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -2993,10 +2993,10 @@ d_Quorum_1052
 d_RandomnessStabilisationWindow_1054 :: Integer
 d_RandomnessStabilisationWindow_1054
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3008,10 +3008,10 @@ d_RandomnessStabilisationWindow_1054
 d_RandomnessStabilisationWindow'7580'_1056 :: Integer
 d_RandomnessStabilisationWindow'7580'_1056
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3114,10 +3114,10 @@ d_Ser_1120 = erased
 d_Show'45'CostModel_1122 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'CostModel_1122
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3157,10 +3157,10 @@ d_Show'45'DrepThresholds_1128
 d_Show'45'Epoch_1130 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'Epoch_1130
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3172,10 +3172,10 @@ d_Show'45'Epoch_1130
 d_Show'45'ExUnits_1132 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'ExUnits_1132
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3194,10 +3194,10 @@ d_Show'45'GovRole_1134
 d_Show'45'Language_1136 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'Language_1136
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3212,10 +3212,10 @@ d_Show'45'LanguageCostModels_1138 ::
   MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'LanguageCostModels_1138
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3227,10 +3227,10 @@ d_Show'45'LanguageCostModels_1138
 d_Show'45'Network_1140 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'Network_1140
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3242,10 +3242,10 @@ d_Show'45'Network_1140
 d_Show'45'PParams_1142 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'PParams_1142
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3266,10 +3266,10 @@ d_Show'45'PoolThresholds_1144
 d_Show'45'Prices_1146 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'Prices_1146
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3292,10 +3292,10 @@ d_Show'45'RewardAddress_1148
 d_Show'45'ScriptHash_1150 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'ScriptHash_1150
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3307,10 +3307,10 @@ d_Show'45'ScriptHash_1150
 d_Show'45'THash_1152 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'THash_1152
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3322,10 +3322,10 @@ d_Show'45'THash_1152
 d_Show'45'THash_1154 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'THash_1154
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -3341,10 +3341,10 @@ d_Show'45'THash_1154
 d_Show'45'THash_1156 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'THash_1156
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -3364,10 +3364,10 @@ d_Show'45'THash_1156
 d_Show'45'VDeleg_1158 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'VDeleg_1158
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3393,10 +3393,10 @@ d_Slot_1164 = erased
 d_SlotLength'7580'_1166 :: Integer
 d_SlotLength'7580'_1166
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3408,10 +3408,10 @@ d_SlotLength'7580'_1166
 d_SlotsPerEpoch'7580'_1168 :: Integer
 d_SlotsPerEpoch'7580'_1168
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3423,10 +3423,10 @@ d_SlotsPerEpoch'7580'_1168
 d_SlotsPerKESPeriod'7580'_1170 :: Integer
 d_SlotsPerKESPeriod'7580'_1170
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3438,10 +3438,10 @@ d_SlotsPerKESPeriod'7580'_1170
 d_Slot'691'_1172 :: MAlonzo.Code.Algebra.Bundles.T_Semiring_2356
 d_Slot'691'_1172
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3461,10 +3461,10 @@ d_SpendInputsOf_1174 v0
 d_StabilityWindow_1176 :: Integer
 d_StabilityWindow_1176
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3476,10 +3476,10 @@ d_StabilityWindow_1176
 d_StabilityWindow'7580'_1178 :: Integer
 d_StabilityWindow'7580'_1178
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3537,10 +3537,10 @@ d_T'45'Hashable_1202 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_T'45'Hashable_1202
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3553,10 +3553,10 @@ d_T'45'Hashable_1204 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_T'45'Hashable_1204
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -3573,10 +3573,10 @@ d_T'45'Hashable_1206 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_T'45'Hashable_1206
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -3597,10 +3597,10 @@ d_T'45'isHashable_1208 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_isHashableSet_10
 d_T'45'isHashable_1208
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3726,10 +3726,10 @@ d_Value'45'CommutativeMonoid_1284 ::
   MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12
 d_Value'45'CommutativeMonoid_1284
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3784,10 +3784,10 @@ d_activeDRepsOf_1298 ::
   AgdaAny -> Integer -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_activeDRepsOf_1298
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (\ v2 v3 v4 v5 ->
@@ -3811,10 +3811,10 @@ d_adHashingScheme_1302
 d_addEpoch_1304 :: MAlonzo.Code.Class.HasAdd.Core.T_HasAdd_10
 d_addEpoch_1304
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3826,10 +3826,10 @@ d_addEpoch_1304
 d_addSlot_1306 :: MAlonzo.Code.Class.HasAdd.Core.T_HasAdd_10
 d_addSlot_1306
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3841,10 +3841,10 @@ d_addSlot_1306
 d_addValue_1308 :: MAlonzo.Code.Class.HasAdd.Core.T_HasAdd_10
 d_addValue_1308
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3865,12 +3865,12 @@ d_allMintedCoin_1312 ::
   Integer
 d_allMintedCoin_1312
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_allMintedCoin_4810
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.allOutputScripts
 d_allOutputScripts_1314 ::
@@ -3900,12 +3900,12 @@ d_allReferenceScripts_1320 ::
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
 d_allReferenceScripts_1320
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_allReferenceScripts_4768
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.allSpendInputs
 d_allSpendInputs_1322 ::
@@ -3929,14 +3929,14 @@ d_applyFPools_1326 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_applyFPools_1326
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_applyFPools_1466
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.applyUpdate
 d_applyUpdate_1328 ::
@@ -3945,10 +3945,10 @@ d_applyUpdate_1328 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
 d_applyUpdate_1328
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3962,10 +3962,10 @@ d_applyUpdate_1328
 d_coin_1334 :: Integer -> Integer
 d_coin_1334
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -3984,14 +3984,14 @@ d_coinFromDeposits_1338 ::
   Integer
 d_coinFromDeposits_1338
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_coinFromDeposits_2216
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.coinFromRewards
 d_coinFromRewards_1340 ::
@@ -3999,24 +3999,24 @@ d_coinFromRewards_1340 ::
   Integer
 d_coinFromRewards_1340
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_coinFromRewards_2214
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.coinIsMonoidHomomorphism
 d_coinIsMonoidHomomorphism_1342 ::
   MAlonzo.Code.Algebra.Morphism.Structures.T_IsMonoidHomomorphism_380
 d_coinIsMonoidHomomorphism_1342
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4033,10 +4033,10 @@ d_cryptoStructure_1346 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_CryptoStructure_140
 d_cryptoStructure_1346
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
-         MAlonzo.Code.Ledger.Core.Foreign.Crypto.Structure.d_HSCryptoStructure_36
+         MAlonzo.Code.Ledger.Core.Foreign.Crypto.Structure.d_HSCryptoStructure_38
          (coe v0))
 -- Ledger.Dijkstra.Foreign.HSStructures._.cwitness
 d_cwitness_1348 ::
@@ -4051,10 +4051,10 @@ d_e'60'suc'7497'_1356 ::
   Integer -> MAlonzo.Code.Data.Nat.Base.T__'8804'__22
 d_e'60'suc'7497'_1356
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4066,10 +4066,10 @@ d_e'60'suc'7497'_1356
 d_epoch_1358 :: Integer -> Integer
 d_epoch_1358
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4094,10 +4094,10 @@ d_equalExceptBls_1362 = erased
 d_firstSlot_1380 :: Integer -> Integer
 d_firstSlot_1380
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4110,10 +4110,10 @@ d_fromPlutusLanguage_1382 ::
   MAlonzo.Code.Function.Bundles.T_Injection_842
 d_fromPlutusLanguage_1382
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4146,12 +4146,12 @@ d_getAllScripts_1388 ::
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
 d_getAllScripts_1388
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_getAllScripts_4794
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.getScriptHash
 d_getScriptHash_1390 ::
@@ -4171,10 +4171,10 @@ d_govParams_1394 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_GovParams_1898
 d_govParams_1394
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
-         MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HsGovParams_648
+         MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HsGovParams_650
          (coe v0))
 -- Ledger.Dijkstra.Foreign.HSStructures._.govVoterCredential
 d_govVoterCredential_1396 ::
@@ -4193,10 +4193,10 @@ d_hashRespectsUnion_1398 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_hashRespectsUnion_1398
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4208,10 +4208,10 @@ d_hashRespectsUnion_1398
 d_inject_1400 :: Integer -> Integer
 d_inject_1400
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4324,10 +4324,10 @@ d_khs_1440 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_isHashableSet_10
 d_khs_1440
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4341,10 +4341,10 @@ d_language_1442 ::
   MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Base.T_HSLanguage_10
 d_language_1442
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4367,10 +4367,10 @@ d_leiosCryptoStructure_1446 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Crypto.T_LeiosCryptoStructure_10
 d_leiosCryptoStructure_1446
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
-         MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSLeiosCryptoStructure_694
+         MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSLeiosCryptoStructure_696
          (coe v0))
 -- Ledger.Dijkstra.Foreign.HSStructures._.mkStakePoolState
 d_mkStakePoolState_1452 ::
@@ -4384,10 +4384,10 @@ d_mkStakePoolState_1452
 d_monoid_1454 :: MAlonzo.Code.Algebra.Bundles.T_Monoid_914
 d_monoid_1454
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4411,14 +4411,14 @@ d_newCertDeposits_1458 ::
   Integer
 d_newCertDeposits_1458
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_newCertDeposits_2166
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.outputScripts
 d_outputScripts_1460 ::
@@ -4434,10 +4434,10 @@ d_p1s_1462 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_P1ScriptStructure_324
 d_p1s_1462
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4472,10 +4472,10 @@ d_pkk_1470 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_PKKScheme_60
 d_pkk_1470
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4487,10 +4487,10 @@ d_pkk_1470
 d_policies_1472 :: Integer -> [Integer]
 d_policies_1472
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4517,10 +4517,10 @@ d_ppUpd_1478 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParamsDiff_1864
 d_ppUpd_1478
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4534,10 +4534,10 @@ d_ppWF'63'_1480 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_ppWF'63'_1480
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4557,10 +4557,10 @@ d_preoEpoch_1484 ::
   MAlonzo.Code.Class.HasOrder.Core.T_HasPreorder_28
 d_preoEpoch_1484
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4580,10 +4580,10 @@ d_ps_1488 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_PlutusStructure_362
 d_ps_1488
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4595,10 +4595,10 @@ d_ps_1488
 d_rawMonoid_1490 :: MAlonzo.Code.Algebra.Bundles.Raw.T_RawMonoid_74
 d_rawMonoid_1490
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -4621,13 +4621,13 @@ d_referenceScripts_1492 ::
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
 d_referenceScripts_1492
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (\ v1 v2 v3 ->
          coe
            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_referenceScripts_4762
            (coe
-              MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+              MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
               (coe v0))
            v2 v3)
 -- Ledger.Dijkstra.Foreign.HSStructures._.refundCertDeposits
@@ -4644,24 +4644,24 @@ d_rewardsBalance_1502 ::
   Integer
 d_rewardsBalance_1502
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_rewardsBalance_2154
          (coe
             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+               MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                (coe v0))))
 -- Ledger.Dijkstra.Foreign.HSStructures._.scriptStructure
 d_scriptStructure_1504 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_ScriptStructure_530
 d_scriptStructure_1504
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
-         MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_HSScriptStructure_440
+         MAlonzo.Code.Ledger.Dijkstra.Foreign.Script.Structure.d_HSScriptStructure_442
          (coe v0))
 -- Ledger.Dijkstra.Foreign.HSStructures._.scripts
 d_scripts_1506 ::
@@ -4671,23 +4671,23 @@ d_scripts_1506 ::
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
 d_scripts_1506
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (\ v1 v2 v3 ->
          coe
            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_scripts_4788
            (coe
-              MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+              MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
               (coe v0))
            v2 v3)
 -- Ledger.Dijkstra.Foreign.HSStructures._.sign
 d_sign_1508 :: Integer -> Integer -> Integer
 d_sign_1508
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (let v2
@@ -4703,10 +4703,10 @@ d_sign_1508
 d_size_1510 :: Integer -> Integer
 d_size_1510
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4718,10 +4718,10 @@ d_size_1510
 d_slotsFromDuration_1512 :: Integer -> Integer
 d_slotsFromDuration_1512
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4741,10 +4741,10 @@ d_stakeCred_1514
 d_suc'7497'_1516 :: Integer -> Integer
 d_suc'7497'_1516
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4756,10 +4756,10 @@ d_suc'7497'_1516
 d_sum'7515'_1518 :: [Integer] -> Integer
 d_sum'7515'_1518
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4817,10 +4817,10 @@ d_updateGroups_1534 ::
   [MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParamGroup_240]
 d_updateGroups_1534
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4866,10 +4866,10 @@ d_witnessScripts_1550 v0
 d_ε_1552 :: Integer
 d_ε_1552
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4891,10 +4891,10 @@ d_ℕEpochStructure_1556 ::
   MAlonzo.Code.Ledger.Core.Specification.Epoch.T_EpochStructure_22
 d_ℕEpochStructure_1556
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4906,10 +4906,10 @@ d_ℕEpochStructure_1556
 d_ℕtoEpoch_1558 :: Integer -> Integer
 d_ℕtoEpoch_1558
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4925,10 +4925,10 @@ d_'8804''45'pred'7497'_1560 ::
   MAlonzo.Code.Data.Sum.Base.T__'8846'__30
 d_'8804''45'pred'7497'_1560
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -4943,10 +4943,10 @@ d_'8804''7497''7512''45'Dec_1562 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_'8804''7497''7512''45'Dec_1562
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5086,10 +5086,10 @@ d_Dec'45'isSigned_1674 ::
   Integer -> MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 d_Dec'45'isSigned_1674
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5101,21 +5101,21 @@ d_DecEq'45'ScriptHash_1676 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'ScriptHash_1676
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.Crypto.DecEq-Ser
 d_DecEq'45'Ser_1678 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Ser_1678
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5126,10 +5126,10 @@ d_DecEq'45'Ser_1678
 d_DecEq'45'Sig_1680 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Sig_1680
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5140,10 +5140,10 @@ d_DecEq'45'Sig_1680
 d_DecEq'45'THash_1682 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'THash_1682
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5154,12 +5154,12 @@ d_DecEq'45'THash_1682
 d_DecEq'45'VRF_1684 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'VRF_1684
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'VRF_240
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.Crypto.THash
 d_THash_1686 :: ()
@@ -5180,21 +5180,21 @@ d_Ser_1694 = erased
 d_Show'45'ScriptHash_1696 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'ScriptHash_1696
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_Show'45'ScriptHash_226
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.Crypto.Show-THash
 d_Show'45'THash_1698 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'THash_1698
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5209,10 +5209,10 @@ d_T'45'Hashable_1702 ::
   MAlonzo.Code.Interface.TypeClasses.Hashable.T_Hashable_10
 d_T'45'Hashable_1702
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5248,33 +5248,33 @@ d_khs_1714 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_isHashableSet_10
 d_khs_1714
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.Crypto.pkk
 d_pkk_1716 ::
   MAlonzo.Code.Ledger.Core.Specification.Crypto.T_PKKScheme_60
 d_pkk_1716
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Crypto.d_pkk_192
          (coe
-            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+            MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
             (coe v0)))
 -- Ledger.Dijkstra.Foreign.HSStructures._.Crypto.sign
 d_sign_1718 :: Integer -> Integer -> Integer
 d_sign_1718
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___246
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d___248
                  (coe v0) in
        coe
          (coe
@@ -5715,10 +5715,10 @@ d_'61''61''45'GovAction_1908 ::
   Bool
 d_'61''61''45'GovAction_1908
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5732,10 +5732,10 @@ d_'61''61''45'GovActionData_1910 ::
   AgdaAny -> AgdaAny -> Bool
 d_'61''61''45'GovActionData_1910
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5750,10 +5750,10 @@ d_'61''61''45'GovProposal_1912 ::
   Bool
 d_'61''61''45'GovProposal_1912
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5796,10 +5796,10 @@ d_DRepsOf_1930 v0
 d_DecEq'45'Anchor_1932 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'Anchor_1932
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5823,10 +5823,10 @@ d_DecEq'45'GovVoter_1938 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'GovVoter_1938
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5840,10 +5840,10 @@ d_DecEq'45'NeedsHash_1940 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'NeedsHash_1940
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -5855,10 +5855,10 @@ d_DecEq'45'NeedsHash_1940
 d_DecEq'45'VDeleg_1942 :: MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'VDeleg_1942
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -6095,10 +6095,10 @@ d_Show'45'GovRole_2080
 d_Show'45'VDeleg_2082 :: MAlonzo.Code.Class.Show.Core.T_Show_10
 d_Show'45'VDeleg_2082
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -6137,10 +6137,10 @@ d_activeDRepsOf_2102 ::
   AgdaAny -> Integer -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_activeDRepsOf_2102
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (\ v2 v3 v4 v5 ->
@@ -7136,10 +7136,10 @@ d_costmdls_2554 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_costmdls_2554
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -7501,10 +7501,10 @@ d__'8746''737''7580''7504'__2648 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Base.T_LanguageCostModels_690
 d__'8746''737''7580''7504'__2648
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -7539,10 +7539,10 @@ d_DecEq'45'PParamsUpdate_2650 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10
 d_DecEq'45'PParamsUpdate_2650
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe
@@ -7562,10 +7562,10 @@ d_applyPParamsUpdate_2656 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
 d_applyPParamsUpdate_2656
   = let v0
-          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+          = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
     coe
       (let v1
-             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_752
+             = MAlonzo.Code.Ledger.Dijkstra.Foreign.ExternalStructures.d_HSTransactionStructure_754
                  (coe v0) in
        coe
          (coe

@@ -97,7 +97,7 @@ d_Computational'45'BBODY_2672 ::
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
 d_Computational'45'BBODY_2672 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.d_Computational'45'BBODY_3240
+      MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.d_Computational'45'BBODY_3238
       (coe v0) (coe v1)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._._⊢_⇀⦇_,CHAIN⦈_
 d__'8866'_'8640''10631'_'44'CHAIN'10632'__2680 a0 a1 a2 a3 a4 a5
@@ -114,15 +114,15 @@ d_ResolvedEB_2738 a0 a1 = ()
 d_pendingEB_2748 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   Maybe AgdaAny
 d_pendingEB_2748 ~v0 ~v1 = du_pendingEB_2748
 du_pendingEB_2748 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   Maybe AgdaAny
 du_pendingEB_2748
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_pendingEB_4496
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_pendingEB_4494
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.Block.bBodyHash
 d_bBodyHash_2784 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
@@ -184,72 +184,72 @@ d_'8801''45'bBodySize_2798 ::
 d_'8801''45'bBodySize_2798 = erased
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.ChainState.lastApplied
 d_lastApplied_2806 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   Maybe
-    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426
+    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424
 d_lastApplied_2806 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_lastApplied_4450
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_lastApplied_4448
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.ChainState.newEpochState
 d_newEpochState_2808 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.T_NewEpochState_4286
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.T_NewEpochState_4284
 d_newEpochState_2808 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.LastAppliedBlock.announcedEB
 d_announcedEB_2812 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   Maybe MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 d_announcedEB_2812 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_announcedEB_4438
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_announcedEB_4436
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.LastAppliedBlock.headerHash
 d_headerHash_2814 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   AgdaAny
 d_headerHash_2814 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4436
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4434
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.LastAppliedBlock.slot
 d_slot_2816 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   AgdaAny
 d_slot_2816 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4434
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4432
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.ResolvedEB.closure
 d_closure_2820 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   [MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870]
 d_closure_2820 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4484
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4482
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.ResolvedEB.eb
 d_eb_2822 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.Types.T_EndorserBlock_22
 d_eb_2822 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4482 (coe v0)
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4480 (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.HasLedgerState-NewEpochState
 d_HasLedgerState'45'NewEpochState_2876 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.T_HasLedgerState_3958
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.T_HasLedgerState_3956
 d_HasLedgerState'45'NewEpochState_2876 ~v0 ~v1
   = du_HasLedgerState'45'NewEpochState_2876
 du_HasLedgerState'45'NewEpochState_2876 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.T_HasLedgerState_3958
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.T_HasLedgerState_3956
 du_HasLedgerState'45'NewEpochState_2876
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'NewEpochState_4366
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'NewEpochState_4364
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.EBCert
 d_EBCert_3240 a0 a1 = ()
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.ValidEBCert
@@ -396,12 +396,12 @@ d_pending'63'_3342 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
   Maybe
-    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 d_pending'63'_3342 ~v0 ~v1 v2 = du_pending'63'_3342 v2
 du_pending'63'_3342 ::
   Maybe
-    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 du_pending'63'_3342 v0
   = case coe v0 of
@@ -434,15 +434,15 @@ d_blockSlot_3348 v0
 d_pendingFailure_3352 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Agda.Builtin.String.T_String_6
 d_pendingFailure_3352 ~v0 ~v1 v2 = du_pendingFailure_3352 v2
 du_pendingFailure_3352 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Agda.Builtin.String.T_String_6
 du_pendingFailure_3352 v0
   = let v1
-          = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_announcedEB_4438
+          = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_announcedEB_4436
               (coe v0) in
     coe
       (case coe v1 of
@@ -456,52 +456,52 @@ du_pendingFailure_3352 v0
          _ -> MAlonzo.RTE.mazUnreachableError)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._._.slot
 d_slot_3380 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   AgdaAny
 d_slot_3380 ~v0 ~v1 v2 ~v3 ~v4 = du_slot_3380 v2
 du_slot_3380 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   AgdaAny
 du_slot_3380 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4434
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4432
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._._.headerHash
 d_headerHash_3382 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   AgdaAny
 d_headerHash_3382 ~v0 ~v1 v2 ~v3 ~v4 = du_headerHash_3382 v2
 du_headerHash_3382 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   AgdaAny
 du_headerHash_3382 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4436
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4434
       (coe v0)
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational._.pendingEB?
 d_pendingEB'63'_3390 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 d_pendingEB'63'_3390 v0 ~v1 ~v2 ~v3 v4 ~v5 v6
   = du_pendingEB'63'_3390 v0 v4 v6
 du_pendingEB'63'_3390 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 du_pendingEB'63'_3390 v0 v1 v2
   = coe
@@ -514,12 +514,12 @@ du_pendingEB'63'_3390 v0 v1 v2
                MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_leiosCryptoStructure_1424
                (coe v0))))
       (coe
-         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_pendingEB_4496
+         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_pendingEB_4494
          (coe v1))
       (coe
          MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
          (let v3
-                = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4482
+                = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4480
                     (coe v2) in
           coe
             (coe
@@ -532,19 +532,19 @@ du_pendingEB'63'_3390 v0 v1 v2
 d_delay'63'_3392 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 d_delay'63'_3392 v0 ~v1 v2 v3 v4 ~v5 ~v6
   = du_delay'63'_3392 v0 v2 v3 v4
 du_delay'63'_3392 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 du_delay'63'_3392 v0 v1 v2 v3
   = coe
@@ -561,7 +561,7 @@ du_delay'63'_3392 v0 v1 v2 v3
                (coe
                   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_epochStructure_1426
                   (coe v0)))
-            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4434
+            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4432
                (coe v3))
             (MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.d_certificationDelay_1656
                (coe
@@ -574,12 +574,12 @@ du_delay'63'_3392 v0 v1 v2 v3
                   (coe
                      MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.d_EnactStateOf_1368
                      (coe
-                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4270)
+                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4268)
                      (coe
-                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                         (coe
-                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                            (coe v1)))))))
          (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_slot_3102
             (coe
@@ -591,18 +591,18 @@ du_delay'63'_3392 v0 v1 v2 v3
 d_sameEpoch'63'_3394 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 d_sameEpoch'63'_3394 v0 ~v1 ~v2 v3 v4 ~v5 ~v6
   = du_sameEpoch'63'_3394 v0 v3 v4
 du_sameEpoch'63'_3394 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 du_sameEpoch'63'_3394 v0 v1 v2
   = coe
@@ -615,7 +615,7 @@ du_sameEpoch'63'_3394 v0 v1 v2
          MAlonzo.Code.Ledger.Core.Specification.Epoch.d_epoch_92
          (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_epochStructure_1426
             (coe v0))
-         (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4434
+         (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4432
             (coe v2)))
       (coe
          MAlonzo.Code.Ledger.Core.Specification.Epoch.d_epoch_92
@@ -631,18 +631,18 @@ du_sameEpoch'63'_3394 v0 v1 v2
 d_validCert'63'_3396 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4476 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ResolvedEB_4474 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 d_validCert'63'_3396 v0 ~v1 v2 ~v3 v4 v5 ~v6
   = du_validCert'63'_3396 v0 v2 v4 v5
 du_validCert'63'_3396 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4442 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4426 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_ChainState_4440 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.T_LastAppliedBlock_4424 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20
 du_validCert'63'_3396 v0 v1 v2 v3
@@ -677,9 +677,9 @@ du_validCert'63'_3396 v0 v1 v2 v3
                              MAlonzo.Code.Data.List.Base.d_upTo_402
                              (coe
                                 MAlonzo.Code.Data.List.Base.du_length_268
-                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                    (coe
-                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                       (coe v1))))))))
                (coe
                   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.d_signers_1682
@@ -703,9 +703,9 @@ du_validCert'63'_3396 v0 v1 v2 v3
                   (coe
                      MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.du_seats_1770
                      (coe
-                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                         (coe
-                           MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                           MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                            (coe v1)))
                      (coe v3))))
             (coe
@@ -731,16 +731,16 @@ du_validCert'63'_3396 v0 v1 v2 v3
                            (coe
                               MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.du_seats_1770
                               (coe
-                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                  (coe
-                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                     (coe v1)))
                               (coe v3))))
                      (coe
                         MAlonzo.Code.Ledger.Dijkstra.Specification.Crypto.d_rbHeaderHashBytes_172
                         (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_leiosCryptoStructure_1424
                            (coe v0))
-                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4436
+                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4434
                            (coe v2)))
                      (MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.d_sig_1684
                         (coe v3))))
@@ -758,12 +758,12 @@ du_validCert'63'_3396 v0 v1 v2 v3
                               (coe
                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.d_EnactStateOf_1368
                                  (coe
-                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4270)
+                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4268)
                                  (coe
-                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                     (coe
-                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                        (coe v1)))))))
                      (coe
                         MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938
@@ -779,9 +779,9 @@ du_validCert'63'_3396 v0 v1 v2 v3
                         (coe
                            MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.du_seats_1770
                            (coe
-                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                               (coe
-                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                  (coe v1)))
                            (coe v3))))))))
 -- Ledger.Dijkstra.Specification.Chain.Properties.Computational.Computational-CHAIN
@@ -800,7 +800,7 @@ d_Computational'45'CHAIN_3398 v0 v1
            (case coe v5 of
               MAlonzo.Code.Agda.Builtin.Maybe.C_just_16 v6
                 -> let v7
-                         = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_resolvedEB_4492
+                         = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_resolvedEB_4490
                              (coe v2) in
                    coe
                      (case coe v7 of
@@ -809,7 +809,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                    = coe
                                        du_pending'63'_3342
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_lastApplied_4450
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_lastApplied_4448
                                           (coe v3)) in
                              coe
                                (case coe v9 of
@@ -841,12 +841,12 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                          (coe
                                                                             MAlonzo.Code.Agda.Builtin.Maybe.C_nothing_18)
                                                                          (coe
-                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_announcedEB_4438
+                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_announcedEB_4436
                                                                             (coe v13)))
                                                                       (coe
                                                                          MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
                                                                          (let v15
-                                                                                = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4482
+                                                                                = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4480
                                                                                     (coe v8) in
                                                                           coe
                                                                             (coe
@@ -877,7 +877,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_epochStructure_1426
                                                                                                           (coe
                                                                                                              v0)))
-                                                                                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4434
+                                                                                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4432
                                                                                                        (coe
                                                                                                           v13))
                                                                                                     (MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.d_certificationDelay_1656
@@ -892,12 +892,12 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                           (coe
                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.d_EnactStateOf_1368
                                                                                                              (coe
-                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4270)
+                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4268)
                                                                                                              (coe
-                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                 (coe
-                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                    (coe
                                                                                                                       v3)))))))
                                                                                                  (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_slot_3102
@@ -929,7 +929,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                          (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_epochStructure_1426
                                                                                                                             (coe
                                                                                                                                v0))
-                                                                                                                         (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4434
+                                                                                                                         (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_slot_4432
                                                                                                                             (coe
                                                                                                                                v13)))
                                                                                                                       (coe
@@ -988,9 +988,9 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                      MAlonzo.Code.Data.List.Base.d_upTo_402
                                                                                                                                                                      (coe
                                                                                                                                                                         MAlonzo.Code.Data.List.Base.du_length_268
-                                                                                                                                                                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                                                                                                                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                                                                                                                            (coe
-                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                               (coe
                                                                                                                                                                                  v3))))))))
                                                                                                                                                        (coe
@@ -1017,9 +1017,9 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                           (coe
                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.du_seats_1770
                                                                                                                                                              (coe
-                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                                                                                                                 (coe
-                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                    (coe
                                                                                                                                                                       v3)))
                                                                                                                                                              (coe
@@ -1049,9 +1049,9 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                    (coe
                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.du_seats_1770
                                                                                                                                                                       (coe
-                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                                                                                                                          (coe
-                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                             (coe
                                                                                                                                                                                v3)))
                                                                                                                                                                       (coe
@@ -1061,7 +1061,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                 (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_leiosCryptoStructure_1424
                                                                                                                                                                    (coe
                                                                                                                                                                       v0))
-                                                                                                                                                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4436
+                                                                                                                                                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_headerHash_4434
                                                                                                                                                                    (coe
                                                                                                                                                                       v13)))
                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.d_sig_1684
@@ -1081,12 +1081,12 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                       (coe
                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.d_EnactStateOf_1368
                                                                                                                                                                          (coe
-                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4270)
+                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEnactState'45'EpochState_4268)
                                                                                                                                                                          (coe
-                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                             (coe
-                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                (coe
                                                                                                                                                                                   v3)))))))
                                                                                                                                                              (coe
@@ -1104,9 +1104,9 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                 (coe
                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.du_seats_1770
                                                                                                                                                                    (coe
-                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                                                                                                                       (coe
-                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                          (coe
                                                                                                                                                                             v3)))
                                                                                                                                                                    (coe
@@ -1130,14 +1130,14 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                               erased
                                                                                                                                                               (let v31
                                                                                                                                                                      = coe
-                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_announcingEnv_4500
+                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_announcingEnv_4498
                                                                                                                                                                          (coe
                                                                                                                                                                             v3)
                                                                                                                                                                          (coe
                                                                                                                                                                             v13) in
                                                                                                                                                                coe
                                                                                                                                                                  (let v32
-                                                                                                                                                                        = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4484
+                                                                                                                                                                        = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4482
                                                                                                                                                                             (coe
                                                                                                                                                                                v8) in
                                                                                                                                                                   coe
@@ -1149,7 +1149,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                   (coe
                                                                                                                                                                                      v0)
                                                                                                                                                                                   (coe
-                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4482
+                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4480
                                                                                                                                                                                      (coe
                                                                                                                                                                                         v8)))
                                                                                                                                                                                (coe
@@ -1177,7 +1177,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                         (coe
                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.Types.d_ebTxRefs_26
                                                                                                                                                                                            (coe
-                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4482
+                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4480
                                                                                                                                                                                               (coe
                                                                                                                                                                                                  v8)))
                                                                                                                                                                                         (let v33
@@ -1194,14 +1194,14 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                  coe
                                                                                                                                                                                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                                    (coe
-                                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_txRefHash_3290
+                                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_txRefHash_3294
                                                                                                                                                                                                       v1
                                                                                                                                                                                                       v34)
                                                                                                                                                                                                    (coe
                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txSize_3894
                                                                                                                                                                                                       (coe
                                                                                                                                                                                                          v34)))
-                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4484
+                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4482
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     v8))))))
                                                                                                                                                                                   (coe
@@ -1211,14 +1211,14 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                         (coe
                                                                                                                                                                                            MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
                                                                                                                                                                                            (coe
-                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_ebSize_3292
+                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_ebSize_3296
                                                                                                                                                                                               v1
-                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4482
+                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_eb_4480
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     v8)))
                                                                                                                                                                                            (let v33
                                                                                                                                                                                                   = coe
-                                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_announcingEnv_4500
+                                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_announcingEnv_4498
                                                                                                                                                                                                       (coe
                                                                                                                                                                                                          v3)
                                                                                                                                                                                                       (coe
@@ -1228,7 +1228,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_PParamsOf_756
                                                                                                                                                                                                     (coe
-                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3926)
+                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3924)
                                                                                                                                                                                                     v33)))))
                                                                                                                                                                                      (coe
                                                                                                                                                                                         MAlonzo.Code.Class.Decidable.Core.d_dec_16
@@ -1243,12 +1243,12 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                               (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_SizeOf_4194
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasSize'45'Tx_4604))
-                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4484
+                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_closure_4482
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     v8)))
                                                                                                                                                                                            (let v33
                                                                                                                                                                                                   = coe
-                                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_announcingEnv_4500
+                                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_announcingEnv_4498
                                                                                                                                                                                                       (coe
                                                                                                                                                                                                          v3)
                                                                                                                                                                                                       (coe
@@ -1258,19 +1258,19 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_PParamsOf_756
                                                                                                                                                                                                     (coe
-                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3926)
+                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3924)
                                                                                                                                                                                                     v33))))))) in
                                                                                                                                                                      coe
                                                                                                                                                                        (let v34
                                                                                                                                                                               = coe
-                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.d_LedgerStateOf_3966
+                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.d_LedgerStateOf_3964
                                                                                                                                                                                   (coe
-                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'EpochState_4266)
+                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'EpochState_4264)
                                                                                                                                                                                   (coe
-                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                      (coe
-                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                                                                                     (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                                                                                     (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                         (coe
                                                                                                                                                                                            v3))) in
                                                                                                                                                                         coe
@@ -1299,7 +1299,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                                        erased
                                                                                                                                                                                                                        ()
                                                                                                                                                                                                                        erased
-                                                                                                                                                                                                                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.Properties.Computational.d_LEDGERS'45'computeProof_3522
+                                                                                                                                                                                                                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.Properties.Computational.d_LEDGERS'45'computeProof_3520
                                                                                                                                                                                                                           (coe
                                                                                                                                                                                                                              v0)
                                                                                                                                                                                                                           (coe
@@ -1307,7 +1307,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                                           (coe
                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                                                                                                                                              (coe
-                                                                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.du_HasCast'45'LedgersEnv_3142)
+                                                                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.du_HasCast'45'LedgersEnv_3140)
                                                                                                                                                                                                                              (coe
                                                                                                                                                                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                                                                 (coe
@@ -1319,14 +1319,14 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                                                       (coe
                                                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_PParamsOf_756
                                                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3926)
+                                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3924)
                                                                                                                                                                                                                                          v31))
                                                                                                                                                                                                                                    (coe
                                                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_leiosMaxEBExUnits_444
                                                                                                                                                                                                                                       (coe
                                                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_PParamsOf_756
                                                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3926)
+                                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.du_HasPParams'45'LedgerEnv_3924)
                                                                                                                                                                                                                                          v31)))))
                                                                                                                                                                                                                           (coe
                                                                                                                                                                                                                              v34)
@@ -1407,81 +1407,81 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                 (coe
                                                                                                                                                                                    MAlonzo.Code.Agda.Builtin.Unit.C_tt_8)
                                                                                                                                                                                 (coe
-                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4316
+                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4314
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4302
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4300
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v3)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4304
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4302
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v3)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4306
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4304
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v3)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4242
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4240
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4232
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4230
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                                (coe
                                                                                                                                                                                                   v3))))
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ss_4234
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ss_4232
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                                (coe
                                                                                                                                                                                                   v3))))
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v32)
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4238
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4236
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                                (coe
                                                                                                                                                                                                   v3))))
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_fut_4240
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_fut_4238
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
-                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
+                                                                                                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                                (coe
                                                                                                                                                                                                   v3)))))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4310
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4308
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v3)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4312
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4310
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v3)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v3))))
                                                                                                                                                                                 (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_slot_3102
@@ -1505,7 +1505,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                       erased
                                                                                                                                                                                       (coe
                                                                                                                                                                                          MAlonzo.Code.Interface.ComputationalRelation.d_computeProof_346
-                                                                                                                                                                                         (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.d_Computational'45'BBODY_3240
+                                                                                                                                                                                         (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.d_Computational'45'BBODY_3238
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v0)
                                                                                                                                                                                             (coe
@@ -1513,26 +1513,26 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                          (coe
                                                                                                                                                                                             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4238
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4236
                                                                                                                                                                                                (coe
-                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4308
+                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4306
                                                                                                                                                                                                   (coe
                                                                                                                                                                                                      v35)))
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4232
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4230
                                                                                                                                                                                                (coe
-                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4308
+                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4306
                                                                                                                                                                                                   (coe
                                                                                                                                                                                                      v35))))
                                                                                                                                                                                          (coe
                                                                                                                                                                                             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.d_LedgerStateOf_3966
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.d_LedgerStateOf_3964
                                                                                                                                                                                                (coe
-                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'NewEpochState_4366)
+                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'NewEpochState_4364)
                                                                                                                                                                                                v35)
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4306
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4304
                                                                                                                                                                                                (coe
                                                                                                                                                                                                   v35)))
                                                                                                                                                                                          v4)
@@ -1548,61 +1548,61 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                          (coe
                                                                                                                                                                                                             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_constructor_4452
+                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_constructor_4450
                                                                                                                                                                                                                (coe
-                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4316
+                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4314
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4302
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4300
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         v35))
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4304
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4302
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         v35))
                                                                                                                                                                                                                   (coe
                                                                                                                                                                                                                      v41)
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4242
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4240
                                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4232
+                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4230
                                                                                                                                                                                                                         (coe
-                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                                                            (coe
-                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                                                                                                                                                                            v35))
                                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ss_4234
+                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ss_4232
                                                                                                                                                                                                                         (coe
-                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                                                            (coe
-                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                                                                                                                                                                            v35))
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         v40)
                                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4238
+                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4236
                                                                                                                                                                                                                         (coe
-                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                                                            (coe
-                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                                                                                                                                                                            v35))
                                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_fut_4240
+                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_fut_4238
                                                                                                                                                                                                                         (coe
-                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                                                                                                                                                                            (coe
-                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                                                                                                                                                                            v35)))
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4310
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4308
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         v35))
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4312
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4310
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         v35))
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         v35)))
                                                                                                                                                                                                                (coe
@@ -1610,7 +1610,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                                   (coe
                                                                                                                                                                                                                      MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_HasCast'45'LastAppliedBlock_4454)
+                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_HasCast'45'LastAppliedBlock_4452)
                                                                                                                                                                                                                      (coe
                                                                                                                                                                                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                                                         (coe
@@ -1636,7 +1636,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                                                                                                                                                                     (coe
                                                                                                                                                                                                                                        v4)))))))))
                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_CHAIN'45'EB_4722
+                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_CHAIN'45'EB_4720
                                                                                                                                                                                                                v8
                                                                                                                                                                                                                v6
                                                                                                                                                                                                                v13
@@ -1757,7 +1757,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                         MAlonzo.Code.Interface.ComputationalRelation.d_Bifunctor'45'ComputationResult_134
                         () () (\ v6 -> coe MAlonzo.Code.Data.Empty.du_'8869''45'elim_12)
                         (let v6
-                               = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                               = MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                    (coe v3) in
                          coe
                            (let v7
@@ -1783,7 +1783,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_bheader_3144
                                                      (coe v4)))))
                                          (coe
-                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4448
+                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.d_newEpochState_4446
                                             (coe v3)) in
                                coe
                                  (case coe v8 of
@@ -1801,12 +1801,12 @@ d_Computational'45'CHAIN_3398 v0 v1
                                               (coe
                                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                  (coe
-                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4304
+                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4302
                                                     (coe v6))
                                                  (coe
-                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4308
+                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4306
                                                     (coe v6)))
-                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4310
+                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4308
                                                  (coe v9))
                                               v7)
                                            (\ v11 ->
@@ -1817,25 +1817,25 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                        (coe
                                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4316
+                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4314
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4302
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4300
                                                                 (coe v9))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4304
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4302
                                                                 (coe v9))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4306
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4304
                                                                 (coe v9))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4308
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4306
                                                                 (coe v9))
                                                              (coe v12)
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4312
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4310
                                                                 (coe v9))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                 (coe v9)))
                                                           (coe
                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.RewardUpdate.C_TICK_3058
@@ -1855,29 +1855,29 @@ d_Computational'45'CHAIN_3398 v0 v1
                                  () erased () erased
                                  (coe
                                     MAlonzo.Code.Interface.ComputationalRelation.d_computeProof_346
-                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.d_Computational'45'BBODY_3240
+                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.d_Computational'45'BBODY_3238
                                        (coe v0) (coe v1))
                                     (coe
                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4238
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4236
                                           (coe
-                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4308
+                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4306
                                              (coe v7)))
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4232
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4230
                                           (coe
-                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4308
+                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4306
                                              (coe v7))))
                                     (coe
                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.d_LedgerStateOf_3966
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.d_LedgerStateOf_3964
                                           (coe
-                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'NewEpochState_4366)
+                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasLedgerState'45'NewEpochState_4364)
                                           v7)
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4306
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4304
                                           (coe v7)))
                                     v4)
                                  (\ v9 ->
@@ -1890,62 +1890,62 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                     (coe
                                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                        (coe
-                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_constructor_4452
+                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_constructor_4450
                                                           (coe
-                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4316
+                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4314
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4302
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4300
                                                                 (coe v7))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4304
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4302
                                                                 (coe v7))
                                                              (coe v13)
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4242
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_'10214'_'44'_'44'_'44'_'44'_'10215''7497'''_4240
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4232
+                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_acnt_4230
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                       v7))
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ss_4234
+                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ss_4232
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                       v7))
                                                                 (coe v12)
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4238
+                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_es_4236
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                       v7))
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_fut_4240
+                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_fut_4238
                                                                    (coe
-                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4256
+                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_EpochStateOf_4254
                                                                       (coe
-                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4360)
+                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_HasEpochState'45'NewEpochState_4358)
                                                                       v7)))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4310
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4308
                                                                 (coe v7))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4312
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4310
                                                                 (coe v7))
                                                              (coe
-                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4314
+                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4312
                                                                 (coe v7)))
                                                           (coe
                                                              MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
                                                              (coe
                                                                 MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                 (coe
-                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_HasCast'45'LastAppliedBlock_4454)
+                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.du_HasCast'45'LastAppliedBlock_4452)
                                                                 (coe
                                                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                    (coe
@@ -1968,7 +1968,7 @@ d_Computational'45'CHAIN_3398 v0 v1
                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_bheader_3144
                                                                                (coe v4)))))))))
                                                        (coe
-                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_CHAIN'45'None_4604
+                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Chain.C_CHAIN'45'None_4602
                                                           v7
                                                           (coe
                                                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32

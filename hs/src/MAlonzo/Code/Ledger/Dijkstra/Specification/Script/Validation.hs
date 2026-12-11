@@ -738,7 +738,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfTxIn_3248
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (coe
@@ -755,7 +755,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfPolicyId_3250
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (coe
@@ -776,7 +776,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfDCert_3244
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (coe
@@ -793,7 +793,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfRewardAddress_3246
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txWithdrawals_3964
@@ -809,7 +809,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfVote_3252
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (coe
@@ -832,7 +832,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfProposal_3254
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txGovProposals_3974
@@ -848,7 +848,7 @@ du_rdptr_3298 v0 v1 v2 v3
                        coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v6))
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfGuard_3256
-                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3284
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_indexOfImp_3288
                           (coe v1))
                        v5
                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txGuards_3986
@@ -1846,7 +1846,7 @@ du_context_3530 ::
   AgdaAny
 du_context_3530 v0 v1 v2 v3 v4 v5
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_valContext_3288
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_valContext_3292
       v1
       (coe
          du_txInfoForPurpose_3402 (coe v0) (coe v2) (coe v4) (coe v3)

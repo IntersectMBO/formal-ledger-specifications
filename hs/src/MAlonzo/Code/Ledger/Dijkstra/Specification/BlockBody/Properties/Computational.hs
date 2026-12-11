@@ -144,39 +144,39 @@ d_signers_2852 v0
       MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.d_signers_1682
       (coe v0)
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational._.completeness
-d_completeness_3114 ::
+d_completeness_3112 ::
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306 ->
   AgdaAny ->
   AgdaAny ->
   AgdaAny ->
   AgdaAny ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_completeness_3114 = erased
+d_completeness_3112 = erased
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational._.computeProof
-d_computeProof_3120 ::
+d_computeProof_3118 ::
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306 ->
   AgdaAny ->
   AgdaAny ->
   AgdaAny ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof_3120 v0
+d_computeProof_3118 v0
   = coe
       MAlonzo.Code.Interface.ComputationalRelation.d_computeProof_346
       (coe v0)
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.validLeiosBlockFailure
-d_validLeiosBlockFailure_3132 ::
+d_validLeiosBlockFailure_3130 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
   MAlonzo.Code.Agda.Builtin.String.T_String_6
-d_validLeiosBlockFailure_3132 ~v0 ~v1 v2
-  = du_validLeiosBlockFailure_3132 v2
-du_validLeiosBlockFailure_3132 ::
+d_validLeiosBlockFailure_3130 ~v0 ~v1 v2
+  = du_validLeiosBlockFailure_3130 v2
+du_validLeiosBlockFailure_3130 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
   MAlonzo.Code.Agda.Builtin.String.T_String_6
-du_validLeiosBlockFailure_3132 v0
+du_validLeiosBlockFailure_3130 v0
   = coe
-      du_go_3140
+      du_go_3138
       (coe
          MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_certifiesEB_3110
          (coe
@@ -188,7 +188,7 @@ du_validLeiosBlockFailure_3132 v0
          MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.d_ebCert_3150
          (coe v0))
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational._.go
-d_go_3140 ::
+d_go_3138 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
@@ -196,13 +196,13 @@ d_go_3140 ::
   Maybe
     MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
   MAlonzo.Code.Agda.Builtin.String.T_String_6
-d_go_3140 ~v0 ~v1 ~v2 v3 v4 = du_go_3140 v3 v4
-du_go_3140 ::
+d_go_3138 ~v0 ~v1 ~v2 v3 v4 = du_go_3138 v3 v4
+du_go_3138 ::
   Bool ->
   Maybe
     MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.T_EBCert_1676 ->
   MAlonzo.Code.Agda.Builtin.String.T_String_6
-du_go_3140 v0 v1
+du_go_3138 v0 v1
   = case coe v1 of
       MAlonzo.Code.Agda.Builtin.Maybe.C_just_16 v2
         -> if coe v0
@@ -221,14 +221,14 @@ du_go_3140 v0 v1
               Data.Text.Text)
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.BBODY-computeProof
-d_BBODY'45'computeProof_3150 ::
+d_BBODY'45'computeProof_3148 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T_Block_3126 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
+d_BBODY'45'computeProof_3148 v0 v1 v2 v3 v4
   = case coe v3 of
       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v5 v6
         -> let v7
@@ -306,7 +306,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                      (coe
                                         MAlonzo.Code.Interface.ComputationalRelation.du_Monad'45'ComputationResult_178)
                                      () erased () erased
-                                     (MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.Properties.Computational.d_LEDGERS'45'computeProof_3522
+                                     (MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.Properties.Computational.d_LEDGERS'45'computeProof_3520
                                         (coe v0) (coe v1)
                                         (coe
                                            MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
@@ -338,7 +338,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                    (coe
                                                                       (MAlonzo.RTE.QName
-                                                                         (3082 :: Integer)
+                                                                         (3080 :: Integer)
                                                                          (12019176378147150408 ::
                                                                             Integer)
                                                                          "Ledger.Dijkstra.Specification.Ledgers.LedgersEnv"
@@ -385,7 +385,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                       (coe
                                                                          (MAlonzo.RTE.QName
-                                                                            (3082 :: Integer)
+                                                                            (3080 :: Integer)
                                                                             (12019176378147150408 ::
                                                                                Integer)
                                                                             "Ledger.Dijkstra.Specification.Ledgers.LedgersEnv"
@@ -432,7 +432,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                          (coe
                                                                             (MAlonzo.RTE.QName
-                                                                               (3082 :: Integer)
+                                                                               (3080 :: Integer)
                                                                                (12019176378147150408 ::
                                                                                   Integer)
                                                                                "Ledger.Dijkstra.Specification.Ledgers.LedgersEnv"
@@ -460,7 +460,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                              (coe
                                                                 MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                                  (coe
-                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.C_constructor_3096)))
+                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Ledgers.C_constructor_3094)))
                                            (coe
                                               MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                               (coe
@@ -493,7 +493,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                          (coe
                                                                             (MAlonzo.RTE.QName
-                                                                               (3898 :: Integer)
+                                                                               (3896 :: Integer)
                                                                                (2632180534421049758 ::
                                                                                   Integer)
                                                                                "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
@@ -540,7 +540,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                             MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                             (coe
                                                                                (MAlonzo.RTE.QName
-                                                                                  (3898 :: Integer)
+                                                                                  (3896 :: Integer)
                                                                                   (2632180534421049758 ::
                                                                                      Integer)
                                                                                   "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
@@ -644,7 +644,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                (coe
                                                                                   (MAlonzo.RTE.QName
-                                                                                     (3898 ::
+                                                                                     (3896 ::
                                                                                         Integer)
                                                                                      (2632180534421049758 ::
                                                                                         Integer)
@@ -696,7 +696,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                                   MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                   (coe
                                                                                      (MAlonzo.RTE.QName
-                                                                                        (3898 ::
+                                                                                        (3896 ::
                                                                                            Integer)
                                                                                         (2632180534421049758 ::
                                                                                            Integer)
@@ -748,7 +748,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                                      MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                                      (coe
                                                                                         (MAlonzo.RTE.QName
-                                                                                           (3898 ::
+                                                                                           (3896 ::
                                                                                               Integer)
                                                                                            (2632180534421049758 ::
                                                                                               Integer)
@@ -781,7 +781,7 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                                                                          (coe
                                                                             MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
                                                        (coe
-                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.C_constructor_3920)))
+                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Ledger.C_constructor_3918)))
                                                  (coe
                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                     (coe
@@ -889,11 +889,11 @@ d_BBODY'45'computeProof_3150 v0 v1 v2 v3 v4
                               seq (coe v9)
                               (coe
                                  MAlonzo.Code.Interface.ComputationalRelation.C_failure_48
-                                 (coe du_validLeiosBlockFailure_3132 (coe v4)))
+                                 (coe du_validLeiosBlockFailure_3130 (coe v4)))
                 _ -> MAlonzo.RTE.mazUnreachableError)
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.BBODY-completeness
-d_BBODY'45'completeness_3188 ::
+d_BBODY'45'completeness_3186 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -902,13 +902,13 @@ d_BBODY'45'completeness_3188 ::
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.BlockBody.T__'8866'_'8640''10631'_'44'BBODY'10632'__3214 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_BBODY'45'completeness_3188 = erased
+d_BBODY'45'completeness_3186 = erased
 -- Ledger.Dijkstra.Specification.BlockBody.Properties.Computational.Computational-BBODY
-d_Computational'45'BBODY_3240 ::
+d_Computational'45'BBODY_3238 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3260 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
-d_Computational'45'BBODY_3240 v0 v1
+d_Computational'45'BBODY_3238 v0 v1
   = coe
       MAlonzo.Code.Interface.ComputationalRelation.C_MkComputational_486
-      (d_BBODY'45'computeProof_3150 (coe v0) (coe v1))
+      (d_BBODY'45'computeProof_3148 (coe v0) (coe v1))
