@@ -214,11 +214,14 @@ Of particular note in the Dijkstra era are
    costs in case of script failure;
 
 +  `totalCollateral`{.AgdaField} and `collateralReturn`{.AgdaField}: only present
-   in top-level transactions, these optional fields declare the amount of
-   collateral the batch forfeits if a script fails, and an output that receives
-   the rest of the collateral in that case.  Dijkstra forbids a pointer address in
-   the return, and here none can occur: an address has no pointer form, since the
-   `stake`{.AgdaField} part of a `BaseAddr`{.AgdaRecord} is a `Maybe Credential`;
+   in top-level transactions, these optional fields matter only when a script in
+   the batch fails.  The batch then spends its collateral inputs whole;
+   `collateralReturn`{.AgdaField} receives the part of their value that is not
+   collected as fees, and `totalCollateral`{.AgdaField} states the amount
+   collected, which the ledger checks against the inputs and the return.
+   Dijkstra forbids a pointer address in the return, and here none can occur: an
+   address has no pointer form, since the `stake`{.AgdaField} part of a
+   `BaseAddr`{.AgdaRecord} is a `Maybe Credential`;
 
 +  `txFee`{.AgdaField}: only present in top-level transactions,
    this field contains the fee paid for processing the transaction;
