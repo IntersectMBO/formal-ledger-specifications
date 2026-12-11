@@ -1115,7 +1115,7 @@ du_HasCast'45'SubUTxOEnv_2946 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 du_HasCast'45'SubUTxOEnv_2946
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'SubUTxOEnv_3512
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'SubUTxOEnv_3506
 -- Ledger.Dijkstra.Specification.Ledger._.HasCast-UTxOEnv
 d_HasCast'45'UTxOEnv_2948 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
@@ -1126,7 +1126,7 @@ du_HasCast'45'UTxOEnv_2948 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 du_HasCast'45'UTxOEnv_2948
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOEnv_3510
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOEnv_3504
 -- Ledger.Dijkstra.Specification.Ledger._.HasDonations-UTxOState
 d_HasDonations'45'UTxOState_2962 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
@@ -1138,7 +1138,7 @@ du_HasDonations'45'UTxOState_2962 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
 du_HasDonations'45'UTxOState_2962
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasDonations'45'UTxOState_3508
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasDonations'45'UTxOState_3502
 -- Ledger.Dijkstra.Specification.Ledger._.HasFee-UTxOState
 d_HasFee'45'UTxOState_2964 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
@@ -1149,7 +1149,7 @@ du_HasFee'45'UTxOState_2964 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
 du_HasFee'45'UTxOState_2964
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasFee'45'UTxOState_3506
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasFee'45'UTxOState_3500
 -- Ledger.Dijkstra.Specification.Ledger._.HasUTxO-UTxOState
 d_HasUTxO'45'UTxOState_3010 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
@@ -1160,393 +1160,393 @@ du_HasUTxO'45'UTxOState_3010 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_HasUTxO_3852
 du_HasUTxO'45'UTxOState_3010
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasUTxO'45'UTxOState_3504
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasUTxO'45'UTxOState_3498
 -- Ledger.Dijkstra.Specification.Ledger._.HasUTxOState
 d_HasUTxOState_3012 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.UTxOState
 d_UTxOState_3044 a0 a1 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.UTxOStateOf
 d_UTxOStateOf_3048 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3358 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3352 ->
   AgdaAny ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332
 d_UTxOStateOf_3048 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_UTxOStateOf_3366
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_UTxOStateOf_3360
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasUTxOState.UTxOStateOf
-d_UTxOStateOf_3140 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3358 ->
+d_UTxOStateOf_3138 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3352 ->
   AgdaAny ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338
-d_UTxOStateOf_3140 v0
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332
+d_UTxOStateOf_3138 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_UTxOStateOf_3366
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_UTxOStateOf_3360
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.UTxOState.donations
-d_donations_3178 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+d_donations_3176 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   Integer
-d_donations_3178 v0
+d_donations_3176 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.UTxOState.fees
-d_fees_3180 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+d_fees_3178 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   Integer
-d_fees_3180 v0
+d_fees_3178 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.UTxOState.utxo
-d_utxo_3182 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+d_utxo_3180 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_utxo_3182 v0
+d_utxo_3180 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._._⊢_⇀⦇_,SUBUTXOW⦈_
-d__'8866'_'8640''10631'_'44'SUBUTXOW'10632'__3196 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'SUBUTXOW'10632'__3194 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Dijkstra.Specification.Ledger._._⊢_⇀⦇_,UTXOW⦈_
-d__'8866'_'8640''10631'_'44'UTXOW'10632'__3198 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'UTXOW'10632'__3196 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Dijkstra.Specification.Ledger._.isLegacyMode
-d_isLegacyMode_3258 ::
+d_isLegacyMode_3256 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30] ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   Bool
-d_isLegacyMode_3258 v0 ~v1 = du_isLegacyMode_3258 v0
-du_isLegacyMode_3258 ::
+d_isLegacyMode_3256 v0 ~v1 = du_isLegacyMode_3256 v0
+du_isLegacyMode_3256 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30] ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   Bool
-du_isLegacyMode_3258 v0
+du_isLegacyMode_3256 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxow.du_isLegacyMode_3802
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxow.du_isLegacyMode_3800
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.CCHotKeysOf
-d_CCHotKeysOf_3312 ::
+d_CCHotKeysOf_3310 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCCHotKeys_1722 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_CCHotKeysOf_3312 v0
+d_CCHotKeysOf_3310 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_CCHotKeysOf_1730
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.CertState
-d_CertState_3324 a0 a1 = ()
+d_CertState_3322 a0 a1 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.CertStateOf
-d_CertStateOf_3328 ::
+d_CertStateOf_3326 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCertState_1942 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614
-d_CertStateOf_3328 v0
+d_CertStateOf_3326 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_CertStateOf_1950
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.DCert
-d_DCert_3332 a0 a1 = ()
+d_DCert_3330 a0 a1 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.DStateOf
-d_DStateOf_3342 ::
+d_DStateOf_3340 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasDState_1882 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_DState_1558
-d_DStateOf_3342 v0
+d_DStateOf_3340 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DStateOf_1890
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.GStateOf
-d_GStateOf_3372 ::
+d_GStateOf_3370 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasGState_1922 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_GState_1598
-d_GStateOf_3372 v0
+d_GStateOf_3370 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_GStateOf_1930
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasCCHotKeys
-d_HasCCHotKeys_3378 a0 a1 a2 a3 = ()
+d_HasCCHotKeys_3376 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasCCHotKeys-GState
-d_HasCCHotKeys'45'GState_3384 ::
+d_HasCCHotKeys'45'GState_3382 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCCHotKeys_1722
-d_HasCCHotKeys'45'GState_3384 ~v0 ~v1
-  = du_HasCCHotKeys'45'GState_3384
-du_HasCCHotKeys'45'GState_3384 ::
+d_HasCCHotKeys'45'GState_3382 ~v0 ~v1
+  = du_HasCCHotKeys'45'GState_3382
+du_HasCCHotKeys'45'GState_3382 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCCHotKeys_1722
-du_HasCCHotKeys'45'GState_3384
+du_HasCCHotKeys'45'GState_3382
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasCCHotKeys'45'GState_2024
 -- Ledger.Dijkstra.Specification.Ledger._.HasCertState
-d_HasCertState_3404 a0 a1 a2 a3 = ()
+d_HasCertState_3402 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasDReps-CertState
-d_HasDReps'45'CertState_3418 ::
+d_HasDReps'45'CertState_3416 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasDReps_1288
-d_HasDReps'45'CertState_3418 ~v0 ~v1
-  = du_HasDReps'45'CertState_3418
-du_HasDReps'45'CertState_3418 ::
+d_HasDReps'45'CertState_3416 ~v0 ~v1
+  = du_HasDReps'45'CertState_3416
+du_HasDReps'45'CertState_3416 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasDReps_1288
-du_HasDReps'45'CertState_3418
+du_HasDReps'45'CertState_3416
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasDReps'45'CertState_2036
 -- Ledger.Dijkstra.Specification.Ledger._.HasDState
-d_HasDState_3422 a0 a1 a2 a3 = ()
+d_HasDState_3420 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasDState-CertState
-d_HasDState'45'CertState_3426 ::
+d_HasDState'45'CertState_3424 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasDState_1882
-d_HasDState'45'CertState_3426 ~v0 ~v1
-  = du_HasDState'45'CertState_3426
-du_HasDState'45'CertState_3426 ::
+d_HasDState'45'CertState_3424 ~v0 ~v1
+  = du_HasDState'45'CertState_3424
+du_HasDState'45'CertState_3424 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasDState_1882
-du_HasDState'45'CertState_3426
+du_HasDState'45'CertState_3424
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasDState'45'CertState_2028
 -- Ledger.Dijkstra.Specification.Ledger._.HasGState
-d_HasGState_3452 a0 a1 a2 a3 = ()
+d_HasGState_3450 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasGState-CertState
-d_HasGState'45'CertState_3456 ::
+d_HasGState'45'CertState_3454 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasGState_1922
-d_HasGState'45'CertState_3456 ~v0 ~v1
-  = du_HasGState'45'CertState_3456
-du_HasGState'45'CertState_3456 ::
+d_HasGState'45'CertState_3454 ~v0 ~v1
+  = du_HasGState'45'CertState_3454
+du_HasGState'45'CertState_3454 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasGState_1922
-du_HasGState'45'CertState_3456
+du_HasGState'45'CertState_3454
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasGState'45'CertState_2032
 -- Ledger.Dijkstra.Specification.Ledger._.HasPState
-d_HasPState_3462 a0 a1 a2 a3 = ()
+d_HasPState_3460 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasPState-CertState
-d_HasPState'45'CertState_3466 ::
+d_HasPState'45'CertState_3464 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPState_1902
-d_HasPState'45'CertState_3466 ~v0 ~v1
-  = du_HasPState'45'CertState_3466
-du_HasPState'45'CertState_3466 ::
+d_HasPState'45'CertState_3464 ~v0 ~v1
+  = du_HasPState'45'CertState_3464
+du_HasPState'45'CertState_3464 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPState_1902
-du_HasPState'45'CertState_3466
+du_HasPState'45'CertState_3464
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasPState'45'CertState_2030
 -- Ledger.Dijkstra.Specification.Ledger._.HasPools
-d_HasPools_3468 a0 a1 a2 a3 = ()
+d_HasPools_3466 a0 a1 a2 a3 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasPools-CertState
-d_HasPools'45'CertState_3472 ::
+d_HasPools'45'CertState_3470 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPools_1762
-d_HasPools'45'CertState_3472 ~v0 ~v1
-  = du_HasPools'45'CertState_3472
-du_HasPools'45'CertState_3472 ::
+d_HasPools'45'CertState_3470 ~v0 ~v1
+  = du_HasPools'45'CertState_3470
+du_HasPools'45'CertState_3470 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPools_1762
-du_HasPools'45'CertState_3472
+du_HasPools'45'CertState_3470
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasPools'45'CertState_2040
 -- Ledger.Dijkstra.Specification.Ledger._.HasRewards-CertState
-d_HasRewards'45'CertState_3486 ::
+d_HasRewards'45'CertState_3484 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasRewards_1822
-d_HasRewards'45'CertState_3486 ~v0 ~v1
-  = du_HasRewards'45'CertState_3486
-du_HasRewards'45'CertState_3486 ::
+d_HasRewards'45'CertState_3484 ~v0 ~v1
+  = du_HasRewards'45'CertState_3484
+du_HasRewards'45'CertState_3484 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasRewards_1822
-du_HasRewards'45'CertState_3486
+du_HasRewards'45'CertState_3484
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasRewards'45'CertState_2034
 -- Ledger.Dijkstra.Specification.Ledger._.HasVoteDelegs-DState
-d_HasVoteDelegs'45'DState_3504 ::
+d_HasVoteDelegs'45'DState_3502 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasVoteDelegs_1172
-d_HasVoteDelegs'45'DState_3504 ~v0 ~v1
-  = du_HasVoteDelegs'45'DState_3504
-du_HasVoteDelegs'45'DState_3504 ::
+d_HasVoteDelegs'45'DState_3502 ~v0 ~v1
+  = du_HasVoteDelegs'45'DState_3502
+du_HasVoteDelegs'45'DState_3502 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasVoteDelegs_1172
-du_HasVoteDelegs'45'DState_3504
+du_HasVoteDelegs'45'DState_3502
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasVoteDelegs'45'DState_2006
 -- Ledger.Dijkstra.Specification.Ledger._.PState
-d_PState_3532 a0 a1 = ()
+d_PState_3530 a0 a1 = ()
 -- Ledger.Dijkstra.Specification.Ledger._.PStateOf
-d_PStateOf_3536 ::
+d_PStateOf_3534 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPState_1902 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578
-d_PStateOf_3536 v0
+d_PStateOf_3534 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_PStateOf_1910
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.PoolsOf
-d_PoolsOf_3546 ::
+d_PoolsOf_3544 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPools_1762 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_PoolsOf_3546 v0
+d_PoolsOf_3544 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_PoolsOf_1770
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.Rewards
-d_Rewards_3552 ::
+d_Rewards_3550 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   ()
-d_Rewards_3552 = erased
+d_Rewards_3550 = erased
 -- Ledger.Dijkstra.Specification.Ledger._.CertState.dState
-d_dState_3654 ::
+d_dState_3652 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_DState_1558
-d_dState_3654 v0
+d_dState_3652 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_dState_1622
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.CertState.gState
-d_gState_3656 ::
+d_gState_3654 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_GState_1598
-d_gState_3656 v0
+d_gState_3654 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_gState_1626
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.CertState.pState
-d_pState_3658 ::
+d_pState_3656 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578
-d_pState_3658 v0
+d_pState_3656 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_pState_1624
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasCCHotKeys.CCHotKeysOf
-d_CCHotKeysOf_3712 ::
+d_CCHotKeysOf_3710 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCCHotKeys_1722 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_CCHotKeysOf_3712 v0
+d_CCHotKeysOf_3710 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_CCHotKeysOf_1730
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasCertState.CertStateOf
-d_CertStateOf_3716 ::
+d_CertStateOf_3714 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCertState_1942 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614
-d_CertStateOf_3716 v0
+d_CertStateOf_3714 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_CertStateOf_1950
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasDState.DStateOf
-d_DStateOf_3724 ::
+d_DStateOf_3722 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasDState_1882 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_DState_1558
-d_DStateOf_3724 v0
+d_DStateOf_3722 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DStateOf_1890
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasGState.GStateOf
-d_GStateOf_3740 ::
+d_GStateOf_3738 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasGState_1922 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_GState_1598
-d_GStateOf_3740 v0
+d_GStateOf_3738 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_GStateOf_1930
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasPState.PStateOf
-d_PStateOf_3744 ::
+d_PStateOf_3742 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPState_1902 ->
   AgdaAny ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578
-d_PStateOf_3744 v0
+d_PStateOf_3742 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_PStateOf_1910
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.HasPools.PoolsOf
-d_PoolsOf_3748 ::
+d_PoolsOf_3746 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPools_1762 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_PoolsOf_3748 v0
+d_PoolsOf_3746 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_PoolsOf_1770
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.PState.deposits
-d_deposits_3772 ::
+d_deposits_3770 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_deposits_3772 v0
+d_deposits_3770 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_deposits_1594
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.PState.fPools
-d_fPools_3774 ::
+d_fPools_3772 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_fPools_3774 v0
+d_fPools_3772 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_fPools_1590
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.PState.pools
-d_pools_3776 ::
+d_pools_3774 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_pools_3776 v0
+d_pools_3774 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_pools_1588
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._.PState.retiring
-d_retiring_3778 ::
+d_retiring_3776 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_retiring_3778 v0
+d_retiring_3776 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_retiring_1592
       (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger._._⊢_⇀⦇_,ENTITIES⦈_
-d__'8866'_'8640''10631'_'44'ENTITIES'10632'__3820 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'ENTITIES'10632'__3818 a0 a1 a2 a3 a4 a5
   = ()
 -- Ledger.Dijkstra.Specification.Ledger._._⊢_⇀⦇_,SUBENTITIES⦈_
-d__'8866'_'8640''10631'_'44'SUBENTITIES'10632'__3822 a0 a1 a2 a3 a4
+d__'8866'_'8640''10631'_'44'SUBENTITIES'10632'__3820 a0 a1 a2 a3 a4
                                                      a5
   = ()
 -- Ledger.Dijkstra.Specification.Ledger._.HasCast-EntitiesEnv
-d_HasCast'45'EntitiesEnv_3836 ::
+d_HasCast'45'EntitiesEnv_3834 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'EntitiesEnv_3836 ~v0 ~v1
-  = du_HasCast'45'EntitiesEnv_3836
-du_HasCast'45'EntitiesEnv_3836 ::
+d_HasCast'45'EntitiesEnv_3834 ~v0 ~v1
+  = du_HasCast'45'EntitiesEnv_3834
+du_HasCast'45'EntitiesEnv_3834 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'EntitiesEnv_3836
+du_HasCast'45'EntitiesEnv_3834
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Entities.du_HasCast'45'EntitiesEnv_3236
 -- Ledger.Dijkstra.Specification.Ledger._.HasCast-SubEntitiesEnv
-d_HasCast'45'SubEntitiesEnv_3838 ::
+d_HasCast'45'SubEntitiesEnv_3836 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'SubEntitiesEnv_3838 ~v0 ~v1
-  = du_HasCast'45'SubEntitiesEnv_3838
-du_HasCast'45'SubEntitiesEnv_3838 ::
+d_HasCast'45'SubEntitiesEnv_3836 ~v0 ~v1
+  = du_HasCast'45'SubEntitiesEnv_3836
+du_HasCast'45'SubEntitiesEnv_3836 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'SubEntitiesEnv_3838
+du_HasCast'45'SubEntitiesEnv_3836
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Entities.du_HasCast'45'SubEntitiesEnv_3238
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv
-d_SubLedgerEnv_3882 a0 a1 = ()
-data T_SubLedgerEnv_3882
-  = C_constructor_3928 AgdaAny (Maybe AgdaAny)
+d_SubLedgerEnv_3880 a0 a1 = ()
+data T_SubLedgerEnv_3880
+  = C_constructor_3926 AgdaAny (Maybe AgdaAny)
                        MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_EnactState_1332
                        Integer MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
@@ -1555,132 +1555,132 @@ data T_SubLedgerEnv_3882
                        [MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_DCert_1498]
                        [MAlonzo.Code.Data.Sum.Base.T__'8846'__30] Bool
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.slot
-d_slot_3906 :: T_SubLedgerEnv_3882 -> AgdaAny
-d_slot_3906 v0
+d_slot_3904 :: T_SubLedgerEnv_3880 -> AgdaAny
+d_slot_3904 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v1
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.ppolicy
-d_ppolicy_3908 :: T_SubLedgerEnv_3882 -> Maybe AgdaAny
-d_ppolicy_3908 v0
+d_ppolicy_3906 :: T_SubLedgerEnv_3880 -> Maybe AgdaAny
+d_ppolicy_3906 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v2
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.pparams
-d_pparams_3910 ::
-  T_SubLedgerEnv_3882 ->
+d_pparams_3908 ::
+  T_SubLedgerEnv_3880 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
-d_pparams_3910 v0
+d_pparams_3908 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v3
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.enactState
-d_enactState_3912 ::
-  T_SubLedgerEnv_3882 ->
+d_enactState_3910 ::
+  T_SubLedgerEnv_3880 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_EnactState_1332
-d_enactState_3912 v0
+d_enactState_3910 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v4
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.treasury
-d_treasury_3914 :: T_SubLedgerEnv_3882 -> Integer
-d_treasury_3914 v0
+d_treasury_3912 :: T_SubLedgerEnv_3880 -> Integer
+d_treasury_3912 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v5
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.utxo₀
-d_utxo'8320'_3916 ::
-  T_SubLedgerEnv_3882 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_utxo'8320'_3916 v0
+d_utxo'8320'_3914 ::
+  T_SubLedgerEnv_3880 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_utxo'8320'_3914 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v6
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v6
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.rewards₀
-d_rewards'8320'_3918 ::
-  T_SubLedgerEnv_3882 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_rewards'8320'_3918 v0
+d_rewards'8320'_3916 ::
+  T_SubLedgerEnv_3880 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_rewards'8320'_3916 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v7
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v7
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.pState₀
-d_pState'8320'_3920 ::
-  T_SubLedgerEnv_3882 ->
+d_pState'8320'_3918 ::
+  T_SubLedgerEnv_3880 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578
-d_pState'8320'_3920 v0
+d_pState'8320'_3918 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v8
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v8
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.precedingDCerts
-d_precedingDCerts_3922 ::
-  T_SubLedgerEnv_3882 ->
+d_precedingDCerts_3920 ::
+  T_SubLedgerEnv_3880 ->
   [MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_DCert_1498]
-d_precedingDCerts_3922 v0
+d_precedingDCerts_3920 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v9
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v9
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.allScripts
-d_allScripts_3924 ::
-  T_SubLedgerEnv_3882 -> [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_allScripts_3924 v0
+d_allScripts_3922 ::
+  T_SubLedgerEnv_3880 -> [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
+d_allScripts_3922 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v10
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v10
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv.isTopLevelValid
-d_isTopLevelValid_3926 :: T_SubLedgerEnv_3882 -> Bool
-d_isTopLevelValid_3926 v0
+d_isTopLevelValid_3924 :: T_SubLedgerEnv_3880 -> Bool
+d_isTopLevelValid_3924 v0
   = case coe v0 of
-      C_constructor_3928 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v11
+      C_constructor_3926 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v11
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerEnv
-d_LedgerEnv_3930 a0 a1 = ()
-data T_LedgerEnv_3930
-  = C_constructor_3952 AgdaAny (Maybe AgdaAny)
+d_LedgerEnv_3928 a0 a1 = ()
+data T_LedgerEnv_3928
+  = C_constructor_3950 AgdaAny (Maybe AgdaAny)
                        MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_EnactState_1332
                        Integer
 -- Ledger.Dijkstra.Specification.Ledger.LedgerEnv.slot
-d_slot_3942 :: T_LedgerEnv_3930 -> AgdaAny
-d_slot_3942 v0
+d_slot_3940 :: T_LedgerEnv_3928 -> AgdaAny
+d_slot_3940 v0
   = case coe v0 of
-      C_constructor_3952 v1 v2 v3 v4 v5 -> coe v1
+      C_constructor_3950 v1 v2 v3 v4 v5 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerEnv.ppolicy
-d_ppolicy_3944 :: T_LedgerEnv_3930 -> Maybe AgdaAny
-d_ppolicy_3944 v0
+d_ppolicy_3942 :: T_LedgerEnv_3928 -> Maybe AgdaAny
+d_ppolicy_3942 v0
   = case coe v0 of
-      C_constructor_3952 v1 v2 v3 v4 v5 -> coe v2
+      C_constructor_3950 v1 v2 v3 v4 v5 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerEnv.pparams
-d_pparams_3946 ::
-  T_LedgerEnv_3930 ->
+d_pparams_3944 ::
+  T_LedgerEnv_3928 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
-d_pparams_3946 v0
+d_pparams_3944 v0
   = case coe v0 of
-      C_constructor_3952 v1 v2 v3 v4 v5 -> coe v3
+      C_constructor_3950 v1 v2 v3 v4 v5 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerEnv.enactState
-d_enactState_3948 ::
-  T_LedgerEnv_3930 ->
+d_enactState_3946 ::
+  T_LedgerEnv_3928 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_EnactState_1332
-d_enactState_3948 v0
+d_enactState_3946 v0
   = case coe v0 of
-      C_constructor_3952 v1 v2 v3 v4 v5 -> coe v4
+      C_constructor_3950 v1 v2 v3 v4 v5 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerEnv.treasury
-d_treasury_3950 :: T_LedgerEnv_3930 -> Integer
-d_treasury_3950 v0
+d_treasury_3948 :: T_LedgerEnv_3928 -> Integer
+d_treasury_3948 v0
   = case coe v0 of
-      C_constructor_3952 v1 v2 v3 v4 v5 -> coe v5
+      C_constructor_3950 v1 v2 v3 v4 v5 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.HasCast-LedgerEnv
-d_HasCast'45'LedgerEnv_3954 ::
+d_HasCast'45'LedgerEnv_3952 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'LedgerEnv_3954 ~v0 ~v1 = du_HasCast'45'LedgerEnv_3954
-du_HasCast'45'LedgerEnv_3954 ::
+d_HasCast'45'LedgerEnv_3952 ~v0 ~v1 = du_HasCast'45'LedgerEnv_3952
+du_HasCast'45'LedgerEnv_3952 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'LedgerEnv_3954
+du_HasCast'45'LedgerEnv_3952
   = coe
       MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.C_constructor_30
       (coe
@@ -1706,7 +1706,7 @@ du_HasCast'45'LedgerEnv_3954
                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                            (coe
                               (MAlonzo.RTE.QName
-                                 (3930 :: Integer) (2632180534421049758 :: Integer)
+                                 (3928 :: Integer) (2632180534421049758 :: Integer)
                                  "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
                                  (MAlonzo.RTE.Fixity MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))
@@ -1739,7 +1739,7 @@ du_HasCast'45'LedgerEnv_3954
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (3930 :: Integer) (2632180534421049758 :: Integer)
+                                    (3928 :: Integer) (2632180534421049758 :: Integer)
                                     "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1818,7 +1818,7 @@ du_HasCast'45'LedgerEnv_3954
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (3930 :: Integer) (2632180534421049758 :: Integer)
+                                       (3928 :: Integer) (2632180534421049758 :: Integer)
                                        "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1854,7 +1854,7 @@ du_HasCast'45'LedgerEnv_3954
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (3930 :: Integer) (2632180534421049758 :: Integer)
+                                          (3928 :: Integer) (2632180534421049758 :: Integer)
                                           "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1891,7 +1891,7 @@ du_HasCast'45'LedgerEnv_3954
                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                        (coe
                                           (MAlonzo.RTE.QName
-                                             (3930 :: Integer) (2632180534421049758 :: Integer)
+                                             (3928 :: Integer) (2632180534421049758 :: Integer)
                                              "Ledger.Dijkstra.Specification.Ledger.LedgerEnv"
                                              (MAlonzo.RTE.Fixity
                                                 MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -1909,17 +1909,17 @@ du_HasCast'45'LedgerEnv_3954
                                                 MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                                        (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
-         (coe C_constructor_3952))
+         (coe C_constructor_3950))
 -- Ledger.Dijkstra.Specification.Ledger.HasCast-SubLedgerEnv
-d_HasCast'45'SubLedgerEnv_3956 ::
+d_HasCast'45'SubLedgerEnv_3954 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'SubLedgerEnv_3956 ~v0 ~v1
-  = du_HasCast'45'SubLedgerEnv_3956
-du_HasCast'45'SubLedgerEnv_3956 ::
+d_HasCast'45'SubLedgerEnv_3954 ~v0 ~v1
+  = du_HasCast'45'SubLedgerEnv_3954
+du_HasCast'45'SubLedgerEnv_3954 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'SubLedgerEnv_3956
+du_HasCast'45'SubLedgerEnv_3954
   = coe
       MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.C_constructor_30
       (coe
@@ -1945,7 +1945,7 @@ du_HasCast'45'SubLedgerEnv_3956
                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                            (coe
                               (MAlonzo.RTE.QName
-                                 (3882 :: Integer) (2632180534421049758 :: Integer)
+                                 (3880 :: Integer) (2632180534421049758 :: Integer)
                                  "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                  (MAlonzo.RTE.Fixity MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))
@@ -1978,7 +1978,7 @@ du_HasCast'45'SubLedgerEnv_3956
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (3882 :: Integer) (2632180534421049758 :: Integer)
+                                    (3880 :: Integer) (2632180534421049758 :: Integer)
                                     "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2057,7 +2057,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (3882 :: Integer) (2632180534421049758 :: Integer)
+                                       (3880 :: Integer) (2632180534421049758 :: Integer)
                                        "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2093,7 +2093,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                     MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                     (coe
                                        (MAlonzo.RTE.QName
-                                          (3882 :: Integer) (2632180534421049758 :: Integer)
+                                          (3880 :: Integer) (2632180534421049758 :: Integer)
                                           "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                           (MAlonzo.RTE.Fixity
                                              MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2130,7 +2130,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                        MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                        (coe
                                           (MAlonzo.RTE.QName
-                                             (3882 :: Integer) (2632180534421049758 :: Integer)
+                                             (3880 :: Integer) (2632180534421049758 :: Integer)
                                              "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                              (MAlonzo.RTE.Fixity
                                                 MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2168,7 +2168,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                           MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                           (coe
                                              (MAlonzo.RTE.QName
-                                                (3882 :: Integer) (2632180534421049758 :: Integer)
+                                                (3880 :: Integer) (2632180534421049758 :: Integer)
                                                 "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                                 (MAlonzo.RTE.Fixity
                                                    MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2206,7 +2206,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                              (coe
                                                 (MAlonzo.RTE.QName
-                                                   (3882 :: Integer)
+                                                   (3880 :: Integer)
                                                    (2632180534421049758 :: Integer)
                                                    "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                                    (MAlonzo.RTE.Fixity
@@ -2219,7 +2219,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                              MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                              (coe
                                                 (MAlonzo.RTE.QName
-                                                   (3552 :: Integer)
+                                                   (3550 :: Integer)
                                                    (2632180534421049758 :: Integer)
                                                    "Ledger.Dijkstra.Specification.Ledger._.Rewards"
                                                    (MAlonzo.RTE.Fixity
@@ -2247,7 +2247,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                 (coe
                                                    (MAlonzo.RTE.QName
-                                                      (3882 :: Integer)
+                                                      (3880 :: Integer)
                                                       (2632180534421049758 :: Integer)
                                                       "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                                       (MAlonzo.RTE.Fixity
@@ -2261,7 +2261,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                                 MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                 (coe
                                                    (MAlonzo.RTE.QName
-                                                      (3532 :: Integer)
+                                                      (3530 :: Integer)
                                                       (2632180534421049758 :: Integer)
                                                       "Ledger.Dijkstra.Specification.Ledger._.PState"
                                                       (MAlonzo.RTE.Fixity
@@ -2291,7 +2291,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                                    MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                    (coe
                                                       (MAlonzo.RTE.QName
-                                                         (3882 :: Integer)
+                                                         (3880 :: Integer)
                                                          (2632180534421049758 :: Integer)
                                                          "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                                          (MAlonzo.RTE.Fixity
@@ -2356,7 +2356,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                                                MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                                (coe
                                                                   (MAlonzo.RTE.QName
-                                                                     (3332 :: Integer)
+                                                                     (3330 :: Integer)
                                                                      (2632180534421049758 ::
                                                                         Integer)
                                                                      "Ledger.Dijkstra.Specification.Ledger._.DCert"
@@ -2389,7 +2389,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                                       MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                       (coe
                                                          (MAlonzo.RTE.QName
-                                                            (3882 :: Integer)
+                                                            (3880 :: Integer)
                                                             (2632180534421049758 :: Integer)
                                                             "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                                             (MAlonzo.RTE.Fixity
@@ -2461,7 +2461,7 @@ du_HasCast'45'SubLedgerEnv_3956
                                                          MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                                          (coe
                                                             (MAlonzo.RTE.QName
-                                                               (3882 :: Integer)
+                                                               (3880 :: Integer)
                                                                (2632180534421049758 :: Integer)
                                                                "Ledger.Dijkstra.Specification.Ledger.SubLedgerEnv"
                                                                (MAlonzo.RTE.Fixity
@@ -2486,152 +2486,152 @@ du_HasCast'45'SubLedgerEnv_3956
                                                             MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                                              (coe
                                                 MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))))))))
-         (coe C_constructor_3928))
+         (coe C_constructor_3926))
 -- Ledger.Dijkstra.Specification.Ledger.HasPParams-LedgerEnv
-d_HasPParams'45'LedgerEnv_3958 ::
+d_HasPParams'45'LedgerEnv_3956 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_HasPParams_748
-d_HasPParams'45'LedgerEnv_3958 ~v0 ~v1
-  = du_HasPParams'45'LedgerEnv_3958
-du_HasPParams'45'LedgerEnv_3958 ::
+d_HasPParams'45'LedgerEnv_3956 ~v0 ~v1
+  = du_HasPParams'45'LedgerEnv_3956
+du_HasPParams'45'LedgerEnv_3956 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_HasPParams_748
-du_HasPParams'45'LedgerEnv_3958
+du_HasPParams'45'LedgerEnv_3956
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.C_constructor_758
-      (coe (\ v0 -> d_pparams_3946 (coe v0)))
+      (coe (\ v0 -> d_pparams_3944 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasEnactState-LedgerEnv
-d_HasEnactState'45'LedgerEnv_3960 ::
+d_HasEnactState'45'LedgerEnv_3958 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_HasEnactState_1360
-d_HasEnactState'45'LedgerEnv_3960 ~v0 ~v1
-  = du_HasEnactState'45'LedgerEnv_3960
-du_HasEnactState'45'LedgerEnv_3960 ::
+d_HasEnactState'45'LedgerEnv_3958 ~v0 ~v1
+  = du_HasEnactState'45'LedgerEnv_3958
+du_HasEnactState'45'LedgerEnv_3958 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_HasEnactState_1360
-du_HasEnactState'45'LedgerEnv_3960
+du_HasEnactState'45'LedgerEnv_3958
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.C_constructor_1370
-      (coe (\ v0 -> d_enactState_3948 (coe v0)))
+      (coe (\ v0 -> d_enactState_3946 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasPParams-SubLedgerEnv
-d_HasPParams'45'SubLedgerEnv_3962 ::
+d_HasPParams'45'SubLedgerEnv_3960 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_HasPParams_748
-d_HasPParams'45'SubLedgerEnv_3962 ~v0 ~v1
-  = du_HasPParams'45'SubLedgerEnv_3962
-du_HasPParams'45'SubLedgerEnv_3962 ::
+d_HasPParams'45'SubLedgerEnv_3960 ~v0 ~v1
+  = du_HasPParams'45'SubLedgerEnv_3960
+du_HasPParams'45'SubLedgerEnv_3960 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_HasPParams_748
-du_HasPParams'45'SubLedgerEnv_3962
+du_HasPParams'45'SubLedgerEnv_3960
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.C_constructor_758
-      (coe (\ v0 -> d_pparams_3910 (coe v0)))
+      (coe (\ v0 -> d_pparams_3908 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasEnactState-SubLedgerEnv
-d_HasEnactState'45'SubLedgerEnv_3964 ::
+d_HasEnactState'45'SubLedgerEnv_3962 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_HasEnactState_1360
-d_HasEnactState'45'SubLedgerEnv_3964 ~v0 ~v1
-  = du_HasEnactState'45'SubLedgerEnv_3964
-du_HasEnactState'45'SubLedgerEnv_3964 ::
+d_HasEnactState'45'SubLedgerEnv_3962 ~v0 ~v1
+  = du_HasEnactState'45'SubLedgerEnv_3962
+du_HasEnactState'45'SubLedgerEnv_3962 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_HasEnactState_1360
-du_HasEnactState'45'SubLedgerEnv_3964
+du_HasEnactState'45'SubLedgerEnv_3962
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.C_constructor_1370
-      (coe (\ v0 -> d_enactState_3912 (coe v0)))
+      (coe (\ v0 -> d_enactState_3910 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasUTxO-SubLedgerEnv
-d_HasUTxO'45'SubLedgerEnv_3966 ::
+d_HasUTxO'45'SubLedgerEnv_3964 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_HasUTxO_3852
-d_HasUTxO'45'SubLedgerEnv_3966 ~v0 ~v1
-  = du_HasUTxO'45'SubLedgerEnv_3966
-du_HasUTxO'45'SubLedgerEnv_3966 ::
+d_HasUTxO'45'SubLedgerEnv_3964 ~v0 ~v1
+  = du_HasUTxO'45'SubLedgerEnv_3964
+du_HasUTxO'45'SubLedgerEnv_3964 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_HasUTxO_3852
-du_HasUTxO'45'SubLedgerEnv_3966
+du_HasUTxO'45'SubLedgerEnv_3964
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_constructor_3862
-      (coe (\ v0 -> d_utxo'8320'_3916 (coe v0)))
+      (coe (\ v0 -> d_utxo'8320'_3914 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasTreasury-SubLedgerEnv
-d_HasTreasury'45'SubLedgerEnv_3968 ::
+d_HasTreasury'45'SubLedgerEnv_3966 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasTreasury_90
-d_HasTreasury'45'SubLedgerEnv_3968 ~v0 ~v1
-  = du_HasTreasury'45'SubLedgerEnv_3968
-du_HasTreasury'45'SubLedgerEnv_3968 ::
+d_HasTreasury'45'SubLedgerEnv_3966 ~v0 ~v1
+  = du_HasTreasury'45'SubLedgerEnv_3966
+du_HasTreasury'45'SubLedgerEnv_3966 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasTreasury_90
-du_HasTreasury'45'SubLedgerEnv_3968
+du_HasTreasury'45'SubLedgerEnv_3966
   = coe
       MAlonzo.Code.Ledger.Prelude.Base.C_constructor_100
-      (coe (\ v0 -> d_treasury_3914 (coe v0)))
+      (coe (\ v0 -> d_treasury_3912 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.LedgerState
-d_LedgerState_3970 a0 a1 = ()
-data T_LedgerState_3970
-  = C_'10214'_'44'_'44'_'10215''737'_3984 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338
+d_LedgerState_3968 a0 a1 = ()
+data T_LedgerState_3968
+  = C_'10214'_'44'_'44'_'10215''737'_3982 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332
                                           [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614
 -- Ledger.Dijkstra.Specification.Ledger.LedgerState.utxoSt
-d_utxoSt_3978 ::
-  T_LedgerState_3970 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338
-d_utxoSt_3978 v0
+d_utxoSt_3976 ::
+  T_LedgerState_3968 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332
+d_utxoSt_3976 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'10215''737'_3984 v1 v2 v3 -> coe v1
+      C_'10214'_'44'_'44'_'10215''737'_3982 v1 v2 v3 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerState.govSt
-d_govSt_3980 ::
-  T_LedgerState_3970 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_govSt_3980 v0
+d_govSt_3978 ::
+  T_LedgerState_3968 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+d_govSt_3978 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'10215''737'_3984 v1 v2 v3 -> coe v2
+      C_'10214'_'44'_'44'_'10215''737'_3982 v1 v2 v3 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.LedgerState.certState
-d_certState_3982 ::
-  T_LedgerState_3970 ->
+d_certState_3980 ::
+  T_LedgerState_3968 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614
-d_certState_3982 v0
+d_certState_3980 v0
   = case coe v0 of
-      C_'10214'_'44'_'44'_'10215''737'_3984 v1 v2 v3 -> coe v3
+      C_'10214'_'44'_'44'_'10215''737'_3982 v1 v2 v3 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger.HasLedgerState
-d_HasLedgerState_3990 a0 a1 a2 a3 = ()
-newtype T_HasLedgerState_3990
-  = C_constructor_4000 (AgdaAny -> T_LedgerState_3970)
+d_HasLedgerState_3988 a0 a1 a2 a3 = ()
+newtype T_HasLedgerState_3988
+  = C_constructor_3998 (AgdaAny -> T_LedgerState_3968)
 -- Ledger.Dijkstra.Specification.Ledger.HasLedgerState.LedgerStateOf
-d_LedgerStateOf_3998 ::
-  T_HasLedgerState_3990 -> AgdaAny -> T_LedgerState_3970
-d_LedgerStateOf_3998 v0
+d_LedgerStateOf_3996 ::
+  T_HasLedgerState_3988 -> AgdaAny -> T_LedgerState_3968
+d_LedgerStateOf_3996 v0
   = case coe v0 of
-      C_constructor_4000 v1 -> coe v1
+      C_constructor_3998 v1 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Ledger._.LedgerStateOf
-d_LedgerStateOf_4004 ::
-  T_HasLedgerState_3990 -> AgdaAny -> T_LedgerState_3970
-d_LedgerStateOf_4004 v0 = coe d_LedgerStateOf_3998 (coe v0)
+d_LedgerStateOf_4002 ::
+  T_HasLedgerState_3988 -> AgdaAny -> T_LedgerState_3968
+d_LedgerStateOf_4002 v0 = coe d_LedgerStateOf_3996 (coe v0)
 -- Ledger.Dijkstra.Specification.Ledger.HasUTxOState-LedgerState
-d_HasUTxOState'45'LedgerState_4006 ::
+d_HasUTxOState'45'LedgerState_4004 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3358
-d_HasUTxOState'45'LedgerState_4006 ~v0 ~v1
-  = du_HasUTxOState'45'LedgerState_4006
-du_HasUTxOState'45'LedgerState_4006 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3358
-du_HasUTxOState'45'LedgerState_4006
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3352
+d_HasUTxOState'45'LedgerState_4004 ~v0 ~v1
+  = du_HasUTxOState'45'LedgerState_4004
+du_HasUTxOState'45'LedgerState_4004 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_HasUTxOState_3352
+du_HasUTxOState'45'LedgerState_4004
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_constructor_3368
-      (coe (\ v0 -> d_utxoSt_3978 (coe v0)))
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_constructor_3362
+      (coe (\ v0 -> d_utxoSt_3976 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasUTxO-LedgerState
-d_HasUTxO'45'LedgerState_4008 ::
+d_HasUTxO'45'LedgerState_4006 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_HasUTxO_3852
-d_HasUTxO'45'LedgerState_4008 ~v0 ~v1
-  = du_HasUTxO'45'LedgerState_4008
-du_HasUTxO'45'LedgerState_4008 ::
+d_HasUTxO'45'LedgerState_4006 ~v0 ~v1
+  = du_HasUTxO'45'LedgerState_4006
+du_HasUTxO'45'LedgerState_4006 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_HasUTxO_3852
-du_HasUTxO'45'LedgerState_4008
+du_HasUTxO'45'LedgerState_4006
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_constructor_3862
       (coe
@@ -2639,44 +2639,44 @@ du_HasUTxO'45'LedgerState_4008
             coe
               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_UTxOOf_3860
               (coe
-                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasUTxO'45'UTxOState_3504)
-              (d_utxoSt_3978 (coe v0))))
+                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasUTxO'45'UTxOState_3498)
+              (d_utxoSt_3976 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasGovState-LedgerState
-d_HasGovState'45'LedgerState_4010 ::
+d_HasGovState'45'LedgerState_4008 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.T_HasGovState_2142
-d_HasGovState'45'LedgerState_4010 ~v0 ~v1
-  = du_HasGovState'45'LedgerState_4010
-du_HasGovState'45'LedgerState_4010 ::
+d_HasGovState'45'LedgerState_4008 ~v0 ~v1
+  = du_HasGovState'45'LedgerState_4008
+du_HasGovState'45'LedgerState_4008 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.T_HasGovState_2142
-du_HasGovState'45'LedgerState_4010
+du_HasGovState'45'LedgerState_4008
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.C_constructor_2152
-      (coe (\ v0 -> d_govSt_3980 (coe v0)))
+      (coe (\ v0 -> d_govSt_3978 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasCertState-LedgerState
-d_HasCertState'45'LedgerState_4012 ::
+d_HasCertState'45'LedgerState_4010 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCertState_1942
-d_HasCertState'45'LedgerState_4012 ~v0 ~v1
-  = du_HasCertState'45'LedgerState_4012
-du_HasCertState'45'LedgerState_4012 ::
+d_HasCertState'45'LedgerState_4010 ~v0 ~v1
+  = du_HasCertState'45'LedgerState_4010
+du_HasCertState'45'LedgerState_4010 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCertState_1942
-du_HasCertState'45'LedgerState_4012
+du_HasCertState'45'LedgerState_4010
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.C_constructor_1952
-      (coe (\ v0 -> d_certState_3982 (coe v0)))
+      (coe (\ v0 -> d_certState_3980 (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.HasPools-LedgerState
-d_HasPools'45'LedgerState_4014 ::
+d_HasPools'45'LedgerState_4012 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPools_1762
-d_HasPools'45'LedgerState_4014 ~v0 ~v1
-  = du_HasPools'45'LedgerState_4014
-du_HasPools'45'LedgerState_4014 ::
+d_HasPools'45'LedgerState_4012 ~v0 ~v1
+  = du_HasPools'45'LedgerState_4012
+du_HasPools'45'LedgerState_4012 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPools_1762
-du_HasPools'45'LedgerState_4014
+du_HasPools'45'LedgerState_4012
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.C_constructor_1772
       (coe
@@ -2685,17 +2685,17 @@ du_HasPools'45'LedgerState_4014
               MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_PoolsOf_1770
               (coe
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasPools'45'CertState_2040)
-              (d_certState_3982 (coe v0))))
+              (d_certState_3980 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasGState-LedgerState
-d_HasGState'45'LedgerState_4016 ::
+d_HasGState'45'LedgerState_4014 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasGState_1922
-d_HasGState'45'LedgerState_4016 ~v0 ~v1
-  = du_HasGState'45'LedgerState_4016
-du_HasGState'45'LedgerState_4016 ::
+d_HasGState'45'LedgerState_4014 ~v0 ~v1
+  = du_HasGState'45'LedgerState_4014
+du_HasGState'45'LedgerState_4014 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasGState_1922
-du_HasGState'45'LedgerState_4016
+du_HasGState'45'LedgerState_4014
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.C_constructor_1932
       (coe
@@ -2704,17 +2704,17 @@ du_HasGState'45'LedgerState_4016
               MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_GStateOf_1930
               (coe
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasGState'45'CertState_2032)
-              (d_certState_3982 (coe v0))))
+              (d_certState_3980 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasDState-LedgerState
-d_HasDState'45'LedgerState_4018 ::
+d_HasDState'45'LedgerState_4016 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasDState_1882
-d_HasDState'45'LedgerState_4018 ~v0 ~v1
-  = du_HasDState'45'LedgerState_4018
-du_HasDState'45'LedgerState_4018 ::
+d_HasDState'45'LedgerState_4016 ~v0 ~v1
+  = du_HasDState'45'LedgerState_4016
+du_HasDState'45'LedgerState_4016 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasDState_1882
-du_HasDState'45'LedgerState_4018
+du_HasDState'45'LedgerState_4016
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.C_constructor_1892
       (coe
@@ -2723,17 +2723,17 @@ du_HasDState'45'LedgerState_4018
               MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DStateOf_1890
               (coe
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasDState'45'CertState_2028)
-              (d_certState_3982 (coe v0))))
+              (d_certState_3980 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasPState-LedgerState
-d_HasPState'45'LedgerState_4020 ::
+d_HasPState'45'LedgerState_4018 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPState_1902
-d_HasPState'45'LedgerState_4020 ~v0 ~v1
-  = du_HasPState'45'LedgerState_4020
-du_HasPState'45'LedgerState_4020 ::
+d_HasPState'45'LedgerState_4018 ~v0 ~v1
+  = du_HasPState'45'LedgerState_4018
+du_HasPState'45'LedgerState_4018 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasPState_1902
-du_HasPState'45'LedgerState_4020
+du_HasPState'45'LedgerState_4018
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.C_constructor_1912
       (coe
@@ -2742,17 +2742,17 @@ du_HasPState'45'LedgerState_4020
               MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_PStateOf_1910
               (coe
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasPState'45'CertState_2030)
-              (d_certState_3982 (coe v0))))
+              (d_certState_3980 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasVoteDelegs-LedgerState
-d_HasVoteDelegs'45'LedgerState_4022 ::
+d_HasVoteDelegs'45'LedgerState_4020 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasVoteDelegs_1172
-d_HasVoteDelegs'45'LedgerState_4022 ~v0 ~v1
-  = du_HasVoteDelegs'45'LedgerState_4022
-du_HasVoteDelegs'45'LedgerState_4022 ::
+d_HasVoteDelegs'45'LedgerState_4020 ~v0 ~v1
+  = du_HasVoteDelegs'45'LedgerState_4020
+du_HasVoteDelegs'45'LedgerState_4020 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasVoteDelegs_1172
-du_HasVoteDelegs'45'LedgerState_4022
+du_HasVoteDelegs'45'LedgerState_4020
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.C_constructor_1182
       (coe
@@ -2765,17 +2765,17 @@ du_HasVoteDelegs'45'LedgerState_4022
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_DStateOf_1890
                  (coe
                     MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasDState'45'CertState_2028)
-                 (d_certState_3982 (coe v0)))))
+                 (d_certState_3980 (coe v0)))))
 -- Ledger.Dijkstra.Specification.Ledger.HasDonations-LedgerState
-d_HasDonations'45'LedgerState_4024 ::
+d_HasDonations'45'LedgerState_4022 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-d_HasDonations'45'LedgerState_4024 ~v0 ~v1
-  = du_HasDonations'45'LedgerState_4024
-du_HasDonations'45'LedgerState_4024 ::
+d_HasDonations'45'LedgerState_4022 ~v0 ~v1
+  = du_HasDonations'45'LedgerState_4022
+du_HasDonations'45'LedgerState_4022 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasDonations_30
-du_HasDonations'45'LedgerState_4024
+du_HasDonations'45'LedgerState_4022
   = coe
       MAlonzo.Code.Ledger.Prelude.Base.C_constructor_40
       (coe
@@ -2783,18 +2783,18 @@ du_HasDonations'45'LedgerState_4024
             coe
               MAlonzo.Code.Ledger.Prelude.Base.d_DonationsOf_38
               (coe
-                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasDonations'45'UTxOState_3508)
-              (d_utxoSt_3978 (coe v0))))
+                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasDonations'45'UTxOState_3502)
+              (d_utxoSt_3976 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasFees-LedgerState
-d_HasFees'45'LedgerState_4026 ::
+d_HasFees'45'LedgerState_4024 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-d_HasFees'45'LedgerState_4026 ~v0 ~v1
-  = du_HasFees'45'LedgerState_4026
-du_HasFees'45'LedgerState_4026 ::
+d_HasFees'45'LedgerState_4024 ~v0 ~v1
+  = du_HasFees'45'LedgerState_4024
+du_HasFees'45'LedgerState_4024 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasFees_50
-du_HasFees'45'LedgerState_4026
+du_HasFees'45'LedgerState_4024
   = coe
       MAlonzo.Code.Ledger.Prelude.Base.C_constructor_60
       (coe
@@ -2802,18 +2802,18 @@ du_HasFees'45'LedgerState_4026
             coe
               MAlonzo.Code.Ledger.Prelude.Base.d_FeesOf_58
               (coe
-                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasFee'45'UTxOState_3506)
-              (d_utxoSt_3978 (coe v0))))
+                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasFee'45'UTxOState_3500)
+              (d_utxoSt_3976 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasCCHotKeys-LedgerState
-d_HasCCHotKeys'45'LedgerState_4028 ::
+d_HasCCHotKeys'45'LedgerState_4026 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCCHotKeys_1722
-d_HasCCHotKeys'45'LedgerState_4028 ~v0 ~v1
-  = du_HasCCHotKeys'45'LedgerState_4028
-du_HasCCHotKeys'45'LedgerState_4028 ::
+d_HasCCHotKeys'45'LedgerState_4026 ~v0 ~v1
+  = du_HasCCHotKeys'45'LedgerState_4026
+du_HasCCHotKeys'45'LedgerState_4026 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_HasCCHotKeys_1722
-du_HasCCHotKeys'45'LedgerState_4028
+du_HasCCHotKeys'45'LedgerState_4026
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.C_constructor_1732
       (coe
@@ -2826,17 +2826,17 @@ du_HasCCHotKeys'45'LedgerState_4028
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_GStateOf_1930
                  (coe
                     MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasGState'45'CertState_2032)
-                 (d_certState_3982 (coe v0)))))
+                 (d_certState_3980 (coe v0)))))
 -- Ledger.Dijkstra.Specification.Ledger.HasDReps-LedgerState
-d_HasDReps'45'LedgerState_4030 ::
+d_HasDReps'45'LedgerState_4028 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasDReps_1288
-d_HasDReps'45'LedgerState_4030 ~v0 ~v1
-  = du_HasDReps'45'LedgerState_4030
-du_HasDReps'45'LedgerState_4030 ::
+d_HasDReps'45'LedgerState_4028 ~v0 ~v1
+  = du_HasDReps'45'LedgerState_4028
+du_HasDReps'45'LedgerState_4028 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_HasDReps_1288
-du_HasDReps'45'LedgerState_4030
+du_HasDReps'45'LedgerState_4028
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.C_constructor_1298
       (coe
@@ -2845,17 +2845,17 @@ du_HasDReps'45'LedgerState_4030
               MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.d_DRepsOf_1296
               (coe
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasDReps'45'CertState_2036)
-              (d_certState_3982 (coe v0))))
+              (d_certState_3980 (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.HasCast-LedgerState
-d_HasCast'45'LedgerState_4032 ::
+d_HasCast'45'LedgerState_4030 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'LedgerState_4032 ~v0 ~v1
-  = du_HasCast'45'LedgerState_4032
-du_HasCast'45'LedgerState_4032 ::
+d_HasCast'45'LedgerState_4030 ~v0 ~v1
+  = du_HasCast'45'LedgerState_4030
+du_HasCast'45'LedgerState_4030 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'LedgerState_4032
+du_HasCast'45'LedgerState_4030
   = coe
       MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.C_constructor_30
       (coe
@@ -2881,7 +2881,7 @@ du_HasCast'45'LedgerState_4032
                            MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                            (coe
                               (MAlonzo.RTE.QName
-                                 (3970 :: Integer) (2632180534421049758 :: Integer)
+                                 (3968 :: Integer) (2632180534421049758 :: Integer)
                                  "Ledger.Dijkstra.Specification.Ledger.LedgerState"
                                  (MAlonzo.RTE.Fixity MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                            (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))
@@ -2915,7 +2915,7 @@ du_HasCast'45'LedgerState_4032
                               MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                               (coe
                                  (MAlonzo.RTE.QName
-                                    (3970 :: Integer) (2632180534421049758 :: Integer)
+                                    (3968 :: Integer) (2632180534421049758 :: Integer)
                                     "Ledger.Dijkstra.Specification.Ledger.LedgerState"
                                     (MAlonzo.RTE.Fixity
                                        MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2951,7 +2951,7 @@ du_HasCast'45'LedgerState_4032
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (3970 :: Integer) (2632180534421049758 :: Integer)
+                                       (3968 :: Integer) (2632180534421049758 :: Integer)
                                        "Ledger.Dijkstra.Specification.Ledger.LedgerState"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
@@ -2963,25 +2963,25 @@ du_HasCast'45'LedgerState_4032
                                  MAlonzo.Code.Agda.Builtin.Reflection.C_def_184
                                  (coe
                                     (MAlonzo.RTE.QName
-                                       (3324 :: Integer) (2632180534421049758 :: Integer)
+                                       (3322 :: Integer) (2632180534421049758 :: Integer)
                                        "Ledger.Dijkstra.Specification.Ledger._.CertState"
                                        (MAlonzo.RTE.Fixity
                                           MAlonzo.RTE.NonAssoc MAlonzo.RTE.Unrelated)))
                                  (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
                      (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
-         (coe C_'10214'_'44'_'44'_'10215''737'_3984))
+         (coe C_'10214'_'44'_'44'_'10215''737'_3982))
 -- Ledger.Dijkstra.Specification.Ledger.txgov
-d_txgov_4036 ::
+d_txgov_4034 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxLevel_8 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxBody_3874 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_txgov_4036 ~v0 ~v1 ~v2 v3 = du_txgov_4036 v3
-du_txgov_4036 ::
+d_txgov_4034 ~v0 ~v1 ~v2 v3 = du_txgov_4034 v3
+du_txgov_4034 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxBody_3874 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-du_txgov_4036 v0
+du_txgov_4034 v0
   = coe
       MAlonzo.Code.Data.List.Base.du__'43''43'__32
       (coe
@@ -2997,18 +2997,18 @@ du_txgov_4036 v0
          (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txGovVotes_3980
             (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.GovProposals+Votes
-d_GovProposals'43'Votes_4100 ::
+d_GovProposals'43'Votes_4098 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxLevel_8 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_GovProposals'43'Votes_4100 ~v0 ~v1 ~v2 v3
-  = du_GovProposals'43'Votes_4100 v3
-du_GovProposals'43'Votes_4100 ::
+d_GovProposals'43'Votes_4098 ~v0 ~v1 ~v2 v3
+  = du_GovProposals'43'Votes_4098 v3
+du_GovProposals'43'Votes_4098 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-du_GovProposals'43'Votes_4100 v0
+du_GovProposals'43'Votes_4098 v0
   = coe
       MAlonzo.Code.Data.List.Base.du__'43''43'__32
       (coe
@@ -3028,51 +3028,51 @@ du_GovProposals'43'Votes_4100 v0
                MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txBody_3890
                (coe v0))))
 -- Ledger.Dijkstra.Specification.Ledger.rmOrphanDRepVotes
-d_rmOrphanDRepVotes_4104 ::
+d_rmOrphanDRepVotes_4102 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_rmOrphanDRepVotes_4104 v0 ~v1 v2 v3
-  = du_rmOrphanDRepVotes_4104 v0 v2 v3
-du_rmOrphanDRepVotes_4104 ::
+d_rmOrphanDRepVotes_4102 v0 ~v1 v2 v3
+  = du_rmOrphanDRepVotes_4102 v0 v2 v3
+du_rmOrphanDRepVotes_4102 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-du_rmOrphanDRepVotes_4104 v0 v1 v2
+du_rmOrphanDRepVotes_4102 v0 v1 v2
   = coe
       MAlonzo.Code.Data.List.Base.du_map_22
       (coe
          MAlonzo.Code.Class.Bifunctor.du_map'8322'_124
          (coe MAlonzo.Code.Class.Bifunctor.d_Bifunctor'45''215'_160)
-         (coe ()) (coe ()) (coe du_go_4118 (coe v0) (coe v1)))
+         (coe ()) (coe ()) (coe du_go_4116 (coe v0) (coe v1)))
       (coe v2)
 -- Ledger.Dijkstra.Specification.Ledger._.ifDRepRegistered
-d_ifDRepRegistered_4114 ::
+d_ifDRepRegistered_4112 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20 ->
   ()
-d_ifDRepRegistered_4114 = erased
+d_ifDRepRegistered_4112 = erased
 -- Ledger.Dijkstra.Specification.Ledger._.go
-d_go_4118 ::
+d_go_4116 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_GovActionState_1106 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_GovActionState_1106
-d_go_4118 v0 ~v1 v2 ~v3 v4 = du_go_4118 v0 v2 v4
-du_go_4118 ::
+d_go_4116 v0 ~v1 v2 ~v3 v4 = du_go_4116 v0 v2 v4
+du_go_4116 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_GovActionState_1106 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.T_GovActionState_1106
-du_go_4118 v0 v1 v2
+du_go_4116 v0 v1 v2
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.C_constructor_1132
       (coe
@@ -3143,18 +3143,18 @@ du_go_4118 v0 v1 v2
          MAlonzo.Code.Ledger.Dijkstra.Specification.Gov.Actions.d_deposit_1130
          (coe v2))
 -- Ledger.Dijkstra.Specification.Ledger.allColdCreds
-d_allColdCreds_4122 ::
+d_allColdCreds_4120 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_EnactState_1332 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20]
-d_allColdCreds_4122 ~v0 ~v1 v2 v3 = du_allColdCreds_4122 v2 v3
-du_allColdCreds_4122 ::
+d_allColdCreds_4120 ~v0 ~v1 v2 v3 = du_allColdCreds_4120 v2 v3
+du_allColdCreds_4120 ::
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Enact.T_EnactState_1332 ->
   [MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20]
-du_allColdCreds_4122 v0 v1
+du_allColdCreds_4120 v0 v1
   = coe
       MAlonzo.Code.Axiom.Set.du__'8746'__708
       (coe
@@ -3187,14 +3187,14 @@ du_allColdCreds_4122 v0 v1
                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
             (coe v0)))
 -- Ledger.Dijkstra.Specification.Ledger.coinFromGovDeposit
-d_coinFromGovDeposit_4132 ::
+d_coinFromGovDeposit_4130 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> Integer
-d_coinFromGovDeposit_4132 ~v0 ~v1 = du_coinFromGovDeposit_4132
-du_coinFromGovDeposit_4132 ::
+d_coinFromGovDeposit_4130 ~v0 ~v1 = du_coinFromGovDeposit_4130
+du_coinFromGovDeposit_4130 ::
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> Integer
-du_coinFromGovDeposit_4132
+du_coinFromGovDeposit_4130
   = coe
       MAlonzo.Code.Data.List.Base.du_foldr_216
       (coe
@@ -3205,16 +3205,16 @@ du_coinFromGovDeposit_4132
                  (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v0)))))
       (coe (0 :: Integer))
 -- Ledger.Dijkstra.Specification.Ledger.HasCoin-LedgerState
-d_HasCoin'45'LedgerState_4140 ::
+d_HasCoin'45'LedgerState_4138 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-d_HasCoin'45'LedgerState_4140 v0 ~v1
-  = du_HasCoin'45'LedgerState_4140 v0
-du_HasCoin'45'LedgerState_4140 ::
+d_HasCoin'45'LedgerState_4138 v0 ~v1
+  = du_HasCoin'45'LedgerState_4138 v0
+du_HasCoin'45'LedgerState_4138 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Prelude.HasCoin.T_HasCoin_10
-du_HasCoin'45'LedgerState_4140 v0
+du_HasCoin'45'LedgerState_4138 v0
   = coe
       MAlonzo.Code.Ledger.Prelude.HasCoin.C_constructor_20
       (coe
@@ -3227,54 +3227,54 @@ du_HasCoin'45'LedgerState_4140 v0
                     (coe
                        addInt
                        (coe
-                          addInt (coe du_coinFromGovDeposit_4132 (d_govSt_3980 (coe v1)))
+                          addInt (coe du_coinFromGovDeposit_4130 (d_govSt_3978 (coe v1)))
                           (coe
-                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_cbalance_3546
+                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_cbalance_3538
                              (coe v0)
                              (coe
-                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
-                                (coe d_utxoSt_3978 (coe v1)))))
+                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
+                                (coe d_utxoSt_3976 (coe v1)))))
                        (coe
-                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
-                          (coe d_utxoSt_3978 (coe v1))))
+                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
+                          (coe d_utxoSt_3976 (coe v1))))
                     (coe
-                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
-                       (coe d_utxoSt_3978 (coe v1))))
+                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
+                       (coe d_utxoSt_3976 (coe v1))))
                  (coe
                     MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_coinFromDeposits_2216
                     (coe
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
                        (coe v0))
-                    (coe d_certState_3982 (coe v1))))
+                    (coe d_certState_3980 (coe v1))))
               (coe
                  MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_coinFromRewards_2214
                  (coe
                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_govStructure_2896
                     (coe v0))
-                 (coe d_certState_3982 (coe v1)))))
+                 (coe d_certState_3980 (coe v1)))))
 -- Ledger.Dijkstra.Specification.Ledger._⊢_⇀⦇_,SUBLEDGER⦈_
-d__'8866'_'8640''10631'_'44'SUBLEDGER'10632'__4202 a0 a1 a2 a3 a4
+d__'8866'_'8640''10631'_'44'SUBLEDGER'10632'__4200 a0 a1 a2 a3 a4
                                                    a5
   = ()
-data T__'8866'_'8640''10631'_'44'SUBLEDGER'10632'__4202
-  = C_SUBLEDGER'45'V_4204 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 |
-    C_SUBLEDGER'45'I_4206 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+data T__'8866'_'8640''10631'_'44'SUBLEDGER'10632'__4200
+  = C_SUBLEDGER'45'V_4202 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 |
+    C_SUBLEDGER'45'I_4204 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
 -- Ledger.Dijkstra.Specification.Ledger._⊢_⇀⦇_,SUBLEDGERS⦈_
-d__'8866'_'8640''10631'_'44'SUBLEDGERS'10632'__4208 a0 a1 a2 a3 a4
+d__'8866'_'8640''10631'_'44'SUBLEDGERS'10632'__4206 a0 a1 a2 a3 a4
                                                     a5
   = ()
-data T__'8866'_'8640''10631'_'44'SUBLEDGERS'10632'__4208
-  = C_SUBLEDGERS'45''91''93'_4210 |
-    C_SUBLEDGERS'45''8759'_4212 T_LedgerState_3970
-                                T__'8866'_'8640''10631'_'44'SUBLEDGER'10632'__4202
-                                T__'8866'_'8640''10631'_'44'SUBLEDGERS'10632'__4208
+data T__'8866'_'8640''10631'_'44'SUBLEDGERS'10632'__4206
+  = C_SUBLEDGERS'45''91''93'_4208 |
+    C_SUBLEDGERS'45''8759'_4210 T_LedgerState_3968
+                                T__'8866'_'8640''10631'_'44'SUBLEDGER'10632'__4200
+                                T__'8866'_'8640''10631'_'44'SUBLEDGERS'10632'__4206
 -- Ledger.Dijkstra.Specification.Ledger._⊢_⇀⦇_,LEDGER⦈_
-d__'8866'_'8640''10631'_'44'LEDGER'10632'__4214 a0 a1 a2 a3 a4 a5
+d__'8866'_'8640''10631'_'44'LEDGER'10632'__4212 a0 a1 a2 a3 a4 a5
   = ()
-data T__'8866'_'8640''10631'_'44'LEDGER'10632'__4214
-  = C_LEDGER'45'V_4226 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338
+data T__'8866'_'8640''10631'_'44'LEDGER'10632'__4212
+  = C_LEDGER'45'V_4224 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332
                        [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
                        MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_CertState_1614
                        [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 |
-    C_LEDGER'45'I_4238 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+    C_LEDGER'45'I_4236 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14

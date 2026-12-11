@@ -312,9 +312,9 @@ d_accepted'63'_144
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.acceptedByCC?
 d_acceptedByCC'63'_146 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -327,9 +327,9 @@ d_acceptedByCC'63'_146
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.acceptedByDRep?
 d_acceptedByDRep'63'_148 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -342,9 +342,9 @@ d_acceptedByDRep'63'_148
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.acceptedBySPO?
 d_acceptedBySPO'63'_150 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -357,9 +357,9 @@ d_acceptedBySPO'63'_150
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.canVote
 d_canVote_152 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
@@ -386,9 +386,9 @@ d_delayed'63'_156
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.delayingAction
 d_delayingAction_158 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -413,9 +413,9 @@ d_expired'63'_162
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.expired⁇
 d_expired'8263'_164 ::
   Integer ->
@@ -427,9 +427,9 @@ d_expired'8263'_164
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.threshold
 d_threshold_166 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
@@ -443,9 +443,9 @@ d_threshold_166
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.verifyPrev
 d_verifyPrev_168 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -465,9 +465,9 @@ d_verifyPrev'63'_170
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.accepted
 d_accepted_182 ::
   Integer ->
@@ -489,9 +489,9 @@ d_acceptedStake_184
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.activeCC
 d_activeCC_186 ::
   Integer ->
@@ -505,9 +505,9 @@ d_activeCC_186 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.actualVotes
 d_actualVotes_188 ::
@@ -522,9 +522,9 @@ d_actualVotes_188
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.castVotes
 d_castVotes_190 ::
   Integer ->
@@ -552,9 +552,9 @@ d_getCCHotCredential_192 v0 v1 v2 v3 v4 v5
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v4 v5
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.mT
 d_mT_194 ::
@@ -569,9 +569,9 @@ d_mT_194 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v2 v3
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.sizeActiveCC
 d_sizeActiveCC_196 ::
@@ -586,9 +586,9 @@ d_sizeActiveCC_196 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.stakeDistr
 d_stakeDistr_198 ::
@@ -603,9 +603,9 @@ d_stakeDistr_198
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByCC.totalStake
 d_totalStake_200 ::
   Integer ->
@@ -619,9 +619,9 @@ d_totalStake_200
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.accepted
 d_accepted_204 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -641,9 +641,9 @@ d_acceptedStake_206 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.activeDReps
 d_activeDReps_208 ::
@@ -657,9 +657,9 @@ d_activeDReps_208 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.actualVotes
 d_actualVotes_210 ::
@@ -673,9 +673,9 @@ d_actualVotes_210 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.castVotes
 d_castVotes_212 ::
@@ -699,9 +699,9 @@ d_defaultDRepCredentialVotes_214 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.predeterminedDRepVotes
 d_predeterminedDRepVotes_216 ::
@@ -715,9 +715,9 @@ d_predeterminedDRepVotes_216 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.t
 d_t_218 ::
@@ -731,9 +731,9 @@ d_t_218 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v1 v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedByDRep.totalStake
 d_totalStake_220 ::
@@ -747,9 +747,9 @@ d_totalStake_220 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v2
 -- Ledger.Conway.Foreign.Ratify._.AcceptedBySPO.accepted
 d_accepted_224 ::
@@ -774,9 +774,9 @@ d_acceptedStake_226 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2 v4
 -- Ledger.Conway.Foreign.Ratify._.AcceptedBySPO.actualVotes
 d_actualVotes_228 ::
@@ -792,9 +792,9 @@ d_actualVotes_228 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2 v4
 -- Ledger.Conway.Foreign.Ratify._.AcceptedBySPO.castVotes
 d_castVotes_230 ::
@@ -823,9 +823,9 @@ d_defaultVote_232 v0 v1 v2 v3 v4 v5
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v4 v5
 -- Ledger.Conway.Foreign.Ratify._.AcceptedBySPO.t
 d_t_234 ::
@@ -841,9 +841,9 @@ d_t_234 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v3 v4
 -- Ledger.Conway.Foreign.Ratify._.AcceptedBySPO.totalStake
 d_totalStake_236 ::
@@ -859,9 +859,9 @@ d_totalStake_236 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2 v4
 -- Ledger.Conway.Foreign.Ratify._.HasRatifyState.RatifyStateOf
 d_RatifyStateOf_240 ::
@@ -1073,9 +1073,9 @@ d_accepted'63'_322
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.acceptedByCC
 d_acceptedByCC_324 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -1095,9 +1095,9 @@ d_acceptedByCC'63'_326
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.acceptedByDRep
 d_acceptedByDRep_328 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -1117,9 +1117,9 @@ d_acceptedByDRep'63'_330
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.acceptedBySPO
 d_acceptedBySPO_332 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -1139,9 +1139,9 @@ d_acceptedBySPO'63'_334
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.canVote
 d_canVote_336 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
@@ -1168,9 +1168,9 @@ d_delayed'63'_340
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.delayingAction
 d_delayingAction_342 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -1195,9 +1195,9 @@ d_expired'63'_346
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.expired⁇
 d_expired'8263'_348 ::
   Integer ->
@@ -1209,9 +1209,9 @@ d_expired'8263'_348
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.threshold
 d_threshold_350 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_PParams_288 ->
@@ -1225,9 +1225,9 @@ d_threshold_350
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.verifyPrev
 d_verifyPrev_352 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovActionType_858 ->
@@ -1247,9 +1247,9 @@ d_verifyPrev'63'_354
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.accepted
 d_accepted_366 ::
   Integer ->
@@ -1271,9 +1271,9 @@ d_acceptedStake_368
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.activeCC
 d_activeCC_370 ::
   Integer ->
@@ -1287,9 +1287,9 @@ d_activeCC_370 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.actualVotes
 d_actualVotes_372 ::
@@ -1304,9 +1304,9 @@ d_actualVotes_372
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.castVotes
 d_castVotes_374 ::
   Integer ->
@@ -1334,9 +1334,9 @@ d_getCCHotCredential_376 v0 v1 v2 v3 v4 v5
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v4 v5
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.mT
 d_mT_378 ::
@@ -1351,9 +1351,9 @@ d_mT_378 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v2 v3
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.sizeActiveCC
 d_sizeActiveCC_380 ::
@@ -1368,9 +1368,9 @@ d_sizeActiveCC_380 v0 v1 v2 v3
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.stakeDistr
 d_stakeDistr_382 ::
@@ -1385,9 +1385,9 @@ d_stakeDistr_382
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByCC.totalStake
 d_totalStake_384 ::
   Integer ->
@@ -1401,9 +1401,9 @@ d_totalStake_384
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.accepted
 d_accepted_388 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -1423,9 +1423,9 @@ d_acceptedStake_390 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.activeDReps
 d_activeDReps_392 ::
@@ -1439,9 +1439,9 @@ d_activeDReps_392 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.actualVotes
 d_actualVotes_394 ::
@@ -1455,9 +1455,9 @@ d_actualVotes_394 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.castVotes
 d_castVotes_396 ::
@@ -1481,9 +1481,9 @@ d_defaultDRepCredentialVotes_398 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.predeterminedDRepVotes
 d_predeterminedDRepVotes_400 ::
@@ -1497,9 +1497,9 @@ d_predeterminedDRepVotes_400 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.t
 d_t_402 ::
@@ -1513,9 +1513,9 @@ d_t_402 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v1 v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedByDRep.totalStake
 d_totalStake_404 ::
@@ -1529,9 +1529,9 @@ d_totalStake_404 v0 v1 v2
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v2
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedBySPO.accepted
 d_accepted_408 ::
@@ -1556,9 +1556,9 @@ d_acceptedStake_410 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2 v4
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedBySPO.actualVotes
 d_actualVotes_412 ::
@@ -1574,9 +1574,9 @@ d_actualVotes_412 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2 v4
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedBySPO.castVotes
 d_castVotes_414 ::
@@ -1605,9 +1605,9 @@ d_defaultVote_416 v0 v1 v2 v3 v4 v5
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v4 v5
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedBySPO.t
 d_t_418 ::
@@ -1623,9 +1623,9 @@ d_t_418 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v3 v4
 -- Ledger.Conway.Foreign.Ratify.Ratify.AcceptedBySPO.totalStake
 d_totalStake_420 ::
@@ -1641,9 +1641,9 @@ d_totalStake_420 v0 v1 v2 v3 v4
       (coe
          MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
          (coe
-            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+            MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
             (coe
-               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+               MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
       v0 v1 v2 v4
 -- Ledger.Conway.Foreign.Ratify.Ratify.HasRatifyState.RatifyStateOf
 d_RatifyStateOf_424 ::
@@ -1756,9 +1756,9 @@ d_Computational'45'RATIFIES_458
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.Properties.Computational.d_Computational'45'RATIFIES_2600
       (coe
-         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
          (coe
-            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24))
+            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28))
 -- Ledger.Conway.Foreign.Ratify._.Computational-RATIFY
 d_Computational'45'RATIFY_460 ::
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
@@ -1766,9 +1766,9 @@ d_Computational'45'RATIFY_460
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.Properties.Computational.d_Computational'45'RATIFY_2598
       (coe
-         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
          (coe
-            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24))
+            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28))
 -- Ledger.Conway.Foreign.Ratify._.RATIFIES-complete
 d_RATIFIES'45'complete_462 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -1825,9 +1825,9 @@ d_RATIFIES'45'total_470
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.Properties.Computational.d_RATIFIES'45'total_2610
       (coe
-         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
          (coe
-            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24))
+            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28))
 -- Ledger.Conway.Foreign.Ratify._.RATIFIES-total'
 d_RATIFIES'45'total''_472 ::
   MAlonzo.Code.Ledger.Conway.Specification.Ratify.T_RatifyEnv_1870 ->
@@ -1838,9 +1838,9 @@ d_RATIFIES'45'total''_472
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Ratify.Properties.Computational.d_RATIFIES'45'total''_2630
       (coe
-         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+         MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
          (coe
-            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24))
+            MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28))
 -- Ledger.Conway.Foreign.Ratify.HsTy-StakeDistrs
 d_HsTy'45'StakeDistrs_474 ::
   MAlonzo.Code.Class.HasHsType.Core.T_HasHsType_10
@@ -1894,10 +1894,10 @@ d_Conv'45'StakeDistrs_476
                            (coe
                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                         (let v3
-                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                          coe
                            (let v4
-                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                       (coe v3) in
                             coe
                               (coe
@@ -2118,10 +2118,10 @@ d_Conv'45'RatifyEnv_480
                                                 (coe
                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                              (let v11
-                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                               coe
                                                 (let v12
-                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                            (coe v11) in
                                                  coe
                                                    (coe
@@ -2195,10 +2195,10 @@ d_Conv'45'RatifyEnv_480
                            (coe
                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                         (let v8
-                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                          coe
                            (let v9
-                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                       (coe v8) in
                             coe
                               (coe
@@ -2244,10 +2244,10 @@ d_Conv'45'RatifyEnv_480
                            (coe
                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                         (let v8
-                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                          coe
                            (let v9
-                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                       (coe v8) in
                             coe
                               (coe
@@ -2324,10 +2324,10 @@ d_Conv'45'RatifyEnv_480
                            (coe
                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                         (let v8
-                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                               = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                          coe
                            (let v9
-                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                  = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                       (coe v8) in
                             coe
                               (coe
@@ -2399,10 +2399,10 @@ d_Conv'45'RatifyState_484
                                        (coe
                                           MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                           (let v4
-                                                 = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                 = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                            coe
                                              (let v5
-                                                    = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                    = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                         (coe v4) in
                                               coe
                                                 (coe
@@ -2573,10 +2573,10 @@ d_Conv'45'RatifyState_484
                                                          (coe
                                                             MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                                             (let v10
-                                                                   = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                                   = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                              coe
                                                                (let v11
-                                                                      = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                                      = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                                           (coe v10) in
                                                                 coe
                                                                   (coe
@@ -2714,10 +2714,10 @@ d_Conv'45'RatifyState_484
                                                       (coe
                                                          MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                                          (let v10
-                                                                = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                                = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                           coe
                                                             (let v11
-                                                                   = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                                   = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                                        (coe v10) in
                                                              coe
                                                                (coe
@@ -2835,10 +2835,10 @@ d_Conv'45'RatifyState_484
                                                 (coe
                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                              (let v10
-                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                               coe
                                                 (let v11
-                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                            (coe v10) in
                                                  coe
                                                    (coe
@@ -2960,9 +2960,9 @@ d_ratify'45'step_486 v0
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Ratify.Properties.Computational.d_Computational'45'RATIFIES_2600
             (coe
-               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                (coe
-                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
          (coe
             MAlonzo.Code.Class.Convertible.Core.d_from_22
             d_Conv'45'RatifyEnv_480 v0))
@@ -2999,9 +2999,9 @@ d_acceptedByCC_506 v0 v1 v2
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
             (coe
-               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                (coe
-                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
          (coe
             MAlonzo.Code.Class.Convertible.Core.d_from_22
             (coe
@@ -3161,10 +3161,10 @@ d_acceptedByCC_506 v0 v1 v2
                                                          (coe
                                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                       (let v14
-                                                             = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                             = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                        coe
                                                          (let v15
-                                                                = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                                = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                                     (coe v14) in
                                                           coe
                                                             (coe
@@ -3238,10 +3238,10 @@ d_acceptedByCC_506 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -3288,10 +3288,10 @@ d_acceptedByCC_506 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -3371,10 +3371,10 @@ d_acceptedByCC_506 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -3440,10 +3440,10 @@ d_acceptedByCC_506 v0 v1 v2
                                              (coe
                                                 MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                                 (let v9
-                                                       = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                       = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                  coe
                                                    (let v10
-                                                          = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                          = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                               (coe v9) in
                                                     coe
                                                       (coe
@@ -3574,10 +3574,10 @@ d_acceptedByCC_506 v0 v1 v2
                                           (coe
                                              MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                              (let v9
-                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                               coe
                                                 (let v10
-                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                            (coe v9) in
                                                  coe
                                                    (coe
@@ -3687,10 +3687,10 @@ d_acceptedByCC_506 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v9
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v10
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v9) in
                                      coe
                                        (coe
@@ -3764,9 +3764,9 @@ d_acceptedByDRep_514 v0 v1 v2
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
             (coe
-               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                (coe
-                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
          (coe
             MAlonzo.Code.Class.Convertible.Core.d_from_22
             (coe
@@ -3926,10 +3926,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                                          (coe
                                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                       (let v14
-                                                             = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                             = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                        coe
                                                          (let v15
-                                                                = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                                = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                                     (coe v14) in
                                                           coe
                                                             (coe
@@ -4003,10 +4003,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -4053,10 +4053,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -4136,10 +4136,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -4205,10 +4205,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                              (coe
                                                 MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                                 (let v9
-                                                       = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                       = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                  coe
                                                    (let v10
-                                                          = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                          = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                               (coe v9) in
                                                     coe
                                                       (coe
@@ -4339,10 +4339,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                           (coe
                                              MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                              (let v9
-                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                               coe
                                                 (let v10
-                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                            (coe v9) in
                                                  coe
                                                    (coe
@@ -4452,10 +4452,10 @@ d_acceptedByDRep_514 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v9
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v10
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v9) in
                                      coe
                                        (coe
@@ -4529,9 +4529,9 @@ d_acceptedBySPO_522 v0 v1 v2
          (coe
             MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_govStructure_2666
             (coe
-               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+               MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                (coe
-                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24)))
+                  MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28)))
          (coe
             MAlonzo.Code.Class.Convertible.Core.d_from_22
             (coe
@@ -4691,10 +4691,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                                          (coe
                                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                       (let v14
-                                                             = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                             = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                        coe
                                                          (let v15
-                                                                = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                                = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                                     (coe v14) in
                                                           coe
                                                             (coe
@@ -4768,10 +4768,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -4818,10 +4818,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -4901,10 +4901,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v11
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v12
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v11) in
                                      coe
                                        (coe
@@ -4970,10 +4970,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                              (coe
                                                 MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                                 (let v9
-                                                       = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                       = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                                  coe
                                                    (let v10
-                                                          = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                          = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                               (coe v9) in
                                                     coe
                                                       (coe
@@ -5104,10 +5104,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                           (coe
                                              MAlonzo.Code.Ledger.Prelude.Foreign.HSTypes.du_Conv'45'HSMap_108
                                              (let v9
-                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                                    = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                               coe
                                                 (let v10
-                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                                       = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                            (coe v9) in
                                                  coe
                                                    (coe
@@ -5217,10 +5217,10 @@ d_acceptedBySPO_522 v0 v1 v2
                                     (coe
                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                  (let v9
-                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_24 in
+                                        = MAlonzo.Code.Ledger.Core.Foreign.ExternalFunctions.d_dummyExternalFunctions_28 in
                                   coe
                                     (let v10
-                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_690
+                                           = MAlonzo.Code.Ledger.Conway.Foreign.ExternalStructures.d_HSTransactionStructure_700
                                                (coe v9) in
                                      coe
                                        (coe

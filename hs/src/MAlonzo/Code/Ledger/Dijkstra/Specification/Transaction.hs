@@ -8105,41 +8105,15 @@ du_allOuts_4806 v0 v1
   = case coe v0 of
       C_TxLevelTop_10
         -> coe
-             MAlonzo.Code.Axiom.Set.du__'8746'__708
-             (coe
-                MAlonzo.Code.Axiom.Set.d_th_1516
-                (coe
-                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-             (coe
-                MAlonzo.Code.Axiom.Set.du_fromList_456
-                (coe
-                   MAlonzo.Code.Axiom.Set.d_th_1516
-                   (coe
-                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-                (coe d_TxOutsOf_4530 (coe du_HasTxOuts'45'Tx_4766) v1))
+             MAlonzo.Code.Data.List.Base.du__'43''43'__32
+             (coe d_TxOutsOf_4530 (coe du_HasTxOuts'45'Tx_4766) v1)
              (coe
                 MAlonzo.Code.Data.Maybe.Base.du_maybe_32
-                (coe
-                   MAlonzo.Code.Axiom.Set.du_'10100'_'10101'_480
-                   (MAlonzo.Code.Axiom.Set.d_th_1516
-                      (coe
-                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-                   erased)
-                (coe
-                   MAlonzo.Code.Axiom.Set.du_'8709'_470
-                   (coe
-                      MAlonzo.Code.Axiom.Set.d_th_1516
-                      (coe
-                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)))
+                (coe MAlonzo.Code.Data.List.Base.du_'91'_'93'_270)
+                (coe MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)
                 (coe d_collateralReturn_3962 (coe d_txBody_3890 (coe v1))))
       C_TxLevelSub_12
-        -> coe
-             MAlonzo.Code.Axiom.Set.du_fromList_456
-             (coe
-                MAlonzo.Code.Axiom.Set.d_th_1516
-                (coe
-                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-             (coe d_TxOutsOf_4530 (coe du_HasTxOuts'45'Tx_4766) v1)
+        -> coe d_TxOutsOf_4530 (coe du_HasTxOuts'45'Tx_4766) v1
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Transaction.TransactionStructure.allOutputs
 d_allOutputs_4812 ::
@@ -8159,8 +8133,21 @@ du_allOutputs_4812 v0
                  MAlonzo.Code.Axiom.Set.d_th_1516
                  (coe
                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-              (coe v1) (coe du_allOuts_4806 (coe C_TxLevelSub_12) (coe v2))))
-      (coe du_allOuts_4806 (coe C_TxLevelTop_10) (coe v0))
+              (coe v1)
+              (coe
+                 MAlonzo.Code.Axiom.Set.du_fromList_456
+                 (coe
+                    MAlonzo.Code.Axiom.Set.d_th_1516
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                 (coe du_allOuts_4806 (coe C_TxLevelSub_12) (coe v2)))))
+      (coe
+         MAlonzo.Code.Axiom.Set.du_fromList_456
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe du_allOuts_4806 (coe C_TxLevelTop_10) (coe v0)))
       (coe d_txSubTransactions_3992 (coe d_txBody_3890 (coe v0)))
 -- Ledger.Dijkstra.Specification.Transaction.TransactionStructure.outputScripts
 d_outputScripts_4820 ::
@@ -8177,7 +8164,14 @@ du_outputScripts_4820 v0 v1
       (MAlonzo.Code.Axiom.Set.d_th_1516
          (coe
             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-      (coe du_txOutToScript_4776) (coe du_allOuts_4806 (coe v0) (coe v1))
+      (coe du_txOutToScript_4776)
+      (coe
+         MAlonzo.Code.Axiom.Set.du_fromList_456
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe du_allOuts_4806 (coe v0) (coe v1)))
 -- Ledger.Dijkstra.Specification.Transaction.TransactionStructure.allOutputScripts
 d_allOutputScripts_4822 ::
   T_TransactionStructure_58 ->

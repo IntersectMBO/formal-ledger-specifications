@@ -85,16 +85,13 @@ d_TopLevelTx_932 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   ()
 d_TopLevelTx_932 = erased
+-- Ledger.Dijkstra.Specification.Abstract._.Tx
+d_Tx_940 a0 a1 = ()
 -- Ledger.Dijkstra.Specification.Abstract._.TxIn
 d_TxIn_956 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   ()
 d_TxIn_956 = erased
--- Ledger.Dijkstra.Specification.Abstract._.Value
-d_Value_998 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
-  ()
-d_Value_998 = erased
 -- Ledger.Dijkstra.Specification.Abstract._.Withdrawals
 d_Withdrawals_1008 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
@@ -548,6 +545,46 @@ d_stake_2342 ::
 d_stake_2342 v0
   = coe
       MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124 (coe v0)
+-- Ledger.Dijkstra.Specification.Abstract._.Tx.isValid
+d_isValid_2588 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+  AgdaAny
+d_isValid_2588 v0
+  = coe
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_isValid_3896
+      (coe v0)
+-- Ledger.Dijkstra.Specification.Abstract._.Tx.txAuxData
+d_txAuxData_2590 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+  Maybe AgdaAny
+d_txAuxData_2590 v0
+  = coe
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txAuxData_3898
+      (coe v0)
+-- Ledger.Dijkstra.Specification.Abstract._.Tx.txBody
+d_txBody_2592 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxBody_3874
+d_txBody_2592 v0
+  = coe
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txBody_3890
+      (coe v0)
+-- Ledger.Dijkstra.Specification.Abstract._.Tx.txSize
+d_txSize_2594 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+  Integer
+d_txSize_2594 v0
+  = coe
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txSize_3894
+      (coe v0)
+-- Ledger.Dijkstra.Specification.Abstract._.Tx.txWitnesses
+d_txWitnesses_2596 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxWitnesses_3876
+d_txWitnesses_2596 v0
+  = coe
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txWitnesses_3892
+      (coe v0)
 -- Ledger.Dijkstra.Specification.Abstract._.DCert
 d_DCert_2706 a0 = ()
 -- Ledger.Dijkstra.Specification.Abstract._.ScriptPurpose
@@ -786,8 +823,10 @@ d_indexOfGuard_3286 v0
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions
 d_AbstractFunctions_3290 a0 = ()
 data T_AbstractFunctions_3290
-  = C_constructor_3324 (AgdaAny -> AgdaAny -> Integer)
-                       (AgdaAny -> Integer)
+  = C_constructor_3328 (AgdaAny -> AgdaAny -> Integer)
+                       (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxLevel_8 ->
+                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+                        Integer -> Integer)
                        (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320 ->
                         AgdaAny -> AgdaAny)
                        T_indexOf_3258
@@ -800,67 +839,70 @@ data T_AbstractFunctions_3290
                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.Types.T_EndorserBlock_22 ->
                         Integer)
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.txScriptFee
-d_txScriptFee_3308 ::
+d_txScriptFee_3310 ::
   T_AbstractFunctions_3290 -> AgdaAny -> AgdaAny -> Integer
-d_txScriptFee_3308 v0
+d_txScriptFee_3310 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v1
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v1
       _ -> MAlonzo.RTE.mazUnreachableError
--- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.serializedSize
-d_serializedSize_3310 ::
-  T_AbstractFunctions_3290 -> AgdaAny -> Integer
-d_serializedSize_3310 v0
+-- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.serSizeTxOut
+d_serSizeTxOut_3314 ::
+  T_AbstractFunctions_3290 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TxLevel_8 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
+  Integer -> Integer
+d_serSizeTxOut_3314 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v2
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v2
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.getLanguageView
-d_getLanguageView_3312 ::
+d_getLanguageView_3316 ::
   T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320 ->
   AgdaAny -> AgdaAny
-d_getLanguageView_3312 v0
+d_getLanguageView_3316 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v3
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v3
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.indexOfImp
-d_indexOfImp_3314 :: T_AbstractFunctions_3290 -> T_indexOf_3258
-d_indexOfImp_3314 v0
+d_indexOfImp_3318 :: T_AbstractFunctions_3290 -> T_indexOf_3258
+d_indexOfImp_3318 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v4
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v4
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.scriptSize
-d_scriptSize_3316 ::
+d_scriptSize_3320 ::
   T_AbstractFunctions_3290 ->
   MAlonzo.Code.Data.Sum.Base.T__'8846'__30 -> Integer
-d_scriptSize_3316 v0
+d_scriptSize_3320 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v5
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v5
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.valContext
-d_valContext_3318 ::
+d_valContext_3322 ::
   T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.ScriptPurpose.T_TxInfo_3208 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Script.ScriptPurpose.T_ScriptPurpose_3196 ->
   AgdaAny
-d_valContext_3318 v0
+d_valContext_3322 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v6
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v6
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.txRefHash
-d_txRefHash_3320 ::
+d_txRefHash_3324 ::
   T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   AgdaAny
-d_txRefHash_3320 v0
+d_txRefHash_3324 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v7
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v7
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Abstract.AbstractFunctions.ebSize
-d_ebSize_3322 ::
+d_ebSize_3326 ::
   T_AbstractFunctions_3290 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Leios.Types.T_EndorserBlock_22 ->
   Integer
-d_ebSize_3322 v0
+d_ebSize_3326 v0
   = case coe v0 of
-      C_constructor_3324 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v8
+      C_constructor_3328 v1 v2 v3 v4 v5 v6 v7 v8 -> coe v8
       _ -> MAlonzo.RTE.mazUnreachableError

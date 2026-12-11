@@ -104,7 +104,7 @@ du_Dec'45'inInterval_2706 ::
   MAlonzo.Code.Class.Decidable.Core.T__'8263'_10
 du_Dec'45'inInterval_2706 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3602
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3594
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv
 d_SubUTxOEnv_2790 a0 a1 = ()
@@ -116,256 +116,247 @@ d_UTxOState_2806 a0 a1 = ()
 d_allP2ScriptsWithContext_2812 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 d_allP2ScriptsWithContext_2812 v0 v1
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allP2ScriptsWithContext_3804
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allP2ScriptsWithContext_3796
       (coe v0) (coe v1)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.allScripts
-d_allScripts_2906 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_allScripts_2904 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_allScripts_2906 v0
+d_allScripts_2904 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allScripts_3332
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allScripts_3326
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.isTopLevelValid
-d_isTopLevelValid_2908 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_isTopLevelValid_2906 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   Bool
-d_isTopLevelValid_2908 v0
+d_isTopLevelValid_2906 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_isTopLevelValid_3334
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_isTopLevelValid_3328
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.pState₀
-d_pState'8320'_2910 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_pState'8320'_2908 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578
-d_pState'8320'_2910 v0
+d_pState'8320'_2908 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3328
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3322
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.pparams
-d_pparams_2912 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_pparams_2910 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
-d_pparams_2912 v0
+d_pparams_2910 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3322
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3316
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.prevDCerts
-d_prevDCerts_2914 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_prevDCerts_2912 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   [MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_DCert_1498]
-d_prevDCerts_2914 v0
+d_prevDCerts_2912 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_prevDCerts_3330
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_prevDCerts_3324
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.slot
-d_slot_2916 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_slot_2914 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   AgdaAny
-d_slot_2916 v0
+d_slot_2914 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3320
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3314
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.treasury
-d_treasury_2918 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_treasury_2916 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   Integer
-d_treasury_2918 v0
+d_treasury_2916 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_treasury_3324
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_treasury_3318
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.SubUTxOEnv.utxo₀
-d_utxo'8320'_2920 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
+d_utxo'8320'_2918 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_utxo'8320'_2920 v0
+d_utxo'8320'_2918 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3326
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3320
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.allScripts
-d_allScripts_2924 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_allScripts_2922 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   [MAlonzo.Code.Data.Sum.Base.T__'8846'__30]
-d_allScripts_2924 v0
+d_allScripts_2922 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allScripts_3296
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allScripts_3290
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.legacyMode
-d_legacyMode_2926 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_legacyMode_2924 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   Bool
-d_legacyMode_2926 v0
+d_legacyMode_2924 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_legacyMode_3298
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_legacyMode_3292
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.pState₀
-d_pState'8320'_2928 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_pState'8320'_2926 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.T_PState_1578
-d_pState'8320'_2928 v0
+d_pState'8320'_2926 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3294
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3288
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.pparams
-d_pparams_2930 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_pparams_2928 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.T_PParams_320
-d_pparams_2930 v0
+d_pparams_2928 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.slot
-d_slot_2932 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_slot_2930 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   AgdaAny
-d_slot_2932 v0
+d_slot_2930 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3286
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3280
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.treasury
-d_treasury_2934 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_treasury_2932 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   Integer
-d_treasury_2934 v0
+d_treasury_2932 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_treasury_3290
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_treasury_3284
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOEnv.utxo₀
-d_utxo'8320'_2936 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+d_utxo'8320'_2934 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_utxo'8320'_2936 v0
+d_utxo'8320'_2934 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOState.donations
-d_donations_2940 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+d_donations_2938 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   Integer
-d_donations_2940 v0
+d_donations_2938 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOState.fees
-d_fees_2942 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+d_fees_2940 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   Integer
-d_fees_2942 v0
+d_fees_2940 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.UTxOState.utxo
-d_utxo_2944 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+d_utxo_2942 ::
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_utxo_2944 v0
+d_utxo_2942 v0
   = coe
-      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.evalP2Scripts
-d_evalP2Scripts_2968 ::
+d_evalP2Scripts_2966 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> Bool
-d_evalP2Scripts_2968 v0 ~v1 = du_evalP2Scripts_2968 v0
-du_evalP2Scripts_2968 ::
+d_evalP2Scripts_2966 v0 ~v1 = du_evalP2Scripts_2966 v0
+du_evalP2Scripts_2966 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] -> Bool
-du_evalP2Scripts_2968 v0
+du_evalP2Scripts_2966 v0
   = coe
       MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Validation.du_evalP2Scripts_3612
       (coe v0)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational.Computational-SUBUTXO
-d_Computational'45'SUBUTXO_2986 ::
+d_Computational'45'SUBUTXO_2984 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
-d_Computational'45'SUBUTXO_2986 v0 v1
+d_Computational'45'SUBUTXO_2984 v0 v1
   = coe
       MAlonzo.Code.Interface.ComputationalRelation.C_MkComputational_486
-      (d_computeProof_3034 (coe v0) (coe v1))
+      (d_computeProof_3032 (coe v0) (coe v1))
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.computeProof-aux
-d_computeProof'45'aux_3006 ::
+d_computeProof'45'aux_3004 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof'45'aux_3006 v0 ~v1 v2 v3 v4 v5
-  = du_computeProof'45'aux_3006 v0 v2 v3 v4 v5
-du_computeProof'45'aux_3006 ::
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
-  MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
-  MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-du_computeProof'45'aux_3006 v0 v1 v2 v3 v4
-  = case coe v4 of
-      MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v5 v6
-        -> if coe v5
-             then case coe v6 of
-                    MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v7
-                      -> case coe v7 of
-                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v8 v9
-                             -> case coe v9 of
-                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v10 v11
-                                    -> case coe v11 of
-                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v12 v13
-                                           -> case coe v13 of
-                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v14 v15
-                                                  -> case coe v15 of
-                                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v16 v17
-                                                         -> case coe v17 of
-                                                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v18 v19
-                                                                -> case coe v19 of
-                                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v20 v21
-                                                                       -> case coe v21 of
-                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v22 v23
-                                                                              -> case coe v23 of
-                                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v24 v25
+d_computeProof'45'aux_3004 v0 v1 v2 v3 v4 v5
+  = case coe v5 of
+      MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v6 v7
+        -> if coe v6
+             then case coe v7 of
+                    MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v8
+                      -> case coe v8 of
+                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v9 v10
+                             -> case coe v10 of
+                                  MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v11 v12
+                                    -> case coe v12 of
+                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v13 v14
+                                           -> case coe v14 of
+                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v15 v16
+                                                  -> case coe v16 of
+                                                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v17 v18
+                                                         -> case coe v18 of
+                                                              MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v19 v20
+                                                                -> case coe v20 of
+                                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v21 v22
+                                                                       -> case coe v22 of
+                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v23 v24
+                                                                              -> case coe v24 of
+                                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v25 v26
                                                                                      -> case coe
-                                                                                               v25 of
-                                                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v26 v27
+                                                                                               v26 of
+                                                                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v27 v28
                                                                                             -> coe
                                                                                                  seq
                                                                                                  (coe
-                                                                                                    v27)
+                                                                                                    v28)
                                                                                                  (coe
                                                                                                     MAlonzo.Code.Interface.ComputationalRelation.C_success_46
                                                                                                     (coe
                                                                                                        MAlonzo.Code.Data.Product.Base.du_'45''44'__92
-                                                                                                       (let v28
+                                                                                                       (let v29
                                                                                                               = MAlonzo.Code.Class.ToBool.d_ToBool'45'Bool_88 in
                                                                                                         coe
                                                                                                           (coe
                                                                                                              MAlonzo.Code.Class.ToBool.du_if_then_else__38
                                                                                                              (coe
-                                                                                                                v28)
+                                                                                                                v29)
                                                                                                              (coe
-                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_isTopLevelValid_3334
+                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_isTopLevelValid_3328
                                                                                                                 (coe
-                                                                                                                   v1))
+                                                                                                                   v2))
                                                                                                              (coe
                                                                                                                 MAlonzo.Code.Level.C_lift_20
                                                                                                                 (coe
                                                                                                                    MAlonzo.Code.Agda.Builtin.Unit.C_tt_8))
                                                                                                              (coe
-                                                                                                                (\ v29 ->
+                                                                                                                (\ v30 ->
                                                                                                                    coe
                                                                                                                      MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                                      (coe
-                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3514)
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3508)
                                                                                                                      (coe
                                                                                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
-                                                                                                                        (let v30
+                                                                                                                        (let v31
                                                                                                                                = coe
                                                                                                                                    MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4
                                                                                                                                    ()
@@ -387,8 +378,8 @@ du_computeProof'45'aux_3006 v0 v1 v2 v3 v4
                                                                                                                                  MAlonzo.Code.Axiom.Set.d_'8712''45'sp_1648
                                                                                                                                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
                                                                                                                                  erased
-                                                                                                                                 v30)
-                                                                                                                              (let v31
+                                                                                                                                 v31)
+                                                                                                                              (let v32
                                                                                                                                      = coe
                                                                                                                                          MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4
                                                                                                                                          ()
@@ -410,62 +401,62 @@ du_computeProof'45'aux_3006 v0 v1 v2 v3 v4
                                                                                                                                        MAlonzo.Code.Axiom.Set.d_'8712''45'sp_1648
                                                                                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
                                                                                                                                        erased
-                                                                                                                                       v31)
+                                                                                                                                       v32)
                                                                                                                                     (coe
-                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                                                                        (coe
-                                                                                                                                          v2))
+                                                                                                                                          v3))
                                                                                                                                     (coe
                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_SpendInputsOf_4310
                                                                                                                                        (coe
                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasSpendInputs'45'Tx_4710)
-                                                                                                                                       v3)))
+                                                                                                                                       v4)))
                                                                                                                               (coe
-                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_outs_3528
+                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_outs_3526
                                                                                                                                  (coe
-                                                                                                                                    v3))))
+                                                                                                                                    v4))))
                                                                                                                         (coe
                                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                            (coe
-                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
+                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
                                                                                                                               (coe
-                                                                                                                                 v2))
+                                                                                                                                 v3))
                                                                                                                            (coe
                                                                                                                               addInt
                                                                                                                               (coe
-                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
+                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
                                                                                                                                  (coe
-                                                                                                                                    v2))
+                                                                                                                                    v3))
                                                                                                                               (coe
                                                                                                                                  MAlonzo.Code.Ledger.Prelude.Base.d_DonationsOf_38
                                                                                                                                  (coe
                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasDonations'45'Tx_4748)
-                                                                                                                                 v3))))))
+                                                                                                                                 v4))))))
                                                                                                              (coe
-                                                                                                                (\ v29 ->
+                                                                                                                (\ v30 ->
                                                                                                                    coe
                                                                                                                      MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                                      (coe
-                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3514)
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3508)
                                                                                                                      (coe
                                                                                                                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                         (coe
-                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                                                            (coe
-                                                                                                                              v2))
+                                                                                                                              v3))
                                                                                                                         (coe
                                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                            (coe
-                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
+                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
                                                                                                                               (coe
-                                                                                                                                 v2))
+                                                                                                                                 v3))
                                                                                                                            (coe
-                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
+                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
                                                                                                                               (coe
-                                                                                                                                 v2))))))))
+                                                                                                                                 v3))))))))
                                                                                                        (coe
-                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_SUBUTXO_3846
-                                                                                                          v7)))
+                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_SUBUTXO_3842
+                                                                                                          v8)))
                                                                                           _ -> MAlonzo.RTE.mazUnreachableError
                                                                                    _ -> MAlonzo.RTE.mazUnreachableError
                                                                             _ -> MAlonzo.RTE.mazUnreachableError
@@ -478,64 +469,550 @@ du_computeProof'45'aux_3006 v0 v1 v2 v3 v4
                            _ -> MAlonzo.RTE.mazUnreachableError
                     _ -> MAlonzo.RTE.mazUnreachableError
              else coe
-                    seq (coe v6)
+                    seq (coe v7)
                     (coe
                        MAlonzo.Code.Interface.ComputationalRelation.C_failure_48
-                       (coe ("SUBUTXO" :: Data.Text.Text)))
+                       (let v8
+                              = coe
+                                  MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                  (coe
+                                     MAlonzo.Code.Class.Decidable.Instances.du_Dec'45''8594'_12
+                                     (coe
+                                        MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
+                                        (coe
+                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_DecEq'45'ℙ_1266
+                                           (coe
+                                              MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4 ()
+                                              erased () erased
+                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_DecEq'45'TxId_1428
+                                                 (coe v0))
+                                              MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22))
+                                        (coe
+                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_SpendInputsOf_4310
+                                           (coe
+                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasSpendInputs'45'Tx_4710)
+                                           v4)
+                                        (coe
+                                           MAlonzo.Code.Axiom.Set.du_'8709'_470
+                                           (coe
+                                              MAlonzo.Code.Axiom.Set.d_th_1516
+                                              (coe
+                                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))))
+                                     (coe MAlonzo.Code.Class.Decidable.Instances.d_Dec'45''8869'_8))
+                                  erased in
+                        coe
+                          (case coe v8 of
+                             MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v9
+                               -> coe
+                                    ("\172\n.TransactionStructure.HasSpendInputs.SpendInputsOf\n(TransactionStructure.HasSpendInputs-Tx txs) txSub\n\8802\n.Class.HasEmptySet.HasEmptySet.\8709\n(Class.HasEmptySet.HasEmptySet-Set\n (.Axiom.Set.Theory\7496.th List-Model\7496))"
+                                     ::
+                                     Data.Text.Text)
+                             MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v9
+                               -> let v10
+                                        = coe
+                                            MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                            (coe
+                                               MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                               (coe
+                                                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                               (coe
+                                                  (\ v10 ->
+                                                     coe
+                                                       MAlonzo.Code.Axiom.Set.du_Dec'45''8712'_1720
+                                                       (coe
+                                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                       (coe
+                                                          MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4
+                                                          () erased () erased
+                                                          (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_DecEq'45'TxId_1428
+                                                             (coe v0))
+                                                          MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
+                                                       (coe v10)
+                                                       (coe
+                                                          MAlonzo.Code.Class.IsSet.du_dom_588
+                                                          (coe
+                                                             MAlonzo.Code.Axiom.Set.d_th_1516
+                                                             (coe
+                                                                MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                          (coe
+                                                             MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                                          (coe
+                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3320
+                                                             (coe v2)))))
+                                               (coe
+                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_SpendInputsOf_4310
+                                                  (coe
+                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasSpendInputs'45'Tx_4710)
+                                                  v4))
+                                            erased in
+                                  coe
+                                    (case coe v10 of
+                                       MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v11
+                                         -> coe
+                                              ("\172\n(HasSubset-Set HasSubset.\8838\n .TransactionStructure.HasSpendInputs.SpendInputsOf\n (TransactionStructure.HasSpendInputs-Tx txs) txSub)\n(Class.IsSet.dom (.Axiom.Set.Theory\7496.th List-Model\7496)\n (.TransactionStructure.HasUTxO.UTxOOf\n  (Ledger.Dijkstra.Specification.Utxo.HasUTxO-SubUTxOEnv txs abs) \915))"
+                                               ::
+                                               Data.Text.Text)
+                                       MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v11
+                                         -> let v12
+                                                  = coe
+                                                      MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                      (coe
+                                                         MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                                         (coe
+                                                            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                         (coe
+                                                            (\ v12 ->
+                                                               coe
+                                                                 MAlonzo.Code.Axiom.Set.du_Dec'45''8712'_1720
+                                                                 (coe
+                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                 (coe
+                                                                    MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4
+                                                                    () erased () erased
+                                                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_DecEq'45'TxId_1428
+                                                                       (coe v0))
+                                                                    MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
+                                                                 (coe v12)
+                                                                 (coe
+                                                                    MAlonzo.Code.Class.IsSet.du_dom_588
+                                                                    (coe
+                                                                       MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                       (coe
+                                                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                    (coe
+                                                                       MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                                                    (coe
+                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3320
+                                                                       (coe v2)))))
+                                                         (coe
+                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_ReferenceInputsOf_4330
+                                                            (coe
+                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasReferenceInputs'45'Tx_4714)
+                                                            v4))
+                                                      erased in
+                                            coe
+                                              (case coe v12 of
+                                                 MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v13
+                                                   -> coe
+                                                        ("\172\n(HasSubset-Set HasSubset.\8838\n .TransactionStructure.HasReferenceInputs.ReferenceInputsOf\n (TransactionStructure.HasReferenceInputs-Tx txs) txSub)\n(Class.IsSet.dom (.Axiom.Set.Theory\7496.th List-Model\7496)\n (.TransactionStructure.HasUTxO.UTxOOf\n  (Ledger.Dijkstra.Specification.Utxo.HasUTxO-SubUTxOEnv txs abs) \915))"
+                                                         ::
+                                                         Data.Text.Text)
+                                                 MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v13
+                                                   -> let v14
+                                                            = coe
+                                                                MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                (coe
+                                                                   MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                                                   (coe
+                                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                   (coe
+                                                                      (\ v14 ->
+                                                                         coe
+                                                                           MAlonzo.Code.Axiom.Set.du_Dec'45''8712'_1720
+                                                                           (coe
+                                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                           (coe
+                                                                              MAlonzo.Code.Prelude.d_DecEq'45''215''8242'_4
+                                                                              () erased () erased
+                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_DecEq'45'TxId_1428
+                                                                                 (coe v0))
+                                                                              MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
+                                                                           (coe v14)
+                                                                           (coe
+                                                                              MAlonzo.Code.Class.IsSet.du_dom_588
+                                                                              (coe
+                                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                 (coe
+                                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                              (coe
+                                                                                 MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                                                              (coe
+                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
+                                                                                 (coe v3)))))
+                                                                   (coe
+                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_SpendInputsOf_4310
+                                                                      (coe
+                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasSpendInputs'45'Tx_4710)
+                                                                      v4))
+                                                                erased in
+                                                      coe
+                                                        (case coe v14 of
+                                                           MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v15
+                                                             -> coe
+                                                                  ("\172\n(HasSubset-Set HasSubset.\8838\n .TransactionStructure.HasSpendInputs.SpendInputsOf\n (TransactionStructure.HasSpendInputs-Tx txs) txSub)\n(Class.IsSet.dom (.Axiom.Set.Theory\7496.th List-Model\7496)\n (.TransactionStructure.HasUTxO.UTxOOf\n  (Ledger.Dijkstra.Specification.Utxo.HasUTxO-UTxOState txs abs) s\8320))"
+                                                                   ::
+                                                                   Data.Text.Text)
+                                                           MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v15
+                                                             -> let v16
+                                                                      = coe
+                                                                          MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                          (coe
+                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3594
+                                                                             (coe v0)
+                                                                             (coe
+                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3314
+                                                                                (coe v2))
+                                                                             (coe
+                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txVldt_3974
+                                                                                (coe
+                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txBody_3890
+                                                                                   (coe v4))))
+                                                                          erased in
+                                                                coe
+                                                                  (case coe v16 of
+                                                                     MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v17
+                                                                       -> coe
+                                                                            ("\172\nLedger.Dijkstra.Specification.Utxo.inInterval txs abs\n(.Ledger.Dijkstra.Specification.Utxo.HasSlot.SlotOf\n (Ledger.Dijkstra.Specification.Utxo.HasSlot-SubUTxOEnv txs abs) \915)\n(.TransactionStructure.HasValidInterval.ValidIntervalOf\n (TransactionStructure.HasValidInterval-Tx txs) txSub)"
+                                                                             ::
+                                                                             Data.Text.Text)
+                                                                     MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v17
+                                                                       -> let v18
+                                                                                = coe
+                                                                                    MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                                    (coe
+                                                                                       MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
+                                                                                       (coe
+                                                                                          MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
+                                                                                       (coe
+                                                                                          MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.d_coin_214
+                                                                                          (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_tokenAlgebra_2762
+                                                                                             (coe
+                                                                                                v0))
+                                                                                          (coe
+                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_MintedValueOf_4350
+                                                                                             (coe
+                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasMintedValue'45'Tx_4718)
+                                                                                             v4))
+                                                                                       (coe
+                                                                                          (0 ::
+                                                                                             Integer)))
+                                                                                    erased in
+                                                                          coe
+                                                                            (case coe v18 of
+                                                                               MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v19
+                                                                                 -> coe
+                                                                                      ("\172\n.Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.coin\n(.TransactionStructure.tokenAlgebra txs)\n(.TransactionStructure.HasMintedValue.MintedValueOf\n (TransactionStructure.HasMintedValue-Tx txs) txSub)\n\8801 0"
+                                                                                       ::
+                                                                                       Data.Text.Text)
+                                                                               MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v19
+                                                                                 -> let v20
+                                                                                          = coe
+                                                                                              MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                                              (coe
+                                                                                                 MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                                                                                 (coe
+                                                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                                                 (coe
+                                                                                                    (\ v20 ->
+                                                                                                       coe
+                                                                                                         MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.d_Dec'45''8804''7511'_230
+                                                                                                         (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_tokenAlgebra_2762
+                                                                                                            (coe
+                                                                                                               v0))
+                                                                                                         (coe
+                                                                                                            MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.d_inject_216
+                                                                                                            (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_tokenAlgebra_2762
+                                                                                                               (coe
+                                                                                                                  v0))
+                                                                                                            (mulInt
+                                                                                                               (coe
+                                                                                                                  addInt
+                                                                                                                  (coe
+                                                                                                                     (160 ::
+                                                                                                                        Integer))
+                                                                                                                  (coe
+                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_serSizeTxOut_3314
+                                                                                                                     v1
+                                                                                                                     (coe
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelSub_12)
+                                                                                                                     v4
+                                                                                                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                        (coe
+                                                                                                                           v20))))
+                                                                                                               (coe
+                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_coinsPerUTxOByte_462
+                                                                                                                  (coe
+                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3316
+                                                                                                                     (coe
+                                                                                                                        v2)))))
+                                                                                                         (coe
+                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_txOutToValue_4784
+                                                                                                            (coe
+                                                                                                               MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                                                                                               (coe
+                                                                                                                  v20)))))
+                                                                                                 (coe
+                                                                                                    MAlonzo.Code.Axiom.Set.du_fromList_456
+                                                                                                    (coe
+                                                                                                       MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                       (coe
+                                                                                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                    (coe
+                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_ixTxOuts_3522
+                                                                                                       (coe
+                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_TxOutsOf_4530
+                                                                                                          (coe
+                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasTxOuts'45'Tx_4766)
+                                                                                                          v4))))
+                                                                                              erased in
+                                                                                    coe
+                                                                                      (case coe
+                                                                                              v20 of
+                                                                                         MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v21
+                                                                                           -> coe
+                                                                                                ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   (.TransactionStructure.tokenAlgebra txs\n    Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.\8804\7511\n    .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.inject\n    (.TransactionStructure.tokenAlgebra txs)\n    ((addNat HasAdd.+ 160)\n     (.AbstractFunctions.serSizeTxOut abs txSub\n      (.proj\8321 .patternInTele0))\n     *\n     .Ledger.Dijkstra.Specification.PParams.PParams.coinsPerUTxOByte\n     (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n      (Ledger.Dijkstra.Specification.Utxo.HasPParams-SubUTxOEnv txs abs)\n      \915)))\n   (TransactionStructure.txOutToValue txs (.proj\8322 .patternInTele0)))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (Ledger.Dijkstra.Specification.Utxo.ixTxOuts txs abs\n  (.TransactionStructure.HasTxOuts.TxOutsOf\n   (TransactionStructure.HasTxOuts-Tx txs) txSub)))"
+                                                                                                 ::
+                                                                                                 Data.Text.Text)
+                                                                                         MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v21
+                                                                                           -> let v22
+                                                                                                    = coe
+                                                                                                        MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                                                        (coe
+                                                                                                           MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                                                                                           (coe
+                                                                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                                                           (coe
+                                                                                                              (\ v22 ->
+                                                                                                                 coe
+                                                                                                                   MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
+                                                                                                                   (coe
+                                                                                                                      MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.d_size_220
+                                                                                                                      (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_tokenAlgebra_2762
+                                                                                                                         (coe
+                                                                                                                            v0))
+                                                                                                                      (coe
+                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_txOutToValue_4784
+                                                                                                                         (coe
+                                                                                                                            v22)))
+                                                                                                                   (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxValSize_424
+                                                                                                                      (coe
+                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3316
+                                                                                                                         (coe
+                                                                                                                            v2)))))
+                                                                                                           (coe
+                                                                                                              MAlonzo.Code.Axiom.Set.du_fromList_456
+                                                                                                              (coe
+                                                                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                 (coe
+                                                                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                              (coe
+                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_TxOutsOf_4530
+                                                                                                                 (coe
+                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasTxOuts'45'Tx_4766)
+                                                                                                                 v4)))
+                                                                                                        erased in
+                                                                                              coe
+                                                                                                (case coe
+                                                                                                        v22 of
+                                                                                                   MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v23
+                                                                                                     -> coe
+                                                                                                          ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 txOut \8594\n   (\8469-hasPreorder HasPreorder.\8804\n    .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.size\n    (.TransactionStructure.tokenAlgebra txs)\n    (TransactionStructure.txOutToValue txs txOut))\n   (.Ledger.Dijkstra.Specification.PParams.PParams.maxValSize\n    (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n     (Ledger.Dijkstra.Specification.Utxo.HasPParams-SubUTxOEnv txs abs)\n     \915)))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (.TransactionStructure.HasTxOuts.TxOutsOf\n  (TransactionStructure.HasTxOuts-Tx txs) txSub))"
+                                                                                                           ::
+                                                                                                           Data.Text.Text)
+                                                                                                   MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v23
+                                                                                                     -> let v24
+                                                                                                              = coe
+                                                                                                                  MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                                                                  (coe
+                                                                                                                     MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                                                                                                     (coe
+                                                                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                                                                     (coe
+                                                                                                                        (\ v24 ->
+                                                                                                                           coe
+                                                                                                                             MAlonzo.Code.Class.Decidable.WithoutK.du_Dec'45''8846'All_42
+                                                                                                                             (coe
+                                                                                                                                (\ v25 ->
+                                                                                                                                   MAlonzo.Code.Class.Decidable.Instances.d_Dec'45''8868'_10))
+                                                                                                                             (coe
+                                                                                                                                (\ v25 ->
+                                                                                                                                   coe
+                                                                                                                                     MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
+                                                                                                                                     (MAlonzo.Code.Ledger.Core.Specification.Address.d_attrsSize_112
+                                                                                                                                        (coe
+                                                                                                                                           v25))
+                                                                                                                                     (64 ::
+                                                                                                                                        Integer)))
+                                                                                                                             (coe
+                                                                                                                                MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                (coe
+                                                                                                                                   v24))))
+                                                                                                                     (coe
+                                                                                                                        MAlonzo.Code.Axiom.Set.du_fromList_456
+                                                                                                                        (coe
+                                                                                                                           MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                           (coe
+                                                                                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                                        (coe
+                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_TxOutsOf_4530
+                                                                                                                           (coe
+                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasTxOuts'45'Tx_4766)
+                                                                                                                           v4)))
+                                                                                                                  erased in
+                                                                                                        coe
+                                                                                                          (case coe
+                                                                                                                  v24 of
+                                                                                                             MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v25
+                                                                                                               -> coe
+                                                                                                                    ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   Sum.All (const \8868)\n   (\955 a\8321 \8594\n      (\8469-hasPreorder HasPreorder.\8804\n       .Ledger.Core.Specification.Address.HasAttrSize.AttrSizeOf\n       (Ledger.Core.Specification.Address.HasAttrSize-BootstrapAddr\n        (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n         (.TransactionStructure.globalConstants txs))\n        (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n         (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n          (.TransactionStructure.cryptoStructure txs)))\n        (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n         (.TransactionStructure.cryptoStructure txs)))\n       a\8321)\n      64)\n   (.proj\8321 .patternInTele0))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (.TransactionStructure.HasTxOuts.TxOutsOf\n  (TransactionStructure.HasTxOuts-Tx txs) txSub))"
+                                                                                                                     ::
+                                                                                                                     Data.Text.Text)
+                                                                                                             MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v25
+                                                                                                               -> let v26
+                                                                                                                        = coe
+                                                                                                                            MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                                                                            (coe
+                                                                                                                               MAlonzo.Code.Axiom.Set.du_Dec'45'All'738'_1682
+                                                                                                                               (coe
+                                                                                                                                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                                                                               (coe
+                                                                                                                                  (\ v26 ->
+                                                                                                                                     coe
+                                                                                                                                       MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
+                                                                                                                                       (coe
+                                                                                                                                          MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Netw_332
+                                                                                                                                          (coe
+                                                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_globalConstants_1420
+                                                                                                                                             (coe
+                                                                                                                                                v0)))
+                                                                                                                                       (coe
+                                                                                                                                          MAlonzo.Code.Ledger.Core.Specification.Address.du_netId_258
+                                                                                                                                          (coe
+                                                                                                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                             (coe
+                                                                                                                                                v26)))
+                                                                                                                                       (coe
+                                                                                                                                          MAlonzo.Code.Ledger.Core.Specification.Epoch.d_NetworkId_352
+                                                                                                                                          (coe
+                                                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_globalConstants_1420
+                                                                                                                                             (coe
+                                                                                                                                                v0)))))
+                                                                                                                               (coe
+                                                                                                                                  MAlonzo.Code.Axiom.Set.du_fromList_456
+                                                                                                                                  (coe
+                                                                                                                                     MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                     (coe
+                                                                                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                                                  (coe
+                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_TxOutsOf_4530
+                                                                                                                                     (coe
+                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasTxOuts'45'Tx_4766)
+                                                                                                                                     v4)))
+                                                                                                                            erased in
+                                                                                                                  coe
+                                                                                                                    (case coe
+                                                                                                                            v26 of
+                                                                                                                       MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v27
+                                                                                                                         -> coe
+                                                                                                                              ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   Ledger.Core.Specification.Address.netId\n   (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n    (.TransactionStructure.globalConstants txs))\n   (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n    (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n     (.TransactionStructure.cryptoStructure txs)))\n   (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n    (.TransactionStructure.cryptoStructure txs))\n   (.proj\8321 .patternInTele0)\n   \8801\n   .Ledger.Core.Specification.Epoch.GlobalConstants.NetworkId\n   (.TransactionStructure.globalConstants txs))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (.TransactionStructure.HasTxOuts.TxOutsOf\n  (TransactionStructure.HasTxOuts-Tx txs) txSub))"
+                                                                                                                               ::
+                                                                                                                               Data.Text.Text)
+                                                                                                                       MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v27
+                                                                                                                         -> let v28
+                                                                                                                                  = coe
+                                                                                                                                      MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
+                                                                                                                                      (coe
+                                                                                                                                         MAlonzo.Code.Prelude.du_'126''63'_48
+                                                                                                                                         (coe
+                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txNetworkId_3984
+                                                                                                                                            (coe
+                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txBody_3890
+                                                                                                                                               (coe
+                                                                                                                                                  v4)))
+                                                                                                                                         (coe
+                                                                                                                                            MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
+                                                                                                                                            (coe
+                                                                                                                                               MAlonzo.Code.Ledger.Core.Specification.Epoch.d_NetworkId_352
+                                                                                                                                               (coe
+                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_globalConstants_1420
+                                                                                                                                                  (coe
+                                                                                                                                                     v0))))
+                                                                                                                                         (coe
+                                                                                                                                            MAlonzo.Code.Ledger.Core.Specification.Epoch.d_DecEq'45'Netw_332
+                                                                                                                                            (coe
+                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_globalConstants_1420
+                                                                                                                                               (coe
+                                                                                                                                                  v0))))
+                                                                                                                                      erased in
+                                                                                                                            coe
+                                                                                                                              (case coe
+                                                                                                                                      v28 of
+                                                                                                                                 MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v29
+                                                                                                                                   -> coe
+                                                                                                                                        ("\172\n(.Ledger.Core.Specification.Address.HasMaybeNetworkId.MaybeNetworkIdOf\n (TransactionStructure.HasMaybeNetworkId-Tx txs) txSub\n ~\n just\n (.Ledger.Core.Specification.Epoch.GlobalConstants.NetworkId\n  (.TransactionStructure.globalConstants txs)))"
+                                                                                                                                         ::
+                                                                                                                                         Data.Text.Text)
+                                                                                                                                 MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v29
+                                                                                                                                   -> coe
+                                                                                                                                        ("\172\n(.TransactionStructure.HasCurrentTreasury.CurrentTreasuryOf\n (TransactionStructure.HasCurrentTreasury-Tx txs) txSub\n ~\n just\n (.HasTreasury.TreasuryOf\n  (Ledger.Dijkstra.Specification.Utxo.HasTreasury-SubUTxOEnv txs abs)\n  \915))"
+                                                                                                                                         ::
+                                                                                                                                         Data.Text.Text)
+                                                                                                                                 _ -> MAlonzo.RTE.mazUnreachableError)
+                                                                                                                       _ -> MAlonzo.RTE.mazUnreachableError)
+                                                                                                             _ -> MAlonzo.RTE.mazUnreachableError)
+                                                                                                   _ -> MAlonzo.RTE.mazUnreachableError)
+                                                                                         _ -> MAlonzo.RTE.mazUnreachableError)
+                                                                               _ -> MAlonzo.RTE.mazUnreachableError)
+                                                                     _ -> MAlonzo.RTE.mazUnreachableError)
+                                                           _ -> MAlonzo.RTE.mazUnreachableError)
+                                                 _ -> MAlonzo.RTE.mazUnreachableError)
+                                       _ -> MAlonzo.RTE.mazUnreachableError)
+                             _ -> MAlonzo.RTE.mazUnreachableError)))
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.computeProof
-d_computeProof_3034 ::
+d_computeProof_3032 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof_3034 v0 v1 v2 v3 v4
+d_computeProof_3032 v0 v1 v2 v3 v4
   = coe
-      du_computeProof'45'aux_3006 (coe v0) (coe v2) (coe v3) (coe v4)
+      d_computeProof'45'aux_3004 (coe v0) (coe v1) (coe v2) (coe v3)
+      (coe v4)
       (coe
          MAlonzo.Code.Class.Decidable.Core.d_dec_16
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_SUBUTXO'45'premises_3848
+               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_SUBUTXO'45'premises_3844
                (coe v0) (coe v1) (coe v4) (coe v2) (coe v3))))
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.completeness
-d_completeness_3038 ::
+d_completeness_3036 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3302 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_SubUTxOEnv_3296 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T__'8866'_'8640''10631'_'44'SUBUTXO'10632'__3824 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T__'8866'_'8640''10631'_'44'SUBUTXO'10632'__3816 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_completeness_3038 = erased
+d_completeness_3036 = erased
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational.Computational-UTXOS
-d_Computational'45'UTXOS_3060 ::
+d_Computational'45'UTXOS_3058 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
-d_Computational'45'UTXOS_3060 v0 v1
+d_Computational'45'UTXOS_3058 v0 v1
   = coe
       MAlonzo.Code.Interface.ComputationalRelation.C_MkComputational_486
-      (\ v2 v3 v4 -> coe du_computeProof_3084 (coe v0) (coe v1) v2 v4)
+      (\ v2 v3 v4 -> coe du_computeProof_3082 (coe v0) (coe v1) v2 v4)
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.computeProof-aux
-d_computeProof'45'aux_3076 ::
+d_computeProof'45'aux_3074 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof'45'aux_3076 ~v0 ~v1 ~v2 ~v3 ~v4 v5
-  = du_computeProof'45'aux_3076 v5
-du_computeProof'45'aux_3076 ::
+d_computeProof'45'aux_3074 ~v0 ~v1 ~v2 ~v3 ~v4 v5
+  = du_computeProof'45'aux_3074 v5
+du_computeProof'45'aux_3074 ::
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-du_computeProof'45'aux_3076 v0
+du_computeProof'45'aux_3074 v0
   = case coe v0 of
       MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v1 v2
         -> if coe v1
@@ -547,7 +1024,7 @@ du_computeProof'45'aux_3076 v0
                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                           (coe MAlonzo.Code.Agda.Builtin.Unit.C_tt_8)
                           (coe
-                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_UTXOS_3820)))
+                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_UTXOS_3812)))
              else coe
                     seq (coe v2)
                     (coe
@@ -558,24 +1035,24 @@ du_computeProof'45'aux_3076 v0
                            Data.Text.Text)))
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.computeProof
-d_computeProof_3084 ::
+d_computeProof_3082 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof_3084 v0 v1 v2 ~v3 v4
-  = du_computeProof_3084 v0 v1 v2 v4
-du_computeProof_3084 ::
+d_computeProof_3082 v0 v1 v2 ~v3 v4
+  = du_computeProof_3082 v0 v1 v2 v4
+du_computeProof_3082 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-du_computeProof_3084 v0 v1 v2 v3
+du_computeProof_3082 v0 v1 v2 v3
   = coe
-      du_computeProof'45'aux_3076
+      du_computeProof'45'aux_3074
       (coe
          MAlonzo.Code.Class.Decidable.Core.d_dec_16
          (coe
@@ -586,42 +1063,42 @@ du_computeProof_3084 v0 v1 v2 v3
             (coe
                MAlonzo.Code.Ledger.Dijkstra.Specification.Script.Validation.du_evalP2Scripts_3612
                v0
-               (MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allP2ScriptsWithContext_3804
+               (MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_allP2ScriptsWithContext_3796
                   (coe v0) (coe v1) (coe v2) (coe v3)))
             (coe
                MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_isValid_3896
                (coe v3))))
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.completeness
-d_completeness_3088 ::
+d_completeness_3086 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Agda.Builtin.Unit.T_'8868'_6 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXOS'10632'__3818 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXOS'10632'__3810 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_completeness_3088 = erased
+d_completeness_3086 = erased
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational.Computational-UTXO
-d_Computational'45'UTXO_3104 ::
+d_Computational'45'UTXO_3102 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_Computational_306
-d_Computational'45'UTXO_3104 v0 v1
+d_Computational'45'UTXO_3102 v0 v1
   = coe
       MAlonzo.Code.Interface.ComputationalRelation.C_MkComputational_486
-      (d_computeProof_3202 (coe v0) (coe v1))
+      (d_computeProof_3200 (coe v0) (coe v1))
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.computeProof-aux
-d_computeProof'45'aux_3146 ::
+d_computeProof'45'aux_3144 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
+d_computeProof'45'aux_3144 v0 v1 v2 v3 v4 v5 v6
   = case coe v5 of
       MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v7 v8
         -> if coe v7
@@ -703,7 +1180,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       coe
                                                                                                                                                                                         MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                                                                                                         (coe
-                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3514)
+                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3508)
                                                                                                                                                                                         (coe
                                                                                                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                            (let v51
@@ -753,7 +1230,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                           erased
                                                                                                                                                                                                           v52)
                                                                                                                                                                                                        (coe
-                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                                                                                                                                           (coe
                                                                                                                                                                                                              v3))
                                                                                                                                                                                                        (coe
@@ -762,7 +1239,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasSpendInputs'45'Tx_4710)
                                                                                                                                                                                                           v4)))
                                                                                                                                                                                                  (coe
-                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_outs_3528
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_outs_3526
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v4))))
                                                                                                                                                                                            (coe
@@ -775,13 +1252,13 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasTxFees'45'TopLevelTx_4676)
                                                                                                                                                                                                     v4)
                                                                                                                                                                                                  (coe
-                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v3)))
                                                                                                                                                                                               (coe
                                                                                                                                                                                                  addInt
                                                                                                                                                                                                  (coe
-                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v3))
                                                                                                                                                                                                  (coe
@@ -794,7 +1271,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       coe
                                                                                                                                                                                         MAlonzo.Code.Ledger.Prelude.du_'10214'_'10215'_52
                                                                                                                                                                                         (coe
-                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3514)
+                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_HasCast'45'UTxOState_3508)
                                                                                                                                                                                         (coe
                                                                                                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                            (let v51
@@ -844,7 +1321,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                           erased
                                                                                                                                                                                                           v52)
                                                                                                                                                                                                        (coe
-                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                                                                                                                                           (coe
                                                                                                                                                                                                              v3))
                                                                                                                                                                                                        (coe
@@ -853,7 +1330,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_HasCollateralInputs'45'TopLevelTx_4670)
                                                                                                                                                                                                           v4)))
                                                                                                                                                                                                  (coe
-                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralOuts_3558
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralOuts_3550
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v4))))
                                                                                                                                                                                            (coe
@@ -861,25 +1338,25 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                               (coe
                                                                                                                                                                                                  addInt
                                                                                                                                                                                                  (coe
-                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralFees_3562
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralFees_3554
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v0)
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v4)
                                                                                                                                                                                                     (coe
-                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                                                                                                                                        (coe
                                                                                                                                                                                                           v3)))
                                                                                                                                                                                                  (coe
-                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3348
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_fees_3342
                                                                                                                                                                                                     (coe
                                                                                                                                                                                                        v3)))
                                                                                                                                                                                               (coe
-                                                                                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3350
+                                                                                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_donations_3344
                                                                                                                                                                                                  (coe
                                                                                                                                                                                                     v3))))))))
                                                                                                                                                                           (coe
-                                                                                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_UTXO_3874
+                                                                                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.C_UTXO_3878
                                                                                                                                                                              (coe
                                                                                                                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                                                                                                                                                                 (coe
@@ -1059,7 +1536,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                  (coe
                                                                     MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                  (coe
-                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                     (coe v2)))))
                                                       (coe
                                                          MAlonzo.Code.Axiom.Set.du__'8746'__708
@@ -1115,7 +1592,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                            (coe
                                                                               MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                            (coe
-                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                               (coe v2)))))
                                                                 (coe
                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_ReferenceInputsOf_4330
@@ -1161,7 +1638,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                      (coe
                                                                                         MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                                      (coe
-                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                         (coe v3)))))
                                                                           (coe
                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_SpendInputsOf_4310
@@ -1181,10 +1658,10 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                              = coe
                                                                                  MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
                                                                                  (coe
-                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3602
+                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3594
                                                                                     (coe v0)
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3286
+                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3280
                                                                                        (coe v2))
                                                                                     (coe
                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txVldt_3974
@@ -1206,19 +1683,19 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                            MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
                                                                                            (coe
                                                                                               MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
-                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_minfee_3550
+                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_minfee_3542
                                                                                                  (coe
                                                                                                     v0)
                                                                                                  (coe
                                                                                                     v1)
                                                                                                  (coe
-                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                     (coe
                                                                                                        v2))
                                                                                                  (coe
                                                                                                     v4)
                                                                                                  (coe
-                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                     (coe
                                                                                                        v2)))
                                                                                               (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txFee_3970
@@ -1277,27 +1754,27 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                         (coe
                                                                                                                            v0)))
                                                                                                                   (coe
-                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedBatch_3752
+                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedBatch_3744
                                                                                                                      (coe
                                                                                                                         v0)
                                                                                                                      (coe
                                                                                                                         v4)
                                                                                                                      (coe
-                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                         (coe
                                                                                                                            v2)))
                                                                                                                   (coe
-                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedBatch_3776
+                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedBatch_3768
                                                                                                                      (coe
                                                                                                                         v0)
                                                                                                                      (coe
-                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                         (coe
                                                                                                                            v2))
                                                                                                                      (coe
                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_pools_1588
                                                                                                                         (coe
-                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3294
+                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3288
                                                                                                                            (coe
                                                                                                                               v2)))
                                                                                                                      (coe
@@ -1322,7 +1799,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                (coe
                                                                                                                                   MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'Bool_16)
                                                                                                                                (coe
-                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_legacyMode_3298
+                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_legacyMode_3292
                                                                                                                                   (coe
                                                                                                                                      v2))
                                                                                                                                (coe
@@ -1336,27 +1813,27 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                      (coe
                                                                                                                                         v0)))
                                                                                                                                (coe
-                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedLegacy_3760
+                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedLegacy_3752
                                                                                                                                   (coe
                                                                                                                                      v0)
                                                                                                                                   (coe
                                                                                                                                      v4)
                                                                                                                                   (coe
-                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                      (coe
                                                                                                                                         v2)))
                                                                                                                                (coe
-                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedLegacy_3784
+                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedLegacy_3776
                                                                                                                                   (coe
                                                                                                                                      v0)
                                                                                                                                   (coe
-                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                      (coe
                                                                                                                                         v2))
                                                                                                                                   (coe
                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_pools_1588
                                                                                                                                      (coe
-                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3294
+                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3288
                                                                                                                                         (coe
                                                                                                                                            v2)))
                                                                                                                                   (coe
@@ -1381,7 +1858,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                             v4))
                                                                                                                                       (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxTxSize_416
                                                                                                                                          (coe
-                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                             (coe
                                                                                                                                                v2))))
                                                                                                                                    erased in
@@ -1405,14 +1882,14 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                    (coe
                                                                                                                                                       v1)
                                                                                                                                                    (coe
-                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                       (coe
                                                                                                                                                          v2))
                                                                                                                                                    (coe
                                                                                                                                                       v4))
                                                                                                                                                 (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxRefScriptSizePerTx_468
                                                                                                                                                    (coe
-                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                       (coe
                                                                                                                                                          v2))))
                                                                                                                                              erased in
@@ -1443,7 +1920,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                 v4))
                                                                                                                                                           (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxTxExUnits_420
                                                                                                                                                              (coe
-                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                 (coe
                                                                                                                                                                    v2))))
                                                                                                                                                        erased in
@@ -1636,7 +2113,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       (coe
                                                                                                                                                                                          MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)))
                                                                                                                                                                                 (coe
-                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                    (coe
                                                                                                                                                                                       v2))
                                                                                                                                                                                 (coe
@@ -1656,7 +2133,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                    (coe
                                                                                                                                                                                       v0)))
                                                                                                                                                                              (coe
-                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3540
+                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3532
                                                                                                                                                                                 (coe
                                                                                                                                                                                    v0)
                                                                                                                                                                                 (coe
@@ -1678,7 +2155,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                          (coe
                                                                                                                                                                                             MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v2))
                                                                                                                                                                                    (coe
@@ -1697,11 +2174,11 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v0))))
                                                                                                                                                                                 (coe
-                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3540
+                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3532
                                                                                                                                                                                    (coe
                                                                                                                                                                                       v0)
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralOuts_3558
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralOuts_3550
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v4)))
                                                                                                                                                                                 (coe
@@ -1710,13 +2187,13 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v0))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralFees_3562
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralFees_3554
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v0)
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v4)
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v2))))))
                                                                                                                                                                           (coe
@@ -1733,18 +2210,18 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                    (coe
                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_collateralPercentage_486
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v2))))
                                                                                                                                                                                 (mulInt
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3716
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3708
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v0)
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v4)
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v2)))
                                                                                                                                                                                    (coe
@@ -1763,13 +2240,13 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                    (coe
                                                                                                                                                                                       MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3716
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3708
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v0)
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v4)
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v2))))
                                                                                                                                                                                    (coe
@@ -1841,7 +2318,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                           v4))))
                                                                                                                                                                               (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxCollateralInputs_426
                                                                                                                                                                                  (coe
-                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                     (coe
                                                                                                                                                                                        v2))))
                                                                                                                                                                            erased in
@@ -1880,34 +2357,47 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                             (160 ::
                                                                                                                                                                                                                Integer))
                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_utxoEntrySize_3266
+                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_serSizeTxOut_3314
+                                                                                                                                                                                                            v1
                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                               v0)
-                                                                                                                                                                                                            (coe
-                                                                                                                                                                                                               v38)))
+                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                            v4
+                                                                                                                                                                                                            (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                                                                                               (coe
+                                                                                                                                                                                                                  v38))))
                                                                                                                                                                                                       (coe
                                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_coinsPerUTxOByte_462
                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                                             (coe
                                                                                                                                                                                                                v2)))))
                                                                                                                                                                                                 (coe
                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_txOutToValue_4784
                                                                                                                                                                                                    (coe
-                                                                                                                                                                                                      v38))))
+                                                                                                                                                                                                      MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                                                                                                                                                                                      (coe
+                                                                                                                                                                                                         v38)))))
                                                                                                                                                                                         (coe
-                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                           MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                            (coe
-                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                              MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                              (coe
+                                                                                                                                                                                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                            (coe
-                                                                                                                                                                                              v4)))
+                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_ixTxOuts_3522
+                                                                                                                                                                                              (coe
+                                                                                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                 (coe
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                 (coe
+                                                                                                                                                                                                    v4)))))
                                                                                                                                                                                      erased in
                                                                                                                                                                            coe
                                                                                                                                                                              (case coe
                                                                                                                                                                                      v38 of
                                                                                                                                                                                 MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v39
                                                                                                                                                                                   -> coe
-                                                                                                                                                                                       ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 o \8594\n   (.TransactionStructure.tokenAlgebra txs\n    Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.\8804\7511\n    .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.inject\n    (.TransactionStructure.tokenAlgebra txs)\n    ((addNat HasAdd.+ 160)\n     (Ledger.Dijkstra.Specification.Utxo.utxoEntrySize txs abs o)\n     *\n     .Ledger.Dijkstra.Specification.PParams.PParams.coinsPerUTxOByte\n     (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n      (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n      \915)))\n   (TransactionStructure.txOutToValue txs o))\n(TransactionStructure.allOuts txs txTop)"
+                                                                                                                                                                                       ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   (.TransactionStructure.tokenAlgebra txs\n    Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.\8804\7511\n    .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.inject\n    (.TransactionStructure.tokenAlgebra txs)\n    ((addNat HasAdd.+ 160)\n     (.AbstractFunctions.serSizeTxOut abs txTop\n      (.proj\8321 .patternInTele0))\n     *\n     .Ledger.Dijkstra.Specification.PParams.PParams.coinsPerUTxOByte\n     (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n      (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n      \915)))\n   (TransactionStructure.txOutToValue txs (.proj\8322 .patternInTele0)))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (Ledger.Dijkstra.Specification.Utxo.ixTxOuts txs abs\n  (TransactionStructure.allOuts txs txTop)))"
                                                                                                                                                                                         ::
                                                                                                                                                                                         Data.Text.Text)
                                                                                                                                                                                 MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v39
@@ -1923,30 +2413,38 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                         coe
                                                                                                                                                                                                           MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
                                                                                                                                                                                                           (coe
-                                                                                                                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_serializedSize_3310
-                                                                                                                                                                                                             v1
+                                                                                                                                                                                                             MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.d_size_220
+                                                                                                                                                                                                             (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_tokenAlgebra_2762
+                                                                                                                                                                                                                (coe
+                                                                                                                                                                                                                   v0))
                                                                                                                                                                                                              (coe
                                                                                                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_txOutToValue_4784
                                                                                                                                                                                                                 (coe
                                                                                                                                                                                                                    v40)))
                                                                                                                                                                                                           (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxValSize_424
                                                                                                                                                                                                              (coe
-                                                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                                                 (coe
                                                                                                                                                                                                                    v2)))))
                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                     MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                        MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                        (coe
+                                                                                                                                                                                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                        v4)))
+                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                        (coe
+                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                        (coe
+                                                                                                                                                                                                           v4))))
                                                                                                                                                                                                erased in
                                                                                                                                                                                      coe
                                                                                                                                                                                        (case coe
                                                                                                                                                                                                v40 of
                                                                                                                                                                                           MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v41
                                                                                                                                                                                             -> coe
-                                                                                                                                                                                                 ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 o \8594\n   (\8469-hasPreorder HasPreorder.\8804\n    .AbstractFunctions.serializedSize abs\n    (TransactionStructure.txOutToValue txs o))\n   (.Ledger.Dijkstra.Specification.PParams.PParams.maxValSize\n    (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n     (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n     \915)))\n(TransactionStructure.allOuts txs txTop)"
+                                                                                                                                                                                                 ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 txOut \8594\n   (\8469-hasPreorder HasPreorder.\8804\n    .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.size\n    (.TransactionStructure.tokenAlgebra txs)\n    (TransactionStructure.txOutToValue txs txOut))\n   (.Ledger.Dijkstra.Specification.PParams.PParams.maxValSize\n    (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n     (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n     \915)))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (TransactionStructure.allOuts txs txTop))"
                                                                                                                                                                                                   ::
                                                                                                                                                                                                   Data.Text.Text)
                                                                                                                                                                                           MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v41
@@ -1978,18 +2476,24 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                                        (coe
                                                                                                                                                                                                                           v42))))
                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                               MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                                                (coe
-                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                  MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                                  (coe
+                                                                                                                                                                                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                                                (coe
-                                                                                                                                                                                                                  v4)))
+                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                  (coe
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                  (coe
+                                                                                                                                                                                                                     v4))))
                                                                                                                                                                                                          erased in
                                                                                                                                                                                                coe
                                                                                                                                                                                                  (case coe
                                                                                                                                                                                                          v42 of
                                                                                                                                                                                                     MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v43
                                                                                                                                                                                                       -> coe
-                                                                                                                                                                                                           ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   Sum.All (const \8868)\n   (\955 a\8321 \8594\n      (\8469-hasPreorder HasPreorder.\8804\n       .Ledger.Core.Specification.Address.HasAttrSize.AttrSizeOf\n       (Ledger.Core.Specification.Address.HasAttrSize-BootstrapAddr\n        (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n         (.TransactionStructure.globalConstants txs))\n        (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n         (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n          (.TransactionStructure.cryptoStructure txs)))\n        (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n         (.TransactionStructure.cryptoStructure txs)))\n       a\8321)\n      64)\n   (.proj\8321 .patternInTele0))\n(TransactionStructure.allOuts txs txTop)"
+                                                                                                                                                                                                           ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   Sum.All (const \8868)\n   (\955 a\8321 \8594\n      (\8469-hasPreorder HasPreorder.\8804\n       .Ledger.Core.Specification.Address.HasAttrSize.AttrSizeOf\n       (Ledger.Core.Specification.Address.HasAttrSize-BootstrapAddr\n        (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n         (.TransactionStructure.globalConstants txs))\n        (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n         (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n          (.TransactionStructure.cryptoStructure txs)))\n        (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n         (.TransactionStructure.cryptoStructure txs)))\n       a\8321)\n      64)\n   (.proj\8321 .patternInTele0))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (TransactionStructure.allOuts txs txTop))"
                                                                                                                                                                                                             ::
                                                                                                                                                                                                             Data.Text.Text)
                                                                                                                                                                                                     MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v43
@@ -2023,18 +2527,24 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                                                     (coe
                                                                                                                                                                                                                                        v0)))))
                                                                                                                                                                                                                       (coe
-                                                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                         MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                            MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                                            (coe
+                                                                                                                                                                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                                            v4)))
+                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                            (coe
+                                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                            (coe
+                                                                                                                                                                                                                               v4))))
                                                                                                                                                                                                                    erased in
                                                                                                                                                                                                          coe
                                                                                                                                                                                                            (case coe
                                                                                                                                                                                                                    v44 of
                                                                                                                                                                                                               MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v45
                                                                                                                                                                                                                 -> coe
-                                                                                                                                                                                                                     ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   Ledger.Core.Specification.Address.netId\n   (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n    (.TransactionStructure.globalConstants txs))\n   (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n    (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n     (.TransactionStructure.cryptoStructure txs)))\n   (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n    (.TransactionStructure.cryptoStructure txs))\n   (.proj\8321 .patternInTele0)\n   \8801\n   .Ledger.Core.Specification.Epoch.GlobalConstants.NetworkId\n   (.TransactionStructure.globalConstants txs))\n(TransactionStructure.allOuts txs txTop)"
+                                                                                                                                                                                                                     ("\172\nClass.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n(\955 .patternInTele0 \8594\n   Ledger.Core.Specification.Address.netId\n   (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n    (.TransactionStructure.globalConstants txs))\n   (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n    (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n     (.TransactionStructure.cryptoStructure txs)))\n   (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n    (.TransactionStructure.cryptoStructure txs))\n   (.proj\8321 .patternInTele0)\n   \8801\n   .Ledger.Core.Specification.Epoch.GlobalConstants.NetworkId\n   (.TransactionStructure.globalConstants txs))\n(Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n (TransactionStructure.allOuts txs txTop))"
                                                                                                                                                                                                                       ::
                                                                                                                                                                                                                       Data.Text.Text)
                                                                                                                                                                                                               MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v45
@@ -2167,7 +2677,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                     (coe
                                                                        MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                     (coe
-                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                        (coe v2)))))
                                                          (coe
                                                             MAlonzo.Code.Axiom.Set.du__'8746'__708
@@ -2223,7 +2733,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                               (coe
                                                                                  MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                               (coe
-                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                  (coe v2)))))
                                                                    (coe
                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_ReferenceInputsOf_4330
@@ -2269,7 +2779,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                         (coe
                                                                                            MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
                                                                                         (coe
-                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3346
+                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo_3340
                                                                                            (coe
                                                                                               v3)))))
                                                                              (coe
@@ -2290,10 +2800,10 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                 = coe
                                                                                     MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
                                                                                     (coe
-                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3602
+                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_Dec'45'inInterval_3594
                                                                                        (coe v0)
                                                                                        (coe
-                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3286
+                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_slot_3280
                                                                                           (coe v2))
                                                                                        (coe
                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txVldt_3974
@@ -2315,19 +2825,19 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                               MAlonzo.Code.QstdlibZ45Zmeta.Tactic.GenError.du_dec'45'de'45'morgan_10
                                                                                               (coe
                                                                                                  MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
-                                                                                                 (MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_minfee_3550
+                                                                                                 (MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_minfee_3542
                                                                                                     (coe
                                                                                                        v0)
                                                                                                     (coe
                                                                                                        v1)
                                                                                                     (coe
-                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                        (coe
                                                                                                           v2))
                                                                                                     (coe
                                                                                                        v4)
                                                                                                     (coe
-                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                        (coe
                                                                                                           v2)))
                                                                                                  (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_txFee_3970
@@ -2387,27 +2897,27 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                            (coe
                                                                                                                               v0)))
                                                                                                                      (coe
-                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedBatch_3752
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedBatch_3744
                                                                                                                         (coe
                                                                                                                            v0)
                                                                                                                         (coe
                                                                                                                            v4)
                                                                                                                         (coe
-                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                            (coe
                                                                                                                               v2)))
                                                                                                                      (coe
-                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedBatch_3776
+                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedBatch_3768
                                                                                                                         (coe
                                                                                                                            v0)
                                                                                                                         (coe
-                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                            (coe
                                                                                                                               v2))
                                                                                                                         (coe
                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_pools_1588
                                                                                                                            (coe
-                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3294
+                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3288
                                                                                                                               (coe
                                                                                                                                  v2)))
                                                                                                                         (coe
@@ -2432,7 +2942,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                   (coe
                                                                                                                                      MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'Bool_16)
                                                                                                                                   (coe
-                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_legacyMode_3298
+                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_legacyMode_3292
                                                                                                                                      (coe
                                                                                                                                         v2))
                                                                                                                                   (coe
@@ -2446,27 +2956,27 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                         (coe
                                                                                                                                            v0)))
                                                                                                                                   (coe
-                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedLegacy_3760
+                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_consumedLegacy_3752
                                                                                                                                      (coe
                                                                                                                                         v0)
                                                                                                                                      (coe
                                                                                                                                         v4)
                                                                                                                                      (coe
-                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                         (coe
                                                                                                                                            v2)))
                                                                                                                                   (coe
-                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedLegacy_3784
+                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_producedLegacy_3776
                                                                                                                                      (coe
                                                                                                                                         v0)
                                                                                                                                      (coe
-                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                         (coe
                                                                                                                                            v2))
                                                                                                                                      (coe
                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_pools_1588
                                                                                                                                         (coe
-                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3294
+                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pState'8320'_3288
                                                                                                                                            (coe
                                                                                                                                               v2)))
                                                                                                                                      (coe
@@ -2491,7 +3001,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                v4))
                                                                                                                                          (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxTxSize_416
                                                                                                                                             (coe
-                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                (coe
                                                                                                                                                   v2))))
                                                                                                                                       erased in
@@ -2515,14 +3025,14 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                       (coe
                                                                                                                                                          v1)
                                                                                                                                                       (coe
-                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                          (coe
                                                                                                                                                             v2))
                                                                                                                                                       (coe
                                                                                                                                                          v4))
                                                                                                                                                    (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxRefScriptSizePerTx_468
                                                                                                                                                       (coe
-                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                          (coe
                                                                                                                                                             v2))))
                                                                                                                                                 erased in
@@ -2553,7 +3063,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                    v4))
                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxTxExUnits_420
                                                                                                                                                                 (coe
-                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                    (coe
                                                                                                                                                                       v2))))
                                                                                                                                                           erased in
@@ -2746,7 +3256,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                          (coe
                                                                                                                                                                                             MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v2))
                                                                                                                                                                                    (coe
@@ -2766,7 +3276,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v0)))
                                                                                                                                                                                 (coe
-                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3540
+                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3532
                                                                                                                                                                                    (coe
                                                                                                                                                                                       v0)
                                                                                                                                                                                    (coe
@@ -2788,7 +3298,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                             (coe
                                                                                                                                                                                                MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)))
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v2))
                                                                                                                                                                                       (coe
@@ -2807,11 +3317,11 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v0))))
                                                                                                                                                                                    (coe
-                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3540
+                                                                                                                                                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_balance_3532
                                                                                                                                                                                       (coe
                                                                                                                                                                                          v0)
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralOuts_3558
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralOuts_3550
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v4)))
                                                                                                                                                                                    (coe
@@ -2820,13 +3330,13 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v0))
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralFees_3562
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_collateralFees_3554
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v0)
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v4)
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v2))))))
                                                                                                                                                                              (coe
@@ -2843,18 +3353,18 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       (coe
                                                                                                                                                                                          MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_collateralPercentage_486
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v2))))
                                                                                                                                                                                    (mulInt
                                                                                                                                                                                       (coe
-                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3716
+                                                                                                                                                                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3708
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v0)
                                                                                                                                                                                          (coe
                                                                                                                                                                                             v4)
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v2)))
                                                                                                                                                                                       (coe
@@ -2873,13 +3383,13 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                       (coe
                                                                                                                                                                                          MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
                                                                                                                                                                                          (coe
-                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3716
+                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_charge_3708
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v0)
                                                                                                                                                                                             (coe
                                                                                                                                                                                                v4)
                                                                                                                                                                                             (coe
-                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3292
+                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_utxo'8320'_3286
                                                                                                                                                                                                (coe
                                                                                                                                                                                                   v2))))
                                                                                                                                                                                       (coe
@@ -2951,7 +3461,7 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                              v4))))
                                                                                                                                                                                  (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxCollateralInputs_426
                                                                                                                                                                                     (coe
-                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                        (coe
                                                                                                                                                                                           v2))))
                                                                                                                                                                               erased in
@@ -2990,34 +3500,47 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                                (160 ::
                                                                                                                                                                                                                   Integer))
                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_utxoEntrySize_3266
+                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_serSizeTxOut_3314
+                                                                                                                                                                                                               v1
                                                                                                                                                                                                                (coe
-                                                                                                                                                                                                                  v0)
-                                                                                                                                                                                                               (coe
-                                                                                                                                                                                                                  v38)))
+                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                               v4
+                                                                                                                                                                                                               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                                                                                                  (coe
+                                                                                                                                                                                                                     v38))))
                                                                                                                                                                                                          (coe
                                                                                                                                                                                                             MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_coinsPerUTxOByte_462
                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                                                (coe
                                                                                                                                                                                                                   v2)))))
                                                                                                                                                                                                    (coe
                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_txOutToValue_4784
                                                                                                                                                                                                       (coe
-                                                                                                                                                                                                         v38))))
+                                                                                                                                                                                                         MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                                                                                                                                                                                         (coe
+                                                                                                                                                                                                            v38)))))
                                                                                                                                                                                            (coe
-                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                              MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                               (coe
-                                                                                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                 (coe
+                                                                                                                                                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                               (coe
-                                                                                                                                                                                                 v4)))
+                                                                                                                                                                                                 MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.du_ixTxOuts_3522
+                                                                                                                                                                                                 (coe
+                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                    (coe
+                                                                                                                                                                                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                    (coe
+                                                                                                                                                                                                       v4)))))
                                                                                                                                                                                         erased in
                                                                                                                                                                               coe
                                                                                                                                                                                 (case coe
                                                                                                                                                                                         v38 of
                                                                                                                                                                                    MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v39
                                                                                                                                                                                      -> coe
-                                                                                                                                                                                          ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 o \8594\n    (.TransactionStructure.tokenAlgebra txs\n     Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.\8804\7511\n     .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.inject\n     (.TransactionStructure.tokenAlgebra txs)\n     ((addNat HasAdd.+ 160)\n      (Ledger.Dijkstra.Specification.Utxo.utxoEntrySize txs abs o)\n      *\n      .Ledger.Dijkstra.Specification.PParams.PParams.coinsPerUTxOByte\n      (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n       (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n       \915)))\n    (TransactionStructure.txOutToValue txs o))\n (TransactionStructure.allOuts txs txTop))"
+                                                                                                                                                                                          ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 .patternInTele0 \8594\n    (.TransactionStructure.tokenAlgebra txs\n     Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.\8804\7511\n     .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.inject\n     (.TransactionStructure.tokenAlgebra txs)\n     ((addNat HasAdd.+ 160)\n      (.AbstractFunctions.serSizeTxOut abs txTop\n       (.proj\8321 .patternInTele0))\n      *\n      .Ledger.Dijkstra.Specification.PParams.PParams.coinsPerUTxOByte\n      (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n       (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n       \915)))\n    (TransactionStructure.txOutToValue txs (.proj\8322 .patternInTele0)))\n (Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n  (Ledger.Dijkstra.Specification.Utxo.ixTxOuts txs abs\n   (TransactionStructure.allOuts txs txTop))))"
                                                                                                                                                                                            ::
                                                                                                                                                                                            Data.Text.Text)
                                                                                                                                                                                    MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v39
@@ -3033,30 +3556,38 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                            coe
                                                                                                                                                                                                              MAlonzo.Code.Class.Decidable.Instances.d_ℕ'45'Dec'45''8804'_34
                                                                                                                                                                                                              (coe
-                                                                                                                                                                                                                MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.d_serializedSize_3310
-                                                                                                                                                                                                                v1
+                                                                                                                                                                                                                MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.d_size_220
+                                                                                                                                                                                                                (MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_tokenAlgebra_2762
+                                                                                                                                                                                                                   (coe
+                                                                                                                                                                                                                      v0))
                                                                                                                                                                                                                 (coe
                                                                                                                                                                                                                    MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_txOutToValue_4784
                                                                                                                                                                                                                    (coe
                                                                                                                                                                                                                       v40)))
                                                                                                                                                                                                              (MAlonzo.Code.Ledger.Dijkstra.Specification.PParams.d_maxValSize_424
                                                                                                                                                                                                                 (coe
-                                                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3288
+                                                                                                                                                                                                                   MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_pparams_3282
                                                                                                                                                                                                                    (coe
                                                                                                                                                                                                                       v2)))))
                                                                                                                                                                                                      (coe
-                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                        MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                                         (coe
-                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                           MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                           (coe
+                                                                                                                                                                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                                         (coe
-                                                                                                                                                                                                           v4)))
+                                                                                                                                                                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                           (coe
+                                                                                                                                                                                                              MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                           (coe
+                                                                                                                                                                                                              v4))))
                                                                                                                                                                                                   erased in
                                                                                                                                                                                         coe
                                                                                                                                                                                           (case coe
                                                                                                                                                                                                   v40 of
                                                                                                                                                                                              MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v41
                                                                                                                                                                                                -> coe
-                                                                                                                                                                                                    ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 o \8594\n    (\8469-hasPreorder HasPreorder.\8804\n     .AbstractFunctions.serializedSize abs\n     (TransactionStructure.txOutToValue txs o))\n    (.Ledger.Dijkstra.Specification.PParams.PParams.maxValSize\n     (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n      (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n      \915)))\n (TransactionStructure.allOuts txs txTop))"
+                                                                                                                                                                                                    ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 txOut \8594\n    (\8469-hasPreorder HasPreorder.\8804\n     .Ledger.Conway.Specification.TokenAlgebra.Base.TokenAlgebra.size\n     (.TransactionStructure.tokenAlgebra txs)\n     (TransactionStructure.txOutToValue txs txOut))\n    (.Ledger.Dijkstra.Specification.PParams.PParams.maxValSize\n     (.Ledger.Dijkstra.Specification.PParams.HasPParams.PParamsOf\n      (Ledger.Dijkstra.Specification.Utxo.HasPParams-UTxOEnv txs abs)\n      \915)))\n (Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n  (TransactionStructure.allOuts txs txTop)))"
                                                                                                                                                                                                      ::
                                                                                                                                                                                                      Data.Text.Text)
                                                                                                                                                                                              MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v41
@@ -3088,18 +3619,24 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                                           (coe
                                                                                                                                                                                                                              v42))))
                                                                                                                                                                                                                (coe
-                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                  MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                     MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                                     (coe
+                                                                                                                                                                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                                                   (coe
-                                                                                                                                                                                                                     v4)))
+                                                                                                                                                                                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                     (coe
+                                                                                                                                                                                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                     (coe
+                                                                                                                                                                                                                        v4))))
                                                                                                                                                                                                             erased in
                                                                                                                                                                                                   coe
                                                                                                                                                                                                     (case coe
                                                                                                                                                                                                             v42 of
                                                                                                                                                                                                        MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v43
                                                                                                                                                                                                          -> coe
-                                                                                                                                                                                                              ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 .patternInTele0 \8594\n    Sum.All (const \8868)\n    (\955 a\8321 \8594\n       (\8469-hasPreorder HasPreorder.\8804\n        .Ledger.Core.Specification.Address.HasAttrSize.AttrSizeOf\n        (Ledger.Core.Specification.Address.HasAttrSize-BootstrapAddr\n         (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n          (.TransactionStructure.globalConstants txs))\n         (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n          (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n           (.TransactionStructure.cryptoStructure txs)))\n         (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n          (.TransactionStructure.cryptoStructure txs)))\n        a\8321)\n       64)\n    (.proj\8321 .patternInTele0))\n (TransactionStructure.allOuts txs txTop))"
+                                                                                                                                                                                                              ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 .patternInTele0 \8594\n    Sum.All (const \8868)\n    (\955 a\8321 \8594\n       (\8469-hasPreorder HasPreorder.\8804\n        .Ledger.Core.Specification.Address.HasAttrSize.AttrSizeOf\n        (Ledger.Core.Specification.Address.HasAttrSize-BootstrapAddr\n         (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n          (.TransactionStructure.globalConstants txs))\n         (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n          (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n           (.TransactionStructure.cryptoStructure txs)))\n         (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n          (.TransactionStructure.cryptoStructure txs)))\n        a\8321)\n       64)\n    (.proj\8321 .patternInTele0))\n (Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n  (TransactionStructure.allOuts txs txTop)))"
                                                                                                                                                                                                                ::
                                                                                                                                                                                                                Data.Text.Text)
                                                                                                                                                                                                        MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v43
@@ -3133,18 +3670,24 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                                                                                                                                                                                                                                        (coe
                                                                                                                                                                                                                                           v0)))))
                                                                                                                                                                                                                          (coe
-                                                                                                                                                                                                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                            MAlonzo.Code.Axiom.Set.du_fromList_456
                                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                               MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                                                                                                               (coe
+                                                                                                                                                                                                                                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
                                                                                                                                                                                                                             (coe
-                                                                                                                                                                                                                               v4)))
+                                                                                                                                                                                                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.du_allOuts_4806
+                                                                                                                                                                                                                               (coe
+                                                                                                                                                                                                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.C_TxLevelTop_10)
+                                                                                                                                                                                                                               (coe
+                                                                                                                                                                                                                                  v4))))
                                                                                                                                                                                                                       erased in
                                                                                                                                                                                                             coe
                                                                                                                                                                                                               (case coe
                                                                                                                                                                                                                       v44 of
                                                                                                                                                                                                                  MAlonzo.Code.Data.Sum.Base.C_inj'8321'_38 v45
                                                                                                                                                                                                                    -> coe
-                                                                                                                                                                                                                        ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 .patternInTele0 \8594\n    Ledger.Core.Specification.Address.netId\n    (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n     (.TransactionStructure.globalConstants txs))\n    (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n     (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n      (.TransactionStructure.cryptoStructure txs)))\n    (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n     (.TransactionStructure.cryptoStructure txs))\n    (.proj\8321 .patternInTele0)\n    \8801\n    .Ledger.Core.Specification.Epoch.GlobalConstants.NetworkId\n    (.TransactionStructure.globalConstants txs))\n (TransactionStructure.allOuts txs txTop))"
+                                                                                                                                                                                                                        ("(\172\n Class.IsSet.All-syntax (.Axiom.Set.Theory\7496.th List-Model\7496)\n (\955 .patternInTele0 \8594\n    Ledger.Core.Specification.Address.netId\n    (.Ledger.Core.Specification.Epoch.GlobalConstants.Network\n     (.TransactionStructure.globalConstants txs))\n    (.Ledger.Core.Specification.Crypto.isHashableSet.THash\n     (.Ledger.Core.Specification.Crypto.CryptoStructure.khs\n      (.TransactionStructure.cryptoStructure txs)))\n    (.Ledger.Core.Specification.Crypto.CryptoStructure.ScriptHash\n     (.TransactionStructure.cryptoStructure txs))\n    (.proj\8321 .patternInTele0)\n    \8801\n    .Ledger.Core.Specification.Epoch.GlobalConstants.NetworkId\n    (.TransactionStructure.globalConstants txs))\n (Axiom.Set.Theory.fromList (.Axiom.Set.Theory\7496.th List-Model\7496)\n  (TransactionStructure.allOuts txs txTop)))"
                                                                                                                                                                                                                          ::
                                                                                                                                                                                                                          Data.Text.Text)
                                                                                                                                                                                                                  MAlonzo.Code.Data.Sum.Base.C_inj'8322'_42 v45
@@ -3210,33 +3753,33 @@ d_computeProof'45'aux_3146 v0 v1 v2 v3 v4 v5 v6
                        _ -> MAlonzo.RTE.mazUnreachableError)
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.computeProof
-d_computeProof_3202 ::
+d_computeProof_3200 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
   MAlonzo.Code.Interface.ComputationalRelation.T_ComputationResult_36
-d_computeProof_3202 v0 v1 v2 v3 v4
+d_computeProof_3200 v0 v1 v2 v3 v4
   = coe
-      d_computeProof'45'aux_3146 (coe v0) (coe v1) (coe v2) (coe v3)
+      d_computeProof'45'aux_3144 (coe v0) (coe v1) (coe v2) (coe v3)
       (coe v4)
       (coe
          MAlonzo.Code.Class.Decidable.Core.d_dec_16
          (coe
             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
             (coe
-               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_UTXO'45'premises_3876
+               MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.d_UTXO'45'premises_3880
                (coe v0) (coe v1) (coe v4) (coe v2) (coe v3))))
-      (coe du_computeProof_3084 (coe v0) (coe v1) (coe v2) (coe v4))
+      (coe du_computeProof_3082 (coe v0) (coe v1) (coe v2) (coe v4))
 -- Ledger.Dijkstra.Specification.Utxo.Properties.Computational._.go.completeness
-d_completeness_3206 ::
+d_completeness_3204 ::
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_TransactionStructure_58 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Abstract.T_AbstractFunctions_3290 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3270 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOEnv_3264 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
   MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.T_Tx_3870 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3338 ->
-  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXO'10632'__3850 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T_UTxOState_3332 ->
+  MAlonzo.Code.Ledger.Dijkstra.Specification.Utxo.T__'8866'_'8640''10631'_'44'UTXO'10632'__3846 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_completeness_3206 = erased
+d_completeness_3204 = erased

@@ -134,7 +134,7 @@ du_Computational'45'RUPD_3014 v0
                                                   (coe
                                                      MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
                                                      (coe
-                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_createRUpd_4414
+                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.du_createRUpd_4412
                                                         (coe v0)
                                                         (coe
                                                            MAlonzo.Code.Ledger.Core.Specification.Epoch.d_SlotsPerEpoch'7580'_336
@@ -204,12 +204,12 @@ du_Computational'45'TICK_3094 v0
                         (coe
                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                            (coe
-                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4336
+                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4334
                               (coe v2))
                            (coe
-                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4340
+                              MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4338
                               (coe v2)))
-                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4342
+                        (MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_ru_4340
                            (coe v5))
                         v3)
                      (\ v7 ->
@@ -220,25 +220,25 @@ du_Computational'45'TICK_3094 v0
                                  (coe
                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
                                     (coe
-                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4348
+                                       MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.C_constructor_4346
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4334
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_lastEpoch_4332
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4336
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bprev_4334
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4338
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_bcur_4336
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4340
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_epochState_4338
                                           (coe v5))
                                        (coe v8)
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4344
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_pd_4342
                                           (coe v5))
                                        (coe
-                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4346
+                                          MAlonzo.Code.Ledger.Dijkstra.Specification.Epoch.d_leiosCommittee_4344
                                           (coe v5)))
                                     (coe
                                        MAlonzo.Code.Ledger.Dijkstra.Specification.RewardUpdate.C_TICK_3088
