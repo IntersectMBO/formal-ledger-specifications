@@ -1,6 +1,6 @@
 open import Ledger.Core.Foreign.ExternalFunctions
 
-module Ledger.Conway.Foreign.ExternalStructures (externalFunctions : ExternalFunctions) where
+module Ledger.Conway.Foreign.ExternalStructures (externalFunctions : ExternalFunctions) (let open ExternalFunctions externalFunctions) where
 
 open import Data.Nat.Instances using (ℕ-≤-isDecTotalOrder)
 open import Relation.Binary.Bundles
@@ -88,7 +88,7 @@ instance
   HSAbstractFunctions : AbstractFunctions
   HSAbstractFunctions = record
     { txscriptfee = λ tt y → 0
-    ; serSize     = λ v → 0
+    ; serSizeTxOut = λ tx ix → extTxOutSize (TxIdOf tx) ix
     ; indexOfImp  = record
       { indexOfDCert          =
           λ x xs → Data.Fin.toℕ <$> findIndexᵇ (_== x) xs

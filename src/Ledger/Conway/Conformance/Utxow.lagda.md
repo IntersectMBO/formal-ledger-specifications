@@ -49,7 +49,7 @@ data _⊢_⇀⦇_,UTXOW⦈_ where
                                                      then txOutToDataHash txout
                                                      else nothing) (range (utxo ∣ txIns))
         refInputsDataHashes = mapPartial txOutToDataHash (range (utxo ∣ refInputs))
-        outputsDataHashes   = mapPartial txOutToDataHash (L.allOuts txb)
+        outputsDataHashes   = mapPartial txOutToDataHash (fromList (L.allOuts txb))
         nativeScripts       = mapPartial toP1Script (txscripts tx utxo)
         scriptRdrptrs       =
           mapPartial

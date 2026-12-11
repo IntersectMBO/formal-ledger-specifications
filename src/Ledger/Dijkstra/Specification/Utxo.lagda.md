@@ -60,13 +60,6 @@ totalRefScriptsSize : UTxO → TopLevelTx → ℕ
 totalRefScriptsSize utxo txTop =
   ∑ˡ[ x ← setToList (allReferenceScripts txTop utxo) ] scriptSize x
 
--- utxoEntrySizeWithoutVal = 27 words (8 bytes)
-utxoEntrySizeWithoutVal : MemoryEstimate
-utxoEntrySizeWithoutVal = 8
-
-utxoEntrySize : TxOut → MemoryEstimate
-utxoEntrySize (_ , v , _ , _) = utxoEntrySizeWithoutVal + size v
-
 open PParams
 ```
 -->
@@ -235,11 +228,11 @@ private
 -->
 
 ```agda
+ixTxOuts : List TxOut → List (ℕ × TxOut)
+ixTxOuts txOuts = L.zip (L.upTo (length txOuts)) txOuts
+
 outs : Tx ℓ  → UTxO
-outs tx = mapKeys (TxIdOf tx ,_) (fromListᵐ (L.zip indices (TxOutsOf tx)))
-  where
-    indices : List ℕ
-    indices = L.upTo (length (TxOutsOf tx))
+outs tx = mapKeys (TxIdOf tx ,_) (fromListᵐ (ixTxOuts (TxOutsOf tx)))
 
 balance : UTxO → Value
 balance utxo = ∑[ x ← mapValues txOutToValue utxo ] x
@@ -475,9 +468,9 @@ data _⊢_⇀⦇_,SUBUTXO⦈_ : SubUTxOEnv → UTxOState → SubLevelTx → UTxO
     ∙ SpendInputsOf txSub ⊆ dom (UTxOOf s₀) -- (3)
     ∙ inInterval (SlotOf Γ) (ValidIntervalOf txSub)
     ∙ coin (MintedValueOf txSub) ≡ 0
-    ∙ ∀[ o ∈ fromList (TxOutsOf txSub) ]
-       (inject ((UTxOOverhead + utxoEntrySize o) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue o)
-    ∙ ∀[ o ∈ fromList (TxOutsOf txSub) ] (serializedSize (txOutToValue o) ≤ maxValSize (PParamsOf Γ))
+    ∙ ∀[ (ix , out) ∈ fromList (ixTxOuts (TxOutsOf txSub)) ]
+       (inject ((UTxOOverhead + serSizeTxOut txSub ix) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue out)
+    ∙ ∀[ txOut ∈ fromList (TxOutsOf txSub) ] (size (txOutToValue txOut) ≤ maxValSize (PParamsOf Γ))
     ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txSub) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize) a)
     ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txSub) ] (netId a ≡ NetworkId)
     ∙ MaybeNetworkIdOf txSub ~ just NetworkId
@@ -519,6 +512,8 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState 
     let
       UTxOOverhead = 160
       maxBootstrapAddrSize = 64
+      allTxOuts   = fromList (TxOutsOf txTop)
+      allIxTxOuts = fromList (ixTxOuts (TxOutsOf txTop))
     in
     ∙ SpendInputsOf txTop ≢ ∅
     ∙ SpendInputsOf txTop ∪ CollateralInputsOf txTop ⊆ dom (UTxOOf Γ) -- (2)
@@ -535,9 +530,9 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState 
     ∙ ((RedeemersOf txTop ˢ ≢ ∅) ⊎ (List.Any (λ txSub → RedeemersOf txSub ˢ ≢ ∅) (SubTransactionsOf txTop))
         → collateralCheck (PParamsOf Γ) txTop (UTxOOf Γ))
     ∙ lengthˢ (CollateralInputsOf txTop) ≤ (PParamsOf Γ) .maxCollateralInputs
-    ∙ ∀[ o ∈ fromList (TxOutsOf txTop) ]
-         (inject ((UTxOOverhead + utxoEntrySize o) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue o)
-    ∙ ∀[ o ∈ fromList (TxOutsOf txTop) ] (serializedSize (txOutToValue o) ≤ maxValSize (PParamsOf Γ))
+    ∙ ∀[ (ix , out) ∈ fromList (ixTxOuts (TxOutsOf txTop)) ]
+         (inject ((UTxOOverhead + serSizeTxOut txTop ix) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue out)
+    ∙ ∀[ txOut ∈ fromList (TxOutsOf txTop) ] (size (txOutToValue txOut) ≤ maxValSize (PParamsOf Γ))
     ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txTop) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize)) a
     ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txTop) ] (netId a ≡ NetworkId)
     ∙ MaybeNetworkIdOf txTop ~ just NetworkId

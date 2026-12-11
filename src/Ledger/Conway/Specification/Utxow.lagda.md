@@ -244,7 +244,7 @@ data _⊢_⇀⦇_,UTXOW⦈_ : UTxOEnv → UTxOState → Tx → UTxOState → Typ
                                                       then txOutToDataHash txout
                                                       else nothing) (range (utxo ∣ txIns))
          refInputsDataHashes = mapPartial txOutToDataHash (range (utxo ∣ refInputs))
-         outputsDataHashes   = mapPartial txOutToDataHash (allOuts txb)
+         outputsDataHashes   = mapPartial txOutToDataHash (fromList (allOuts txb))
          nativeScripts       = mapPartial toP1Script (txscripts tx utxo)
          scriptRdrptrs       =
            mapPartial
