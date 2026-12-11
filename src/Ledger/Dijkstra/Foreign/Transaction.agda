@@ -117,6 +117,8 @@ record TxBodyTop : Type where
     txIns                    : ℙ TxIn
     referenceInputs          : ℙ TxIn
     collateralInputs         : ℙ TxIn
+    totalCollateral          : Maybe Coin
+    collateralReturn         : Maybe TxOut
     txOuts                   : List TxOut
     txId                     : TxId
     txCerts                  : List DCert

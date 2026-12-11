@@ -213,6 +213,16 @@ Of particular note in the Dijkstra era are
    this field contains the collateral inputs provided to cover script execution
    costs in case of script failure;
 
++  `totalCollateral`{.AgdaField} and `collateralReturn`{.AgdaField}: only present
+   in top-level transactions, these optional fields matter only when a script in
+   the batch fails.  The batch then spends its collateral inputs whole;
+   `collateralReturn`{.AgdaField} receives the part of their value that is not
+   collected as fees, and `totalCollateral`{.AgdaField} states the amount
+   collected, which the ledger checks against the inputs and the return.
+   Dijkstra forbids a pointer address in the return, and here none can occur: an
+   address has no pointer form, since the `stake`{.AgdaField} part of a
+   `BaseAddr`{.AgdaRecord} is a `Maybe Credential`;
+
 +  `txFee`{.AgdaField}: only present in top-level transactions,
    this field contains the fee paid for processing the transaction;
 
@@ -259,6 +269,8 @@ Of particular note in the Dijkstra era are
         txIns                : ℙ TxIn
         referenceInputs      : ℙ TxIn
         collateralInputs     : InTopLevel txLevel (ℙ TxIn)
+        totalCollateral      : InTopLevel txLevel (Maybe Coin)
+        collateralReturn     : InTopLevel txLevel (Maybe TxOut)
         txOuts               : List TxOut
         txId                 : TxId
         txCerts              : List DCert
@@ -337,6 +349,14 @@ could be either of them.
   record HasCollateralInputs {txLevel} {a} (A : Type a) : Type a where
     field CollateralInputsOf : A → InTopLevel txLevel (ℙ TxIn)
   open HasCollateralInputs ⦃...⦄ public
+
+  record HasTotalCollateral {txLevel} {a} (A : Type a) : Type a where
+    field TotalCollateralOf : A → InTopLevel txLevel (Maybe Coin)
+  open HasTotalCollateral ⦃...⦄ public
+
+  record HasCollateralReturn {txLevel} {a} (A : Type a) : Type a where
+    field CollateralReturnOf : A → InTopLevel txLevel (Maybe TxOut)
+  open HasCollateralReturn ⦃...⦄ public
 
   record HasTxFees {txLevel} {a} (A : Type a) : Type a where
     field TxFeesOf : A → InTopLevel txLevel Fees
@@ -455,6 +475,12 @@ could be either of them.
 
     HasCollateralInputs-TopLevelTx : HasCollateralInputs TopLevelTx
     HasCollateralInputs-TopLevelTx .CollateralInputsOf = TxBody.collateralInputs ∘ TxBodyOf
+
+    HasTotalCollateral-TopLevelTx : HasTotalCollateral TopLevelTx
+    HasTotalCollateral-TopLevelTx .TotalCollateralOf = TxBody.totalCollateral ∘ TxBodyOf
+
+    HasCollateralReturn-TopLevelTx : HasCollateralReturn TopLevelTx
+    HasCollateralReturn-TopLevelTx .CollateralReturnOf = TxBody.collateralReturn ∘ TxBodyOf
 
     HasTxFees-TopLevelTx : HasTxFees TopLevelTx
     HasTxFees-TopLevelTx .TxFeesOf = TxBody.txFee ∘ TxBodyOf
@@ -587,7 +613,9 @@ In the Dijkstra era, we need to talk about which UTxO a helper is parameterised 
 
 - Script availability is batch-scoped; in the ledger rules, the global
   script universe is computed once per batch (using
-  `getAllScripts`{.AgdaFunction}).
+  `getAllScripts`{.AgdaFunction}).  It includes the scripts of the outputs
+  in the batch and of the collateral return, whether or not the return is
+  created.
 
 - Data is _not_ shared among transactions in a batch.
 
@@ -616,15 +644,20 @@ In the Dijkstra era, we need to talk about which UTxO a helper is parameterised 
                                    (ReferenceInputsOf txTop)
                                    (SubTransactionsOf txTop)
 
-  --| Outputs
+  --| Outputs of a Tx, and the collateral return of a top-level one
+  allOuts : ∀ {ℓ} → Tx ℓ → List TxOut
+  allOuts {TxLevelTop} tx = TxOutsOf tx ++ maybe [_] [] (CollateralReturnOf tx)
+  allOuts {TxLevelSub} tx = TxOutsOf tx
+
+  --| Outputs of a batch
   allOutputs : TopLevelTx → ℙ TxOut
-  allOutputs txTop = foldl (λ acc txSub → acc ∪ fromList (TxOutsOf txSub))
-                           (fromList (TxOutsOf txTop))
+  allOutputs txTop = foldl (λ acc txSub → acc ∪ fromList (allOuts txSub))
+                           (fromList (allOuts txTop))
                            (SubTransactionsOf txTop)
 
-  --| Set of scripts from outputs of a Tx
+  --| Set of scripts from outputs of a Tx (allOuts)
   outputScripts : Tx txLevel → ℙ Script
-  outputScripts = mapPartial txOutToScript ∘ fromList ∘ TxOutsOf
+  outputScripts = mapPartial txOutToScript ∘ fromList ∘ allOuts
 
   --| Set of scripts from outputs in a batch
   allOutputScripts : TopLevelTx → ℙ Script

@@ -48,6 +48,14 @@ Here are some key components of the transaction body.
 
 +  `txFee`{.AgdaField} denotes a transaction fee to be added to the fee pot.
 
++  `collateralInputs`{.AgdaField}, `totalCollateral`{.AgdaField} and
+   `collateralReturn`{.AgdaField} matter only when a script fails.  The
+   transaction then takes effect only through its collateral: it spends the
+   collateral inputs whole; `collateralReturn`{.AgdaField}, if present, receives
+   the part of their value that is not collected as fees, and
+   `totalCollateral`{.AgdaField}, if present, states the amount collected, which
+   the ledger checks against the inputs and the return.
+
 +  `txId`{.AgdaField} denotes the hash of the serialized form of the
    transaction—the form in which the transaction is included in a block.
 
