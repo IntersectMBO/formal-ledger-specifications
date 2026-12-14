@@ -50,7 +50,8 @@ theorem is false.  On-chain states satisfy the hypothesis by construction.
 The Dijkstra `LEDGER-pov`{.AgdaFunction} does not decompose into independent
 `SUBLEDGERS-pov`{.AgdaFunction} and `UTXOW-pov`{.AgdaFunction} pieces.  Individual
 `SUBUTXO`{.AgdaDatatype} rules have no balance equation.  A balance equation is
-only available at the batch level: `consumedBatch ≡ producedBatch`.
+only available at the batch level, for a phase-2-valid batch:
+`consumedBatch ≡ producedBatch`.
 Subtransactions may individually transfer value between UTxO and
 `CertState`{.AgdaRecord} without local balancing.
 
@@ -290,14 +291,16 @@ module LEDGER-PoV
       → getCoin s₀ + cbalance (outs tx) + TxFeesOf tx + DonationsOf tx
         ≡ getCoin s₁ + cbalance (UTxOOf s₀ ∣ SpendInputsOf tx) )
 
-  -- Closed-form coin projection of the batch balance `consumedBatch ≡ producedBatch`
-  -- (the minted terms drop by `noMintTx`/`noMintSubTx`).  The cert deposit summands
-  -- are in the spec's *closed form* — `refundCertDeposits`/`newCertDeposits` over
-  -- `allDCerts tx`, with the pool set drawn from the environment's pre-batch
-  -- `pools₀` — keeping this a pure UTxO obligation.  The governance-deposit summands
-  -- sit on the produced side, matching `producedTx`.
+  -- Closed-form coin projection of the batch balance `consumedBatch ≡ producedBatch`,
+  -- which `UTXO` checks for a phase-2-valid batch (the minted terms drop by
+  -- `noMintTx`/`noMintSubTx`).  The cert deposit summands are in the spec's *closed
+  -- form*: `refundCertDeposits`/`newCertDeposits` over `allDCerts tx`, with the pool
+  -- set drawn from the environment's pre-batch `pools₀`, keeping this a pure UTxO
+  -- obligation.  The governance-deposit summands sit on the produced side, matching
+  -- `producedTx`.
   ( UTXOW-batch-balance-coin : {Γ' : UTxOEnv} {s₀ s₁ : UTxOState}
       → Γ' ⊢ s₀ ⇀⦇ tx ,UTXOW⦈ s₁
+      → IsValidFlagOf tx ≡ true
       → cbalance (UTxOOf Γ' ∣ SpendInputsOf tx) + getCoin (WithdrawalsOf tx)
           + sum (map (λ stx → cbalance (UTxOOf Γ' ∣ SpendInputsOf stx) + getCoin (WithdrawalsOf stx))
                      (SubTransactionsOf tx))
@@ -966,7 +969,7 @@ preserved" invariant:
         closedEq : Ctop + Wtop + CsubW + refundCertDeposits pp (allDCerts tx)
                  ≡ O + F + DN + DDtop + PsubDD
                    + newCertDeposits pp (dom (PoolsOf (CertStateOf s))) (allDCerts tx) + totGov
-        closedEq = UTXOW-batch-balance-coin utxoStep
+        closedEq = UTXOW-batch-balance-coin utxoStep valid
 
         -- Batch-wide cert deposit accounting, in ℕ form: pre-batch deposits + new
         -- deposits ≡ post-batch deposits + refunds.  Composed from the per-step
