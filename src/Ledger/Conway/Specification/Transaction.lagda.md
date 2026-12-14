@@ -48,6 +48,16 @@ Here are some key components of the transaction body.
 
 +  `txFee`{.AgdaField} denotes a transaction fee to be added to the fee pot.
 
++  `collateralInputs`{.AgdaField} denotes the set of inputs that the transaction
+   spends in place of `txIns`{.AgdaField} if a script fails (see
+   [Functions used in UTxO rules][]).
+
++  `collateralReturn`{.AgdaField} denotes an optional output that receives the
+   part of the collateral not collected as fees.
+
++  `totalCollateral`{.AgdaField} denotes the optional amount of collateral
+   collected as fees.
+
 +  `txId`{.AgdaField} denotes the hash of the serialized form of the
    transaction—the form in which the transaction is included in a block.
 

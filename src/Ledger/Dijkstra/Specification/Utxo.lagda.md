@@ -41,7 +41,8 @@ open import Ledger.Dijkstra.Specification.Certs govStructure
 open import Ledger.Dijkstra.Specification.Script.Validation txs abs
 open import Ledger.Dijkstra.Specification.Fees using (scriptsCost)
 
-open import Data.Maybe using (fromMaybe)
+open import Data.Maybe using (fromMaybe; maybe′)
+open import Data.Nat using (_∸_)
 import Data.List as L
 import Data.List.Relation.Unary.All as List
 import Data.List.Relation.Unary.AllPairs as List
@@ -246,6 +247,26 @@ minfee pp txTop utxo = pp .a * (SizeOf txTop) + pp .b
                        + scriptsCost pp (totalRefScriptsSize utxo txTop)
 ```
 
+`collateralOuts`{.AgdaFunction}, `collateralFees`{.AgdaFunction} and
+`collateralBalance`{.AgdaFunction} are Conway's
+(see [Functions used in UTxO rules][]), stated for the top-level transaction,
+the only transaction in a batch that has collateral.
+
+```agda
+collateralOuts : TopLevelTx → UTxO
+collateralOuts txTop =
+  maybe′ (singletonᵐ (TxIdOf txTop , length (TxOutsOf txTop))) ∅ᵐ (CollateralReturnOf txTop)
+
+collateralFees : TopLevelTx → UTxO → Coin
+collateralFees txTop utxo =
+  cbalance (utxo ∣ CollateralInputsOf txTop) ∸ cbalance (collateralOuts txTop)
+
+collateralBalance : TopLevelTx → UTxO → Type
+collateralBalance txTop utxo =
+  balance (utxo ∣ CollateralInputsOf txTop)
+    ≡ balance (collateralOuts txTop) + inject (collateralFees txTop utxo)
+```
+
 <!--
 ```agda
 instance
@@ -281,12 +302,6 @@ instance
   ... | no ¬p = no  (λ where (upper h) → ¬p h)
   ... | yes p = yes (upper p)
   Dec-inInterval {slot} {nothing , nothing} .dec = yes none
-
-coinPolicies : ℙ ScriptHash
-coinPolicies = policies (inject 1)
-
-isAdaOnly : Value → Type
-isAdaOnly v = policies v ≡ᵉ coinPolicies
 ```
 -->
 
@@ -296,9 +311,12 @@ isAdaOnly v = policies v ≡ᵉ coinPolicies
 collateralCheck : PParams → TopLevelTx → UTxO → Type
 collateralCheck pp txTop utxo =
   All (λ (addr , _) → isVKeyAddr addr) (range (utxo ∣ CollateralInputsOf txTop))
-  × isAdaOnly (balance (utxo ∣ CollateralInputsOf txTop))
-  × coin (balance (utxo ∣ CollateralInputsOf txTop)) * 100 ≥ (TxFeesOf txTop) * pp .collateralPercentage
-  × (CollateralInputsOf txTop) ≢ ∅
+  × collateralBalance txTop utxo
+  × charge * 100 ≥ TxFeesOf txTop * pp .collateralPercentage
+  × TotalCollateralOf txTop ~ just charge
+  × CollateralInputsOf txTop ≢ ∅
+  where
+    charge = collateralFees txTop utxo
 ```
 
 ### Governance Proposal Deposits
@@ -505,6 +523,16 @@ unquoteDecl SUBUTXO-premises = genPremises SUBUTXO-premises (quote SUBUTXO)
 
 4. In Legacy Mode: The top-level transaction must be self-balancing.
 
+5. The output checks apply to `allOuts`{.AgdaFunction}, the outputs and the
+   collateral return.
+
+6. If the batch is phase-2 invalid, the rule spends the collateral inputs, adds
+   the collateral return, and adds `collateralFees`{.AgdaFunction} to the fees.
+   It reads the collateral in the state's UTxO, and `collateralCheck`{.AgdaFunction}
+   reads the environment's; the two are the same, since
+   `LEDGER-I`{.AgdaInductiveConstructor} runs this rule from the batch's initial
+   state with that state's UTxO as `utxo₀`{.AgdaField}.
+
 ```agda
 data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState → Type where
 
@@ -512,8 +540,8 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState 
     let
       UTxOOverhead = 160
       maxBootstrapAddrSize = 64
-      allTxOuts   = fromList (TxOutsOf txTop)
-      allIxTxOuts = fromList (ixTxOuts (TxOutsOf txTop))
+      allTxOuts   = fromList (allOuts txTop)
+      allIxTxOuts = fromList (ixTxOuts (allOuts txTop))
     in
     ∙ SpendInputsOf txTop ≢ ∅
     ∙ SpendInputsOf txTop ∪ CollateralInputsOf txTop ⊆ dom (UTxOOf Γ) -- (2)
@@ -530,18 +558,19 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState 
     ∙ ((RedeemersOf txTop ˢ ≢ ∅) ⊎ (List.Any (λ txSub → RedeemersOf txSub ˢ ≢ ∅) (SubTransactionsOf txTop))
         → collateralCheck (PParamsOf Γ) txTop (UTxOOf Γ))
     ∙ lengthˢ (CollateralInputsOf txTop) ≤ (PParamsOf Γ) .maxCollateralInputs
-    ∙ ∀[ (ix , out) ∈ fromList (ixTxOuts (TxOutsOf txTop)) ]
+    ∙ ∀[ (ix , out) ∈ allIxTxOuts ]
          (inject ((UTxOOverhead + serSizeTxOut txTop ix) * coinsPerUTxOByte (PParamsOf Γ)) ≤ᵗ txOutToValue out)
-    ∙ ∀[ txOut ∈ fromList (TxOutsOf txTop) ] (size (txOutToValue txOut) ≤ maxValSize (PParamsOf Γ))
-    ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txTop) ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize)) a
-    ∙ ∀[ (a , _) ∈ fromList (TxOutsOf txTop) ] (netId a ≡ NetworkId)
+    ∙ ∀[ txOut ∈ allTxOuts ] (size (txOutToValue txOut) ≤ maxValSize (PParamsOf Γ))
+    ∙ ∀[ (a , _) ∈ allTxOuts ] (Sum.All (const ⊤) (λ a → AttrSizeOf a ≤ maxBootstrapAddrSize)) a
+    ∙ ∀[ (a , _) ∈ allTxOuts ] (netId a ≡ NetworkId)
     ∙ MaybeNetworkIdOf txTop ~ just NetworkId
     ∙ CurrentTreasuryOf txTop  ~ just (TreasuryOf Γ)
     ∙ Γ ⊢ _ ⇀⦇ txTop ,UTXOS⦈ _
       ────────────────────────────────
     let
        s₁ = if IsValidFlagOf txTop
-            then ⟦ (UTxOOf s₀ ∣ SpendInputsOf txTop ᶜ) ∪ˡ outs txTop , FeesOf s₀ + TxFeesOf txTop , DonationsOf s₀ + DonationsOf txTop ⟧ else ⟦ UTxOOf s₀ ∣ (CollateralInputsOf txTop) ᶜ , FeesOf s₀ + cbalance (UTxOOf s₀ ∣ CollateralInputsOf txTop) , DonationsOf s₀ ⟧
+            then ⟦ (UTxOOf s₀ ∣ SpendInputsOf txTop ᶜ) ∪ˡ outs txTop , FeesOf s₀ + TxFeesOf txTop , DonationsOf s₀ + DonationsOf txTop ⟧
+            else ⟦ (UTxOOf s₀ ∣ CollateralInputsOf txTop ᶜ) ∪ˡ collateralOuts txTop , FeesOf s₀ + collateralFees txTop (UTxOOf s₀) , DonationsOf s₀ ⟧
     in
       Γ ⊢ s₀ ⇀⦇ txTop ,UTXO⦈ s₁
 
