@@ -27,7 +27,7 @@ SVAbstractFunctions : AbstractFunctions
 SVAbstractFunctions = record
   { Implementation
   ; txscriptfee = λ tt y → 0
-  ; serSize     = λ v → 0 -- changed to 0
+  ; serSizeTxOut = λ _ _ → 0
   ; indexOfImp  = record
     { indexOfDCert          = λ _ _ → nothing
     ; indexOfRewardAddress  = λ _ _ → nothing
