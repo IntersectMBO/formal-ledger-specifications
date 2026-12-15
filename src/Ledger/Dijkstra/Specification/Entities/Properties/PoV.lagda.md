@@ -35,7 +35,7 @@ Two hypotheses appear, both about the rule's *input* state.
     The rule's own premises bound withdrawals against the pre-batch snapshot
     `rewards₀`{.AgdaField}, which does not by itself bound them against the input
     state of a later step in the batch, so the bound is taken as a hypothesis here.
-    In legacy mode, however, the equality premise checks against the rule's current
+    In legacy mode, however, the zero-or-drain premise checks against the rule's current
     input rewards, not `rewards₀`{.AgdaField}.
 
 2.  `PoolDepositsRegistered`{.AgdaFunction}.
@@ -182,8 +182,8 @@ conditions) are premises of the rule itself.
 ```
 
 The top-level analogue, with signal `txTop`{.AgdaBound}, by the same argument.  (In
-legacy mode the rule's own premise forces each top-level withdrawal to equal the
-account's current balance, which implies the `amts≤`{.AgdaBound} hypothesis; in
+legacy mode the rule's own premise forces each top-level withdrawal to be zero or
+the account's current balance, which implies the `amts≤`{.AgdaBound} hypothesis; in
 normal mode the rule bounds withdrawals only against the pre-batch
 `rewards₀`{.AgdaField}, so the hypothesis is genuinely extra information.)
 
