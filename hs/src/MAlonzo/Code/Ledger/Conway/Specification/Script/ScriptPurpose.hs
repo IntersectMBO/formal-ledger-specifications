@@ -29,131 +29,131 @@ d_Datum_90 ::
   ()
 d_Datum_90 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovProposal
-d_GovProposal_216 a0 = ()
+d_GovProposal_214 a0 = ()
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovVoter
-d_GovVoter_230 a0 = ()
+d_GovVoter_228 a0 = ()
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.THash
-d_THash_426 ::
+d_THash_422 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_THash_426 = erased
+d_THash_422 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.RewardAddress
-d_RewardAddress_528 a0 = ()
+d_RewardAddress_524 a0 = ()
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.ScriptHash
-d_ScriptHash_546 ::
+d_ScriptHash_542 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_ScriptHash_546 = erased
+d_ScriptHash_542 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.Slot
-d_Slot_598 ::
+d_Slot_594 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_Slot_598 = erased
+d_Slot_594 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.TxIn
-d_TxIn_644 ::
+d_TxIn_640 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_TxIn_644 = erased
+d_TxIn_640 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.TxOut
-d_TxOut_646 ::
+d_TxOut_642 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_TxOut_646 = erased
+d_TxOut_642 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.UTxO
-d_UTxO_654 ::
+d_UTxO_650 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_UTxO_654 = erased
+d_UTxO_650 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.Value
-d_Value_674 ::
+d_Value_670 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_Value_674 = erased
+d_Value_670 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.Withdrawals
-d_Withdrawals_684 ::
+d_Withdrawals_680 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_Withdrawals_684 = erased
+d_Withdrawals_680 = erased
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal
-d_GovProposal_1034 a0 = ()
+d_GovProposal_1030 a0 = ()
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovVoter
-d_GovVoter_1046 a0 = ()
+d_GovVoter_1042 a0 = ()
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal.action
-d_action_1176 ::
+d_action_1172 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovAction_892
-d_action_1176 v0
+d_action_1172 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_action_1120
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal.anchor
-d_anchor_1178 ::
+d_anchor_1174 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_Anchor_1014
-d_anchor_1178 v0
+d_anchor_1174 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_anchor_1130
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal.deposit
-d_deposit_1180 ::
+d_deposit_1176 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   Integer
-d_deposit_1180 v0
+d_deposit_1176 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_deposit_1126
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal.policy
-d_policy_1182 ::
+d_policy_1178 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   Maybe AgdaAny
-d_policy_1182 v0
+d_policy_1178 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_policy_1124
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal.prevAction
-d_prevAction_1184 ::
+d_prevAction_1180 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   AgdaAny
-d_prevAction_1184 v0
+d_prevAction_1180 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_prevAction_1122
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovProposal.returnAddr
-d_returnAddr_1186 ::
+d_returnAddr_1182 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovProposal_1106 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_RewardAddress_116
-d_returnAddr_1186 v0
+d_returnAddr_1182 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_returnAddr_1128
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovVoter.gvCredential
-d_gvCredential_1208 ::
+d_gvCredential_1204 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVoter_1002 ->
   AgdaAny
-d_gvCredential_1208 v0
+d_gvCredential_1204 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_gvCredential_1010
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.GovActions.GovVoter.gvRole
-d_gvRole_1210 ::
+d_gvRole_1206 ::
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovVoter_1002 ->
   MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.T_GovRole_846
-d_gvRole_1210 v0
+d_gvRole_1206 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.d_gvRole_1008
       (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.RewardAddress.net
-d_net_1708 ::
+d_net_1704 ::
   MAlonzo.Code.Ledger.Core.Specification.Address.T_RewardAddress_116 ->
   AgdaAny
-d_net_1708 v0
+d_net_1704 v0
   = coe
       MAlonzo.Code.Ledger.Core.Specification.Address.d_net_122 (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.RewardAddress.stake
-d_stake_1710 ::
+d_stake_1706 ::
   MAlonzo.Code.Ledger.Core.Specification.Address.T_RewardAddress_116 ->
   MAlonzo.Code.Ledger.Core.Specification.Address.T_Credential_20
-d_stake_1710 v0
+d_stake_1706 v0
   = coe
       MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124 (coe v0)
 -- Ledger.Conway.Specification.Script.ScriptPurpose._.DCert
@@ -171,7 +171,7 @@ data T_ScriptPurpose_2430
 d_TxInfo_2444 a0 = ()
 data T_TxInfo_2444
   = C_constructor_2490 MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-                       MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 AgdaAny AgdaAny
+                       [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14] AgdaAny AgdaAny
                        [MAlonzo.Code.Ledger.Conway.Specification.Certs.T_DCert_1358]
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 AgdaAny
                        MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 [AgdaAny] [AgdaAny] AgdaAny
@@ -184,7 +184,7 @@ d_realizedInputs_2468 v0
       _ -> MAlonzo.RTE.mazUnreachableError
 -- Ledger.Conway.Specification.Script.ScriptPurpose.TxInfo.txOuts
 d_txOuts_2470 ::
-  T_TxInfo_2444 -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+  T_TxInfo_2444 -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 d_txOuts_2470 v0
   = case coe v0 of
       C_constructor_2490 v1 v2 v3 v4 v5 v6 v7 v8 v9 v10 v11 -> coe v2

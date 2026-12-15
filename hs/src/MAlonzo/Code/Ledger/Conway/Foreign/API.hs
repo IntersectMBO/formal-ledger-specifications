@@ -8,7 +8,7 @@ import MAlonzo.Code.Ledger.Core.Foreign.API
 import MAlonzo.Code.Ledger.Conway.Foreign.PParams           as X
   (LanguageCostModels(..), DrepThresholds(..), PoolThresholds(..), Acnt(..), PParams(..), PParamsUpdate(..))
 import MAlonzo.Code.Ledger.Conway.Foreign.Transaction       as X
-  ( Tag(..), Timelock(..), TxWitnesses(..), TxBody(..), Tx(..), TxId, Ix, TxIn, ExUnits, P1Script, P2Script
+  ( Tag(..), Timelock(..), TxWitnesses(..), TxBody(..), Tx(..), TxId, TxIn, ExUnits, P1Script, P2Script
   , Script, Datum, DataHash, Value, TxOut, RdmrPtr, ScriptHash, AuxiliaryData, Withdrawals
   , HSTimelock (..), HSPlutusScript (..))
 import MAlonzo.Code.Ledger.Conway.Foreign.Cert              as X
