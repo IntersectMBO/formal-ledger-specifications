@@ -124,23 +124,21 @@ module _
     ledger state
     `ls'`{.AgdaBound} such that `ls`{.AgdaBound} `⇀⦇`{.AgdaDatatype} `tx`{.AgdaBound} `,LEDGER⦈`{.AgdaDatatype} `ls'`{.AgdaBound}.
 
-3.  Assume the following additive property of the `∪⁺`{.AgdaFunction} operator holds: 
+3.  Assume the following additive property of the `∪⁺`{.AgdaFunction} operator
+    on deposit maps holds:
 
 <!--
 ```agda
 
 module _
-    ( indexedSum-∪⁺-hom :  {A V : Type}
-                           ⦃ _ : DecEq A ⦄ ⦃ _ : DecEq V ⦄
-                           ⦃ _ : CommutativeMonoid 0ℓ 0ℓ V ⦄
-                           (d₁ d₂ : A ⇀ V)
-       →
+    ( indexedSum-∪⁺-hom :
 ```
 -->
 
 ```agda
 
-                           ∑[ x ← d₁ ∪⁺ d₂ ] x ≡ ∑[ x ← d₁ ] x ◇ ∑[ x ← d₂ ] x
+                           (d₁ d₂ : DepositPurpose ⇀ Coin)
+       →                   getCoin (d₁ ∪⁺ d₂) ≡ getCoin d₁ + getCoin d₂
 ```
 <!--
 ```agda
