@@ -45,101 +45,101 @@ d__'8804''7497''7512'__20 = erased
 -- _.Acnt
 d_Acnt_36 a0 = ()
 -- _.HasCast-HashProtected-MaybeScriptHash
-d_HasCast'45'HashProtected'45'MaybeScriptHash_260 ::
+d_HasCast'45'HashProtected'45'MaybeScriptHash_258 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-d_HasCast'45'HashProtected'45'MaybeScriptHash_260 ~v0
-  = du_HasCast'45'HashProtected'45'MaybeScriptHash_260
-du_HasCast'45'HashProtected'45'MaybeScriptHash_260 ::
+d_HasCast'45'HashProtected'45'MaybeScriptHash_258 ~v0
+  = du_HasCast'45'HashProtected'45'MaybeScriptHash_258
+du_HasCast'45'HashProtected'45'MaybeScriptHash_258 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
-du_HasCast'45'HashProtected'45'MaybeScriptHash_260
+du_HasCast'45'HashProtected'45'MaybeScriptHash_258
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Gov.Actions.du_HasCast'45'HashProtected'45'MaybeScriptHash_1102
 -- _.HasTreasury-Acnt
-d_HasTreasury'45'Acnt_352 ::
+d_HasTreasury'45'Acnt_350 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Prelude.Base.T_HasTreasury_90
-d_HasTreasury'45'Acnt_352 ~v0 = du_HasTreasury'45'Acnt_352
-du_HasTreasury'45'Acnt_352 ::
+d_HasTreasury'45'Acnt_350 ~v0 = du_HasTreasury'45'Acnt_350
+du_HasTreasury'45'Acnt_350 ::
   MAlonzo.Code.Ledger.Prelude.Base.T_HasTreasury_90
-du_HasTreasury'45'Acnt_352
+du_HasTreasury'45'Acnt_350
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PParams.du_HasTreasury'45'Acnt_202
 -- _.THash
-d_THash_424 ::
+d_THash_420 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_THash_424 = erased
+d_THash_420 = erased
 -- _.Sig
-d_Sig_594 ::
+d_Sig_590 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_Sig_594 = erased
+d_Sig_590 = erased
 -- _.Slot
-d_Slot_596 ::
+d_Slot_592 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_Slot_596 = erased
+d_Slot_592 = erased
 -- _.Tx
-d_Tx_628 a0 = ()
+d_Tx_624 a0 = ()
 -- _.VKey
-d_VKey_662 ::
+d_VKey_658 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   ()
-d_VKey_662 = erased
+d_VKey_658 = erased
 -- _.Acnt.reserves
-d_reserves_888 ::
+d_reserves_884 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190 ->
   Integer
-d_reserves_888 v0
+d_reserves_884 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_reserves_198
       (coe v0)
 -- _.Acnt.treasury
-d_treasury_890 ::
+d_treasury_886 ::
   MAlonzo.Code.Ledger.Conway.Specification.PParams.T_Acnt_190 ->
   Integer
-d_treasury_890 v0
+d_treasury_886 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.PParams.d_treasury_196
       (coe v0)
 -- _.Tx.body
-d_body_1948 ::
+d_body_1944 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3446
-d_body_1948 v0
+  MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxBody_3438
+d_body_1944 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_body_3658
       (coe v0)
 -- _.Tx.isValid
-d_isValid_1950 ::
+d_isValid_1946 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
   Bool
-d_isValid_1950 v0
+d_isValid_1946 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_isValid_3664
       (coe v0)
 -- _.Tx.txAD
-d_txAD_1952 ::
+d_txAD_1948 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
   Maybe AgdaAny
-d_txAD_1952 v0
+d_txAD_1948 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txAD_3666
       (coe v0)
 -- _.Tx.txsize
-d_txsize_1954 ::
+d_txsize_1950 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
   Integer
-d_txsize_1954 v0
+d_txsize_1950 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_txsize_3662
       (coe v0)
 -- _.Tx.wits
-d_wits_1956 ::
+d_wits_1952 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646 ->
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TxWitnesses_3624
-d_wits_1956 v0
+d_wits_1952 v0
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_wits_3660
       (coe v0)
@@ -199,10 +199,10 @@ d_withdrawals_2120 v0
 d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2128 ::
   MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_TransactionStructure_24 ->
   MAlonzo.Code.Ledger.Conway.Specification.Abstract.T_AbstractFunctions_2516 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2946 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2972 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LEnv_2950 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2976 ->
   [MAlonzo.Code.Ledger.Conway.Specification.Transaction.T_Tx_3646] ->
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2972 -> ()
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2976 -> ()
 d__'8866'_'8640''10631'_'44'LEDGERS'10632'__2128 = erased
 -- Ledger.Conway.Specification.BlockBody._.HasCast-LEnv
 d_HasCast'45'LEnv_2134 ::
@@ -214,32 +214,32 @@ du_HasCast'45'LEnv_2134 ::
   MAlonzo.Code.QstdlibZ45Zclasses.Class.HasCast.Base.T_HasCast_16
 du_HasCast'45'LEnv_2134
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasCast'45'LEnv_3036
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.du_HasCast'45'LEnv_3040
 -- Ledger.Conway.Specification.BlockBody._.LState
 d_LState_2178 a0 a1 = ()
 -- Ledger.Conway.Specification.BlockBody._.LState.certState
 d_certState_2216 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2972 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2976 ->
   MAlonzo.Code.Ledger.Conway.Specification.Certs.T_CertState_1466
 d_certState_2216 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2984
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_certState_2988
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody._.LState.govSt
 d_govSt_2218 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2972 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2976 ->
   [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
 d_govSt_2218 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2982
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_govSt_2986
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody._.LState.utxoSt
 d_utxoSt_2220 ::
-  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2972 ->
-  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2510
+  MAlonzo.Code.Ledger.Conway.Specification.Ledger.T_LState_2976 ->
+  MAlonzo.Code.Ledger.Conway.Specification.Utxo.T_UTxOState_2506
 d_utxoSt_2220 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2980
+      MAlonzo.Code.Ledger.Conway.Specification.Ledger.d_utxoSt_2984
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody._.BlocksMade
 d_BlocksMade_2226 ::
@@ -260,7 +260,7 @@ du_totExUnits_2328 ::
   AgdaAny
 du_totExUnits_2328 v0
   = coe
-      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2476
+      MAlonzo.Code.Ledger.Conway.Specification.Utxo.du_totExUnits_2478
       (coe v0)
 -- Ledger.Conway.Specification.BlockBody.BHBody
 d_BHBody_2330 a0 a1 = ()
@@ -388,7 +388,7 @@ du_incrBlocks_2398 v0 v1 v2
          (coe
             MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
             (coe
-               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1418
+               MAlonzo.Code.Ledger.Conway.Specification.Transaction.d_cryptoStructure_1410
                (coe v0))))
       v2
       (coe

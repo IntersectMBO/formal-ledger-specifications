@@ -8120,6 +8120,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Ledger.Dijkstra.Specification.Rewards.Properties.MaxPool.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MaxPool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -12266,11 +12294,11 @@
 <pre class="Agda hidden-source"><a id="335" class="Symbol">{-#</a> <a id="339" class="Keyword">OPTIONS</a> <a id="347" class="Pragma">--safe</a> <a id="354" class="Symbol">#-}</a>
 
 <a id="359" class="Keyword">open</a> <a id="364" class="Keyword">import</a> <a id="371" href="Ledger.Dijkstra.Specification.Transaction.html" class="Module">Ledger.Dijkstra.Specification.Transaction</a> <a id="413" class="Keyword">using</a> <a id="419" class="Symbol">(</a><a id="420" href="Ledger.Dijkstra.Specification.Transaction.html#3273" class="Record">TransactionStructure</a><a id="440" class="Symbol">)</a>
-<a id="442" class="Keyword">open</a> <a id="447" class="Keyword">import</a> <a id="454" href="Ledger.Dijkstra.Specification.Abstract.html" class="Module">Ledger.Dijkstra.Specification.Abstract</a> <a id="493" class="Keyword">using</a> <a id="499" class="Symbol">(</a><a id="500" href="Ledger.Dijkstra.Specification.Abstract.html#1175" class="Record">AbstractFunctions</a><a id="517" class="Symbol">)</a>
+<a id="442" class="Keyword">open</a> <a id="447" class="Keyword">import</a> <a id="454" href="Ledger.Dijkstra.Specification.Abstract.html" class="Module">Ledger.Dijkstra.Specification.Abstract</a> <a id="493" class="Keyword">using</a> <a id="499" class="Symbol">(</a><a id="500" href="Ledger.Dijkstra.Specification.Abstract.html#1168" class="Record">AbstractFunctions</a><a id="517" class="Symbol">)</a>
 
 <a id="520" class="Keyword">module</a> <a id="527" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html" class="Module">Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational</a>
   <a id="597" class="Symbol">(</a><a id="598" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#598" class="Bound">txs</a> <a id="602" class="Symbol">:</a> <a id="604" class="Symbol">_)</a> <a id="607" class="Symbol">(</a><a id="608" class="Keyword">open</a> <a id="613" href="Ledger.Dijkstra.Specification.Transaction.html#3273" class="Module">TransactionStructure</a> <a id="634" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#598" class="Bound">txs</a><a id="637" class="Symbol">)</a>
-  <a id="641" class="Symbol">(</a><a id="642" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#642" class="Bound">abs</a> <a id="646" class="Symbol">:</a> <a id="648" href="Ledger.Dijkstra.Specification.Abstract.html#1175" class="Record">AbstractFunctions</a> <a id="666" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#598" class="Bound">txs</a><a id="669" class="Symbol">)</a> <a id="671" class="Symbol">(</a><a id="672" class="Keyword">open</a> <a id="677" href="Ledger.Dijkstra.Specification.Abstract.html#1175" class="Module">AbstractFunctions</a> <a id="695" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#642" class="Bound">abs</a><a id="698" class="Symbol">)</a>
+  <a id="641" class="Symbol">(</a><a id="642" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#642" class="Bound">abs</a> <a id="646" class="Symbol">:</a> <a id="648" href="Ledger.Dijkstra.Specification.Abstract.html#1168" class="Record">AbstractFunctions</a> <a id="666" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#598" class="Bound">txs</a><a id="669" class="Symbol">)</a> <a id="671" class="Symbol">(</a><a id="672" class="Keyword">open</a> <a id="677" href="Ledger.Dijkstra.Specification.Abstract.html#1168" class="Module">AbstractFunctions</a> <a id="695" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#642" class="Bound">abs</a><a id="698" class="Symbol">)</a>
   <a id="702" class="Keyword">where</a>
 <a id="708" class="Keyword">open</a> <a id="713" class="Keyword">import</a> <a id="720" href="Ledger.Dijkstra.Specification.RewardUpdate.html" class="Module">Ledger.Dijkstra.Specification.RewardUpdate</a> <a id="763" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#598" class="Bound">txs</a> <a id="767" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#642" class="Bound">abs</a>
 <a id="771" class="Keyword">open</a> <a id="776" class="Keyword">import</a> <a id="783" href="Ledger.Dijkstra.Specification.Epoch.html" class="Module">Ledger.Dijkstra.Specification.Epoch</a> <a id="819" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#598" class="Bound">txs</a> <a id="823" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#642" class="Bound">abs</a>
@@ -12305,7 +12333,7 @@
 
   <a id="Computational-TICK"></a><a id="1942" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#1942" class="Function">Computational-TICK</a> <a id="1961" class="Symbol">:</a> <a id="1963" href="Interface.ComputationalRelation.html#14230" class="Record">Computational</a> <a id="1977" href="Ledger.Dijkstra.Specification.RewardUpdate.html#1303" class="Datatype Operator">_⊢_⇀⦇_,TICK⦈_</a> <a id="1991" href="Data.Empty.html#914" class="Function">⊥</a>
   <a id="1995" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#1942" class="Function">Computational-TICK</a> <a id="2014" class="Symbol">.</a><a id="2015" href="Interface.ComputationalRelation.html#14310" class="Field">computeProof</a> <a id="2028" class="Symbol">_</a> <a id="2030" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2030" class="Bound">nes</a> <a id="2034" class="Symbol">_</a> <a id="2036" class="Symbol">=</a> <a id="2038" class="Keyword">do</a>
-    <a id="2045" class="Symbol">(</a><a id="2046" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2046" class="Bound">nes&#39;</a> <a id="2051" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="2053" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2053" class="Bound">neStep</a><a id="2059" class="Symbol">)</a> <a id="2061" href="Class.Monad.Core.html#372" class="Field Operator">←</a> <a id="2063" href="Interface.ComputationalRelation.html#14310" class="Field">computeProof</a> <a id="2076" class="Symbol">{</a><a id="2077" class="Argument">STS</a> <a id="2081" class="Symbol">=</a> <a id="2083" href="Ledger.Dijkstra.Specification.Epoch.html#26152" class="Datatype Operator">_⊢_⇀⦇_,NEWEPOCH⦈_</a><a id="2100" class="Symbol">}</a> <a id="2102" class="Symbol">_</a> <a id="2104" class="Symbol">_</a> <a id="2106" class="Symbol">_</a>
+    <a id="2045" class="Symbol">(</a><a id="2046" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2046" class="Bound">nes&#39;</a> <a id="2051" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="2053" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2053" class="Bound">neStep</a><a id="2059" class="Symbol">)</a> <a id="2061" href="Class.Monad.Core.html#372" class="Field Operator">←</a> <a id="2063" href="Interface.ComputationalRelation.html#14310" class="Field">computeProof</a> <a id="2076" class="Symbol">{</a><a id="2077" class="Argument">STS</a> <a id="2081" class="Symbol">=</a> <a id="2083" href="Ledger.Dijkstra.Specification.Epoch.html#26247" class="Datatype Operator">_⊢_⇀⦇_,NEWEPOCH⦈_</a><a id="2100" class="Symbol">}</a> <a id="2102" class="Symbol">_</a> <a id="2104" class="Symbol">_</a> <a id="2106" class="Symbol">_</a>
     <a id="2112" class="Symbol">(_</a> <a id="2115" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="2117" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2117" class="Bound">ruStep</a><a id="2123" class="Symbol">)</a> <a id="2125" href="Class.Monad.Core.html#372" class="Field Operator">←</a> <a id="2127" href="Interface.ComputationalRelation.html#14310" class="Field">computeProof</a> <a id="2140" class="Symbol">_</a> <a id="2142" class="Symbol">(</a><a id="2143" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2046" class="Bound">nes&#39;</a> <a id="2148" class="Symbol">.</a><a id="2149" href="Ledger.Dijkstra.Specification.Epoch.html#4503" class="Field">NewEpochState.ru</a><a id="2165" class="Symbol">)</a> <a id="2167" class="Symbol">_</a>
     <a id="2173" href="Interface.ComputationalRelation.html#10529" class="InductiveConstructor">success</a> <a id="2181" class="Symbol">(_</a> <a id="2184" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="2186" href="Ledger.Dijkstra.Specification.RewardUpdate.html#1378" class="InductiveConstructor">TICK</a> <a id="2191" class="Symbol">(</a><a id="2192" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2053" class="Bound">neStep</a> <a id="2199" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="2201" href="Ledger.Dijkstra.Specification.RewardUpdate.Properties.Computational.html#2117" class="Bound">ruStep</a><a id="2207" class="Symbol">))</a>
 

@@ -130,18 +130,15 @@ d_Prices_52 = erased
 -- Ledger.Conway.Foreign.Core.Implementation.TxId
 d_TxId_54 :: ()
 d_TxId_54 = erased
--- Ledger.Conway.Foreign.Core.Implementation.Ix
-d_Ix_56 :: ()
-d_Ix_56 = erased
 -- Ledger.Conway.Foreign.Core.Implementation.AuxiliaryData
-d_AuxiliaryData_58 :: ()
-d_AuxiliaryData_58 = erased
+d_AuxiliaryData_56 :: ()
+d_AuxiliaryData_56 = erased
 -- Ledger.Conway.Foreign.Core.Implementation.DocHash
-d_DocHash_60 :: ()
-d_DocHash_60 = erased
+d_DocHash_58 :: ()
+d_DocHash_58 = erased
 -- Ledger.Conway.Foreign.Core.Implementation.tokenAlgebra
-d_tokenAlgebra_62 ::
+d_tokenAlgebra_60 ::
   MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Base.T_TokenAlgebra_14
-d_tokenAlgebra_62
+d_tokenAlgebra_60
   = coe
       MAlonzo.Code.Ledger.Conway.Specification.TokenAlgebra.Coin.du_Coin'45'TokenAlgebra_132

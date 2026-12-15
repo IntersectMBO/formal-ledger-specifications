@@ -8178,6 +8178,34 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="Ledger.Dijkstra.Specification.Rewards.Properties.MaxPool.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MaxPool
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -12332,13 +12360,13 @@
 <a id="347" class="Keyword">open</a> <a id="352" class="Keyword">import</a> <a id="359" href="Ledger.Conway.Specification.Abstract.html" class="Module">Ledger.Conway.Specification.Abstract</a>
 
 <a id="397" class="Keyword">module</a> <a id="404" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html" class="Module">Ledger.Conway.Specification.Chain.Properties.GovDepsMatch</a>
-  <a id="464" class="Symbol">(</a><a id="465" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a> <a id="469" class="Symbol">:</a> <a id="471" class="Symbol">_)</a> <a id="474" class="Symbol">(</a><a id="475" class="Keyword">open</a> <a id="480" href="Ledger.Conway.Specification.Transaction.html#2459" class="Module">TransactionStructure</a> <a id="501" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a><a id="504" class="Symbol">)</a>
-  <a id="508" class="Symbol">(</a><a id="509" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a> <a id="513" class="Symbol">:</a> <a id="515" href="Ledger.Conway.Specification.Abstract.html#1523" class="Record">AbstractFunctions</a> <a id="533" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a><a id="536" class="Symbol">)</a> <a id="538" class="Symbol">(</a><a id="539" class="Keyword">open</a> <a id="544" href="Ledger.Conway.Specification.Abstract.html#1523" class="Module">AbstractFunctions</a> <a id="562" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a><a id="565" class="Symbol">)</a>
+  <a id="464" class="Symbol">(</a><a id="465" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a> <a id="469" class="Symbol">:</a> <a id="471" class="Symbol">_)</a> <a id="474" class="Symbol">(</a><a id="475" class="Keyword">open</a> <a id="480" href="Ledger.Conway.Specification.Transaction.html#2909" class="Module">TransactionStructure</a> <a id="501" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a><a id="504" class="Symbol">)</a>
+  <a id="508" class="Symbol">(</a><a id="509" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a> <a id="513" class="Symbol">:</a> <a id="515" href="Ledger.Conway.Specification.Abstract.html#1517" class="Record">AbstractFunctions</a> <a id="533" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a><a id="536" class="Symbol">)</a> <a id="538" class="Symbol">(</a><a id="539" class="Keyword">open</a> <a id="544" href="Ledger.Conway.Specification.Abstract.html#1517" class="Module">AbstractFunctions</a> <a id="562" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a><a id="565" class="Symbol">)</a>
   <a id="569" class="Keyword">where</a>
 
-<a id="576" class="Keyword">open</a> <a id="581" class="Keyword">import</a> <a id="588" href="Ledger.Conway.Specification.Certs.html" class="Module">Ledger.Conway.Specification.Certs</a> <a id="622" href="Ledger.Conway.Specification.Transaction.html#3779" class="Function">govStructure</a>
+<a id="576" class="Keyword">open</a> <a id="581" class="Keyword">import</a> <a id="588" href="Ledger.Conway.Specification.Certs.html" class="Module">Ledger.Conway.Specification.Certs</a> <a id="622" href="Ledger.Conway.Specification.Transaction.html#4195" class="Function">govStructure</a>
 <a id="635" class="Keyword">open</a> <a id="640" class="Keyword">import</a> <a id="647" href="Ledger.Conway.Specification.Chain.html" class="Module">Ledger.Conway.Specification.Chain</a> <a id="681" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a> <a id="685" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a>
-<a id="689" class="Keyword">open</a> <a id="694" class="Keyword">import</a> <a id="701" href="Ledger.Conway.Specification.Enact.html" class="Module">Ledger.Conway.Specification.Enact</a> <a id="735" href="Ledger.Conway.Specification.Transaction.html#3779" class="Function">govStructure</a>
+<a id="689" class="Keyword">open</a> <a id="694" class="Keyword">import</a> <a id="701" href="Ledger.Conway.Specification.Enact.html" class="Module">Ledger.Conway.Specification.Enact</a> <a id="735" href="Ledger.Conway.Specification.Transaction.html#4195" class="Function">govStructure</a>
 <a id="748" class="Keyword">open</a> <a id="753" class="Keyword">import</a> <a id="760" href="Ledger.Conway.Specification.Epoch.html" class="Module">Ledger.Conway.Specification.Epoch</a> <a id="794" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a> <a id="798" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a>
 <a id="802" class="Keyword">open</a> <a id="807" class="Keyword">import</a> <a id="814" href="Ledger.Conway.Specification.Epoch.Properties.GovDepsMatch.html" class="Module">Ledger.Conway.Specification.Epoch.Properties.GovDepsMatch</a> <a id="872" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a> <a id="876" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a>
 <a id="880" class="Keyword">open</a> <a id="885" class="Keyword">import</a> <a id="892" href="Ledger.Conway.Specification.Ledger.html" class="Module">Ledger.Conway.Specification.Ledger</a> <a id="927" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#465" class="Bound">txs</a> <a id="931" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#509" class="Bound">abs</a>
@@ -12421,7 +12449,7 @@ In other terms,</p>
 <p><em>Proof</em>.</p>
 <pre class="Agda">  <a id="4364" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4096" class="Function">CHAIN-govDepsMatch</a> <a id="4383" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4383" class="Bound">rrm</a> <a id="4387" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4387" class="Bound">rss</a>
       <a id="4397" class="Symbol">(</a> <a id="4399" href="Ledger.Conway.Specification.Chain.html#2848" class="InductiveConstructor">CHAIN</a> <a id="4405" class="Symbol">(</a> <a id="4407" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4407" class="Bound">x</a>
-              <a id="4423" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4425" href="Ledger.Conway.Specification.RewardUpdate.html#3258" class="InductiveConstructor">TICK</a> <a id="4430" class="Symbol">((</a><a id="4432" href="Ledger.Conway.Specification.Epoch.html#26200" class="InductiveConstructor">NEWEPOCH-New</a> <a id="4445" class="Symbol">(_</a> <a id="4448" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4450" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4450" class="Bound">eps₁→eps₂</a><a id="4459" class="Symbol">))</a> <a id="4462" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4464" class="Symbol">_)</a>
+              <a id="4423" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4425" href="Ledger.Conway.Specification.RewardUpdate.html#3258" class="InductiveConstructor">TICK</a> <a id="4430" class="Symbol">((</a><a id="4432" href="Ledger.Conway.Specification.Epoch.html#26330" class="InductiveConstructor">NEWEPOCH-New</a> <a id="4445" class="Symbol">(_</a> <a id="4448" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4450" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4450" class="Bound">eps₁→eps₂</a><a id="4459" class="Symbol">))</a> <a id="4462" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4464" class="Symbol">_)</a>
               <a id="4481" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4483" href="Ledger.Conway.Specification.BlockBody.html#3188" class="InductiveConstructor">BBODY-Block-Body</a> <a id="4500" class="Symbol">(_</a> <a id="4503" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4505" class="Symbol">_</a> <a id="4507" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4509" class="Symbol">_</a> <a id="4511" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4513" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4513" class="Bound">ledgers</a><a id="4520" class="Symbol">)</a>
               <a id="4536" class="Symbol">)</a>
       <a id="4544" class="Symbol">)</a> <a id="4546" class="Symbol">=</a>
@@ -12430,7 +12458,7 @@ In other terms,</p>
 
   <a id="4653" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4096" class="Function">CHAIN-govDepsMatch</a> <a id="4672" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4672" class="Bound">rrm</a> <a id="4676" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4676" class="Bound">rss</a>
       <a id="4686" class="Symbol">(</a> <a id="4688" href="Ledger.Conway.Specification.Chain.html#2848" class="InductiveConstructor">CHAIN</a> <a id="4694" class="Symbol">(</a> <a id="4696" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4696" class="Bound">x</a>
-              <a id="4712" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4714" href="Ledger.Conway.Specification.RewardUpdate.html#3258" class="InductiveConstructor">TICK</a> <a id="4719" class="Symbol">(</a><a id="4720" href="Ledger.Conway.Specification.Epoch.html#26620" class="InductiveConstructor">NEWEPOCH-Not-New</a> <a id="4737" class="Symbol">_</a> <a id="4739" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4741" class="Symbol">_)</a>
+              <a id="4712" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4714" href="Ledger.Conway.Specification.RewardUpdate.html#3258" class="InductiveConstructor">TICK</a> <a id="4719" class="Symbol">(</a><a id="4720" href="Ledger.Conway.Specification.Epoch.html#26750" class="InductiveConstructor">NEWEPOCH-Not-New</a> <a id="4737" class="Symbol">_</a> <a id="4739" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4741" class="Symbol">_)</a>
               <a id="4758" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4760" href="Ledger.Conway.Specification.BlockBody.html#3188" class="InductiveConstructor">BBODY-Block-Body</a> <a id="4777" class="Symbol">(_</a> <a id="4780" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4782" class="Symbol">_</a> <a id="4784" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4786" class="Symbol">_</a> <a id="4788" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4790" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4790" class="Bound">ledgers</a><a id="4797" class="Symbol">)</a>
               <a id="4813" class="Symbol">)</a>
       <a id="4821" class="Symbol">)</a> <a id="4823" class="Symbol">=</a>
@@ -12438,7 +12466,7 @@ In other terms,</p>
 
   <a id="4878" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4096" class="Function">CHAIN-govDepsMatch</a> <a id="4897" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4897" class="Bound">rrm</a> <a id="4901" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4901" class="Bound">rss</a>
       <a id="4911" class="Symbol">(</a> <a id="4913" href="Ledger.Conway.Specification.Chain.html#2848" class="InductiveConstructor">CHAIN</a> <a id="4919" class="Symbol">(</a> <a id="4921" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4921" class="Bound">x</a>
-              <a id="4937" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4939" href="Ledger.Conway.Specification.RewardUpdate.html#3258" class="InductiveConstructor">TICK</a> <a id="4944" class="Symbol">(</a><a id="4945" href="Ledger.Conway.Specification.Epoch.html#26867" class="InductiveConstructor">NEWEPOCH-No-Reward-Update</a> <a id="4971" class="Symbol">(_</a> <a id="4974" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4976" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4976" class="Bound">eps₁→eps₂</a><a id="4985" class="Symbol">)</a> <a id="4987" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4989" class="Symbol">_)</a>
+              <a id="4937" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4939" href="Ledger.Conway.Specification.RewardUpdate.html#3258" class="InductiveConstructor">TICK</a> <a id="4944" class="Symbol">(</a><a id="4945" href="Ledger.Conway.Specification.Epoch.html#26997" class="InductiveConstructor">NEWEPOCH-No-Reward-Update</a> <a id="4971" class="Symbol">(_</a> <a id="4974" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4976" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#4976" class="Bound">eps₁→eps₂</a><a id="4985" class="Symbol">)</a> <a id="4987" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="4989" class="Symbol">_)</a>
               <a id="5006" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="5008" href="Ledger.Conway.Specification.BlockBody.html#3188" class="InductiveConstructor">BBODY-Block-Body</a> <a id="5025" class="Symbol">(_</a> <a id="5028" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="5030" class="Symbol">_</a> <a id="5032" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="5034" class="Symbol">_</a> <a id="5036" href="Agda.Builtin.Sigma.html#235" class="InductiveConstructor Operator">,</a> <a id="5038" href="Ledger.Conway.Specification.Chain.Properties.GovDepsMatch.html#5038" class="Bound">ledgers</a><a id="5045" class="Symbol">)</a>
               <a id="5061" class="Symbol">)</a>
       <a id="5069" class="Symbol">)</a> <a id="5071" class="Symbol">=</a>

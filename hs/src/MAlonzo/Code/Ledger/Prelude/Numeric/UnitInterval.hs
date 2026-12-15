@@ -475,37 +475,45 @@ d_fromUnitInterval'45'inUnitInterval_150 v0
                               (coe MAlonzo.Code.Data.Empty.du_'8869''45'elim'45'irr_18)
                 _ -> MAlonzo.RTE.mazUnreachableError)
       _ -> MAlonzo.RTE.mazUnreachableError
+-- Ledger.Prelude.Numeric.UnitInterval.fromUnitInterval-0≤
+d_fromUnitInterval'45'0'8804'_174 ::
+  MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
+  MAlonzo.Code.Data.Rational.Base.T__'8804'__54
+d_fromUnitInterval'45'0'8804'_174 v0
+  = coe
+      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+      (coe d_fromUnitInterval'45'inUnitInterval_150 (coe v0))
 -- Ledger.Prelude.Numeric.UnitInterval.UnitInterval-*-0≤
-d_UnitInterval'45''42''45'0'8804'_176 ::
+d_UnitInterval'45''42''45'0'8804'_182 ::
   MAlonzo.Code.Data.Rational.Base.T_ℚ_6 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
   MAlonzo.Code.Data.Rational.Base.T__'8804'__54 ->
   MAlonzo.Code.Data.Rational.Base.T__'8804'__54
-d_UnitInterval'45''42''45'0'8804'_176 v0 v1 ~v2
-  = du_UnitInterval'45''42''45'0'8804'_176 v0 v1
-du_UnitInterval'45''42''45'0'8804'_176 ::
+d_UnitInterval'45''42''45'0'8804'_182 v0 v1 ~v2
+  = du_UnitInterval'45''42''45'0'8804'_182 v0 v1
+du_UnitInterval'45''42''45'0'8804'_182 ::
   MAlonzo.Code.Data.Rational.Base.T_ℚ_6 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
   MAlonzo.Code.Data.Rational.Base.T__'8804'__54
-du_UnitInterval'45''42''45'0'8804'_176 v0 v1
+du_UnitInterval'45''42''45'0'8804'_182 v0 v1
   = coe
       du_inUnitInterval'45''42''45'0'8804'_40 (coe v0)
       (coe MAlonzo.Code.Data.Refinement.Base.d_value_38 (coe v1))
       (coe d_fromUnitInterval'45'inUnitInterval_150 (coe v1))
 -- Ledger.Prelude.Numeric.UnitInterval.prop-toUnitInterval-fromUnitInterval
-d_prop'45'toUnitInterval'45'fromUnitInterval_186 ::
+d_prop'45'toUnitInterval'45'fromUnitInterval_192 ::
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_prop'45'toUnitInterval'45'fromUnitInterval_186 = erased
+d_prop'45'toUnitInterval'45'fromUnitInterval_192 = erased
 -- Ledger.Prelude.Numeric.UnitInterval._<ᵘⁱ_
-d__'60''7512''8305'__208 ::
+d__'60''7512''8305'__214 ::
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 ->
   MAlonzo.Code.Data.Refinement.Base.T_Refinement_28 -> ()
-d__'60''7512''8305'__208 = erased
+d__'60''7512''8305'__214 = erased
 -- Ledger.Prelude.Numeric.UnitInterval.≤ᵘⁱ-DTO
-d_'8804''7512''8305''45'DTO_210 ::
+d_'8804''7512''8305''45'DTO_216 ::
   MAlonzo.Code.Relation.Binary.Bundles.T_DecTotalOrder_1098
-d_'8804''7512''8305''45'DTO_210
+d_'8804''7512''8305''45'DTO_216
   = coe
       MAlonzo.Code.Relation.Binary.Construct.On.du_decTotalOrder_642
       (coe
