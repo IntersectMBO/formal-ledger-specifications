@@ -540,7 +540,7 @@ private variable
   mark set go : Snapshot
   feeSS : Fees
   lstate : LedgerState
-  pState'' : PState
+  pState' pState'' : PState
   dState' : DState
   acnt acnt' : Acnt
   utxoSt'' : UTxOState
@@ -633,7 +633,6 @@ record Pre-POOLREAP-Update : Type where
   inductive
   constructor Pre-POOLREAPUpdate
   field
-    pState' : PState
     gState' : GState
     utxoSt' : UTxOState
 
@@ -646,17 +645,13 @@ module Pre-POOLREAPUpdate (e  : Epoch)
 <!--
 ```agda
   open LedgerState ls
-  open CertState certState using (pState; gState)
-  open PState pState
+  open CertState certState using (gState)
   open Governance-Update govUpdate
 ```
 -->
 ```agda
   utxoSt' : UTxOState
   utxoSt' = ⟦ UTxOOf utxoSt , FeesOf utxoSt , 0 ⟧
-
-  pState' : PState
-  pState' = ⟦ applyFPools e pools fPools , ∅ , retiring , deposits ⟧
 
   activeGovSt : GovState
   activeGovSt = filter (λ (_ , gaSt) → ¬ expired e gaSt) govSt'
@@ -669,7 +664,7 @@ module Pre-POOLREAPUpdate (e  : Epoch)
     ⟧
 
   updates : Pre-POOLREAP-Update
-  updates = Pre-POOLREAPUpdate pState' gState' utxoSt'
+  updates = Pre-POOLREAPUpdate gState' utxoSt'
 
 record Post-POOLREAP-Update : Type where
   inductive
@@ -758,7 +753,7 @@ data _⊢_⇀⦇_,EPOCH⦈_ : ⊤ → EpochState → Epoch → EpochState → Ty
       govUpd : Governance-Update
       govUpd = GovernanceUpdate.updates ls fut
 
-      Pre-POOLREAPUpdate pState' gState' utxoSt' = Pre-POOLREAPUpdate.updates e ls es govUpd
+      Pre-POOLREAPUpdate gState' utxoSt' = Pre-POOLREAPUpdate.updates e ls es govUpd
       Post-POOLREAPUpdate dState'' acnt'' = Post-POOLREAPUpdate.updates es ls dState' acnt' govUpd
 
       es' : EnactState
@@ -768,7 +763,7 @@ data _⊢_⇀⦇_,EPOCH⦈_ : ⊤ → EpochState → Epoch → EpochState → Ty
       govSt' = Governance-Update.govSt' govUpd
 
       ls' : LedgerState
-      ls' = ⟦ utxoSt' , govSt' , ⟦ dState'' , pState'' , gState' ⟧ᶜˢ ⟧
+      ls' = ⟦ utxoSt' , govSt' , ⟦ dState'' , pState' , gState' ⟧ᶜˢ ⟧
 
       Γ : RatifyEnv
       Γ = ⟦ calculateVDelegDelegatedStake e utxoSt' govSt' gState' dState''
@@ -780,12 +775,15 @@ data _⊢_⇀⦇_,EPOCH⦈_ : ⊤ → EpochState → Epoch → EpochState → Ty
           , PoolsOf ls'
           , VoteDelegsOf ls' ⟧
 
+      ls'' : LedgerState
+      ls'' = ⟦ utxoSt' , govSt' , ⟦ dState'' , ⟦ applyFPools (sucᵉ e) (PoolsOf pState') (FuturePoolsOf pState') , ∅ , RetiringOf pState' , DepositsOf pState' ⟧ , gState' ⟧ᶜˢ ⟧
+
     in
-      ∙ _  ⊢ ⟦ acnt , DStateOf ls , pState' ⟧ ⇀⦇ e ,POOLREAP⦈ ⟦ acnt' , dState' , pState'' ⟧
+      ∙ _  ⊢ ⟦ acnt , DStateOf ls , PStateOf ls ⟧ ⇀⦇ e ,POOLREAP⦈ ⟦ acnt' , dState' , pState' ⟧
       ∙ ls' ⊢ ss ⇀⦇ tt ,SNAP⦈ ss'
       ∙ Γ  ⊢ ⟦ es' , ∅ , false ⟧ ⇀⦇ govSt' ,RATIFIES⦈ fut'
       ──────────────────────────────────────────────
-      _ ⊢ ⟦ acnt , ss , ls , es₀ , fut ⟧ ⇀⦇ e ,EPOCH⦈ ⟦ acnt'' , ss' , ls' , es' , fut' ⟧
+      _ ⊢ ⟦ acnt , ss , ls , es₀ , fut ⟧ ⇀⦇ e ,EPOCH⦈ ⟦ acnt'' , ss' , ls'' , es' , fut' ⟧
 ```
 
 ## The <span class="AgdaDatatype">NEWEPOCH</span> Transition System {#sec:the-newepoch-transition-system}

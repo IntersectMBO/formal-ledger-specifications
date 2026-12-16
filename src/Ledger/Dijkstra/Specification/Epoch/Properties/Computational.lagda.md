@@ -50,14 +50,14 @@ module _ {eps : EpochState} {e : Epoch} where
       (EPOCH
         {dState' = dState'₁}
         {acnt' = acnt'₁}
-        {pState'' = pState'₁}
+        {pState' = pState'₁}
         {ss' = ss'₁}
         (p₁ , p₂ , p₃)
       )
       (EPOCH
         {dState' = dState'₂}
         {acnt' = acnt'₂}
-        {pState'' = pState'₂}
+        {pState' = pState'₂}
         {ss' = ss'₂}
         (p₁' , p₂' , p₃')
       ) = eps'≡eps''
@@ -99,6 +99,14 @@ module _ {eps : EpochState} {e : Epoch} where
                        (cong Post-POOLREAP-Update.dState'' pPRUpd₁≡pPRUpd₂)
                        (cong PoolReapState.pState prs'≡prs'')
 
+         ls''₁ = ⟦ pPRUpd.utxoSt' , govSt' , ⟦ pPRUpd₁.dState'' , ⟦ applyFPools (sucᵉ e) (PoolsOf pState'₁) (FuturePoolsOf pState'₁) , ∅ , RetiringOf pState'₁ , DepositsOf pState'₁ ⟧ , pPRUpd.gState' ⟧ᶜˢ ⟧
+         ls''₂ = ⟦ pPRUpd.utxoSt' , govSt' , ⟦ pPRUpd₂.dState'' , ⟦ applyFPools (sucᵉ e) (PoolsOf pState'₂) (FuturePoolsOf pState'₂) , ∅ , RetiringOf pState'₂ , DepositsOf pState'₂ ⟧ , pPRUpd.gState' ⟧ᶜˢ ⟧
+
+         ls''₁≡ls''₂ : ls''₁ ≡ ls''₂
+         ls''₁≡ls''₂ = cong₂ (λ ds ps → ⟦ pPRUpd.utxoSt' , govSt' , ⟦ ds , ⟦ applyFPools (sucᵉ e) (PoolsOf ps) (FuturePoolsOf ps) , ∅ , RetiringOf ps , DepositsOf ps ⟧ , pPRUpd.gState' ⟧ᶜˢ ⟧)
+                         (cong Post-POOLREAP-Update.dState'' pPRUpd₁≡pPRUpd₂)
+                         (cong PoolReapState.pState prs'≡prs'')
+
          ss'₁≡ss'₂ : ss'₁ ≡ ss'₂
          ss'₁≡ss'₂ = SNAP-deterministic-≡ ls'₁≡ls'₂ p₂ p₂'
 
@@ -123,10 +131,10 @@ module _ {eps : EpochState} {e : Epoch} where
 
          eps'≡eps'' : eps' ≡ eps''
          eps'≡eps'' =
-           trans (cong₂ (λ acnt ss → mkEpochState acnt ss ls'₁ (RatifyStateOf eps'))
+           trans (cong₂ (λ acnt ss → mkEpochState acnt ss ls''₁ (RatifyStateOf eps'))
                         (cong Post-POOLREAP-Update.acnt'' pPRUpd₁≡pPRUpd₂)
                         ss'₁≡ss'₂)
-                 (cong₂ (mkEpochState pPRUpd₂.acnt'' ss'₂) ls'₁≡ls'₂ fut'≡fut'')
+                 (cong₂ (mkEpochState pPRUpd₂.acnt'' ss'₂) ls''₁≡ls''₂ fut'≡fut'')
            where
              mkEpochState : Acnt → Snapshots → LedgerState → RatifyState → EpochState
              mkEpochState acnt ss ls fut =
