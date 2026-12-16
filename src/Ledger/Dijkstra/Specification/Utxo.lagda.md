@@ -533,6 +533,12 @@ unquoteDecl SUBUTXO-premises = genPremises SUBUTXO-premises (quote SUBUTXO)
    `LEDGER-I`{.AgdaInductiveConstructor} runs this rule from the batch's initial
    state with that state's UTxO as `utxo₀`{.AgdaField}.
 
+7. The rule checks value conservation (of the batch and, in legacy mode, of the
+   top-level transaction) only for a phase-2-valid batch.  A phase-2-invalid
+   batch moves only its collateral (item 6), and `collateralCheck`{.AgdaFunction}
+   checks that the collateral balances; the check applies, since such a batch
+   has a failing script, and a script runs only with a redeemer.
+
 ```agda
 data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState → Type where
 
@@ -550,8 +556,8 @@ data _⊢_⇀⦇_,UTXO⦈_ : UTxOEnv → UTxOState → TopLevelTx → UTxOState 
     ∙ inInterval (SlotOf Γ) (ValidIntervalOf txTop)
     ∙ minfee (PParamsOf Γ) txTop (UTxOOf Γ) ≤ TxFeesOf txTop
     ∙ coin (MintedValueOf txTop) ≡ 0
-    ∙ consumedBatch (PParamsOf Γ) txTop (UTxOOf Γ) ≡ producedBatch (PParamsOf Γ) (PoolsOf (PStateOf Γ)) txTop
-    ∙ (LegacyModeOf Γ ≡ true → consumedLegacy (PParamsOf Γ) txTop (UTxOOf Γ) ≡ producedLegacy (PParamsOf Γ) (PoolsOf (PStateOf Γ)) txTop)  -- (4)
+    ∙ (IsValidFlagOf txTop ≡ true → consumedBatch (PParamsOf Γ) txTop (UTxOOf Γ) ≡ producedBatch (PParamsOf Γ) (PoolsOf (PStateOf Γ)) txTop)  -- (7)
+    ∙ (IsValidFlagOf txTop ≡ true → LegacyModeOf Γ ≡ true → consumedLegacy (PParamsOf Γ) txTop (UTxOOf Γ) ≡ producedLegacy (PParamsOf Γ) (PoolsOf (PStateOf Γ)) txTop)  -- (4) (7)
     ∙ SizeOf txTop ≤ maxTxSize (PParamsOf Γ)
     ∙ totalRefScriptsSize (UTxOOf Γ) txTop ≤ (PParamsOf Γ) .maxRefScriptSizePerTx
     ∙ totalExUnits txTop ≤ᵉᵘ (PParamsOf Γ) .maxTxExUnits
