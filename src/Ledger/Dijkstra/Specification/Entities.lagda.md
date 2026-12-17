@@ -111,7 +111,8 @@ against the balances at the start of the whole batch (`rewards₀`{.AgdaField}).
 
 The `ENTITIES`{.AgdaDatatype} rule applies withdrawals, via
 `applyWithdrawals`{.AgdaFunction} before certificate evaluation.  In
-the Dijkstra era, withdrawals can be partial, unless in legacy mode.
+the Dijkstra era, withdrawals can be partial, unless in legacy mode, where a
+top-level withdrawal must either be zero or drain the account (CIP-159).
 Whether legacy mode applies is decided in the `LEDGER`{.AgdaDatatype}
 rule (via `isLegacyMode`{.AgdaFunction}, defined in the
 `Utxow`{.AgdaModule} module) and provided here through the
@@ -194,7 +195,7 @@ data _⊢_⇀⦇_,ENTITIES⦈_ : EntitiesEnv → CertState → TopLevelTx → Ce
     ∙ withdrawalsCredentials ⊆ dom rewards
 
     ∙ (legacyMode ≡ true →
-        ∙ ∀[ (addr , amt) ∈ withdrawals ˢ ] amt ≡ maybe id 0 (lookupᵐ? rewards (stake addr))
+        ∙ ∀[ (addr , amt) ∈ withdrawals ˢ ] (amt ≡ 0 ⊎ amt ≡ maybe id 0 (lookupᵐ? rewards (stake addr)))
         ∙ ∀[ (addr , amt) ∈ withdrawalsSubTxs ˢ ] amt ≤ maybe id 0 (lookupᵐ? rewards₀ (stake addr)))
 
     ∙ (legacyMode ≡ false →

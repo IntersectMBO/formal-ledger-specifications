@@ -151,7 +151,7 @@ instance
             ∙ withdrawalsCredentials ⊆ dom (RewardsOf s₀)
 
             ∙ (Γ.legacyMode ≡ true →
-                ∙ ∀[ (addr , amt) ∈ withdrawals ˢ ] amt ≡ maybe id 0 (lookupᵐ? (RewardsOf s₀) (stake addr))
+                ∙ ∀[ (addr , amt) ∈ withdrawals ˢ ] (amt ≡ 0 ⊎ amt ≡ maybe id 0 (lookupᵐ? (RewardsOf s₀) (stake addr)))
                 ∙ ∀[ (addr , amt) ∈ withdrawalsSubTxs ˢ ] amt ≤ maybe id 0 (lookupᵐ? Γ.rewards₀ (stake addr)))
 
             ∙ (Γ.legacyMode ≡ false →
