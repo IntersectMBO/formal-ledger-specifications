@@ -340,6 +340,8 @@ nav:
         - HSTypes: Ledger.Prelude.Foreign.HSTypes.md
         - Util: Ledger.Prelude.Foreign.Util.md
       - HasCoin: Ledger.Prelude.HasCoin.md
+      - HasCoin/:
+        - Properties: Ledger.Prelude.HasCoin.Properties.md
       - Instances: Ledger.Prelude.Instances.md
       - Numeric: Ledger.Prelude.Numeric.md
       - Numeric/:

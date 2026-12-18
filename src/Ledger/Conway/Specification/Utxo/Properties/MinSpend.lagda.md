@@ -51,11 +51,7 @@ proposals in `tx`{.AgdaBound}.
 *Formally*.
 
 ```agda
-module _
-  -- ASSUMPTION --
-  (gc-hom : (d₁ d₂ : DepositPurpose ⇀ Coin) → getCoin (d₁ ∪⁺ d₂) ≡ getCoin d₁ + getCoin d₂)
-  {Γ : UTxOEnv}
-  where
+module _ {Γ : UTxOEnv} where
     open module Γ = UTxOEnv Γ
     govActionDeps : Coin
     govActionDeps = PParams.govActionDeposit Γ.pparams
@@ -72,9 +68,9 @@ module _
     utxoMinSpend step@(UTXO-inductive⋯ tx Γ utxoSt _ _ _ _ _ _ c≡p cmint≡0 _ _ _ _ _ _ _ _ _ _ _ _) nrf =
       begin
       length txGovProposals * govActionDeps
-        ≡˘⟨ updatePropDeps≡ gc-hom txGovProposals ⟩
+        ≡˘⟨ updatePropDeps≡ txGovProposals ⟩
       getCoin (updateProposalDeposits txGovProposals txId (govActionDeps) deposits) ∸ getCoin deposits
-        ≤⟨ ∸-monoˡ-≤ (getCoin deposits) (≤updateCertDeps gc-hom txCerts nrf) ⟩
+        ≤⟨ ∸-monoˡ-≤ (getCoin deposits) (≤updateCertDeps txCerts nrf) ⟩
       getCoin (updateDeposits (PParamsOf Γ) txb deposits) - getCoin deposits
         ≡⟨ ∸≡posPart⊖ {getCoin (updateDeposits (PParamsOf Γ) txb deposits)} {getCoin deposits} ⟩
       newDeps
@@ -124,27 +120,10 @@ module _
     ledger state
     `ls'`{.AgdaBound} such that `ls`{.AgdaBound} `⇀⦇`{.AgdaDatatype} `tx`{.AgdaBound} `,LEDGER⦈`{.AgdaDatatype} `ls'`{.AgdaBound}.
 
-3.  Assume the following additive property of the `∪⁺`{.AgdaFunction} operator
-    on deposit maps holds:
-
 <!--
 ```agda
 
-module _
-    ( indexedSum-∪⁺-hom :
-```
--->
-
-```agda
-
-                           (d₁ d₂ : DepositPurpose ⇀ Coin)
-       →                   getCoin (d₁ ∪⁺ d₂) ≡ getCoin d₁ + getCoin d₂
-```
-<!--
-```agda
-
-    )
-  where
+module _ where
   open import Ledger.Conway.Specification.Utxow txs abs
   open ChainState; open NewEpochState; open EpochState
   open LState; open EnactState;  open PParams
@@ -186,7 +165,7 @@ of the proposals in `tx`{.AgdaBound}.
 
 ```agda
   propose-minSpend noRef valid = case valid of λ where
-    (_ , LEDGER-V (_ , UTXOW⇒UTXO x , _ , _)) → utxoMinSpend indexedSum-∪⁺-hom x noRef
-    (_ , LEDGER-I (_ , UTXOW⇒UTXO x))         → utxoMinSpend indexedSum-∪⁺-hom x noRef
+    (_ , LEDGER-V (_ , UTXOW⇒UTXO x , _ , _)) → utxoMinSpend x noRef
+    (_ , LEDGER-I (_ , UTXOW⇒UTXO x))         → utxoMinSpend x noRef
 ```
 

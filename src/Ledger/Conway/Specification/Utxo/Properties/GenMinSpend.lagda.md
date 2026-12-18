@@ -13,6 +13,7 @@ module Ledger.Conway.Specification.Utxo.Properties.GenMinSpend
 open import Ledger.Conway.Specification.Certs govStructure
 open import Prelude; open Equivalence
 open import Ledger.Prelude hiding (≤-trans; ≤-antisym; All); open Properties
+open import Ledger.Prelude.HasCoin.Properties using (getCoin-∪⁺-singleton)
 open import Data.List.Relation.Unary.All  using (All)
 open import Ledger.Conway.Specification.Utxo txs abs
 open import Data.Nat.Properties hiding (_≟_)
@@ -51,20 +52,7 @@ coin∅ = begin
   0 ∎
   where open Prelude.≡-Reasoning
 
-module _ -- ASSUMPTION --
-         (gc-hom : (d₁ d₂ : Deposits) → getCoin (d₁ ∪⁺ d₂) ≡ getCoin d₁ + getCoin d₂)
-  where
-  ∪⁺singleton≡ : {deps : Deposits} {(dp , c) : DepositPurpose × Coin}
-                 → getCoin (deps ∪⁺ ❴ (dp , c) ❵ᵐ) ≡ getCoin deps + c
-  ∪⁺singleton≡ {deps} {(dp , c)} = begin
-    getCoin (deps ∪⁺ ❴ (dp , c) ❵)
-      ≡⟨ gc-hom deps ❴ (dp , c) ❵ ⟩
-    getCoin deps + getCoin{A = Deposits} ❴ (dp , c) ❵
-      ≡⟨ cong (getCoin deps +_) getCoin-singleton ⟩
-    getCoin deps + c
-      ∎
-    where open Prelude.≡-Reasoning
-
+module _ where
   module _ {deposits : Deposits} {txid : TxId} {gaDep : Coin} where
 
     ≤updatePropDeps : (props : List GovProposal)
@@ -72,7 +60,7 @@ module _ -- ASSUMPTION --
     ≤updatePropDeps [] = ≤-reflexive refl
     ≤updatePropDeps (x ∷ props) = ≤-trans (≤updatePropDeps props)
                                           (≤-trans (m≤m+n _ _)
-                                                   (≤-reflexive $ sym $ ∪⁺singleton≡))
+                                                   (≤-reflexive $ sym $ getCoin-∪⁺-singleton _))
     updatePropDeps≡ : (ps : List GovProposal)
       → getCoin (updateProposalDeposits ps txid gaDep deposits) - getCoin deposits ≡ (length ps) * gaDep
     updatePropDeps≡ [] = n∸n≡0 (getCoin deposits)
@@ -80,7 +68,7 @@ module _ -- ASSUMPTION --
       upD = updateProposalDeposits ps txid gaDep deposits in
       begin
         getCoin (upD ∪⁺ ❴ GovActionDeposit (txid , length ps) , gaDep ❵ᵐ) ∸ getCoin deposits
-          ≡⟨ cong (_∸ getCoin deposits) ∪⁺singleton≡ ⟩
+          ≡⟨ cong (_∸ getCoin deposits) (getCoin-∪⁺-singleton upD) ⟩
         getCoin upD + gaDep ∸ getCoin deposits
           ≡⟨ +-∸-comm _ (≤updatePropDeps ps) ⟩
         (getCoin upD ∸ getCoin deposits) + gaDep
@@ -96,7 +84,7 @@ module _ -- ASSUMPTION --
 
   ≤certDeps {d} = begin
     getCoin d                      ≤⟨ m≤m+n (getCoin d) _ ⟩
-    getCoin d + _                  ≡⟨ sym ∪⁺singleton≡ ⟩
+    getCoin d + _                  ≡⟨ sym (getCoin-∪⁺-singleton d) ⟩
     getCoin (d ∪⁺ ❴ _ ❵)           ∎
     where open ≤-Reasoning
 
