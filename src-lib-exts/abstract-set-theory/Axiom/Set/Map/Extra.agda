@@ -479,13 +479,13 @@ module _  {A B : Type}
       right ∉₁ _ = ⊥-elim (∉₁ (∈-dom-filter-dom m₁ k∈m₁′))
 
     ∈-∪⁺-filterˡ  : {m₁ m₂ : A ⇀ B} → (k , v) ∈ filterᵐ P′ m₁ ∪⁺ filterᵐ P′ m₂
-                  → (k∈∪dom : k ∈ dom m₁ ∪ dom m₂) → k ∈ dom (m₁ ∪⁺ m₂)
+                  → (k∈∪dom : k ∈ dom m₁ ∪ dom m₂)
                   → These (k ∈ dom(filterᵐ P′ m₁)) (k ∈ dom(filterᵐ P′ m₂))
                   → v ≡ ∥ m₁ ∪⁺ m₂ ∥ k∈∪dom
 
-    ∈-∪⁺-filterˡ kv∈′ k∈∪dom _ (this k∈m₁′)    = ∈-∪⁺-filter-this kv∈′ k∈∪dom k∈m₁′
-    ∈-∪⁺-filterˡ kv∈′ k∈∪dom _ (these k∈m₁′ _) = ∈-∪⁺-filter-this kv∈′ k∈∪dom k∈m₁′
-    ∈-∪⁺-filterˡ {k = k} {v} {m₁} {m₂} kv∈′ k∈∪dom _ (that k∈m₂′) =
+    ∈-∪⁺-filterˡ kv∈′ k∈∪dom (this k∈m₁′)    = ∈-∪⁺-filter-this kv∈′ k∈∪dom k∈m₁′
+    ∈-∪⁺-filterˡ kv∈′ k∈∪dom (these k∈m₁′ _) = ∈-∪⁺-filter-this kv∈′ k∈∪dom k∈m₁′
+    ∈-∪⁺-filterˡ {k = k} {v} {m₁} {m₂} kv∈′ k∈∪dom (that k∈m₂′) =
       trans (∈-∪⁺-filter-this {m₁ = m₂} {m₁} (∪⁺-comm-⊆ kv∈′) k∈∪dom₂₁ k∈m₂′)
             (∪⁺-comm-val {m₁ = m₂} {m₁} {k∈∪dom₂₁} {k∈∪dom})
       where
@@ -531,17 +531,11 @@ module _  {A B : Type}
               k∈m₁m₂ : k ∈ dom m₁ ∪ dom m₂
               k∈m₁m₂ = ∈-∪ .to k∈m₁∨k∈m₂
 
-              k∈m₁m₂⁺ : k ∈ dom (m₁ ∪⁺ m₂)
-              k∈m₁m₂⁺ = ∪dom⊆dom∪⁺ k∈m₁m₂
-
               [kv′∈m₁m₂] : Σ (k ∈ dom m₁ ∪ dom m₂) (λ k∈m₁m₂′ → (k , ∥ m₁ ∪⁺ m₂ ∥ k∈m₁m₂′) ∈ m₁ ∪⁺ m₂)
               [kv′∈m₁m₂] = _ , ∈-map′ (∈-incl-set k∈m₁m₂ .proj₂)
 
               k∈m₁m₂′ : k ∈ dom m₁ ∪ dom m₂
               k∈m₁m₂′  = [kv′∈m₁m₂] .proj₁
-
-              k∈m₁∪⁺m₂ : k ∈ dom (m₁ ∪⁺ m₂)
-              k∈m₁∪⁺m₂  = ∪dom⊆dom∪⁺ k∈m₁m₂′
 
               v′ : B
               v′ = ∥ m₁ ∪⁺ m₂ ∥ k∈m₁m₂′
@@ -550,7 +544,7 @@ module _  {A B : Type}
               kv′∈m₁m₂ = [kv′∈m₁m₂] .proj₂
 
               v=v′ : v ≡ v′
-              v=v′ = ∈-∪⁺-filterˡ kv∈Pm₁Pm₂ k∈m₁m₂′ k∈m₁∪⁺m₂ k∈Pm₁⊕k∈Pm₂
+              v=v′ = ∈-∪⁺-filterˡ kv∈Pm₁Pm₂ k∈m₁m₂′ k∈Pm₁⊕k∈Pm₂
 
               kv∈m₁m₂ : (k , v) ∈ m₁ ∪⁺ m₂
               kv∈m₁m₂ = subst (λ • → (k , •) ∈ m₁ ∪⁺ m₂) (sym v=v′) kv′∈m₁m₂
