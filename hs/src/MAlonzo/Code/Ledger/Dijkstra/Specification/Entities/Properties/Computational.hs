@@ -5428,61 +5428,70 @@ d_H'63'_3728 v0 v1 v2 v3
                         (coe
                            (\ v4 ->
                               coe
-                                MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
-                                (coe MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
-                                (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v4))
+                                MAlonzo.Code.Class.Decidable.Instances.du_Dec'45''8846'_16
                                 (coe
-                                   MAlonzo.Code.Data.Maybe.Base.du_maybe_32 (coe (\ v5 -> v5))
-                                   (coe (0 :: Integer))
+                                   MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
+                                   (coe MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
+                                   (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v4))
+                                   (coe (0 :: Integer)))
+                                (coe
+                                   MAlonzo.Code.Class.Decidable.Instances.du_DecEq'8658'Dec_6
+                                   (coe MAlonzo.Code.Class.DecEq.Instances.d_DecEq'45'ℕ_22)
+                                   (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v4))
                                    (coe
-                                      MAlonzo.Code.Axiom.Set.Map.du_lookup'7504''63'_2058
+                                      MAlonzo.Code.Data.Maybe.Base.du_maybe_32 (coe (\ v5 -> v5))
+                                      (coe (0 :: Integer))
                                       (coe
-                                         MAlonzo.Code.Axiom.Set.d_th_1516
+                                         MAlonzo.Code.Axiom.Set.Map.du_lookup'7504''63'_2058
                                          (coe
-                                            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
-                                      (coe
-                                         MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_RewardsOf_1830
-                                         (coe
-                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasRewards'45'CertState_2034)
-                                         v2)
-                                      (coe
-                                         MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124
-                                         (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v4)))
-                                      (coe
-                                         MAlonzo.Code.Axiom.Set.du_Dec'45''8712'_1720
-                                         (coe
-                                            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
-                                         (coe
-                                            MAlonzo.Code.Ledger.Core.Specification.Address.du_DecEq'45'Credential_284
+                                            MAlonzo.Code.Axiom.Set.d_th_1516
                                             (coe
-                                               MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'THash_26
+                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                         (coe
+                                            MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_RewardsOf_1830
+                                            (coe
+                                               MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasRewards'45'CertState_2034)
+                                            v2)
+                                         (coe
+                                            MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124
+                                            (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v4)))
+                                         (coe
+                                            MAlonzo.Code.Axiom.Set.du_Dec'45''8712'_1720
+                                            (coe
+                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                            (coe
+                                               MAlonzo.Code.Ledger.Core.Specification.Address.du_DecEq'45'Credential_284
                                                (coe
-                                                  MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
+                                                  MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'THash_26
+                                                  (coe
+                                                     MAlonzo.Code.Ledger.Core.Specification.Crypto.d_khs_220
+                                                     (coe
+                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_cryptoStructure_1422
+                                                        (coe v0))))
+                                               (coe
+                                                  MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
                                                   (coe
                                                      MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_cryptoStructure_1422
                                                      (coe v0))))
                                             (coe
-                                               MAlonzo.Code.Ledger.Core.Specification.Crypto.d_DecEq'45'ScriptHash_224
+                                               MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124
                                                (coe
-                                                  MAlonzo.Code.Ledger.Dijkstra.Specification.Transaction.d_cryptoStructure_1422
-                                                  (coe v0))))
-                                         (coe
-                                            MAlonzo.Code.Ledger.Core.Specification.Address.d_stake_124
-                                            (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v4)))
-                                         (let v5
-                                                = MAlonzo.Code.Axiom.Set.d_th_1516
-                                                    (coe
-                                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8) in
-                                          coe
-                                            (coe
-                                               MAlonzo.Code.Axiom.Set.Rel.du_dom_358 v5
+                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                  (coe v4)))
+                                            (let v5
+                                                   = MAlonzo.Code.Axiom.Set.d_th_1516
+                                                       (coe
+                                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8) in
+                                             coe
                                                (coe
-                                                  MAlonzo.Code.Axiom.Set.Map.du__'738'_580
+                                                  MAlonzo.Code.Axiom.Set.Rel.du_dom_358 v5
                                                   (coe
-                                                     MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_RewardsOf_1830
+                                                     MAlonzo.Code.Axiom.Set.Map.du__'738'_580
                                                      (coe
-                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasRewards'45'CertState_2034)
-                                                     v2)))))))))
+                                                        MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.d_RewardsOf_1830
+                                                        (coe
+                                                           MAlonzo.Code.Ledger.Dijkstra.Specification.Certs.du_HasRewards'45'CertState_2034)
+                                                        v2))))))))))
                         (coe
                            MAlonzo.Code.Axiom.Set.Map.du__'738'_580
                            (coe

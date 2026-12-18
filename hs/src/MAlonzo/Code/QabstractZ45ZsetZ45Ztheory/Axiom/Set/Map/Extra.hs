@@ -22,22 +22,37 @@ import qualified MAlonzo.Code.Agda.Builtin.Equality
 import qualified MAlonzo.Code.Agda.Builtin.List
 import qualified MAlonzo.Code.Agda.Builtin.Maybe
 import qualified MAlonzo.Code.Agda.Builtin.Sigma
+import qualified MAlonzo.Code.Algebra.Bundles
+import qualified MAlonzo.Code.Algebra.Consequences.Base
+import qualified MAlonzo.Code.Algebra.Properties.CommutativeSemigroup
 import qualified MAlonzo.Code.Algebra.Structures
 import qualified MAlonzo.Code.Axiom.Set
+import qualified MAlonzo.Code.Axiom.Set.Factor
 import qualified MAlonzo.Code.Axiom.Set.Map
 import qualified MAlonzo.Code.Axiom.Set.Map.Dec
 import qualified MAlonzo.Code.Axiom.Set.Properties
 import qualified MAlonzo.Code.Axiom.Set.Rel
+import qualified MAlonzo.Code.Axiom.Set.Sum
 import qualified MAlonzo.Code.Class.CommutativeMonoid.Core
 import qualified MAlonzo.Code.Class.DecEq.Core
+import qualified MAlonzo.Code.Class.DecEq.Instances
 import qualified MAlonzo.Code.Class.Decidable.Core
 import qualified MAlonzo.Code.Class.HasSingleton
 import qualified MAlonzo.Code.Class.IsSet
+import qualified MAlonzo.Code.Class.Monoid.Core
 import qualified MAlonzo.Code.Class.Semigroup.Core
 import qualified MAlonzo.Code.Data.Empty
 import qualified MAlonzo.Code.Data.Irrelevant
 import qualified MAlonzo.Code.Data.List.Base
+import qualified MAlonzo.Code.Data.List.Ext.Properties
+import qualified MAlonzo.Code.Data.List.Membership.Propositional.Properties
+import qualified MAlonzo.Code.Data.List.Membership.Setoid
+import qualified MAlonzo.Code.Data.List.Relation.Unary.AllPairs.Core
 import qualified MAlonzo.Code.Data.List.Relation.Unary.Any
+import qualified MAlonzo.Code.Data.List.Relation.Unary.Any.Properties
+import qualified MAlonzo.Code.Data.List.Relation.Unary.Unique.DecPropositional.Properties
+import qualified MAlonzo.Code.Data.List.Relation.Unary.Unique.Propositional.Properties
+import qualified MAlonzo.Code.Data.Maybe.Base
 import qualified MAlonzo.Code.Data.Product.Base
 import qualified MAlonzo.Code.Data.Sum.Base
 import qualified MAlonzo.Code.Data.These.Base
@@ -47,6 +62,7 @@ import qualified MAlonzo.Code.Function.Related.Propositional
 import qualified MAlonzo.Code.Interface.TypeClasses.HasSubset
 import qualified MAlonzo.Code.Relation.Binary.Bundles
 import qualified MAlonzo.Code.Relation.Binary.Bundles.Raw
+import qualified MAlonzo.Code.Relation.Binary.PropositionalEquality.Properties
 import qualified MAlonzo.Code.Relation.Binary.Reasoning.Base.Single
 import qualified MAlonzo.Code.Relation.Binary.Reasoning.Syntax
 import qualified MAlonzo.Code.Relation.Binary.Structures
@@ -13103,3 +13119,3486 @@ du_'8712''45'setToList_5650 v0 v1
          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
          v0)
       v1
+-- abstract-set-theory.Axiom.Set.Map.Extra.∈-mapFromFun
+d_'8712''45'mapFromFun_5666 ::
+  () ->
+  () ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+d_'8712''45'mapFromFun_5666 ~v0 ~v1 v2 v3 v4 v5
+  = du_'8712''45'mapFromFun_5666 v2 v3 v4 v5
+du_'8712''45'mapFromFun_5666 ::
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+du_'8712''45'mapFromFun_5666 v0 v1 v2 v3
+  = coe
+      MAlonzo.Code.Function.Bundles.du_mk'8660'_2474
+      (coe du_'8838''45'dir_5680 (coe v0) (coe v1) (coe v2) (coe v3))
+      (coe du_'8839''45'dir_5702 (coe v0) (coe v1) (coe v2))
+-- abstract-set-theory.Axiom.Set.Map.Extra._.⊆-dir
+d_'8838''45'dir_5680 ::
+  () ->
+  () ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_'8838''45'dir_5680 ~v0 ~v1 v2 v3 v4 v5 v6
+  = du_'8838''45'dir_5680 v2 v3 v4 v5 v6
+du_'8838''45'dir_5680 ::
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_'8838''45'dir_5680 v0 v1 v2 v3 v4
+  = let v5
+          = coe
+              MAlonzo.Code.Function.Bundles.d_from_1870
+              (coe
+                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                 (coe
+                    MAlonzo.Code.Axiom.Set.d_replacement_236
+                    (MAlonzo.Code.Axiom.Set.d_th_1516
+                       (coe
+                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                    erased erased
+                    (coe
+                       MAlonzo.Code.Data.Product.Base.du_map'8322'_150 (coe (\ v5 -> v0)))
+                    (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                       (coe
+                          MAlonzo.Code.Axiom.Set.Map.du_idMap_1280
+                          (coe
+                             MAlonzo.Code.Axiom.Set.d_th_1516
+                             (coe
+                                MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                          (coe v1))))
+                 (coe
+                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v2) (coe v3)))
+              v4 in
+    coe
+      (case coe v5 of
+         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v6 v7
+           -> case coe v7 of
+                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v8 v9
+                  -> let v10
+                           = coe
+                               MAlonzo.Code.Function.Bundles.d_from_1870
+                               (coe
+                                  MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                  (coe
+                                     MAlonzo.Code.Axiom.Set.d_replacement_236
+                                     (MAlonzo.Code.Axiom.Set.d_th_1516
+                                        (coe
+                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                     erased erased
+                                     (\ v10 ->
+                                        coe
+                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v10)
+                                          (coe v10))
+                                     v1)
+                                  v6)
+                               v9 in
+                     coe
+                       (case coe v10 of
+                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v11 v12
+                            -> case coe v12 of
+                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v13 v14
+                                   -> coe
+                                        MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v14) erased
+                                 _ -> MAlonzo.RTE.mazUnreachableError
+                          _ -> MAlonzo.RTE.mazUnreachableError)
+                _ -> MAlonzo.RTE.mazUnreachableError
+         _ -> MAlonzo.RTE.mazUnreachableError)
+-- abstract-set-theory.Axiom.Set.Map.Extra._.⊇-dir
+d_'8839''45'dir_5702 ::
+  () ->
+  () ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8839''45'dir_5702 ~v0 ~v1 v2 v3 v4 ~v5 v6
+  = du_'8839''45'dir_5702 v2 v3 v4 v6
+du_'8839''45'dir_5702 ::
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8839''45'dir_5702 v0 v1 v2 v3
+  = case coe v3 of
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v4 v5
+        -> coe
+             MAlonzo.Code.Function.Bundles.d_to_1868
+             (coe
+                MAlonzo.Code.Axiom.Set.du_'8712''45'map_434
+                (coe
+                   MAlonzo.Code.Axiom.Set.d_th_1516
+                   (coe
+                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                (coe
+                   MAlonzo.Code.Axiom.Set.du_map_426
+                   (MAlonzo.Code.Axiom.Set.d_th_1516
+                      (coe
+                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                   (coe MAlonzo.Code.Axiom.Set.Map.du_'215''45'dup_496) v1)
+                (coe
+                   MAlonzo.Code.Data.Product.Base.du_map'8322'_150 (coe (\ v6 -> v0)))
+                (coe
+                   MAlonzo.Code.Data.Product.Base.du_map'8322'_150 (\ v6 -> v0)
+                   (coe MAlonzo.Code.Axiom.Set.Map.du_'215''45'dup_496 (coe v2))))
+             (coe
+                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                (coe MAlonzo.Code.Axiom.Set.Map.du_'215''45'dup_496 (coe v2))
+                (coe
+                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased
+                   (coe
+                      MAlonzo.Code.Function.Bundles.d_to_1868
+                      (coe
+                         MAlonzo.Code.Axiom.Set.du_'8712''45'map_434
+                         (coe
+                            MAlonzo.Code.Axiom.Set.d_th_1516
+                            (coe
+                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                         (coe v1) (coe MAlonzo.Code.Axiom.Set.Map.du_'215''45'dup_496)
+                         (coe MAlonzo.Code.Axiom.Set.Map.du_'215''45'dup_496 (coe v2)))
+                      (coe
+                         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v2)
+                         (coe
+                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 erased (coe v4))))))
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._.∪⁺-at
+d_'8746''8314''45'at_5718 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny -> AgdaAny
+d_'8746''8314''45'at_5718 ~v0 ~v1 v2 v3 v4 v5 v6
+  = du_'8746''8314''45'at_5718 v2 v3 v4 v5 v6
+du_'8746''8314''45'at_5718 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny -> AgdaAny
+du_'8746''8314''45'at_5718 v0 v1 v2 v3 v4
+  = let v5
+          = coe
+              MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+              erased v0 v4
+              (coe
+                 MAlonzo.Code.Class.IsSet.du_dom_588
+                 (coe
+                    MAlonzo.Code.Axiom.Set.d_th_1516
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v2)) in
+    coe
+      (let v6
+             = coe
+                 MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                 erased v0 v4
+                 (coe
+                    MAlonzo.Code.Class.IsSet.du_dom_588
+                    (coe
+                       MAlonzo.Code.Axiom.Set.d_th_1516
+                       (coe
+                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                    (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3)) in
+       coe
+         (case coe v5 of
+            MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v7 v8
+              -> if coe v7
+                   then case coe v8 of
+                          MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v9
+                            -> case coe v6 of
+                                 MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v10 v11
+                                   -> if coe v10
+                                        then case coe v11 of
+                                               MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v12
+                                                 -> coe
+                                                      MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                      (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                         (coe v1))
+                                                      (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                         (coe
+                                                            MAlonzo.Code.Function.Bundles.d_from_1870
+                                                            (coe
+                                                               MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                               (coe
+                                                                  MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                  (coe
+                                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                               (coe
+                                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                  (coe v2))
+                                                               (coe v4))
+                                                            v9))
+                                                      (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                         (coe
+                                                            MAlonzo.Code.Function.Bundles.d_from_1870
+                                                            (coe
+                                                               MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                               (coe
+                                                                  MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                  (coe
+                                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                               (coe
+                                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                  (coe v3))
+                                                               (coe v4))
+                                                            v12))
+                                               _ -> MAlonzo.RTE.mazUnreachableError
+                                        else coe
+                                               seq (coe v11)
+                                               (coe
+                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                  (coe
+                                                     MAlonzo.Code.Function.Bundles.d_from_1870
+                                                     (coe
+                                                        MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                        (coe
+                                                           MAlonzo.Code.Axiom.Set.d_th_1516
+                                                           (coe
+                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                        (coe
+                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                           (coe v2))
+                                                        (coe v4))
+                                                     v9))
+                                 _ -> MAlonzo.RTE.mazUnreachableError
+                          _ -> MAlonzo.RTE.mazUnreachableError
+                   else coe
+                          seq (coe v8)
+                          (case coe v6 of
+                             MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v9 v10
+                               -> if coe v9
+                                    then case coe v10 of
+                                           MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v11
+                                             -> coe
+                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                  (coe
+                                                     MAlonzo.Code.Function.Bundles.d_from_1870
+                                                     (coe
+                                                        MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                        (coe
+                                                           MAlonzo.Code.Axiom.Set.d_th_1516
+                                                           (coe
+                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                        (coe
+                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                           (coe v3))
+                                                        (coe v4))
+                                                     v11)
+                                           _ -> MAlonzo.RTE.mazUnreachableError
+                                    else coe
+                                           seq (coe v10)
+                                           (coe
+                                              MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                              (coe
+                                                 MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                 (coe v1)))
+                             _ -> MAlonzo.RTE.mazUnreachableError)
+            _ -> MAlonzo.RTE.mazUnreachableError))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._∪⁺ᵏ_
+d__'8746''8314''7503'__5762 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d__'8746''8314''7503'__5762 ~v0 ~v1 v2 v3 v4 v5
+  = du__'8746''8314''7503'__5762 v2 v3 v4 v5
+du__'8746''8314''7503'__5762 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du__'8746''8314''7503'__5762 v0 v1 v2 v3
+  = coe
+      MAlonzo.Code.Axiom.Set.Map.du_mapFromFun_1284
+      (coe
+         MAlonzo.Code.Axiom.Set.d_th_1516
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+      (coe
+         du_'8746''8314''45'at_5718 (coe v0) (coe v1) (coe v2) (coe v3))
+      (coe
+         MAlonzo.Code.Axiom.Set.du__'8746'__708
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe
+            MAlonzo.Code.Class.IsSet.du_dom_588
+            (coe
+               MAlonzo.Code.Axiom.Set.d_th_1516
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+            (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v2))
+         (coe
+            MAlonzo.Code.Class.IsSet.du_dom_588
+            (coe
+               MAlonzo.Code.Axiom.Set.d_th_1516
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+            (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3)))
+-- abstract-set-theory.Axiom.Set.Map.Extra._.∥∪⁺∥≡∪⁺-at
+d_'8741''8746''8314''8741''8801''8746''8314''45'at_5776 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
+d_'8741''8746''8314''8741''8801''8746''8314''45'at_5776 = erased
+-- abstract-set-theory.Axiom.Set.Map.Extra._.∪⁺≡ᵐ∪⁺ᵏ
+d_'8746''8314''8801''7504''8746''8314''7503'_5830 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_'8746''8314''8801''7504''8746''8314''7503'_5830 ~v0 ~v1 v2 v3 v4
+                                                  v5
+  = du_'8746''8314''8801''7504''8746''8314''7503'_5830 v2 v3 v4 v5
+du_'8746''8314''8801''7504''8746''8314''7503'_5830 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_'8746''8314''8801''7504''8746''8314''7503'_5830 v0 v1 v2 v3
+  = coe
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+      (coe du_'8838''45'dir_5848 (coe v0) (coe v1) (coe v2) (coe v3))
+      (coe du_'8839''45'dir_5874 (coe v0) (coe v1) (coe v2) (coe v3))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.K
+d_K_5840 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
+d_K_5840 ~v0 ~v1 ~v2 ~v3 v4 v5 = du_K_5840 v4 v5
+du_K_5840 ::
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
+du_K_5840 v0 v1
+  = coe
+      MAlonzo.Code.Axiom.Set.du__'8746'__708
+      (coe
+         MAlonzo.Code.Axiom.Set.d_th_1516
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+      (coe
+         MAlonzo.Code.Class.IsSet.du_dom_588
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v0))
+      (coe
+         MAlonzo.Code.Class.IsSet.du_dom_588
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v1))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.⊆-dir
+d_'8838''45'dir_5848 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8838''45'dir_5848 ~v0 ~v1 v2 v3 v4 v5 v6 v7
+  = du_'8838''45'dir_5848 v2 v3 v4 v5 v6 v7
+du_'8838''45'dir_5848 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8838''45'dir_5848 v0 v1 v2 v3 v4 v5
+  = case coe v4 of
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v6 v7
+        -> let v8
+                 = coe
+                     MAlonzo.Code.Function.Bundles.d_from_1870
+                     (coe
+                        MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                        (coe
+                           MAlonzo.Code.Axiom.Set.d_replacement_236
+                           (MAlonzo.Code.Axiom.Set.d_th_1516
+                              (coe
+                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                           erased erased
+                           (\ v8 ->
+                              coe
+                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v8))
+                                (coe
+                                   MAlonzo.Code.Data.These.Base.du_fold_92 (coe (\ v9 -> v9))
+                                   (coe (\ v9 -> v9))
+                                   (coe
+                                      MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                      (coe
+                                         MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                         (coe v1)))
+                                   (coe
+                                      MAlonzo.Code.Axiom.Set.Map.Dec.du_unionThese_414
+                                      (coe
+                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                      (coe v0) (coe v2) (coe v3)
+                                      (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v8))
+                                      (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v8)))))
+                           (coe
+                              MAlonzo.Code.Axiom.Set.du_incl'45'set_1758
+                              (coe
+                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                              (coe v0)
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.Map.Dec.du_d_496
+                                 (coe
+                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                 (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v2))
+                                 (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v3)))))
+                        v4)
+                     v5 in
+           coe
+             (case coe v8 of
+                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v9 v10
+                  -> case coe v9 of
+                       MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v11 v12
+                         -> coe
+                              seq (coe v10)
+                              (coe
+                                 MAlonzo.Code.Function.Bundles.d_from_1870
+                                 (coe
+                                    du_'8712''45'mapFromFun_5666
+                                    (coe
+                                       du_'8746''8314''45'at_5718 (coe v0) (coe v1) (coe v2)
+                                       (coe v3))
+                                    (coe du_K_5840 (coe v2) (coe v3)) (coe v6)
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.Map.Dec.du_'8741'_'8746''8314'_'8741'_774
+                                       (coe
+                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                       (coe v1) (coe v0) (coe v6) (coe v2) (coe v3) (coe v12)))
+                                 (coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v12) erased))
+                       _ -> MAlonzo.RTE.mazUnreachableError
+                _ -> MAlonzo.RTE.mazUnreachableError)
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.⊇-dir
+d_'8839''45'dir_5874 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8839''45'dir_5874 ~v0 ~v1 v2 v3 v4 v5 v6 v7
+  = du_'8839''45'dir_5874 v2 v3 v4 v5 v6 v7
+du_'8839''45'dir_5874 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8839''45'dir_5874 v0 v1 v2 v3 v4 v5
+  = case coe v4 of
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v6 v7
+        -> let v8 = coe du_K_5840 (coe v2) (coe v3) in
+           coe
+             (let v9
+                    = coe
+                        MAlonzo.Code.Function.Bundles.d_from_1870
+                        (coe
+                           MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                           (coe
+                              MAlonzo.Code.Axiom.Set.d_replacement_236
+                              (MAlonzo.Code.Axiom.Set.d_th_1516
+                                 (coe
+                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                              erased erased
+                              (coe
+                                 MAlonzo.Code.Data.Product.Base.du_map'8322'_150
+                                 (coe
+                                    (\ v9 ->
+                                       coe
+                                         du_'8746''8314''45'at_5718 (coe v0) (coe v1) (coe v2)
+                                         (coe v3))))
+                              (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.Map.du_idMap_1280
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_th_1516
+                                       (coe
+                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                    (coe du_K_5840 (coe v2) (coe v3)))))
+                           v4)
+                        v5 in
+              coe
+                (case coe v9 of
+                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v10 v11
+                     -> case coe v11 of
+                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v12 v13
+                            -> let v14
+                                     = coe
+                                         MAlonzo.Code.Function.Bundles.d_from_1870
+                                         (coe
+                                            MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                            (coe
+                                               MAlonzo.Code.Axiom.Set.d_replacement_236
+                                               (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                  (coe
+                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                               erased erased
+                                               (\ v14 ->
+                                                  coe
+                                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                    (coe v14) (coe v14))
+                                               v8)
+                                            v10)
+                                         v13 in
+                               coe
+                                 (case coe v14 of
+                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v15 v16
+                                      -> case coe v16 of
+                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v17 v18
+                                             -> let v19
+                                                      = coe
+                                                          MAlonzo.Code.Function.Bundles.d_from_1870
+                                                          (coe
+                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                                             (coe
+                                                                MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                   (coe
+                                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                erased erased
+                                                                (\ v19 ->
+                                                                   MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                     (coe v19))
+                                                                (coe
+                                                                   MAlonzo.Code.Axiom.Set.du_incl'45'set_1758
+                                                                   (coe
+                                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                   (coe v0)
+                                                                   (coe
+                                                                      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                      (coe
+                                                                         MAlonzo.Code.Axiom.Set.d_unions_224
+                                                                         (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                            (coe
+                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                         erased
+                                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                            (coe
+                                                                               MAlonzo.Code.Axiom.Set.d_listing_244
+                                                                               (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                  (coe
+                                                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                               erased
+                                                                               (coe
+                                                                                  MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                  (coe
+                                                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                     (coe
+                                                                                        MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                        (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                           (coe
+                                                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                        erased
+                                                                                        erased
+                                                                                        (\ v19 ->
+                                                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                             (coe
+                                                                                                v19))
+                                                                                        (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                           (coe
+                                                                                              v2))))
+                                                                                  (coe
+                                                                                     MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                     (coe
+                                                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                        (coe
+                                                                                           MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                           (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                              (coe
+                                                                                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                           erased
+                                                                                           erased
+                                                                                           (\ v19 ->
+                                                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                (coe
+                                                                                                   v19))
+                                                                                           (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                              (coe
+                                                                                                 v3))))
+                                                                                     (coe
+                                                                                        MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))))
+                                                             v6)
+                                                          (coe
+                                                             MAlonzo.Code.Axiom.Set.du_incl'45'set'45'proj'8321''8839'_1780
+                                                             (coe
+                                                                MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                             (coe v0)
+                                                             (coe
+                                                                MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                (coe
+                                                                   MAlonzo.Code.Axiom.Set.d_unions_224
+                                                                   (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                      (coe
+                                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                   erased
+                                                                   (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                      (coe
+                                                                         MAlonzo.Code.Axiom.Set.d_listing_244
+                                                                         (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                            (coe
+                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                         erased
+                                                                         (coe
+                                                                            MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                            (coe
+                                                                               MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                               (coe
+                                                                                  MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                  (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                     (coe
+                                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                  erased erased
+                                                                                  (\ v19 ->
+                                                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                       (coe v19))
+                                                                                  (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                     (coe v2))))
+                                                                            (coe
+                                                                               MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                               (coe
+                                                                                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                  (coe
+                                                                                     MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                     (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                        (coe
+                                                                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                     erased erased
+                                                                                     (\ v19 ->
+                                                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                          (coe v19))
+                                                                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                        (coe v3))))
+                                                                               (coe
+                                                                                  MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
+                                                             (coe v6) (coe v18)) in
+                                                coe
+                                                  (case coe v19 of
+                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v20 v21
+                                                       -> case coe v20 of
+                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v22 v23
+                                                              -> case coe v21 of
+                                                                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v24 v25
+                                                                     -> coe
+                                                                          MAlonzo.Code.Function.Bundles.d_to_1868
+                                                                          (coe
+                                                                             MAlonzo.Code.Axiom.Set.du_'8712''45'map_434
+                                                                             (coe
+                                                                                MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                (coe
+                                                                                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                             (coe
+                                                                                MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                (coe
+                                                                                   MAlonzo.Code.Axiom.Set.d_unions_224
+                                                                                   (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                      (coe
+                                                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                   erased
+                                                                                   (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                      (coe
+                                                                                         MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                         (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                            (coe
+                                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                         erased
+                                                                                         erased
+                                                                                         (\ v26 ->
+                                                                                            coe
+                                                                                              MAlonzo.Code.Data.Maybe.Base.du_maybe_32
+                                                                                              (coe
+                                                                                                 (\ v27 ->
+                                                                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                      (coe
+                                                                                                         MAlonzo.Code.Axiom.Set.d_listing_244
+                                                                                                         (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                            (coe
+                                                                                                               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                         erased
+                                                                                                         (coe
+                                                                                                            MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                                            (coe
+                                                                                                               v27)
+                                                                                                            (coe
+                                                                                                               MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))
+                                                                                              (coe
+                                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                 (coe
+                                                                                                    MAlonzo.Code.Axiom.Set.d_listing_244
+                                                                                                    (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                       (coe
+                                                                                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                    erased
+                                                                                                    (coe
+                                                                                                       MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))
+                                                                                              (let v27
+                                                                                                     = coe
+                                                                                                         MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                                                                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                                                                                                         erased
+                                                                                                         v0
+                                                                                                         v26
+                                                                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                            (coe
+                                                                                                               MAlonzo.Code.Axiom.Set.d_unions_224
+                                                                                                               (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                  (coe
+                                                                                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                               erased
+                                                                                                               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                  (coe
+                                                                                                                     MAlonzo.Code.Axiom.Set.d_listing_244
+                                                                                                                     (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                        (coe
+                                                                                                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                                     erased
+                                                                                                                     (coe
+                                                                                                                        MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                                                        (coe
+                                                                                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                           (coe
+                                                                                                                              MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                                                              (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                 (coe
+                                                                                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                                              erased
+                                                                                                                              erased
+                                                                                                                              (\ v27 ->
+                                                                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                   (coe
+                                                                                                                                      v27))
+                                                                                                                              (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                 (coe
+                                                                                                                                    v2))))
+                                                                                                                        (coe
+                                                                                                                           MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                                                           (coe
+                                                                                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                              (coe
+                                                                                                                                 MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                                                                 (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                                    (coe
+                                                                                                                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                                                 erased
+                                                                                                                                 erased
+                                                                                                                                 (\ v27 ->
+                                                                                                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                      (coe
+                                                                                                                                         v27))
+                                                                                                                                 (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                                    (coe
+                                                                                                                                       v3))))
+                                                                                                                           (coe
+                                                                                                                              MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16))))))) in
+                                                                                               coe
+                                                                                                 (case coe
+                                                                                                         v27 of
+                                                                                                    MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v28 v29
+                                                                                                      -> if coe
+                                                                                                              v28
+                                                                                                           then case coe
+                                                                                                                       v29 of
+                                                                                                                  MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v30
+                                                                                                                    -> coe
+                                                                                                                         MAlonzo.Code.Agda.Builtin.Maybe.C_just_16
+                                                                                                                         (coe
+                                                                                                                            MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                                                                                            (coe
+                                                                                                                               v26)
+                                                                                                                            (coe
+                                                                                                                               v30))
+                                                                                                                  _ -> MAlonzo.RTE.mazUnreachableError
+                                                                                                           else coe
+                                                                                                                  seq
+                                                                                                                  (coe
+                                                                                                                     v29)
+                                                                                                                  (coe
+                                                                                                                     MAlonzo.Code.Agda.Builtin.Maybe.C_nothing_18)
+                                                                                                    _ -> MAlonzo.RTE.mazUnreachableError)))
+                                                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                            (coe
+                                                                                               MAlonzo.Code.Axiom.Set.d_unions_224
+                                                                                               (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                  (coe
+                                                                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                               erased
+                                                                                               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                  (coe
+                                                                                                     MAlonzo.Code.Axiom.Set.d_listing_244
+                                                                                                     (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                        (coe
+                                                                                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                     erased
+                                                                                                     (coe
+                                                                                                        MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                                        (coe
+                                                                                                           MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                           (coe
+                                                                                                              MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                                              (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                 (coe
+                                                                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                              erased
+                                                                                                              erased
+                                                                                                              (\ v26 ->
+                                                                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                   (coe
+                                                                                                                      v26))
+                                                                                                              (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                 (coe
+                                                                                                                    v2))))
+                                                                                                        (coe
+                                                                                                           MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                                                                                           (coe
+                                                                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                              (coe
+                                                                                                                 MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                                                                 (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                                                                    (coe
+                                                                                                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                                                                 erased
+                                                                                                                 erased
+                                                                                                                 (\ v26 ->
+                                                                                                                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                      (coe
+                                                                                                                         v26))
+                                                                                                                 (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                                                    (coe
+                                                                                                                       v3))))
+                                                                                                           (coe
+                                                                                                              MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))))))
+                                                                             (coe
+                                                                                (\ v26 ->
+                                                                                   coe
+                                                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                                                     (coe
+                                                                                        MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                        (coe v26))
+                                                                                     (coe
+                                                                                        MAlonzo.Code.Data.These.Base.du_fold_92
+                                                                                        (coe
+                                                                                           (\ v27 ->
+                                                                                              v27))
+                                                                                        (coe
+                                                                                           (\ v27 ->
+                                                                                              v27))
+                                                                                        (coe
+                                                                                           MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                                                           (coe
+                                                                                              MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                                                              (coe
+                                                                                                 v1)))
+                                                                                        (coe
+                                                                                           MAlonzo.Code.Axiom.Set.Map.Dec.du_unionThese_414
+                                                                                           (coe
+                                                                                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                                           (coe v0)
+                                                                                           (coe v2)
+                                                                                           (coe v3)
+                                                                                           (coe
+                                                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                                              (coe
+                                                                                                 v26))
+                                                                                           (coe
+                                                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                                                                              (coe
+                                                                                                 v26))))))
+                                                                             (coe
+                                                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                                                (coe v6)
+                                                                                (coe
+                                                                                   MAlonzo.Code.Data.These.Base.du_fold_92
+                                                                                   (coe
+                                                                                      (\ v26 ->
+                                                                                         v26))
+                                                                                   (coe
+                                                                                      (\ v26 ->
+                                                                                         v26))
+                                                                                   (coe
+                                                                                      MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                                                      (coe
+                                                                                         MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                                                         (coe v1)))
+                                                                                   (coe
+                                                                                      MAlonzo.Code.Axiom.Set.Map.Dec.du_unionThese_414
+                                                                                      (coe
+                                                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8)
+                                                                                      (coe v0)
+                                                                                      (coe v2)
+                                                                                      (coe v3)
+                                                                                      (coe v6)
+                                                                                      (coe v23)))))
+                                                                          (coe
+                                                                             MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                                             (coe
+                                                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                                                (coe v6) (coe v23))
+                                                                             (coe
+                                                                                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                                                erased (coe v25)))
+                                                                   _ -> MAlonzo.RTE.mazUnreachableError
+                                                            _ -> MAlonzo.RTE.mazUnreachableError
+                                                     _ -> MAlonzo.RTE.mazUnreachableError)
+                                           _ -> MAlonzo.RTE.mazUnreachableError
+                                    _ -> MAlonzo.RTE.mazUnreachableError)
+                          _ -> MAlonzo.RTE.mazUnreachableError
+                   _ -> MAlonzo.RTE.mazUnreachableError))
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra.elements
+d_elements_5918 ::
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 -> [AgdaAny] -> [AgdaAny]
+d_elements_5918 ~v0 v1 v2 = du_elements_5918 v1 v2
+du_elements_5918 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 -> [AgdaAny] -> [AgdaAny]
+du_elements_5918 v0 v1
+  = coe
+      MAlonzo.Code.Data.List.Base.du_deduplicate_882
+      (coe MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v0))
+      (coe
+         MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+            v1))
+-- abstract-set-theory.Axiom.Set.Map.Extra.∈-elements
+d_'8712''45'elements_5930 ::
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  [AgdaAny] ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+d_'8712''45'elements_5930 ~v0 v1 v2 v3
+  = du_'8712''45'elements_5930 v1 v2 v3
+du_'8712''45'elements_5930 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  [AgdaAny] ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+du_'8712''45'elements_5930 v0 v1 v2
+  = coe
+      MAlonzo.Code.Function.Bundles.du_mk'8660'_2474
+      (coe
+         (\ v3 ->
+            coe
+              MAlonzo.Code.Function.Bundles.d_to_1868
+              (coe
+                 MAlonzo.Code.Data.List.Ext.Properties.du_'8712''45'dedup_182
+                 (coe v0)
+                 (coe
+                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                       v1))
+                 (coe v2))
+              (coe
+                 MAlonzo.Code.Function.Bundles.d_to_1868
+                 (coe
+                    MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                       v1)
+                    v2)
+                 v3)))
+      (coe
+         (\ v3 ->
+            coe
+              MAlonzo.Code.Function.Bundles.d_from_1870
+              (coe
+                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                 (coe
+                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                    v1)
+                 v2)
+              (coe
+                 MAlonzo.Code.Function.Bundles.d_from_1870
+                 (coe
+                    MAlonzo.Code.Data.List.Ext.Properties.du_'8712''45'dedup_182
+                    (coe v0)
+                    (coe
+                       MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                       (coe
+                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                          v1))
+                    (coe v2))
+                 v3)))
+-- abstract-set-theory.Axiom.Set.Map.Extra._.CM._≈_
+d__'8776'__5946 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  AgdaAny -> AgdaAny -> ()
+d__'8776'__5946 = erased
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.indexedSumL-cong
+d_indexedSumL'45'cong_6032 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny -> AgdaAny) -> [AgdaAny] -> AgdaAny
+d_indexedSumL'45'cong_6032 ~v0 v1 ~v2 v3 v4 v5 v6
+  = du_indexedSumL'45'cong_6032 v1 v3 v4 v5 v6
+du_indexedSumL'45'cong_6032 ::
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny -> AgdaAny) -> [AgdaAny] -> AgdaAny
+du_indexedSumL'45'cong_6032 v0 v1 v2 v3 v4
+  = case coe v4 of
+      []
+        -> coe
+             MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+             (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                (coe
+                   MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                      (coe
+                         MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                         (coe
+                            MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                            (coe v0))))))
+             (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v4)
+      (:) v5 v6
+        -> coe
+             MAlonzo.Code.Algebra.Structures.d_'8729''45'cong_190
+             (MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                (coe
+                   MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                      (coe
+                         MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                         (coe v0)))))
+             (coe v1 v5) (coe v2 v5)
+             (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v6)
+             (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6)
+             (coe v3 v5)
+             (coe
+                du_indexedSumL'45'cong_6032 (coe v0) (coe v1) (coe v2) (coe v3)
+                (coe v6))
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.indexedSumL-◇
+d_indexedSumL'45''9671'_6050 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny -> AgdaAny) -> [AgdaAny] -> AgdaAny
+d_indexedSumL'45''9671'_6050 ~v0 v1 ~v2 v3 v4 v5
+  = du_indexedSumL'45''9671'_6050 v1 v3 v4 v5
+du_indexedSumL'45''9671'_6050 ::
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny -> AgdaAny) -> [AgdaAny] -> AgdaAny
+du_indexedSumL'45''9671'_6050 v0 v1 v2 v3
+  = case coe v3 of
+      []
+        -> coe
+             MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+             (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                (coe
+                   MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                      (coe
+                         MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                         (coe
+                            MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                            (coe v0))))))
+             (coe
+                MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                   (coe
+                      MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v0)))
+                (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                   (coe
+                      MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v0))))
+             (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                (coe
+                   MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v0)))
+             (coe
+                MAlonzo.Code.Algebra.Structures.du_identity'737'_754
+                (MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                   (coe
+                      MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                      (coe v0)))
+                (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                   (coe
+                      MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v0))))
+      (:) v4 v5
+        -> coe
+             MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+             (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                (coe
+                   MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                      (coe
+                         MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                         (coe
+                            MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                            (coe v0))))))
+             (coe
+                MAlonzo.Code.Function.Base.du__'45''10216'_'8739'_306
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe
+                      MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                      (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                      (coe v1 v4) (coe v2 v4)))
+                (\ v6 v7 -> v6)
+                (coe
+                   MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0
+                   (\ v6 ->
+                      coe
+                        MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                        (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                        (coe v1 v6) (coe v2 v6))
+                   v5)
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v5)
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v5)))
+             (coe
+                MAlonzo.Code.Function.Base.du_'8739'_'10217''45'__312
+                (\ v6 v7 -> v7)
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe
+                      MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                      (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                      (coe v1 v4) (coe v2 v4)))
+                (coe
+                   MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0
+                   (\ v6 ->
+                      coe
+                        MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                        (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                        (coe v1 v6) (coe v2 v6))
+                   v5)
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v5)
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v5)))
+             (coe
+                MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe v1 v4)
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v5))
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe v2 v4)
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v5)))
+             (coe
+                MAlonzo.Code.Algebra.Consequences.Base.du_'8729''45'cong'737'_42
+                (MAlonzo.Code.Algebra.Structures.d_'8729''45'cong_190
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                      (coe
+                         MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                         (coe
+                            MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                            (coe
+                               MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                               (coe v0))))))
+                (MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                      (coe
+                         MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                         (coe
+                            MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                            (coe
+                               MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                               (coe
+                                  MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                  (coe v0)))))))
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe v1 v4) (coe v2 v4))
+                (coe
+                   MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0
+                   (\ v6 ->
+                      coe
+                        MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                        (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                        (coe v1 v6) (coe v2 v6))
+                   v5)
+                (coe
+                   MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                   (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v0))
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v5)
+                   (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v5))
+                (coe
+                   du_indexedSumL'45''9671'_6050 (coe v0) (coe v1) (coe v2) (coe v5)))
+             (coe
+                MAlonzo.Code.Algebra.Properties.CommutativeSemigroup.du_medial_282
+                (coe
+                   MAlonzo.Code.Algebra.Bundles.du_commutativeSemigroup_1082
+                   (coe
+                      MAlonzo.Code.Class.CommutativeMonoid.Core.du_toBundle_46 (coe v0)))
+                (coe v1 v4) (coe v2 v4)
+                (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v1 v5)
+                (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v5))
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.indexedSumL-filter
+d_indexedSumL'45'filter_6076 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  (AgdaAny -> ()) ->
+  (AgdaAny ->
+   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20) ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny ->
+   (AgdaAny -> MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  [AgdaAny] -> AgdaAny
+d_indexedSumL'45'filter_6076 ~v0 v1 ~v2 ~v3 v4 v5 v6 v7
+  = du_indexedSumL'45'filter_6076 v1 v4 v5 v6 v7
+du_indexedSumL'45'filter_6076 ::
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny ->
+   MAlonzo.Code.Relation.Nullary.Decidable.Core.T_Dec_20) ->
+  (AgdaAny -> AgdaAny) ->
+  (AgdaAny ->
+   (AgdaAny -> MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  [AgdaAny] -> AgdaAny
+du_indexedSumL'45'filter_6076 v0 v1 v2 v3 v4
+  = case coe v4 of
+      []
+        -> coe
+             MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+             (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                (coe
+                   MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                   (coe
+                      MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                      (coe
+                         MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                         (coe
+                            MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                            (coe v0))))))
+             (coe
+                MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+                (coe MAlonzo.Code.Data.List.Base.du_filter_648 (coe v1) (coe v4)))
+      (:) v5 v6
+        -> let v7 = coe v1 v5 in
+           coe
+             (case coe v7 of
+                MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v8 v9
+                  -> if coe v8
+                       then coe
+                              seq (coe v9)
+                              (coe
+                                 MAlonzo.Code.Algebra.Consequences.Base.du_'8729''45'cong'737'_42
+                                 (MAlonzo.Code.Algebra.Structures.d_'8729''45'cong_190
+                                    (coe
+                                       MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                       (coe
+                                          MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                             (coe
+                                                MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                (coe v0))))))
+                                 (MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+                                    (coe
+                                       MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                       (coe
+                                          MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                             (coe
+                                                MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                (coe
+                                                   MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                   (coe v0)))))))
+                                 (coe v2 v5)
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+                                    (coe
+                                       MAlonzo.Code.Data.List.Base.du_filter_648 (coe v1) (coe v6)))
+                                 (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6)
+                                 (coe
+                                    du_indexedSumL'45'filter_6076 (coe v0) (coe v1) (coe v2)
+                                    (coe v3) (coe v6)))
+                       else coe
+                              seq (coe v9)
+                              (coe
+                                 MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+                                 (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                    (coe
+                                       MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                       (coe
+                                          MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                             (coe
+                                                MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                (coe v0))))))
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+                                    (coe
+                                       MAlonzo.Code.Data.List.Base.du_filter_648 (coe v1) (coe v6)))
+                                 (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6)
+                                 (coe
+                                    MAlonzo.Code.Function.Base.du_'8739'_'10217''45'__312
+                                    (\ v10 v11 -> v11)
+                                    (\ v10 ->
+                                       coe
+                                         MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                         (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                            (coe v0))
+                                         v10
+                                         (coe
+                                            MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6))
+                                    (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                       (coe
+                                          MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                          (coe v0)))
+                                    (coe v2 v5))
+                                 (coe
+                                    du_indexedSumL'45'filter_6076 (coe v0) (coe v1) (coe v2)
+                                    (coe v3) (coe v6))
+                                 (coe
+                                    MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+                                    (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                       (coe
+                                          MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                             (coe
+                                                MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                (coe
+                                                   MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                   (coe v0))))))
+                                    (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6)
+                                    (coe
+                                       MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                       (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                          (coe v0))
+                                       (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                          (coe
+                                             MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                             (coe v0)))
+                                       (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6))
+                                    (coe
+                                       MAlonzo.Code.Function.Base.du_'8739'_'10217''45'__312
+                                       (\ v10 v11 -> v11)
+                                       (\ v10 ->
+                                          coe
+                                            MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                            (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                               (coe v0))
+                                            v10
+                                            (coe
+                                               MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+                                               v6))
+                                       (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                          (coe
+                                             MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                             (coe v0)))
+                                       (coe v2 v5))
+                                    (coe
+                                       MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+                                       (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                             (coe
+                                                MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                (coe
+                                                   MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                   (coe
+                                                      MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                      (coe v0))))))
+                                       (coe
+                                          MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                          (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                             (coe v0))
+                                          (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                             (coe
+                                                MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                (coe v0)))
+                                          (coe
+                                             MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+                                             v6))
+                                       (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6)
+                                       (coe
+                                          MAlonzo.Code.Algebra.Structures.du_identity'737'_754
+                                          (MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                             (coe
+                                                MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                (coe v0)))
+                                          (coe
+                                             MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+                                             v6)))
+                                    (coe
+                                       MAlonzo.Code.Algebra.Consequences.Base.du_'8729''45'cong'691'_46
+                                       (MAlonzo.Code.Algebra.Structures.d_'8729''45'cong_190
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                             (coe
+                                                MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                (coe
+                                                   MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                   (coe
+                                                      MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                      (coe v0))))))
+                                       (MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+                                          (coe
+                                             MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                             (coe
+                                                MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                                (coe
+                                                   MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                   (coe
+                                                      MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                      (coe
+                                                         MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                         (coe v0)))))))
+                                       (coe MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2 v6)
+                                       (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                          (coe
+                                             MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                             (coe v0)))
+                                       (coe v2 v5)
+                                       (coe
+                                          MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+                                          (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                             (coe
+                                                MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                                (coe
+                                                   MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                   (coe
+                                                      MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                      (coe
+                                                         MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                         (coe v0))))))
+                                          (coe v2 v5)
+                                          (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                             (coe
+                                                MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                (coe v0)))
+                                          (coe v3 v5 erased)))))
+                _ -> MAlonzo.RTE.mazUnreachableError)
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.indexedSum'-list
+d_indexedSum'''45'list_6128 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  MAlonzo.Code.Data.List.Relation.Unary.AllPairs.Core.T_AllPairs_20 ->
+  (AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858) ->
+  AgdaAny
+d_indexedSum'''45'list_6128 ~v0 v1 ~v2 v3 v4 v5 v6 v7 v8
+  = du_indexedSum'''45'list_6128 v1 v3 v4 v5 v6 v7 v8
+du_indexedSum'''45'list_6128 ::
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  MAlonzo.Code.Data.List.Relation.Unary.AllPairs.Core.T_AllPairs_20 ->
+  (AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858) ->
+  AgdaAny
+du_indexedSum'''45'list_6128 v0 v1 v2 v3 v4 v5 v6
+  = coe
+      MAlonzo.Code.Axiom.Set.Factor.du_f'45'cong''_432
+      (coe
+         (\ v7 v8 ->
+            coe
+              MAlonzo.Code.Axiom.Set.Sum.du_fold'45'cong'8621'_962 (coe v0)
+              (coe v2) (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v7))
+              (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v8))))
+      (coe
+         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+         (coe du_elements_5918 (coe v1) (coe v3))
+         (coe
+            MAlonzo.Code.Data.List.Relation.Unary.Unique.DecPropositional.Properties.du_deduplicate'45''33'_42
+            (MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v1))
+            (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                  v3))))
+      (coe MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v4) (coe v5))
+      (coe
+         (\ v7 ->
+            coe
+              MAlonzo.Code.Function.Bundles.du_mk'8660'_2474
+              (coe
+                 (\ v8 ->
+                    coe
+                      MAlonzo.Code.Function.Bundles.d_to_1868 (coe v6 v7)
+                      (coe
+                         MAlonzo.Code.Function.Bundles.d_from_1870
+                         (coe du_'8712''45'elements_5930 (coe v1) (coe v3) (coe v7)) v8)))
+              (coe
+                 (\ v8 ->
+                    coe
+                      MAlonzo.Code.Function.Bundles.d_to_1868
+                      (coe
+                         du_'8712''45'elements_5930 (coe v1)
+                         (coe
+                            MAlonzo.Code.Class.IsSet.d_toSet_528
+                            (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Set_592) v3)
+                         (coe v7))
+                      (coe MAlonzo.Code.Function.Bundles.d_from_1870 (coe v6 v7) v8)))))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.indexedSum'-pad
+d_indexedSum'''45'pad_6148 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  (AgdaAny ->
+   (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  AgdaAny
+d_indexedSum'''45'pad_6148 ~v0 v1 ~v2 v3 v4 v5 v6 v7 v8
+  = du_indexedSum'''45'pad_6148 v1 v3 v4 v5 v6 v7 v8
+du_indexedSum'''45'pad_6148 ::
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  (AgdaAny ->
+   (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  AgdaAny
+du_indexedSum'''45'pad_6148 v0 v1 v2 v3 v4 v5 v6
+  = coe
+      MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+      (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+         (coe
+            MAlonzo.Code.Algebra.Structures.d_isMagma_498
+            (coe
+               MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+               (coe
+                  MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                  (coe
+                     MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                     (coe v0))))))
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+         (coe v1) (coe v0) (coe v2) (coe v4))
+      (coe
+         MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+         (coe
+            MAlonzo.Code.Data.List.Base.du_filter_648
+            (coe
+               (\ v7 ->
+                  coe
+                    MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                    erased v1 v7 v4))
+            (coe du_l_6164 (coe v1) (coe v3))))
+      (coe
+         MAlonzo.Code.Axiom.Set.Sum.du_indexedSumL_938 v0 v2
+         (coe du_l_6164 (coe v1) (coe v3)))
+      (coe
+         du_indexedSum'''45'list_6128 (coe v0) (coe v1) (coe v2) (coe v4)
+         (coe
+            MAlonzo.Code.Data.List.Base.du_filter_648
+            (coe
+               (\ v7 ->
+                  coe
+                    MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                    erased v1 v7 v4))
+            (coe du_l_6164 (coe v1) (coe v3)))
+         (coe du_uniq_6166 (coe v1) (coe v3) (coe v4))
+         (coe du_mem_6174 (coe v1) (coe v3) (coe v4) (coe v5)))
+      (coe
+         du_indexedSumL'45'filter_6076 (coe v0)
+         (coe
+            (\ v7 ->
+               coe
+                 MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                 erased v1 v7 v4))
+         (coe v2) (coe v6) (coe du_l_6164 (coe v1) (coe v3)))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._._.l
+d_l_6164 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  (AgdaAny ->
+   (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  [AgdaAny]
+d_l_6164 ~v0 ~v1 ~v2 v3 ~v4 v5 ~v6 ~v7 ~v8 = du_l_6164 v3 v5
+du_l_6164 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 -> [AgdaAny] -> [AgdaAny]
+du_l_6164 v0 v1 = coe du_elements_5918 (coe v0) (coe v1)
+-- abstract-set-theory.Axiom.Set.Map.Extra._._._.uniq
+d_uniq_6166 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  (AgdaAny ->
+   (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  MAlonzo.Code.Data.List.Relation.Unary.AllPairs.Core.T_AllPairs_20
+d_uniq_6166 ~v0 ~v1 ~v2 v3 ~v4 v5 v6 ~v7 ~v8
+  = du_uniq_6166 v3 v5 v6
+du_uniq_6166 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  MAlonzo.Code.Data.List.Relation.Unary.AllPairs.Core.T_AllPairs_20
+du_uniq_6166 v0 v1 v2
+  = coe
+      MAlonzo.Code.Data.List.Relation.Unary.Unique.Propositional.Properties.du_filter'8314'_276
+      (\ v3 ->
+         coe
+           MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+           erased v0 v3 v2)
+      (coe du_l_6164 (coe v0) (coe v1))
+      (coe
+         MAlonzo.Code.Data.List.Relation.Unary.Unique.DecPropositional.Properties.du_deduplicate'45''33'_42
+         (MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v0))
+         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+               v1)))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._._.mem
+d_mem_6174 ::
+  () ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  (AgdaAny ->
+   (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+   AgdaAny) ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+d_mem_6174 ~v0 ~v1 ~v2 v3 ~v4 v5 v6 v7 ~v8 v9
+  = du_mem_6174 v3 v5 v6 v7 v9
+du_mem_6174 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  [AgdaAny] ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+du_mem_6174 v0 v1 v2 v3 v4
+  = coe
+      MAlonzo.Code.Function.Bundles.du_mk'8660'_2474
+      (coe
+         (\ v5 ->
+            coe
+              MAlonzo.Code.Data.List.Membership.Propositional.Properties.du_'8712''45'filter'8314'_510
+              (\ v6 ->
+                 coe
+                   MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                   erased v0 v6 v2)
+              (coe du_elements_5918 (coe v0) (coe v1))
+              (coe
+                 MAlonzo.Code.Function.Bundles.d_to_1868
+                 (coe du_'8712''45'elements_5930 (coe v0) (coe v1) (coe v4))
+                 (coe v3 v4 v5))
+              v5))
+      (coe
+         (\ v5 ->
+            MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+              (coe
+                 MAlonzo.Code.Data.List.Membership.Propositional.Properties.du_'8712''45'filter'8315'_512
+                 (\ v6 ->
+                    coe
+                      MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                      erased v0 v6 v2)
+                 v4 (coe du_l_6164 (coe v0) (coe v1)) v5)))
+-- abstract-set-theory.Axiom.Set.Map.Extra._.CM._≈_
+d__'8776'__6204 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  AgdaAny -> AgdaAny -> ()
+d__'8776'__6204 = erased
+-- abstract-set-theory.Axiom.Set.Map.Extra._.lookupᵐε
+d_lookup'7504'ε_6272 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny -> AgdaAny
+d_lookup'7504'ε_6272 ~v0 ~v1 v2 ~v3 v4 v5 v6
+  = du_lookup'7504'ε_6272 v2 v4 v5 v6
+du_lookup'7504'ε_6272 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny -> AgdaAny
+du_lookup'7504'ε_6272 v0 v1 v2 v3
+  = let v4
+          = coe
+              MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+              erased v0 v3
+              (coe
+                 MAlonzo.Code.Class.IsSet.du_dom_588
+                 (coe
+                    MAlonzo.Code.Axiom.Set.d_th_1516
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v2)) in
+    coe
+      (case coe v4 of
+         MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v5 v6
+           -> if coe v5
+                then case coe v6 of
+                       MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v7
+                         -> coe
+                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                              (coe
+                                 MAlonzo.Code.Function.Bundles.d_from_1870
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_th_1516
+                                       (coe
+                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                    (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v2))
+                                    (coe v3))
+                                 v7)
+                       _ -> MAlonzo.RTE.mazUnreachableError
+                else coe
+                       seq (coe v6)
+                       (coe
+                          MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                          (coe
+                             MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v1)))
+         _ -> MAlonzo.RTE.mazUnreachableError)
+-- abstract-set-theory.Axiom.Set.Map.Extra._.lookupᵐε-∈
+d_lookup'7504'ε'45''8712'_6298 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
+d_lookup'7504'ε'45''8712'_6298 = erased
+-- abstract-set-theory.Axiom.Set.Map.Extra._.lookupᵐε-∉
+d_lookup'7504'ε'45''8713'_6336 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  AgdaAny ->
+  (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
+  MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
+d_lookup'7504'ε'45''8713'_6336 = erased
+-- abstract-set-theory.Axiom.Set.Map.Extra._.mapFromFun-lookupᵐε
+d_mapFromFun'45'lookup'7504'ε_6364 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_mapFromFun'45'lookup'7504'ε_6364 ~v0 ~v1 v2 ~v3 v4 v5
+  = du_mapFromFun'45'lookup'7504'ε_6364 v2 v4 v5
+du_mapFromFun'45'lookup'7504'ε_6364 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_mapFromFun'45'lookup'7504'ε_6364 v0 v1 v2
+  = coe
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+      (coe du_'8838''45'dir_6378 (coe v0) (coe v1) (coe v2))
+      (coe du_'8839''45'dir_6392 (coe v0) (coe v1) (coe v2))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.⊆-dir
+d_'8838''45'dir_6378 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8838''45'dir_6378 ~v0 ~v1 v2 ~v3 v4 v5 v6 v7
+  = du_'8838''45'dir_6378 v2 v4 v5 v6 v7
+du_'8838''45'dir_6378 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8838''45'dir_6378 v0 v1 v2 v3 v4
+  = case coe v3 of
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v5 v6
+        -> coe
+             MAlonzo.Code.Function.Bundles.d_from_1870
+             (coe
+                du_'8712''45'mapFromFun_5666
+                (coe du_lookup'7504'ε_6272 (coe v0) (coe v1) (coe v2))
+                (coe
+                   MAlonzo.Code.Class.IsSet.du_dom_588
+                   (coe
+                      MAlonzo.Code.Axiom.Set.d_th_1516
+                      (coe
+                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                   (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v2))
+                (coe v5) (coe v6))
+             (coe
+                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                (coe
+                   MAlonzo.Code.Function.Bundles.d_to_1868
+                   (coe
+                      MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                      (coe
+                         MAlonzo.Code.Axiom.Set.d_th_1516
+                         (coe
+                            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                      (coe MAlonzo.Code.Axiom.Set.Map.du__'738'_580 (coe v2)) (coe v5))
+                   (coe
+                      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v6) (coe v4)))
+                erased)
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.⊇-dir
+d_'8839''45'dir_6392 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8839''45'dir_6392 ~v0 ~v1 v2 ~v3 v4 v5 v6 v7
+  = du_'8839''45'dir_6392 v2 v4 v5 v6 v7
+du_'8839''45'dir_6392 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8839''45'dir_6392 v0 v1 v2 v3 v4
+  = case coe v3 of
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v5 v6
+        -> let v7
+                 = coe
+                     MAlonzo.Code.Class.IsSet.du_dom_588
+                     (coe
+                        MAlonzo.Code.Axiom.Set.d_th_1516
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                     (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v2) in
+           coe
+             (let v8
+                    = coe
+                        MAlonzo.Code.Function.Bundles.d_from_1870
+                        (coe
+                           MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                           (coe
+                              MAlonzo.Code.Axiom.Set.d_replacement_236
+                              (MAlonzo.Code.Axiom.Set.d_th_1516
+                                 (coe
+                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                              erased erased
+                              (coe
+                                 MAlonzo.Code.Data.Product.Base.du_map'8322'_150
+                                 (coe
+                                    (\ v8 -> coe du_lookup'7504'ε_6272 (coe v0) (coe v1) (coe v2))))
+                              (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.Map.du_idMap_1280
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_th_1516
+                                       (coe
+                                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                    (coe
+                                       MAlonzo.Code.Class.IsSet.du_dom_588
+                                       (coe
+                                          MAlonzo.Code.Axiom.Set.d_th_1516
+                                          (coe
+                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                       (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                       (coe v2)))))
+                           v3)
+                        v4 in
+              coe
+                (case coe v8 of
+                   MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v9 v10
+                     -> case coe v10 of
+                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v11 v12
+                            -> let v13
+                                     = coe
+                                         MAlonzo.Code.Function.Bundles.d_from_1870
+                                         (coe
+                                            MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                            (coe
+                                               MAlonzo.Code.Axiom.Set.d_replacement_236
+                                               (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                  (coe
+                                                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                               erased erased
+                                               (\ v13 ->
+                                                  coe
+                                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                                                    (coe v13) (coe v13))
+                                               v7)
+                                            v9)
+                                         v12 in
+                               coe
+                                 (case coe v13 of
+                                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v14 v15
+                                      -> case coe v15 of
+                                           MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v16 v17
+                                             -> let v18
+                                                      = coe
+                                                          MAlonzo.Code.Function.Bundles.d_from_1870
+                                                          (coe
+                                                             MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                                             (coe
+                                                                MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                                (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                   (coe
+                                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                erased erased
+                                                                (\ v18 ->
+                                                                   MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                     (coe v18))
+                                                                (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                   (coe v2)))
+                                                             v5)
+                                                          (coe
+                                                             MAlonzo.Code.Function.Bundles.d_from_1870
+                                                             (coe
+                                                                MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du__'8718'_494
+                                                                (\ v18 ->
+                                                                   coe
+                                                                     MAlonzo.Code.Function.Related.Propositional.du_K'45'refl_160
+                                                                     (coe
+                                                                        MAlonzo.Code.Function.Related.Propositional.C_equivalence_12))
+                                                                erased)
+                                                             v17) in
+                                                coe
+                                                  (case coe v18 of
+                                                     MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v19 v20
+                                                       -> coe
+                                                            seq (coe v19)
+                                                            (case coe v20 of
+                                                               MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v21 v22
+                                                                 -> coe v22
+                                                               _ -> MAlonzo.RTE.mazUnreachableError)
+                                                     _ -> MAlonzo.RTE.mazUnreachableError)
+                                           _ -> MAlonzo.RTE.mazUnreachableError
+                                    _ -> MAlonzo.RTE.mazUnreachableError)
+                          _ -> MAlonzo.RTE.mazUnreachableError
+                   _ -> MAlonzo.RTE.mazUnreachableError))
+      _ -> MAlonzo.RTE.mazUnreachableError
+-- abstract-set-theory.Axiom.Set.Map.Extra._.indexedSumᵛ'-mapFromFun
+d_indexedSum'7515''''45'mapFromFun_6438 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) -> [AgdaAny] -> AgdaAny
+d_indexedSum'7515''''45'mapFromFun_6438 ~v0 ~v1 v2 v3 v4 v5 v6
+  = du_indexedSum'7515''''45'mapFromFun_6438 v2 v3 v4 v5 v6
+du_indexedSum'7515''''45'mapFromFun_6438 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) -> [AgdaAny] -> AgdaAny
+du_indexedSum'7515''''45'mapFromFun_6438 v0 v1 v2 v3 v4
+  = coe
+      MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+      (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+         (coe
+            MAlonzo.Code.Algebra.Structures.d_isMagma_498
+            (coe
+               MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+               (coe
+                  MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                  (coe
+                     MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                     (coe v2))))))
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+         (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5))
+         (coe
+            MAlonzo.Code.Axiom.Set.Map.du_mapFromFun_1284
+            (coe
+               MAlonzo.Code.Axiom.Set.d_th_1516
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+            (coe v3) (coe v4)))
+      (coe
+         MAlonzo.Code.Data.List.Base.du_foldr_216
+         (coe
+            (\ v5 ->
+               coe
+                 MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                 (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                 (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v5))))
+         (coe
+            MAlonzo.Code.Class.Monoid.Core.d_ε_20
+            (coe
+               MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v2)))
+         (coe
+            MAlonzo.Code.Data.List.Base.du_map_22 (coe du_g_6448 (coe v3))
+            (coe du_elements_5918 (coe v0) (coe v4))))
+      (coe
+         MAlonzo.Code.Data.List.Base.du_foldr_216
+         (coe
+            MAlonzo.Code.Function.Base.du__'45''10216'_'8739'_306
+            (coe du_g_6448 (coe v3))
+            (coe
+               (\ v5 ->
+                  coe
+                    MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                    (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                    (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v5)))))
+         (coe
+            MAlonzo.Code.Class.Monoid.Core.d_ε_20
+            (coe
+               MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v2)))
+         (coe du_elements_5918 (coe v0) (coe v4)))
+      (coe
+         du_indexedSum'''45'list_6128 (coe v2)
+         (coe
+            MAlonzo.Code.Class.DecEq.Instances.du_DecEq'45''215'_182 (coe v0)
+            (coe v1))
+         (coe (\ v5 -> MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v5)))
+         (coe
+            MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+            (coe
+               MAlonzo.Code.Axiom.Set.d_replacement_236
+               (MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               erased erased
+               (coe
+                  MAlonzo.Code.Data.Product.Base.du_map'8322'_150 (coe (\ v5 -> v3)))
+               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                  (coe
+                     MAlonzo.Code.Axiom.Set.Map.du_idMap_1280
+                     (coe
+                        MAlonzo.Code.Axiom.Set.d_th_1516
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                     (coe v4)))))
+         (coe
+            MAlonzo.Code.Data.List.Base.du_map_22 (coe du_g_6448 (coe v3))
+            (coe du_elements_5918 (coe v0) (coe v4)))
+         (coe
+            MAlonzo.Code.Data.List.Relation.Unary.Unique.Propositional.Properties.du_map'8314'_50
+            erased
+            (coe
+               MAlonzo.Code.Data.List.Base.du_deduplicate_882
+               (coe MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v0))
+               (coe
+                  MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                     v4)))
+            (coe
+               MAlonzo.Code.Data.List.Relation.Unary.Unique.DecPropositional.Properties.du_deduplicate'45''33'_42
+               (MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v0))
+               (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                     v4))))
+         (coe
+            (\ v5 ->
+               coe
+                 du_mem_6456 (coe v0) (coe v3) (coe v4)
+                 (coe MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe v5))
+                 (coe MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v5)))))
+      (coe
+         MAlonzo.Code.Relation.Binary.Structures.du_reflexive_42
+         (coe
+            MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+            (coe
+               MAlonzo.Code.Algebra.Structures.d_isMagma_498
+               (coe
+                  MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                  (coe
+                     MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                     (coe
+                        MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                        (coe v2))))))
+         (coe
+            MAlonzo.Code.Data.List.Base.du_foldr_216
+            (coe
+               (\ v5 ->
+                  coe
+                    MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                    (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                    (MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe v5))))
+            (coe
+               MAlonzo.Code.Class.Monoid.Core.d_ε_20
+               (coe
+                  MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32 (coe v2)))
+            (coe
+               MAlonzo.Code.Data.List.Base.du_map_22 (coe du_g_6448 (coe v3))
+               (coe du_elements_5918 (coe v0) (coe v4)))))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.g
+d_g_6448 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] -> AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+d_g_6448 ~v0 ~v1 ~v2 ~v3 ~v4 v5 ~v6 v7 = du_g_6448 v5 v7
+du_g_6448 ::
+  (AgdaAny -> AgdaAny) ->
+  AgdaAny -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_g_6448 v0 v1
+  = coe
+      MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v1) (coe v0 v1)
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.mem
+d_mem_6456 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+d_mem_6456 ~v0 ~v1 v2 ~v3 ~v4 v5 v6 v7 v8
+  = du_mem_6456 v2 v5 v6 v7 v8
+du_mem_6456 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny -> MAlonzo.Code.Function.Bundles.T_Equivalence_1858
+du_mem_6456 v0 v1 v2 v3 v4
+  = coe
+      MAlonzo.Code.Function.Bundles.du_mk'8660'_2474
+      (coe
+         du_'8838''45'dir_6466 (coe v0) (coe v1) (coe v2) (coe v3) (coe v4))
+      (coe du_'8839''45'dir_6478 (coe v0) (coe v1) (coe v2))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._._.⊆-dir
+d_'8838''45'dir_6466 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8838''45'dir_6466 ~v0 ~v1 v2 ~v3 ~v4 v5 v6 v7 v8 v9
+  = du_'8838''45'dir_6466 v2 v5 v6 v7 v8 v9
+du_'8838''45'dir_6466 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8838''45'dir_6466 v0 v1 v2 v3 v4 v5
+  = let v6
+          = coe
+              MAlonzo.Code.Function.Bundles.d_from_1870
+              (coe
+                 MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                 (coe
+                    MAlonzo.Code.Axiom.Set.d_replacement_236
+                    (MAlonzo.Code.Axiom.Set.d_th_1516
+                       (coe
+                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                    erased erased
+                    (coe
+                       MAlonzo.Code.Data.Product.Base.du_map'8322'_150 (coe (\ v6 -> v1)))
+                    (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                       (coe
+                          MAlonzo.Code.Axiom.Set.Map.du_idMap_1280
+                          (coe
+                             MAlonzo.Code.Axiom.Set.d_th_1516
+                             (coe
+                                MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                          (coe v2))))
+                 (coe
+                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v3) (coe v4)))
+              v5 in
+    coe
+      (case coe v6 of
+         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v7 v8
+           -> case coe v8 of
+                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v9 v10
+                  -> let v11
+                           = coe
+                               MAlonzo.Code.Function.Bundles.d_from_1870
+                               (coe
+                                  MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30
+                                  (coe
+                                     MAlonzo.Code.Axiom.Set.d_replacement_236
+                                     (MAlonzo.Code.Axiom.Set.d_th_1516
+                                        (coe
+                                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                     erased erased
+                                     (\ v11 ->
+                                        coe
+                                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v11)
+                                          (coe v11))
+                                     v2)
+                                  v7)
+                               v10 in
+                     coe
+                       (case coe v11 of
+                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v12 v13
+                            -> case coe v13 of
+                                 MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v14 v15
+                                   -> coe
+                                        MAlonzo.Code.Data.List.Membership.Propositional.Properties.du_'8712''45'map'8314'_164
+                                        v3 (coe du_elements_5918 (coe v0) (coe v2))
+                                        (coe
+                                           MAlonzo.Code.Function.Bundles.d_to_1868
+                                           (coe
+                                              du_'8712''45'elements_5930 (coe v0) (coe v2) (coe v3))
+                                           v15)
+                                 _ -> MAlonzo.RTE.mazUnreachableError
+                          _ -> MAlonzo.RTE.mazUnreachableError)
+                _ -> MAlonzo.RTE.mazUnreachableError
+         _ -> MAlonzo.RTE.mazUnreachableError)
+-- abstract-set-theory.Axiom.Set.Map.Extra._._._.⊇-dir
+d_'8839''45'dir_6478 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  AgdaAny ->
+  AgdaAny ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+d_'8839''45'dir_6478 ~v0 ~v1 v2 ~v3 ~v4 v5 v6 ~v7 ~v8 v9
+  = du_'8839''45'dir_6478 v2 v5 v6 v9
+du_'8839''45'dir_6478 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  (AgdaAny -> AgdaAny) ->
+  [AgdaAny] ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+  MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
+du_'8839''45'dir_6478 v0 v1 v2 v3
+  = let v4
+          = coe
+              MAlonzo.Code.Data.List.Membership.Setoid.du_find_86
+              (coe
+                 MAlonzo.Code.Relation.Binary.PropositionalEquality.Properties.du_setoid_402)
+              (coe
+                 MAlonzo.Code.Data.List.Base.du_deduplicate_882
+                 (coe MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v0))
+                 (coe
+                    MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                       v2)))
+              (coe
+                 MAlonzo.Code.Data.List.Relation.Unary.Any.Properties.du_map'8315'_736
+                 (coe
+                    MAlonzo.Code.Data.List.Base.du_deduplicate_882
+                    (coe MAlonzo.Code.Class.DecEq.Core.d__'8799'__16 (coe v0))
+                    (coe
+                       MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                       (coe
+                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
+                          v2)))
+                 (coe v3)) in
+    coe
+      (case coe v4 of
+         MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v5 v6
+           -> case coe v6 of
+                MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 v7 v8
+                  -> coe
+                       MAlonzo.Code.Function.Bundles.d_from_1870
+                       (coe
+                          du_'8712''45'mapFromFun_5666 (coe v1) (coe v2) (coe v5)
+                          (coe v1 v5))
+                       (coe
+                          MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32
+                          (coe
+                             MAlonzo.Code.Function.Bundles.d_from_1870
+                             (coe du_'8712''45'elements_5930 (coe v0) (coe v2) (coe v5)) v7)
+                          erased)
+                _ -> MAlonzo.RTE.mazUnreachableError
+         _ -> MAlonzo.RTE.mazUnreachableError)
+-- abstract-set-theory.Axiom.Set.Map.Extra._.indexedSumᵛ'-keys
+d_indexedSum'7515''''45'keys_6496 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  AgdaAny
+d_indexedSum'7515''''45'keys_6496 ~v0 ~v1 v2 v3 v4 v5 v6 v7
+  = du_indexedSum'7515''''45'keys_6496 v2 v3 v4 v5 v6 v7
+du_indexedSum'7515''''45'keys_6496 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  [AgdaAny] ->
+  (AgdaAny ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
+   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34) ->
+  AgdaAny
+du_indexedSum'7515''''45'keys_6496 v0 v1 v2 v3 v4 v5
+  = coe
+      MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+      (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+         (coe
+            MAlonzo.Code.Algebra.Structures.d_isMagma_498
+            (coe
+               MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+               (coe
+                  MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                  (coe
+                     MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                     (coe v2))))))
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+         (coe v0) (coe v1) (coe v2) (coe (\ v6 -> v6)) (coe v3))
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+         (coe v0) (coe v1) (coe v2) (coe (\ v6 -> v6))
+         (coe
+            MAlonzo.Code.Axiom.Set.Map.du_mapFromFun_1284
+            (coe
+               MAlonzo.Code.Axiom.Set.d_th_1516
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+            (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+            (coe
+               MAlonzo.Code.Class.IsSet.du_dom_588
+               (coe
+                  MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3))))
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+         (coe v0) (coe v2)
+         (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3)) (coe v4))
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515''''45'cong_1522
+         v0 v2 v1 (\ v6 -> v6) v3
+         (coe
+            MAlonzo.Code.Axiom.Set.Map.du_mapFromFun_1284
+            (coe
+               MAlonzo.Code.Axiom.Set.d_th_1516
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+            (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+            (coe
+               MAlonzo.Code.Class.IsSet.du_dom_588
+               (coe
+                  MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3)))
+         (coe
+            du_mapFromFun'45'lookup'7504'ε_6364 (coe v0) (coe v2) (coe v3)))
+      (coe
+         MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+         (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+            (coe
+               MAlonzo.Code.Algebra.Structures.d_isMagma_498
+               (coe
+                  MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                  (coe
+                     MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                     (coe
+                        MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                        (coe v2))))))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+            (coe v0) (coe v1) (coe v2) (coe (\ v6 -> v6))
+            (coe
+               MAlonzo.Code.Axiom.Set.Map.du_mapFromFun_1284
+               (coe
+                  MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+               (coe
+                  MAlonzo.Code.Class.IsSet.du_dom_588
+                  (coe
+                     MAlonzo.Code.Axiom.Set.d_th_1516
+                     (coe
+                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                  (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3))))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+            (coe v0) (coe v2)
+            (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+            (coe
+               MAlonzo.Code.Class.IsSet.du_dom_588
+               (coe
+                  MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3)))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+            (coe v0) (coe v2)
+            (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3)) (coe v4))
+         (coe
+            du_indexedSum'7515''''45'mapFromFun_6438 (coe v0) (coe v1) (coe v2)
+            (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+            (coe
+               MAlonzo.Code.Class.IsSet.du_dom_588
+               (coe
+                  MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3)))
+         (coe
+            du_indexedSum'''45'pad_6148 (coe v2) (coe v0)
+            (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3)) (coe v4)
+            (coe
+               MAlonzo.Code.Class.IsSet.du_dom_588
+               (coe
+                  MAlonzo.Code.Axiom.Set.d_th_1516
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+               (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3))
+            (coe v5)
+            (coe
+               (\ v6 v7 ->
+                  coe
+                    MAlonzo.Code.Relation.Binary.Structures.du_reflexive_42
+                    (coe
+                       MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                       (coe
+                          MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                          (coe
+                             MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                             (coe
+                                MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                (coe
+                                   MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                   (coe v2))))))
+                    (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3) (coe v6))))))
+-- abstract-set-theory.Axiom.Set.Map.Extra._.∪⁺-at≈
+d_'8746''8314''45'at'8776'_6512 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny -> AgdaAny
+d_'8746''8314''45'at'8776'_6512 ~v0 ~v1 v2 ~v3 v4 v5 v6 v7
+  = du_'8746''8314''45'at'8776'_6512 v2 v4 v5 v6 v7
+du_'8746''8314''45'at'8776'_6512 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny -> AgdaAny
+du_'8746''8314''45'at'8776'_6512 v0 v1 v2 v3 v4
+  = let v5
+          = coe
+              MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+              erased v0 v4
+              (coe
+                 MAlonzo.Code.Class.IsSet.du_dom_588
+                 (coe
+                    MAlonzo.Code.Axiom.Set.d_th_1516
+                    (coe
+                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v2)) in
+    coe
+      (let v6
+             = coe
+                 MAlonzo.Code.Axiom.Set.d__'8712''63'__1650
+                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+                 erased v0 v4
+                 (coe
+                    MAlonzo.Code.Class.IsSet.du_dom_588
+                    (coe
+                       MAlonzo.Code.Axiom.Set.d_th_1516
+                       (coe
+                          MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                    (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3)) in
+       coe
+         (case coe v5 of
+            MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v7 v8
+              -> if coe v7
+                   then case coe v8 of
+                          MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v9
+                            -> case coe v6 of
+                                 MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v10 v11
+                                   -> if coe v10
+                                        then case coe v11 of
+                                               MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v12
+                                                 -> coe
+                                                      MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+                                                      (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                                         (coe
+                                                            MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                                            (coe
+                                                               MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                               (coe
+                                                                  MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                                  (coe
+                                                                     MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                                     (coe v1))))))
+                                                      (coe
+                                                         MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                         (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                            (coe v1))
+                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                            (coe
+                                                               MAlonzo.Code.Function.Bundles.d_from_1870
+                                                               (coe
+                                                                  MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                                  (coe
+                                                                     MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                     (coe
+                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                  (coe
+                                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                     (coe v2))
+                                                                  (coe v4))
+                                                               v9))
+                                                         (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                            (coe
+                                                               MAlonzo.Code.Function.Bundles.d_from_1870
+                                                               (coe
+                                                                  MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                                  (coe
+                                                                     MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                     (coe
+                                                                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                                  (coe
+                                                                     MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                     (coe v3))
+                                                                  (coe v4))
+                                                               v12)))
+                                               _ -> MAlonzo.RTE.mazUnreachableError
+                                        else coe
+                                               seq (coe v11)
+                                               (coe
+                                                  MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+                                                  (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                                     (coe
+                                                        MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                                        (coe
+                                                           MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                           (coe
+                                                              MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                              (coe
+                                                                 MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                                 (coe v1))))))
+                                                  (coe
+                                                     MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                     (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                        (coe v1))
+                                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                        (coe
+                                                           MAlonzo.Code.Function.Bundles.d_from_1870
+                                                           (coe
+                                                              MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                              (coe
+                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                 (coe
+                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                              (coe
+                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                 (coe v2))
+                                                              (coe v4))
+                                                           v9))
+                                                     (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                                        (coe
+                                                           MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                           (coe v1))))
+                                                  (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                     (coe
+                                                        MAlonzo.Code.Function.Bundles.d_from_1870
+                                                        (coe
+                                                           MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                           (coe
+                                                              MAlonzo.Code.Axiom.Set.d_th_1516
+                                                              (coe
+                                                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                           (coe
+                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                              (coe v2))
+                                                           (coe v4))
+                                                        v9))
+                                                  (coe
+                                                     MAlonzo.Code.Algebra.Structures.du_identity'691'_756
+                                                     (MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                        (coe
+                                                           MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                           (coe v1)))
+                                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                        (coe
+                                                           MAlonzo.Code.Function.Bundles.d_from_1870
+                                                           (coe
+                                                              MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                              (coe
+                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                 (coe
+                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                              (coe
+                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                 (coe v2))
+                                                              (coe v4))
+                                                           v9))))
+                                 _ -> MAlonzo.RTE.mazUnreachableError
+                          _ -> MAlonzo.RTE.mazUnreachableError
+                   else coe
+                          seq (coe v8)
+                          (case coe v6 of
+                             MAlonzo.Code.Relation.Nullary.Decidable.Core.C__because__32 v9 v10
+                               -> if coe v9
+                                    then case coe v10 of
+                                           MAlonzo.Code.Relation.Nullary.Reflects.C_of'696'_22 v11
+                                             -> coe
+                                                  MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+                                                  (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                                     (coe
+                                                        MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                                        (coe
+                                                           MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                           (coe
+                                                              MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                              (coe
+                                                                 MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                                 (coe v1))))))
+                                                  (coe
+                                                     MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                     (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                        (coe v1))
+                                                     (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                                        (coe
+                                                           MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                           (coe v1)))
+                                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                        (coe
+                                                           MAlonzo.Code.Function.Bundles.d_from_1870
+                                                           (coe
+                                                              MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                              (coe
+                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                 (coe
+                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                              (coe
+                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                 (coe v3))
+                                                              (coe v4))
+                                                           v11)))
+                                                  (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                     (coe
+                                                        MAlonzo.Code.Function.Bundles.d_from_1870
+                                                        (coe
+                                                           MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                           (coe
+                                                              MAlonzo.Code.Axiom.Set.d_th_1516
+                                                              (coe
+                                                                 MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                           (coe
+                                                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                              (coe v3))
+                                                           (coe v4))
+                                                        v11))
+                                                  (coe
+                                                     MAlonzo.Code.Algebra.Structures.du_identity'737'_754
+                                                     (MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                        (coe
+                                                           MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                           (coe v1)))
+                                                     (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                        (coe
+                                                           MAlonzo.Code.Function.Bundles.d_from_1870
+                                                           (coe
+                                                              MAlonzo.Code.Axiom.Set.Rel.du_dom'8712'_464
+                                                              (coe
+                                                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                                                 (coe
+                                                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                              (coe
+                                                                 MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                                 (coe v3))
+                                                              (coe v4))
+                                                           v11)))
+                                           _ -> MAlonzo.RTE.mazUnreachableError
+                                    else coe
+                                           seq (coe v10)
+                                           (coe
+                                              MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+                                              (MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                                 (coe
+                                                    MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                                    (coe
+                                                       MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                                       (coe
+                                                          MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                          (coe
+                                                             MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                             (coe v1))))))
+                                              (coe
+                                                 MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                                                 (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30
+                                                    (coe v1))
+                                                 (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                                    (coe
+                                                       MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                       (coe v1)))
+                                                 (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                                    (coe
+                                                       MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                       (coe v1))))
+                                              (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                                 (coe
+                                                    MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                    (coe v1)))
+                                              (coe
+                                                 MAlonzo.Code.Algebra.Structures.du_identity'737'_754
+                                                 (MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                                    (coe
+                                                       MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                                       (coe v1)))
+                                                 (MAlonzo.Code.Class.Monoid.Core.d_ε_20
+                                                    (coe
+                                                       MAlonzo.Code.Class.CommutativeMonoid.Core.d_monoid_32
+                                                       (coe v1)))))
+                             _ -> MAlonzo.RTE.mazUnreachableError)
+            _ -> MAlonzo.RTE.mazUnreachableError))
+-- abstract-set-theory.Axiom.Set.Map.Extra._.indexedSumᵛ'-∪⁺
+d_indexedSum'7515''''45''8746''8314'_6558 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
+d_indexedSum'7515''''45''8746''8314'_6558 ~v0 ~v1 v2 v3 v4 v5 v6
+  = du_indexedSum'7515''''45''8746''8314'_6558 v2 v3 v4 v5 v6
+du_indexedSum'7515''''45''8746''8314'_6558 ::
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> AgdaAny
+du_indexedSum'7515''''45''8746''8314'_6558 v0 v1 v2 v3 v4
+  = coe
+      MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du_begin__46
+      (\ v5 v6 v7 ->
+         coe
+           MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_start_36 v7)
+      (coe
+         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+         (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5))
+         (coe
+            MAlonzo.Code.Axiom.Set.Map.Dec.du__'8746''8314'__584
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+            v2 v0 v3 v4))
+      (coe
+         MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+         (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+            (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+            (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+      (coe
+         MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du_step'45''8776''45''10217'_370
+         (coe
+            MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_'8764''45'go_40
+            (coe
+               MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+               (coe
+                  MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                  (coe
+                     MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                     (coe
+                        MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                        (coe
+                           MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                           (coe
+                              MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                              (coe v2))))))))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+            (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5))
+            (coe
+               MAlonzo.Code.Axiom.Set.Map.Dec.du__'8746''8314'__584
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+               v2 v0 v3 v4))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+            (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5))
+            (coe
+               du__'8746''8314''7503'__5762 (coe v0) (coe v2) (coe v3) (coe v4)))
+         (coe
+            MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+            (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+               (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+               (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+         (coe
+            MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du_step'45''8776''45''10217'_370
+            (coe
+               MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_'8764''45'go_40
+               (coe
+                  MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+                  (coe
+                     MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                     (coe
+                        MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                        (coe
+                           MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                           (coe
+                              MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                              (coe
+                                 MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                 (coe v2))))))))
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+               (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5))
+               (coe
+                  du__'8746''8314''7503'__5762 (coe v0) (coe v2) (coe v3) (coe v4)))
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+               (coe v0) (coe v2)
+               (coe
+                  du_'8746''8314''45'at_5718 (coe v0) (coe v2) (coe v3) (coe v4))
+               (coe du_K_6608 (coe v3) (coe v4)))
+            (coe
+               MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+               (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                  (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                  (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+            (coe
+               MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du_step'45''8776''45''10217'_370
+               (coe
+                  MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_'8764''45'go_40
+                  (coe
+                     MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+                     (coe
+                        MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                        (coe
+                           MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                           (coe
+                              MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                              (coe
+                                 MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                 (coe
+                                    MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                    (coe v2))))))))
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                  (coe v0) (coe v2)
+                  (coe
+                     du_'8746''8314''45'at_5718 (coe v0) (coe v2) (coe v3) (coe v4))
+                  (coe du_K_6608 (coe v3) (coe v4)))
+               (coe
+                  MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                  (coe v0) (coe v2)
+                  (coe
+                     (\ v5 ->
+                        coe
+                          MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                          (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                          (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3) (coe v5))
+                          (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4) (coe v5))))
+                  (coe du_K_6608 (coe v3) (coe v4)))
+               (coe
+                  MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                  (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                     (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                     (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+               (coe
+                  MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du_step'45''8776''45''10217'_370
+                  (coe
+                     MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_'8764''45'go_40
+                     (coe
+                        MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+                        (coe
+                           MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                           (coe
+                              MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                              (coe
+                                 MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                 (coe
+                                    MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                    (coe
+                                       MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                       (coe v2))))))))
+                  (coe
+                     MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                     (coe v0) (coe v2)
+                     (coe
+                        (\ v5 ->
+                           coe
+                             MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                             (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                             (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3) (coe v5))
+                             (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4) (coe v5))))
+                     (coe du_K_6608 (coe v3) (coe v4)))
+                  (coe
+                     MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                     (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                     (coe
+                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                        (coe v0) (coe v2)
+                        (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+                        (coe du_K_6608 (coe v3) (coe v4)))
+                     (coe
+                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                        (coe v0) (coe v2)
+                        (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4))
+                        (coe du_K_6608 (coe v3) (coe v4))))
+                  (coe
+                     MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                     (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                     (coe
+                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                        (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+                     (coe
+                        MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                        (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+                  (coe
+                     MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du_step'45''8776''45''10216'_372
+                     (coe
+                        MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_'8764''45'go_40
+                        (coe
+                           MAlonzo.Code.Relation.Binary.Structures.d_trans_40
+                           (coe
+                              MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                              (coe
+                                 MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                 (coe
+                                    MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                    (coe
+                                       MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                       (coe
+                                          MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                          (coe v2))))))))
+                     (MAlonzo.Code.Relation.Binary.Structures.d_sym_38
+                        (coe
+                           MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                           (coe
+                              MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                              (coe
+                                 MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                 (coe
+                                    MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                    (coe
+                                       MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                       (coe v2)))))))
+                     (coe
+                        MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                        (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                           (coe v0) (coe v2)
+                           (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+                           (coe du_K_6608 (coe v3) (coe v4)))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                           (coe v0) (coe v2)
+                           (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4))
+                           (coe du_K_6608 (coe v3) (coe v4))))
+                     (coe
+                        MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                        (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                           (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                           (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+                     (coe
+                        MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                        (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                           (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                           (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4)))
+                     (coe
+                        MAlonzo.Code.Relation.Binary.Reasoning.Syntax.du__'8718'_494
+                        (coe
+                           MAlonzo.Code.Relation.Binary.Reasoning.Base.Single.du_stop_54
+                           (coe
+                              MAlonzo.Code.Relation.Binary.Structures.d_refl_36
+                              (coe
+                                 MAlonzo.Code.Algebra.Structures.d_isEquivalence_188
+                                 (coe
+                                    MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                                    (coe
+                                       MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                                       (coe
+                                          MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                          (coe
+                                             MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                             (coe v2))))))))
+                        (coe
+                           MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                           (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                           (coe
+                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                              (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+                           (coe
+                              MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                              (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4))))
+                     (coe
+                        MAlonzo.Code.Algebra.Structures.d_'8729''45'cong_190
+                        (MAlonzo.Code.Algebra.Structures.d_isMagma_498
+                           (coe
+                              MAlonzo.Code.Algebra.Structures.d_isSemigroup_724
+                              (coe
+                                 MAlonzo.Code.Algebra.Structures.d_isMonoid_776
+                                 (coe
+                                    MAlonzo.Code.Class.CommutativeMonoid.Core.d_isCommutativeMonoid_34
+                                    (coe v2)))))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                           (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v3))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                           (coe v0) (coe v2)
+                           (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+                           (coe
+                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.d_unions_224
+                                 (MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 erased
+                                 (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_listing_244
+                                       (MAlonzo.Code.Axiom.Set.d_th_1516
+                                          (coe
+                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                       erased
+                                       (coe
+                                          MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                          (coe
+                                             MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                             (coe
+                                                MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                   (coe
+                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                erased erased
+                                                (\ v5 ->
+                                                   MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                     (coe v5))
+                                                (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                   (coe v3))))
+                                          (coe
+                                             MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                             (coe
+                                                MAlonzo.Code.Class.IsSet.du_dom_588
+                                                (coe
+                                                   MAlonzo.Code.Axiom.Set.d_th_1516
+                                                   (coe
+                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                                (coe v4))
+                                             (coe
+                                                MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16))))))))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515'''_1468
+                           (coe v0) (coe v1) (coe v2) (coe (\ v5 -> v5)) (coe v4))
+                        (coe
+                           MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum''_1474
+                           (coe v0) (coe v2)
+                           (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4))
+                           (coe
+                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.d_unions_224
+                                 (MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 erased
+                                 (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_listing_244
+                                       (MAlonzo.Code.Axiom.Set.d_th_1516
+                                          (coe
+                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                       erased
+                                       (coe
+                                          MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                          (coe
+                                             MAlonzo.Code.Class.IsSet.du_dom_588
+                                             (coe
+                                                MAlonzo.Code.Axiom.Set.d_th_1516
+                                                (coe
+                                                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                             (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                             (coe v3))
+                                          (coe
+                                             MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                             (coe
+                                                MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                (coe
+                                                   MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                   (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                      (coe
+                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                   erased erased
+                                                   (\ v5 ->
+                                                      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                        (coe v5))
+                                                   (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                      (coe v4))))
+                                             (coe
+                                                MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16))))))))
+                        (coe
+                           du_indexedSum'7515''''45'keys_6496 (coe v0) (coe v1) (coe v2)
+                           (coe v3)
+                           (coe
+                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.d_unions_224
+                                 (MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 erased
+                                 (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_listing_244
+                                       (MAlonzo.Code.Axiom.Set.d_th_1516
+                                          (coe
+                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                       erased
+                                       (coe
+                                          MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                          (coe
+                                             MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                             (coe
+                                                MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                   (coe
+                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                erased erased
+                                                (\ v5 ->
+                                                   MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                     (coe v5))
+                                                (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                   (coe v3))))
+                                          (coe
+                                             MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                             (coe
+                                                MAlonzo.Code.Class.IsSet.du_dom_588
+                                                (coe
+                                                   MAlonzo.Code.Axiom.Set.d_th_1516
+                                                   (coe
+                                                      MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                                (coe v4))
+                                             (coe
+                                                MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
+                           (coe
+                              MAlonzo.Code.Axiom.Set.Properties.du_'8746''45''8838''737'_956
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                 (coe
+                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                              (coe
+                                 MAlonzo.Code.Class.IsSet.du_dom_588
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3))
+                              (coe
+                                 MAlonzo.Code.Class.IsSet.du_dom_588
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v4))))
+                        (coe
+                           du_indexedSum'7515''''45'keys_6496 (coe v0) (coe v1) (coe v2)
+                           (coe v4)
+                           (coe
+                              MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.d_unions_224
+                                 (MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 erased
+                                 (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                    (coe
+                                       MAlonzo.Code.Axiom.Set.d_listing_244
+                                       (MAlonzo.Code.Axiom.Set.d_th_1516
+                                          (coe
+                                             MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                       erased
+                                       (coe
+                                          MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                          (coe
+                                             MAlonzo.Code.Class.IsSet.du_dom_588
+                                             (coe
+                                                MAlonzo.Code.Axiom.Set.d_th_1516
+                                                (coe
+                                                   MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                             (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596)
+                                             (coe v3))
+                                          (coe
+                                             MAlonzo.Code.Agda.Builtin.List.C__'8759'__22
+                                             (coe
+                                                MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                (coe
+                                                   MAlonzo.Code.Axiom.Set.d_replacement_236
+                                                   (MAlonzo.Code.Axiom.Set.d_th_1516
+                                                      (coe
+                                                         MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                                   erased erased
+                                                   (\ v5 ->
+                                                      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                        (coe v5))
+                                                   (MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28
+                                                      (coe v4))))
+                                             (coe
+                                                MAlonzo.Code.Agda.Builtin.List.C_'91''93'_16)))))))
+                           (coe
+                              MAlonzo.Code.Axiom.Set.Properties.du_'8746''45''8838''691'_958
+                              (coe
+                                 MAlonzo.Code.Axiom.Set.d_th_1516
+                                 (coe
+                                    MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                              (coe
+                                 MAlonzo.Code.Class.IsSet.du_dom_588
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v4))
+                              (coe
+                                 MAlonzo.Code.Class.IsSet.du_dom_588
+                                 (coe
+                                    MAlonzo.Code.Axiom.Set.d_th_1516
+                                    (coe
+                                       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+                                 (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v3))))))
+                  (coe
+                     du_indexedSumL'45''9671'_6050 (coe v2)
+                     (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3))
+                     (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4))
+                     (coe du_elements_5918 (coe v0) (coe du_K_6608 (coe v3) (coe v4)))))
+               (coe
+                  du_indexedSumL'45'cong_6032 (coe v2)
+                  (coe
+                     du_'8746''8314''45'at_5718 (coe v0) (coe v2) (coe v3) (coe v4))
+                  (coe
+                     (\ v5 ->
+                        coe
+                          MAlonzo.Code.Class.Semigroup.Core.d__'9671'__16
+                          (MAlonzo.Code.Class.CommutativeMonoid.Core.d_semigroup_30 (coe v2))
+                          (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v3) (coe v5))
+                          (coe du_lookup'7504'ε_6272 (coe v0) (coe v2) (coe v4) (coe v5))))
+                  (coe
+                     du_'8746''8314''45'at'8776'_6512 (coe v0) (coe v2) (coe v3)
+                     (coe v4))
+                  (coe du_elements_5918 (coe v0) (coe du_K_6608 (coe v3) (coe v4)))))
+            (coe
+               du_indexedSum'7515''''45'mapFromFun_6438 (coe v0) (coe v1) (coe v2)
+               (coe
+                  du_'8746''8314''45'at_5718 (coe v0) (coe v2) (coe v3) (coe v4))
+               (coe du_K_6608 (coe v3) (coe v4))))
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_indexedSum'7515''''45'cong_1522
+            v0 v2 v1 (\ v5 -> v5)
+            (coe
+               MAlonzo.Code.Axiom.Set.Map.Dec.du__'8746''8314'__584
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8
+               v2 v0 v3 v4)
+            (coe
+               du__'8746''8314''7503'__5762 (coe v0) (coe v2) (coe v3) (coe v4))
+            (coe
+               du_'8746''8314''8801''7504''8746''8314''7503'_5830 (coe v0)
+               (coe v2) (coe v3) (coe v4))))
+-- abstract-set-theory.Axiom.Set.Map.Extra._._.K
+d_K_6608 ::
+  () ->
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Class.CommutativeMonoid.Core.T_CommutativeMonoid_12 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
+d_K_6608 ~v0 ~v1 ~v2 ~v3 ~v4 v5 v6 = du_K_6608 v5 v6
+du_K_6608 ::
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 -> [AgdaAny]
+du_K_6608 v0 v1
+  = coe
+      MAlonzo.Code.Axiom.Set.du__'8746'__708
+      (coe
+         MAlonzo.Code.Axiom.Set.d_th_1516
+         (coe
+            MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+      (coe
+         MAlonzo.Code.Class.IsSet.du_dom_588
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v0))
+      (coe
+         MAlonzo.Code.Class.IsSet.du_dom_588
+         (coe
+            MAlonzo.Code.Axiom.Set.d_th_1516
+            (coe
+               MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.d_List'45'Model'7496'_8))
+         (coe MAlonzo.Code.Class.IsSet.du_IsSet'45'Map_596) (coe v1))
