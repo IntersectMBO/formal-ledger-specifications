@@ -131,6 +131,11 @@ module _ {A : Type} ⦃ _ : DecEq A ⦄ where
     trans (indexedSumᵐ-∪ˡ-∪ˡᶠ m m')
           (indexedSumᵐ-∪ {X = m ᶠᵐ} {m' ᶠᵐ} {f = proj₂} disj)
 
+  -- The coin total of an additive union is the sum of the totals; for `Coin` the
+  -- monoid's `_≈_` is `_≡_`.
+  getCoin-∪⁺ : (m m' : A ⇀ Coin) → getCoin (m ∪⁺ m') ≡ getCoin m + getCoin m'
+  getCoin-∪⁺ = indexedSumᵛ'-∪⁺
+
   open import Axiom.Set.Properties th
   open import Relation.Binary using (IsEquivalence)
 
