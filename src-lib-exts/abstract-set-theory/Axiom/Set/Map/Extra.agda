@@ -805,3 +805,65 @@ opaque
 
   ∈-setToList : ∀ {A : Type} {X : ℙ A} {a : A} → a ∈ X ⇔ a ∈ˡ setToList X
   ∈-setToList {X = X} = proj₂ (finiteness X)
+
+
+-- Additive union, key by key
+
+-- agda-sets defines `d₁ ∪⁺ d₂` by `unionWith`, which reaches the value at a key only
+-- through a proof that the key is in `dom d₁ ∪ dom d₂`.  The map `d₁ ∪⁺ᵏ d₂` below is
+-- the same map, built as the graph of a total function on those keys; it agrees with
+-- `d₁ ∪⁺ d₂` exactly, for every commutative monoid (`∪⁺≡ᵐ∪⁺ᵏ`).
+
+-- The pairs of a map built from a function are the points of the function's graph.
+∈-mapFromFun : {A B : Type} {f : A → B} {X : ℙ A} {k : A} {v : B}
+  → (k , v) ∈ mapFromFun f X ˢ ⇔ (k ∈ X × v ≡ f k)
+∈-mapFromFun {f = f} {X} {k} {v} = mk⇔ ⊆-dir ⊇-dir
+  where
+  ⊆-dir : (k , v) ∈ mapFromFun f X ˢ → k ∈ X × v ≡ f k
+  ⊆-dir kv∈ with from ∈-map kv∈
+  ... | _ , refl , kk∈ with from ∈-map kk∈
+  ... | _ , refl , k∈ = k∈ , refl
+
+  ⊇-dir : k ∈ X × v ≡ f k → (k , v) ∈ mapFromFun f X ˢ
+  ⊇-dir (k∈ , refl) = to ∈-map (_ , refl , to ∈-map (_ , refl , k∈))
+
+module _ {A V : Type} ⦃ _ : DecEq A ⦄ ⦃ _ : CommutativeMonoid 0ℓ 0ℓ V ⦄ where
+
+  -- The value of `d₁ ∪⁺ d₂` at a key, decided as `unionThese` decides it, and `ε` at a
+  -- key of neither map.
+  ∪⁺-at : A ⇀ V → A ⇀ V → A → V
+  ∪⁺-at d₁ d₂ k with k ∈? dom d₁ | k ∈? dom d₂
+  ... | yes k∈₁ | yes k∈₂ = proj₁ (from dom∈ k∈₁) ◇ proj₁ (from dom∈ k∈₂)
+  ... | yes k∈₁ | no  _   = proj₁ (from dom∈ k∈₁)
+  ... | no  _   | yes k∈₂ = proj₁ (from dom∈ k∈₂)
+  ... | no  _   | no  _   = ε
+
+  -- Additive union, key by key: the graph of `∪⁺-at d₁ d₂` on the keys of both maps.
+  _∪⁺ᵏ_ : A ⇀ V → A ⇀ V → A ⇀ V
+  d₁ ∪⁺ᵏ d₂ = mapFromFun (∪⁺-at d₁ d₂) (dom d₁ ∪ dom d₂)
+
+  -- Where `∥_∪⁺_∥` reaches a value through a membership proof, `∪⁺-at` computes it.
+  ∥∪⁺∥≡∪⁺-at : (d₁ d₂ : A ⇀ V) {k : A} (k∈ : k ∈ dom d₁ ∪ dom d₂)
+             → ∥ d₁ ∪⁺ d₂ ∥ k∈ ≡ ∪⁺-at d₁ d₂ k
+  ∥∪⁺∥≡∪⁺-at d₁ d₂ {k} k∈ with k ∈? dom d₁ | k ∈? dom d₂
+  ... | yes _  | yes _  = refl
+  ... | yes _  | no  _  = refl
+  ... | no  _  | yes _  = refl
+  ... | no k∉₁ | no k∉₂ = ⊥-elim ([ k∉₁ , k∉₂ ]′ (from ∈-∪ k∈))
+
+  -- The two definitions agree exactly, for every commutative monoid.
+  ∪⁺≡ᵐ∪⁺ᵏ : (d₁ d₂ : A ⇀ V) → d₁ ∪⁺ d₂ ≡ᵐ d₁ ∪⁺ᵏ d₂
+  ∪⁺≡ᵐ∪⁺ᵏ d₁ d₂ = (λ {kv} → ⊆-dir {kv}) , ⊇-dir
+    where
+    K = dom d₁ ∪ dom d₂
+
+    ⊆-dir : ∀ {(k , v) : A × V} → (k , v) ∈ (d₁ ∪⁺ d₂) ˢ → (k , v) ∈ (d₁ ∪⁺ᵏ d₂) ˢ
+    ⊆-dir {k , v} kv∈ with from ∈-map kv∈
+    ... | (_ , k∈) , refl , _ =
+      from (∈-mapFromFun {f = ∪⁺-at d₁ d₂} {K}) (k∈ , ∥∪⁺∥≡∪⁺-at d₁ d₂ k∈)
+
+    ⊇-dir : ∀ {(k , v) : A × V} → (k , v) ∈ (d₁ ∪⁺ᵏ d₂) ˢ → (k , v) ∈ (d₁ ∪⁺ d₂) ˢ
+    ⊇-dir {k , v} kv∈ with to (∈-mapFromFun {f = ∪⁺-at d₁ d₂} {K}) kv∈
+    ... | k∈ , refl with from ∈-map (incl-set-proj₁⊇ k∈)
+    ... | (_ , k∈′) , refl , kk∈ =
+      subst (λ u → (k , u) ∈ (d₁ ∪⁺ d₂) ˢ) (∥∪⁺∥≡∪⁺-at d₁ d₂ k∈′) (to ∈-map (_ , refl , kk∈))
