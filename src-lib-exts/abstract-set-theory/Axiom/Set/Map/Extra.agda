@@ -181,6 +181,21 @@ module _  {A B : Type}
     ∥∪⁺∥≡lu◇lu' kv∈ with ∥∪⁺∥≡lu◇lu (∪⁺-dom∪ kv∈)
     ... | k∈′ , v≡ = trans fold-irrelevance v≡
 
+    -- A property of `∥ m₁ ∪⁺ m₂ ∥ k∈` follows from one proof for each place `k` can lie.
+    -- The case split happens here, once, against the abstract goal `R`; a proof that
+    -- uses this needs no `with` of its own, whose abstraction over a large context is
+    -- slow to check.
+    ∥∪⁺∥-cases : {m₁ m₂ : A ⇀ B} (k∈ : k ∈ dom m₁ ∪ dom m₂) (R : B → Type)
+               → ((k∈₁ : k ∈ dom m₁) (k∈₂ : k ∈ dom m₂) → R (lookupᵐ∈ m₁ k∈₁ ◇ lookupᵐ∈ m₂ k∈₂))
+               → ((k∈₁ : k ∈ dom m₁) → k ∉ dom m₂ → R (lookupᵐ∈ m₁ k∈₁))
+               → (k ∉ dom m₁ → (k∈₂ : k ∈ dom m₂) → R (lookupᵐ∈ m₂ k∈₂))
+               → R (∥ m₁ ∪⁺ m₂ ∥ k∈)
+    ∥∪⁺∥-cases {k = k} {m₁} {m₂} k∈ R both left right with k ∈? dom m₁ | k ∈? dom m₂
+    ... | yes k∈₁ | yes k∈₂ = both k∈₁ k∈₂
+    ... | yes k∈₁ | no  k∉₂ = left k∈₁ k∉₂
+    ... | no  k∉₁ | yes k∈₂ = right k∉₁ k∈₂
+    ... | no  k∉₁ | no  k∉₂ = ⊥-elim ([ k∉₁ , k∉₂ ]′ (from ∈-∪ k∈))
+
 
     ------------------------------------------------------------------------------------------------
 
@@ -430,52 +445,52 @@ module _  {A B : Type}
     ∪⁺-filter-lookup≡ m₁ m₂ {a} {b} ab∈' a∈ a∉ =
       proj₂ m₁ (from ∈-filter (∪⁺-filter m₁ m₂ ab∈' a∈ a∉) .proj₂) (from dom∈ a∈ .proj₂)
 
-    ∈-∪⁺-filterˡ  : {m₁ m₂ : A ⇀ B} → (k , v) ∈ filterᵐ P′ m₁ ∪⁺ filterᵐ P′ m₂
-                  → (k∈∪dom : k ∈ dom m₁ ∪ dom m₂) → k ∈ dom (m₁ ∪⁺ m₂)
-                  → These (k ∈ dom(filterᵐ P′ m₁)) (k ∈ dom(filterᵐ P′ m₂))
-                  → v ≡ ∥ m₁ ∪⁺ m₂ ∥ k∈∪dom
-
-    ∈-∪⁺-filterˡ {k = k} {v} {m₁}{m₂} kv∈′ k∈∪dom k∈dom∪⁺ (this k∈m₁′) with k ∈? dom m₁ | k ∈? dom m₂
-    ... | no ∉₁ | _ = ⊥-elim $ ∉₁ $ to dom∈ ( from dom∈ k∈m₁′ .proj₁
-                                            , from ∈-filter (proj₂ $ from dom∈ k∈m₁′) .proj₂ )
-    ... | yes ∈₁ | no  ∉₂ = trans (∪⁺-filter-lookup≡ m₁ m₂ kv∈′ ∈₁ ∉₂) (lookupᵐ∈≡ m₁)
-    ... | yes ∈₁ | yes ∈₂ = begin
-      v                                         ≡⟨ ∪⁺-unique-val (∪⁺-dom∪ kv∈′) kv∈′ ⟩
-      ∥ m₁′ ∪⁺ m₂′ ∥ _                          ≡⟨ ∥∪⁺∥≡lu◇lu' kv∈′ ⟩
-      lookupᵐ∈ m₁′ k∈m₁′ ◇ lookupᵐ∈ m₂′ k∈m₂′   ≡˘⟨ cong (lookupᵐ∈ m₁′ k∈m₁′ ◇_)
-                                                         (lookup≡lookup-filter m₂ ∈₂ k∈m₂′) ⟩
-      lookupᵐ∈ m₁′ k∈m₁′ ◇ lookupᵐ∈ m₂ ∈₂       ≡˘⟨ cong (_◇ lookupᵐ∈ m₂ ∈₂)
-                                                         (lookup≡lookup-filter m₁ ∈₁ k∈m₁′) ⟩
-      lookupᵐ∈ m₁ ∈₁ ◇ lookupᵐ∈ m₂ ∈₂           ∎
+    -- The value at a key the first filtered map holds, by `∥∪⁺∥-cases`.
+    ∈-∪⁺-filter-this : {m₁ m₂ : A ⇀ B} → (k , v) ∈ filterᵐ P′ m₁ ∪⁺ filterᵐ P′ m₂
+                     → (k∈∪dom : k ∈ dom m₁ ∪ dom m₂) → k ∈ dom (filterᵐ P′ m₁)
+                     → v ≡ ∥ m₁ ∪⁺ m₂ ∥ k∈∪dom
+    ∈-∪⁺-filter-this {k = k} {v} {m₁} {m₂} kv∈′ k∈∪dom k∈m₁′ =
+      ∥∪⁺∥-cases {m₁ = m₁} {m₂} k∈∪dom (v ≡_) both left right
+      where
+      both : (∈₁ : k ∈ dom m₁) (∈₂ : k ∈ dom m₂) → v ≡ lookupᵐ∈ m₁ ∈₁ ◇ lookupᵐ∈ m₂ ∈₂
+      both ∈₁ ∈₂ = begin
+        v
+          ≡⟨ ∪⁺-unique-val {m₁ = filterᵐ P′ m₁} {filterᵐ P′ m₂} k∈∪f kv∈′ ⟩
+        ∥ (filterᵐ P′ m₁) ∪⁺ (filterᵐ P′ m₂) ∥ (∈-incl-set k∈∪f .proj₁)
+          ≡⟨ ∥∪⁺∥≡lu◇lu' {m₁ = filterᵐ P′ m₁} {filterᵐ P′ m₂} kv∈′ {k∈m₁′} {k∈m₂′} ⟩
+        lookupᵐ∈ (filterᵐ P′ m₁) k∈m₁′ ◇ lookupᵐ∈ (filterᵐ P′ m₂) k∈m₂′
+          ≡˘⟨ cong (lookupᵐ∈ (filterᵐ P′ m₁) k∈m₁′ ◇_) (lookup≡lookup-filter m₂ ∈₂ k∈m₂′) ⟩
+        lookupᵐ∈ (filterᵐ P′ m₁) k∈m₁′ ◇ lookupᵐ∈ m₂ ∈₂
+          ≡˘⟨ cong (_◇ lookupᵐ∈ m₂ ∈₂) (lookup≡lookup-filter m₁ ∈₁ k∈m₁′) ⟩
+        lookupᵐ∈ m₁ ∈₁ ◇ lookupᵐ∈ m₂ ∈₂
+          ∎
         where
         open ≡-Reasoning
-        m₁′ m₂′ : A ⇀ B
-        m₁′ = filterᵐ P′ m₁
-        m₂′ = filterᵐ P′ m₂
-
         k∈m₂′ : k ∈ dom (filterᵐ P′ m₂)
         k∈m₂′ = ∈-dom-filterʳ m₂ (proj₁ (∈-dom-filterˡ m₁ k∈m₁′) , ∈₂)
 
-    ∈-∪⁺-filterˡ {k = k} {v = v} {m₁ = m₁} {m₂} kv∈′ k∈∪dom₁₂ k∈dom∪₁₂ (that k∈m₂′)
-      = trans v≡m₂m₁ ∪⁺-comm-val
-        where
-        v≡m₂m₁ : v ≡ ∥ m₂ ∪⁺ m₁ ∥ _
-        v≡m₂m₁ = ∈-∪⁺-filterˡ (∪⁺-comm-⊆ kv∈′)
-                              (proj₁ (∪-comm (dom m₁) (dom m₂)) k∈∪dom₁₂)
-                              (dom⊆ ∪⁺-comm-⊆ k∈dom∪₁₂) (this k∈m₂′)
+        k∈∪f : k ∈ dom (filterᵐ P′ m₁) ∪ dom (filterᵐ P′ m₂)
+        k∈∪f = ∪⁺-dom∪ {m = filterᵐ P′ m₁} {filterᵐ P′ m₂} kv∈′
 
-    ∈-∪⁺-filterˡ {k = k} {v = v} {m₁ = m₁} {m₂} kv∈′ k∈∪dom k∈dom∪⁺ (these k∈m₁′ k∈m₂′)
-      with k ∈? dom m₁ | k ∈? dom m₂
-    ... | no ∉₁ | _ = ⊥-elim $ ∉₁ $ to dom∈ ( from dom∈ k∈m₁′ .proj₁
-                                            , from ∈-filter (proj₂ $ from dom∈ k∈m₁′) .proj₂ )
-    ... | yes ∈₁ | no  ∉₂ = trans (∪⁺-filter-lookup≡ m₁ m₂ kv∈′ ∈₁ ∉₂) (lookupᵐ∈≡ m₁)
-    ... | yes ∈₁ | yes ∈₂ = let open ≡-Reasoning; m₁′ = filterᵐ P′ m₁; m₂′ = filterᵐ P′ m₂ in
-      begin
-      v                                    ≡⟨ ∪⁺-unique-val (∪⁺-dom∪ kv∈′) kv∈′ ⟩
-      ∥ m₁′ ∪⁺ m₂′ ∥ _                     ≡⟨ ∥∪⁺∥≡lu◇lu' kv∈′ ⟩
-      lookupᵐ∈ m₁′ _ ◇ lookupᵐ∈ m₂′ k∈m₂′  ≡˘⟨ cong (lookupᵐ∈ m₁′ _ ◇_) (lookup≡lookup-filter m₂ ∈₂ _) ⟩
-      lookupᵐ∈ m₁′ k∈m₁′ ◇ lookupᵐ∈ m₂ ∈₂  ≡˘⟨ cong (_◇ lookupᵐ∈ m₂ ∈₂) (lookup≡lookup-filter m₁ ∈₁ _) ⟩
-      lookupᵐ∈ m₁ ∈₁ ◇ lookupᵐ∈ m₂ ∈₂      ∎
+      left : (∈₁ : k ∈ dom m₁) → k ∉ dom m₂ → v ≡ lookupᵐ∈ m₁ ∈₁
+      left ∈₁ ∉₂ = ∪⁺-filter-lookup≡ m₁ m₂ kv∈′ ∈₁ ∉₂
+
+      right : k ∉ dom m₁ → (∈₂ : k ∈ dom m₂) → v ≡ lookupᵐ∈ m₂ ∈₂
+      right ∉₁ _ = ⊥-elim (∉₁ (∈-dom-filter-dom m₁ k∈m₁′))
+
+    ∈-∪⁺-filterˡ  : {m₁ m₂ : A ⇀ B} → (k , v) ∈ filterᵐ P′ m₁ ∪⁺ filterᵐ P′ m₂
+                  → (k∈∪dom : k ∈ dom m₁ ∪ dom m₂)
+                  → These (k ∈ dom(filterᵐ P′ m₁)) (k ∈ dom(filterᵐ P′ m₂))
+                  → v ≡ ∥ m₁ ∪⁺ m₂ ∥ k∈∪dom
+
+    ∈-∪⁺-filterˡ kv∈′ k∈∪dom (this k∈m₁′)    = ∈-∪⁺-filter-this kv∈′ k∈∪dom k∈m₁′
+    ∈-∪⁺-filterˡ kv∈′ k∈∪dom (these k∈m₁′ _) = ∈-∪⁺-filter-this kv∈′ k∈∪dom k∈m₁′
+    ∈-∪⁺-filterˡ {k = k} {v} {m₁} {m₂} kv∈′ k∈∪dom (that k∈m₂′) =
+      trans (∈-∪⁺-filter-this {m₁ = m₂} {m₁} (∪⁺-comm-⊆ kv∈′) k∈∪dom₂₁ k∈m₂′)
+            (∪⁺-comm-val {m₁ = m₂} {m₁} {k∈∪dom₂₁} {k∈∪dom})
+      where
+      k∈∪dom₂₁ : k ∈ dom m₂ ∪ dom m₁
+      k∈∪dom₂₁ = proj₁ (∪-comm (dom m₁) (dom m₂)) k∈∪dom
 
 
     opaque
@@ -516,17 +531,11 @@ module _  {A B : Type}
               k∈m₁m₂ : k ∈ dom m₁ ∪ dom m₂
               k∈m₁m₂ = ∈-∪ .to k∈m₁∨k∈m₂
 
-              k∈m₁m₂⁺ : k ∈ dom (m₁ ∪⁺ m₂)
-              k∈m₁m₂⁺ = ∪dom⊆dom∪⁺ k∈m₁m₂
-
               [kv′∈m₁m₂] : Σ (k ∈ dom m₁ ∪ dom m₂) (λ k∈m₁m₂′ → (k , ∥ m₁ ∪⁺ m₂ ∥ k∈m₁m₂′) ∈ m₁ ∪⁺ m₂)
               [kv′∈m₁m₂] = _ , ∈-map′ (∈-incl-set k∈m₁m₂ .proj₂)
 
               k∈m₁m₂′ : k ∈ dom m₁ ∪ dom m₂
               k∈m₁m₂′  = [kv′∈m₁m₂] .proj₁
-
-              k∈m₁∪⁺m₂ : k ∈ dom (m₁ ∪⁺ m₂)
-              k∈m₁∪⁺m₂  = ∪dom⊆dom∪⁺ k∈m₁m₂′
 
               v′ : B
               v′ = ∥ m₁ ∪⁺ m₂ ∥ k∈m₁m₂′
@@ -535,7 +544,7 @@ module _  {A B : Type}
               kv′∈m₁m₂ = [kv′∈m₁m₂] .proj₂
 
               v=v′ : v ≡ v′
-              v=v′ = ∈-∪⁺-filterˡ kv∈Pm₁Pm₂ k∈m₁m₂′ k∈m₁∪⁺m₂ k∈Pm₁⊕k∈Pm₂
+              v=v′ = ∈-∪⁺-filterˡ kv∈Pm₁Pm₂ k∈m₁m₂′ k∈Pm₁⊕k∈Pm₂
 
               kv∈m₁m₂ : (k , v) ∈ m₁ ∪⁺ m₂
               kv∈m₁m₂ = subst (λ • → (k , •) ∈ m₁ ∪⁺ m₂) (sym v=v′) kv′∈m₁m₂
