@@ -42,6 +42,7 @@ createEnv s = record { slot = s ; treasury = 0 ;
                                ; b = 155381
                                ; minUTxOValue = 0
                                ; poolDeposit = 500000000 -- lovelace
+                               ; minPoolCost = 5000000
                                ; keyDeposit = 500000000 -- lovelace
                                ; monetaryExpansion = mkUnitInterval (+ 3 / 1000)
                                ; treasuryCut = mkUnitInterval (+ 2 / 10)
