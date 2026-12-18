@@ -10,7 +10,8 @@ module abstract-set-theory.Axiom.Set.Map.Extra where
 
 open import abstract-set-theory.FiniteSetTheory renaming (_⊆_ to _⊆ˢ_)
 open Properties using  ( ≡ᵉ-Setoid; ≡ᵉ-isEquivalence; ∪-cong-⊆; ∪-cong; ∪-identityʳ
-                       ; ∪-identityˡ ; filter-⊆; ∪-comm; ∉-∅; Dec-∈-singleton )
+                       ; ∪-identityˡ ; filter-⊆; ∪-comm; ∉-∅; Dec-∈-singleton
+                       ; ∪-⊆ˡ; ∪-⊆ʳ )
 
 open import abstract-set-theory.Prelude
 open import Interface.TypeClasses.HasSubset
@@ -18,7 +19,14 @@ open import Interface.TypeClasses.HasSubset
 import Algebra as Alg
 import Algebra.Structures as AlgStrucs
 
+import Data.List as L
+open import Data.List.Ext.Properties using (∈-dedup)
+import Data.List.Membership.Propositional.Properties as ∈ˡ
+open import Data.List.Properties using (foldr-map)
 open import Data.List.Relation.Unary.Any using (Any)
+open import Data.List.Relation.Unary.Unique.Propositional using (Unique)
+import Data.List.Relation.Unary.Unique.Propositional.Properties as Unique
+open import Data.List.Relation.Unary.Unique.DecPropositional.Properties using (deduplicate-!)
 open import Data.These as These using (These; this; that; these; fold)
 open import Data.Product using (swap)
 open import Data.Sum using () renaming (map to map-⊎)
@@ -812,7 +820,14 @@ opaque
 -- agda-sets defines `d₁ ∪⁺ d₂` by `unionWith`, which reaches the value at a key only
 -- through a proof that the key is in `dom d₁ ∪ dom d₂`.  The map `d₁ ∪⁺ᵏ d₂` below is
 -- the same map, built as the graph of a total function on those keys; it agrees with
--- `d₁ ∪⁺ d₂` exactly, for every commutative monoid (`∪⁺≡ᵐ∪⁺ᵏ`).
+-- `d₁ ∪⁺ d₂` exactly, for every commutative monoid (`∪⁺≡ᵐ∪⁺ᵏ`).  Its total is therefore
+-- a sum over keys, where a sum of pointwise `◇` splits by induction on a list; hence
+-- the total of an additive union is the `◇` of the totals:
+--
+--   indexedSumᵛ'-∪⁺ : ∑[ x ← d₁ ∪⁺ d₂ ] x ≈ ∑[ x ← d₁ ] x ◇ ∑[ x ← d₂ ] x
+--
+-- The equation holds up to the monoid's `_≈_`, not `_≡_`: on two empty maps it says
+-- `ε ≈ ε ◇ ε`.
 
 -- The pairs of a map built from a function are the points of the function's graph.
 ∈-mapFromFun : {A B : Type} {f : A → B} {X : ℙ A} {k : A} {v : B}
@@ -867,3 +882,170 @@ module _ {A V : Type} ⦃ _ : DecEq A ⦄ ⦃ _ : CommutativeMonoid 0ℓ 0ℓ V 
     ... | k∈ , refl with from ∈-map (incl-set-proj₁⊇ k∈)
     ... | (_ , k∈′) , refl , kk∈ =
       subst (λ u → (k , u) ∈ (d₁ ∪⁺ d₂) ˢ) (∥∪⁺∥≡∪⁺-at d₁ d₂ k∈′) (to ∈-map (_ , refl , kk∈))
+
+-- Sums over lists and finite sets.  A sum over a finite set unfolds to a list sum, so
+-- the lemmas on list sums apply to it.
+
+private
+  -- The duplicate-free list of the members of `X` that `finiteness X` provides;
+  -- `indexedSum' f X` unfolds to the list sum of `f` over it.
+  elements : {I : Type} ⦃ _ : DecEq I ⦄ → ℙ I → List I
+  elements X = deduplicate _≟_ (proj₁ (finiteness X))
+
+  -- `elements X` lists exactly the members of `X`.
+  ∈-elements : {I : Type} ⦃ _ : DecEq I ⦄ {X : ℙ I} {a : I} → a ∈ X ⇔ a ∈ˡ elements X
+  ∈-elements {X = X} = mk⇔ (to ∈-dedup ∘ to (proj₂ (finiteness X)))
+                           (from (proj₂ (finiteness X)) ∘ from ∈-dedup)
+
+module _ {V : Type} ⦃ cm : CommutativeMonoid 0ℓ 0ℓ V ⦄ where
+
+  private module CM = Alg.CommutativeMonoid (Conversion.toBundle cm)
+  open CM using (_≈_)
+  open import Algebra.Properties.CommutativeSemigroup CM.commutativeSemigroup using (medial)
+
+  module _ {I : Type} where
+
+    -- List sums respect pointwise `≈`.
+    indexedSumL-cong : {f g : I → V} → (∀ x → f x ≈ g x) → (l : List I)
+                     → indexedSumL f l ≈ indexedSumL g l
+    indexedSumL-cong f≈g []      = CM.refl
+    indexedSumL-cong f≈g (x ∷ l) = CM.∙-cong (f≈g x) (indexedSumL-cong f≈g l)
+
+    -- The list sum of a pointwise `◇` is the `◇` of the two list sums.
+    indexedSumL-◇ : (f g : I → V) (l : List I)
+                  → indexedSumL (λ x → f x ◇ g x) l ≈ indexedSumL f l ◇ indexedSumL g l
+    indexedSumL-◇ f g []      = CM.sym (CM.identityˡ ε)
+    indexedSumL-◇ f g (x ∷ l) = CM.trans (CM.∙-congˡ (indexedSumL-◇ f g l)) (medial _ _ _ _)
+
+    -- Filtering out terms equal to `ε` leaves a list sum unchanged.
+    indexedSumL-filter : {P : I → Type} (P? : ∀ x → Dec (P x)) {f : I → V}
+                       → (∀ x → ¬ P x → f x ≈ ε) → (l : List I)
+                       → indexedSumL f (L.filter P? l) ≈ indexedSumL f l
+    indexedSumL-filter P? h []      = CM.refl
+    indexedSumL-filter P? h (x ∷ l) with P? x
+    ... | yes _ = CM.∙-congˡ (indexedSumL-filter P? h l)
+    ... | no ¬p = CM.trans (indexedSumL-filter P? h l)
+                    (CM.trans (CM.sym (CM.identityˡ _)) (CM.∙-congʳ (CM.sym (h x ¬p))))
+
+  module _ {I : Type} ⦃ _ : DecEq I ⦄ where
+
+    -- A sum over a finite set is the sum over any duplicate-free list of its members.
+    indexedSum'-list : (f : I → V) (X : ℙ I) (l : List I) → Unique l
+                     → (∀ {a} → a ∈ X ⇔ a ∈ˡ l) → indexedSum' f X ≈ indexedSumL f l
+    indexedSum'-list f X l u h =
+      FactorUnique.f-cong' _≈_ (indexedSumL' f) fold-cong↭
+        {l = elements X , deduplicate-! _≟_ _} {l' = l , u}
+        (mk⇔ (to h ∘ from ∈-elements) (to ∈-elements ∘ from h))
+
+    -- Adding members at which `f` is `ε` leaves a sum unchanged.
+    indexedSum'-pad : {f : I → V} {X Y : ℙ I} → Y ⊆ X → (∀ a → a ∉ Y → f a ≈ ε)
+                    → indexedSum' f Y ≈ indexedSum' f X
+    indexedSum'-pad {f} {X} {Y} Y⊆X h =
+      CM.trans (indexedSum'-list f Y (L.filter (_∈? Y) l) uniq mem)
+               (indexedSumL-filter (_∈? Y) h l)
+      where
+      l = elements X
+      uniq = Unique.filter⁺ (_∈? Y) {l} (deduplicate-! _≟_ (proj₁ (finiteness X)))
+      mem : ∀ {a} → a ∈ Y ⇔ a ∈ˡ L.filter (_∈? Y) l
+      mem = mk⇔ (λ a∈ → ∈ˡ.∈-filter⁺ (_∈? Y) (to ∈-elements (Y⊆X a∈)) a∈)
+                (proj₂ ∘ ∈ˡ.∈-filter⁻ (_∈? Y) {xs = l})
+
+-- Sums over maps, as sums over keys.
+
+module _ {A V : Type} ⦃ _ : DecEq A ⦄ ⦃ _ : DecEq V ⦄ ⦃ cm : CommutativeMonoid 0ℓ 0ℓ V ⦄ where
+
+  private module CM = Alg.CommutativeMonoid (Conversion.toBundle cm)
+  open CM using (_≈_)
+
+  -- The value of a map at a key, and `ε` at a key not in its domain.
+  lookupᵐε : A ⇀ V → A → V
+  lookupᵐε m k with k ∈? dom m
+  ... | yes k∈ = proj₁ (from dom∈ k∈)
+  ... | no  _  = ε
+
+  -- At a key in the domain, `lookupᵐε` gives the key's value ...
+  lookupᵐε-∈ : (m : A ⇀ V) {k : A} {v : V} → (k , v) ∈ m ˢ → lookupᵐε m k ≡ v
+  lookupᵐε-∈ m {k} {v} kv∈ with k ∈? dom m
+  ... | yes k∈ = proj₂ m (proj₂ (from dom∈ k∈)) kv∈
+  ... | no  k∉ = ⊥-elim (k∉ (to dom∈ (v , kv∈)))
+
+  -- ... and at a key outside it, `ε`.
+  lookupᵐε-∉ : (m : A ⇀ V) {k : A} → k ∉ dom m → lookupᵐε m k ≡ ε
+  lookupᵐε-∉ m {k} k∉ with k ∈? dom m
+  ... | yes k∈ = ⊥-elim (k∉ k∈)
+  ... | no  _  = refl
+
+  -- A map is the graph of its lookup on its domain.
+  mapFromFun-lookupᵐε : (m : A ⇀ V) → m ≡ᵐ mapFromFun (lookupᵐε m) (dom m)
+  mapFromFun-lookupᵐε m = (λ {kv} → ⊆-dir {kv}) , ⊇-dir
+    where
+    ⊆-dir : ∀ {(k , v) : A × V}
+          → (k , v) ∈ m ˢ → (k , v) ∈ mapFromFun (lookupᵐε m) (dom m) ˢ
+    ⊆-dir {k , v} kv∈ = from (∈-mapFromFun {f = lookupᵐε m} {dom m})
+                             (to dom∈ (v , kv∈) , sym (lookupᵐε-∈ m kv∈))
+
+    ⊇-dir : ∀ {(k , v) : A × V}
+          → (k , v) ∈ mapFromFun (lookupᵐε m) (dom m) ˢ → (k , v) ∈ m ˢ
+    ⊇-dir {k , v} kv∈ with to (∈-mapFromFun {f = lookupᵐε m} {dom m}) kv∈
+    ... | k∈ , refl with from dom∈ k∈
+    ... | w , kw∈ = subst (λ u → (k , u) ∈ m ˢ) (sym (lookupᵐε-∈ m kw∈)) kw∈
+
+  -- Summing over the graph of `f` is summing `f` over its keys.
+  indexedSumᵛ'-mapFromFun : (f : A → V) (X : ℙ A)
+                          → ∑[ x ← mapFromFun f X ] x ≈ indexedSum' f X
+  indexedSumᵛ'-mapFromFun f X =
+    CM.trans (indexedSum'-list proj₂ _ (L.map g (elements X))
+                               (Unique.map⁺ (cong proj₁) (deduplicate-! _≟_ _)) mem)
+             (CM.reflexive (foldr-map _ g ε (elements X)))
+    where
+    g : A → A × V
+    g k = k , f k
+
+    mem : ∀ {k v} → (k , v) ∈ mapFromFun f X ˢ ⇔ (k , v) ∈ˡ L.map g (elements X)
+    mem {k} {v} = mk⇔ ⊆-dir ⊇-dir
+      where
+      ⊆-dir : (k , v) ∈ mapFromFun f X ˢ → (k , v) ∈ˡ L.map g (elements X)
+      ⊆-dir kv∈ with to (∈-mapFromFun {f = f} {X}) kv∈
+      ... | k∈ , refl = ∈ˡ.∈-map⁺ g (to ∈-elements k∈)
+
+      ⊇-dir : (k , v) ∈ˡ L.map g (elements X) → (k , v) ∈ mapFromFun f X ˢ
+      ⊇-dir kv∈ with ∈ˡ.∈-map⁻ g kv∈
+      ... | _ , k∈ , refl = from (∈-mapFromFun {f = f} {X}) (from ∈-elements k∈ , refl)
+
+  -- The total of a map, as a sum over any set of keys that contains its domain.
+  indexedSumᵛ'-keys : (m : A ⇀ V) {X : ℙ A} → dom m ⊆ X
+                    → ∑[ x ← m ] x ≈ indexedSum' (lookupᵐε m) X
+  indexedSumᵛ'-keys m dom⊆X =
+    CM.trans (indexedSumᵛ'-cong {f = id} {x = m} {mapFromFun (lookupᵐε m) (dom m)}
+                                (mapFromFun-lookupᵐε m))
+      (CM.trans (indexedSumᵛ'-mapFromFun (lookupᵐε m) (dom m))
+                (indexedSum'-pad dom⊆X λ _ k∉ → CM.reflexive (lookupᵐε-∉ m k∉)))
+
+  -- Pointwise, `∪⁺-at` is the `◇` of the two lookups, by the monoid's identity laws.
+  ∪⁺-at≈ : (d₁ d₂ : A ⇀ V) (k : A) → ∪⁺-at d₁ d₂ k ≈ lookupᵐε d₁ k ◇ lookupᵐε d₂ k
+  ∪⁺-at≈ d₁ d₂ k with k ∈? dom d₁ | k ∈? dom d₂
+  ... | yes _ | yes _ = CM.refl
+  ... | yes _ | no  _ = CM.sym (CM.identityʳ _)
+  ... | no  _ | yes _ = CM.sym (CM.identityˡ _)
+  ... | no  _ | no  _ = CM.sym (CM.identityˡ ε)
+
+  -- The total of an additive union is the `◇` of the totals.  Over the keys
+  -- `K = dom d₁ ∪ dom d₂`, the total of `d₁ ∪⁺ d₂` is the sum of `∪⁺-at d₁ d₂`, which is
+  -- pointwise the `◇` of the lookups in `d₁` and `d₂`; that sum splits, and each half
+  -- is the total of one map, padded with `ε` off its domain.
+  indexedSumᵛ'-∪⁺ : (d₁ d₂ : A ⇀ V) → ∑[ x ← d₁ ∪⁺ d₂ ] x ≈ ∑[ x ← d₁ ] x ◇ ∑[ x ← d₂ ] x
+  indexedSumᵛ'-∪⁺ d₁ d₂ = begin
+    ∑[ x ← d₁ ∪⁺ d₂ ] x
+      ≈⟨ indexedSumᵛ'-cong {f = id} {x = d₁ ∪⁺ d₂} {d₁ ∪⁺ᵏ d₂} (∪⁺≡ᵐ∪⁺ᵏ d₁ d₂) ⟩
+    ∑[ x ← d₁ ∪⁺ᵏ d₂ ] x
+      ≈⟨ indexedSumᵛ'-mapFromFun (∪⁺-at d₁ d₂) K ⟩
+    indexedSum' (∪⁺-at d₁ d₂) K
+      ≈⟨ indexedSumL-cong (∪⁺-at≈ d₁ d₂) (elements K) ⟩
+    indexedSum' (λ k → lookupᵐε d₁ k ◇ lookupᵐε d₂ k) K
+      ≈⟨ indexedSumL-◇ (lookupᵐε d₁) (lookupᵐε d₂) (elements K) ⟩
+    indexedSum' (lookupᵐε d₁) K ◇ indexedSum' (lookupᵐε d₂) K
+      ≈⟨ CM.∙-cong (indexedSumᵛ'-keys d₁ ∪-⊆ˡ) (indexedSumᵛ'-keys d₂ ∪-⊆ʳ) ⟨
+    ∑[ x ← d₁ ] x ◇ ∑[ x ← d₂ ] x ∎
+    where
+    open SetoidReasoning CM.setoid
+    K = dom d₁ ∪ dom d₂
