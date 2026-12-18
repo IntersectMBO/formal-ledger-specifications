@@ -66,8 +66,10 @@ unquoteDecl DecEq-DepositPurpose = derive-DecEq
 CCHotKeys : Type
 CCHotKeys = Credential ⇀ Maybe Credential
 
-PoolEnv : Type
-PoolEnv = PParams
+record PoolEnv : Type where
+  field
+    epoch  : Epoch
+    pp     : PParams
 
 Pools : Type
 Pools = KeyHash ⇀ StakePoolParams
@@ -322,13 +324,14 @@ instance
   HasCoin-CertState : HasCoin CertState
   HasCoin-CertState .getCoin = rewardsBalance ∘ DStateOf
 
-  unquoteDecl HasCast-CertEnv HasCast-DState HasCast-PState HasCast-GState HasCast-CertState HasCast-DelegEnv = derive-HasCast
+  unquoteDecl HasCast-CertEnv HasCast-DState HasCast-PState HasCast-GState HasCast-CertState HasCast-DelegEnv HasCast-PoolEnv = derive-HasCast
     (   (quote CertEnv , HasCast-CertEnv)
     ∷   (quote DState , HasCast-DState)
     ∷   (quote PState , HasCast-PState)
     ∷   (quote GState , HasCast-GState)
     ∷   (quote CertState , HasCast-CertState)
-    ∷ [ (quote DelegEnv , HasCast-DelegEnv) ])
+    ∷   (quote DelegEnv , HasCast-DelegEnv)
+    ∷ [ (quote PoolEnv , HasCast-PoolEnv) ])
 
 private variable
   rwds rewards           : Rewards
@@ -348,7 +351,7 @@ private variable
   mc          : Maybe Credential
   delegatees  : ℙ Credential
   dCert       : DCert
-  e           : Epoch
+  e e'        : Epoch
   vs          : List GovVote
   kh          : KeyHash
   mkh         : Maybe KeyHash
@@ -494,7 +497,7 @@ data _⊢_⇀⦇_,POOL⦈_ : PoolEnv → PState → DCert → PState → Type wh
      in
     ∙ pp .minPoolCost ≤ poolParams .StakePoolParams.cost
     ────────────────────────────────
-    pp ⊢ ⟦ pools
+    ⟦ e , pp ⟧ ⊢ ⟦ pools
          , fPools
          , retiring
          ⟧ ⇀⦇ regpool kh poolParams ,POOL⦈ ⟦
@@ -504,14 +507,16 @@ data _⊢_⇀⦇_,POOL⦈_ : PoolEnv → PState → DCert → PState → Type wh
          ⟧
 
   POOL-retirepool :
+    ∙ e < e'
+    ∙ e' ≤ e + pp .Emax
     ────────────────────────────────
-    pp ⊢ ⟦ pools
+    ⟦ e , pp ⟧ ⊢ ⟦ pools
          , fPools
          , retiring
-         ⟧ ⇀⦇ retirepool kh e ,POOL⦈ ⟦
+         ⟧ ⇀⦇ retirepool kh e' ,POOL⦈ ⟦
            pools
          , fPools
-         , ❴ kh , e ❵ ∪ˡ retiring
+         , ❴ kh , e' ❵ ∪ˡ retiring
          ⟧
 ```
 
@@ -556,7 +561,7 @@ data _⊢_⇀⦇_,CERT⦈_  : CertEnv → CertState → DCert → CertState → 
       ⟦ e , pp , vs , wdrls , cc ⟧ ⊢ ⟦ stᵈ , stᵖ , stᵍ ⟧ ⇀⦇ dCert ,CERT⦈ ⟦ stᵈ' , stᵖ , stᵍ ⟧
 
   CERT-pool :
-    ∙ pp ⊢ stᵖ ⇀⦇ dCert ,POOL⦈ stᵖ'
+    ∙ ⟦ e , pp ⟧ ⊢ stᵖ ⇀⦇ dCert ,POOL⦈ stᵖ'
       ────────────────────────────────
       ⟦ e , pp , vs , wdrls , cc ⟧ ⊢ ⟦ stᵈ , stᵖ , stᵍ ⟧ ⇀⦇ dCert ,CERT⦈ ⟦ stᵈ , stᵖ' , stᵍ ⟧
 

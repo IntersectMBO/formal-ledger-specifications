@@ -16,7 +16,7 @@ import MAlonzo.Code.Ledger.Conway.Foreign.Cert              as X
 import MAlonzo.Code.Ledger.Conway.Foreign.Chain             as X
   (ChainState(..), HSBlock(..), chainStep)
 import MAlonzo.Code.Ledger.Conway.Foreign.Certs             as X
-  ( StakePoolParams(..), PState(..), DelegEnv(..), CertEnv(..), DState(..), DCert(..), GState(..), CertState(..)
+  ( StakePoolParams(..), PState(..), DelegEnv(..), PoolEnv(..), CertEnv(..), DState(..), DCert(..), GState(..), CertState(..)
   , delegStep, govCertStep, poolStep, DepositPurpose(..))
 import MAlonzo.Code.Ledger.Conway.Foreign.Enact             as X
   (EnactState(..), EnactEnv(..), enactStep)

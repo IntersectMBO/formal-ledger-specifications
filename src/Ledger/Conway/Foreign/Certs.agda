@@ -42,6 +42,11 @@ instance
     • fieldPrefix "ps"
   Conv-PState = autoConvert PState
 
+  HsTy-PoolEnv = autoHsType PoolEnv
+    ⊣ withConstructor "MkPoolEnv"
+    • fieldPrefix "pe"
+  Conv-PoolEnv = autoConvert PoolEnv
+
 record CertEnv' : Type where
   field
     epoch     : Epoch
@@ -96,7 +101,7 @@ deleg-step = to (compute Computational-DELEG)
 
 {-# COMPILE GHC deleg-step as delegStep #-}
 
-pool-step : HsType (PParams → PState → DCert → ComputationResult String PState)
+pool-step : HsType (PoolEnv → PState → DCert → ComputationResult String PState)
 pool-step = to (compute Computational-POOL)
 
 {-# COMPILE GHC pool-step as poolStep #-}

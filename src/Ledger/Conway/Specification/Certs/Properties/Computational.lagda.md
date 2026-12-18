@@ -64,15 +64,19 @@ instance
     rewrite dec-yes (¿ c ∉ dom (DState.rewards stᵈ) × (d ≡ DelegEnv.pparams de .PParams.keyDeposit ⊎ d ≡ 0) ¿) p .proj₂ = refl
 
   Computational-POOL : Computational _⊢_⇀⦇_,POOL⦈_ String
-  Computational-POOL .computeProof pp stᵖ (regpool c poolParams) =
-    case ¿ pp .PParams.minPoolCost ≤ poolParams .StakePoolParams.cost ¿ of λ where
+  Computational-POOL .computeProof Γ stᵖ (regpool c poolParams) =
+    case ¿ PoolEnv.pp Γ .PParams.minPoolCost ≤ poolParams .StakePoolParams.cost ¿ of λ where
       (yes p) → success (-, POOL-regpool p)
       (no ¬p) → failure (genErrors ¬p)
-  Computational-POOL .computeProof _ _ (retirepool c e) = success (-, POOL-retirepool)
+  Computational-POOL .computeProof Γ stᵖ (retirepool c e') =
+    case ¿ PoolEnv.epoch Γ < e' × e' ≤ PoolEnv.epoch Γ + PoolEnv.pp Γ .PParams.Emax ¿ of λ where
+      (yes p) → success (-, POOL-retirepool p)
+      (no ¬p) → failure (genErrors ¬p)
   Computational-POOL .computeProof _ _ _ = failure "Unexpected certificate in POOL"
-  Computational-POOL .completeness pp stᵖ (regpool c poolParams) _ (POOL-regpool p)
-    rewrite dec-yes (¿ pp .PParams.minPoolCost ≤ poolParams .StakePoolParams.cost ¿) p .proj₂ = refl
-  Computational-POOL .completeness _ _ (retirepool _ _) _ POOL-retirepool = refl
+  Computational-POOL .completeness Γ stᵖ (regpool c poolParams) _ (POOL-regpool p)
+    rewrite dec-yes (¿ PoolEnv.pp Γ .PParams.minPoolCost ≤ poolParams .StakePoolParams.cost ¿) p .proj₂ = refl
+  Computational-POOL .completeness Γ stᵖ (retirepool c e') _ (POOL-retirepool p)
+    rewrite dec-yes (¿ PoolEnv.epoch Γ < e' × e' ≤ PoolEnv.epoch Γ + PoolEnv.pp Γ .PParams.Emax ¿) p .proj₂ = refl
 
   Computational-GOVCERT : Computational _⊢_⇀⦇_,GOVCERT⦈_ String
   Computational-GOVCERT .computeProof ce cs (regdrep c d _) =
@@ -107,7 +111,7 @@ instance
   Computational-CERT : Computational _⊢_⇀⦇_,CERT⦈_ String
   Computational-CERT .computeProof ce cs dCert
     with computeProof ⟦ CertEnv.pp ce , PState.pools (pState cs) , dom (GState.dreps (gState cs)) ⟧ (dState cs) dCert
-       | computeProof (CertEnv.pp ce) (pState cs) dCert | computeProof ce cs dCert
+       | computeProof ⟦ CertEnv.epoch ce , CertEnv.pp ce ⟧ (pState cs) dCert | computeProof ce cs dCert
   ... | success (_ , h) | _               | _               = success (-, CERT-deleg h)
   ... | failure _       | success (_ , h) | _               = success (-, CERT-pool h)
   ... | failure _       | failure _       | success (_ , h) = success (-, CERT-vdel h)
@@ -127,12 +131,12 @@ instance
   ... | success _ | refl = refl
   Computational-CERT .completeness ce cs
     dCert@(regpool c poolParams) cs' (CERT-pool h)
-    with computeProof (CertEnv.pp ce) (pState cs) dCert | completeness _ _ _ _ h
+    with computeProof ⟦ CertEnv.epoch ce , CertEnv.pp ce ⟧ (pState cs) dCert | completeness _ _ _ _ h
   ... | success _ | refl = refl
   Computational-CERT .completeness ce cs
     dCert@(retirepool c e) cs' (CERT-pool h)
-    with completeness _ _ _ _ h
-  ... | refl = refl
+    with computeProof ⟦ CertEnv.epoch ce , CertEnv.pp ce ⟧ (pState cs) dCert | completeness _ _ _ _ h
+  ... | success _ | refl = refl
   Computational-CERT .completeness ce cs
     (regdrep c d an) _ (CERT-vdel (GOVCERT-regdrep p))
     rewrite dec-yes

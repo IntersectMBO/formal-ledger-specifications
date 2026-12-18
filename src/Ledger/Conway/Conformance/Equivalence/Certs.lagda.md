@@ -170,8 +170,8 @@ instance
   DELEGToConf .convⁱ (reg* _ _) (L.DELEG-reg h) = C.DELEG-reg h
 
   POOLToConf : ∀ {pp s dcert s'} → pp L.⊢ s ⇀⦇ dcert ,POOL⦈ s' ⭆ pp C.⊢ s ⇀⦇ dcert ,POOL⦈ s'
-  POOLToConf .convⁱ _ (L.POOL-regpool p) = C.POOL-regpool p
-  POOLToConf .convⁱ _ L.POOL-retirepool  = C.POOL-retirepool
+  POOLToConf .convⁱ _ (L.POOL-regpool p)    = C.POOL-regpool p
+  POOLToConf .convⁱ _ (L.POOL-retirepool p) = C.POOL-retirepool p
 
   GOVCERTToConf : ∀ {Γ s dcert dcerts s'}
                   (open L.CertEnv Γ using (pp))
