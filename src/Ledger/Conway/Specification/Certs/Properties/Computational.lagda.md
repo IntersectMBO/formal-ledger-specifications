@@ -64,10 +64,14 @@ instance
     rewrite dec-yes (¿ c ∉ dom (DState.rewards stᵈ) × (d ≡ DelegEnv.pparams de .PParams.keyDeposit ⊎ d ≡ 0) ¿) p .proj₂ = refl
 
   Computational-POOL : Computational _⊢_⇀⦇_,POOL⦈_ String
-  Computational-POOL .computeProof _ stᵖ (regpool c _) = success (-, POOL-regpool)
+  Computational-POOL .computeProof pp stᵖ (regpool c poolParams) =
+    case ¿ pp .PParams.minPoolCost ≤ poolParams .StakePoolParams.cost ¿ of λ where
+      (yes p) → success (-, POOL-regpool p)
+      (no ¬p) → failure (genErrors ¬p)
   Computational-POOL .computeProof _ _ (retirepool c e) = success (-, POOL-retirepool)
   Computational-POOL .computeProof _ _ _ = failure "Unexpected certificate in POOL"
-  Computational-POOL .completeness _ stᵖ (regpool c _) _ POOL-regpool = refl
+  Computational-POOL .completeness pp stᵖ (regpool c poolParams) _ (POOL-regpool p)
+    rewrite dec-yes (¿ pp .PParams.minPoolCost ≤ poolParams .StakePoolParams.cost ¿) p .proj₂ = refl
   Computational-POOL .completeness _ _ (retirepool _ _) _ POOL-retirepool = refl
 
   Computational-GOVCERT : Computational _⊢_⇀⦇_,GOVCERT⦈_ String
@@ -123,8 +127,8 @@ instance
   ... | success _ | refl = refl
   Computational-CERT .completeness ce cs
     dCert@(regpool c poolParams) cs' (CERT-pool h)
-    with completeness _ _ _ _ h
-  ... | refl = refl
+    with computeProof (CertEnv.pp ce) (pState cs) dCert | completeness _ _ _ _ h
+  ... | success _ | refl = refl
   Computational-CERT .completeness ce cs
     dCert@(retirepool c e) cs' (CERT-pool h)
     with completeness _ _ _ _ h

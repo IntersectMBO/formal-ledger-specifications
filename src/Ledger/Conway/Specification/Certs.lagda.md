@@ -492,6 +492,7 @@ data _⊢_⇀⦇_,POOL⦈_ : PoolEnv → PState → DCert → PState → Type wh
           then ❴ kh , poolParams ❵ ∪ˡ fPools
           else fPools
      in
+    ∙ pp .minPoolCost ≤ poolParams .StakePoolParams.cost
     ────────────────────────────────
     pp ⊢ ⟦ pools
          , fPools
