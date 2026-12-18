@@ -324,20 +324,28 @@ d_indexedSum'7515''''45''8746'_222 ::
    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
 d_indexedSum'7515''''45''8746'_222 = erased
+-- Ledger.Prelude._.getCoin-∪⁺
+d_getCoin'45''8746''8314'_234 ::
+  () ->
+  MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
+  MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
+d_getCoin'45''8746''8314'_234 = erased
 -- Ledger.Prelude._.res-decomp
-d_res'45'decomp_422 ::
+d_res'45'decomp_428 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_res'45'decomp_422 ~v0 v1 v2 v3 = du_res'45'decomp_422 v1 v2 v3
-du_res'45'decomp_422 ::
+d_res'45'decomp_428 ~v0 v1 v2 v3 = du_res'45'decomp_428 v1 v2 v3
+du_res'45'decomp_428 ::
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_res'45'decomp_422 v0 v1 v2
+du_res'45'decomp_428 v0 v1 v2
   = coe
       MAlonzo.Code.Axiom.Set.Properties.du_'8746''45'cong_992
       (coe
@@ -504,16 +512,16 @@ du_res'45'decomp_422 v0 v1 v2
                    MAlonzo.Code.Agda.Builtin.Sigma.C__'44'__32 (coe v5) (coe v4)
             _ -> MAlonzo.RTE.mazUnreachableError))
 -- Ledger.Prelude._.∪ˡsingleton∈dom
-d_'8746''737'singleton'8712'dom_452 ::
+d_'8746''737'singleton'8712'dom_458 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_'8746''737'singleton'8712'dom_452 = erased
+d_'8746''737'singleton'8712'dom_458 = erased
 -- Ledger.Prelude._.∪ˡsingleton∉dom
-d_'8746''737'singleton'8713'dom_470 ::
+d_'8746''737'singleton'8713'dom_476 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
@@ -521,28 +529,28 @@ d_'8746''737'singleton'8713'dom_470 ::
   (MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
    MAlonzo.Code.Data.Irrelevant.T_Irrelevant_20) ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_'8746''737'singleton'8713'dom_470 = erased
+d_'8746''737'singleton'8713'dom_476 = erased
 -- Ledger.Prelude._.∪ˡsingleton0≡
-d_'8746''737'singleton0'8801'_496 ::
+d_'8746''737'singleton0'8801'_502 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   AgdaAny -> MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_'8746''737'singleton0'8801'_496 = erased
+d_'8746''737'singleton0'8801'_502 = erased
 -- Ledger.Prelude._.sumConstZero
-d_sumConstZero_520 ::
+d_sumConstZero_526 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   [AgdaAny] -> MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_sumConstZero_520 = erased
+d_sumConstZero_526 = erased
 -- Ledger.Prelude._._.fin
-d_fin_530 ::
+d_fin_536 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   [AgdaAny] -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-d_fin_530 ~v0 ~v1 v2 = du_fin_530 v2
-du_fin_530 :: [AgdaAny] -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
-du_fin_530 v0
+d_fin_536 ~v0 ~v1 v2 = du_fin_536 v2
+du_fin_536 :: [AgdaAny] -> MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14
+du_fin_536 v0
   = coe
       MAlonzo.Code.QabstractZ45ZsetZ45Ztheory.FiniteSetTheory.du_finiteness_1232
       (coe
@@ -556,66 +564,66 @@ du_fin_530 v0
               (coe (0 :: Integer)))
          v0)
 -- Ledger.Prelude._._.l
-d_l_534 ::
+d_l_540 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   [AgdaAny] -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-d_l_534 ~v0 ~v1 v2 = du_l_534 v2
-du_l_534 :: [AgdaAny] -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
-du_l_534 v0
+d_l_540 ~v0 ~v1 v2 = du_l_540 v2
+du_l_540 :: [AgdaAny] -> [MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14]
+du_l_540 v0
   = coe
-      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe du_fin_530 (coe v0))
+      MAlonzo.Code.Agda.Builtin.Sigma.d_fst_28 (coe du_fin_536 (coe v0))
 -- Ledger.Prelude._._.h
-d_h_540 ::
+d_h_546 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   [AgdaAny] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Function.Bundles.T_Equivalence_1858
-d_h_540 ~v0 ~v1 v2 v3 = du_h_540 v2 v3
-du_h_540 ::
+d_h_546 ~v0 ~v1 v2 v3 = du_h_546 v2 v3
+du_h_546 ::
   [AgdaAny] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Function.Bundles.T_Equivalence_1858
-du_h_540 v0 v1
+du_h_546 v0 v1
   = coe
-      MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe du_fin_530 (coe v0))
+      MAlonzo.Code.Agda.Builtin.Sigma.d_snd_30 (coe du_fin_536 (coe v0))
       v1
 -- Ledger.Prelude._._.all-zero
-d_all'45'zero_544 ::
+d_all'45'zero_550 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   [AgdaAny] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_all'45'zero_544 = erased
+d_all'45'zero_550 = erased
 -- Ledger.Prelude._._.all-zero-dedup
-d_all'45'zero'45'dedup_558 ::
+d_all'45'zero'45'dedup_564 ::
   () ->
   MAlonzo.Code.Class.DecEq.Core.T_DecEq_10 ->
   [AgdaAny] ->
   MAlonzo.Code.Agda.Builtin.Sigma.T_Σ_14 ->
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
   MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_all'45'zero'45'dedup_558 = erased
+d_all'45'zero'45'dedup_564 = erased
 -- Ledger.Prelude.setToList-∈
-d_setToList'45''8712'_568 ::
+d_setToList'45''8712'_574 ::
   () ->
   AgdaAny ->
   [AgdaAny] ->
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
-d_setToList'45''8712'_568 ~v0 ~v1 ~v2 v3
-  = du_setToList'45''8712'_568 v3
-du_setToList'45''8712'_568 ::
+d_setToList'45''8712'_574 ~v0 ~v1 ~v2 v3
+  = du_setToList'45''8712'_574 v3
+du_setToList'45''8712'_574 ::
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34 ->
   MAlonzo.Code.Data.List.Relation.Unary.Any.T_Any_34
-du_setToList'45''8712'_568 v0 = coe v0
+du_setToList'45''8712'_574 v0 = coe v0
 -- Ledger.Prelude.sum-map-+
-d_sum'45'map'45''43'_580 ::
+d_sum'45'map'45''43'_586 ::
   () ->
   (AgdaAny -> Integer) ->
   (AgdaAny -> Integer) ->
   [AgdaAny] -> MAlonzo.Code.Agda.Builtin.Equality.T__'8801'__12
-d_sum'45'map'45''43'_580 = erased
+d_sum'45'map'45''43'_586 = erased
