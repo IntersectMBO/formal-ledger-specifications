@@ -188,11 +188,39 @@ phase-2 scripts paired with their contexts for phase-2 validation. The scripts
 that are needed for validation are retrieved from the transaction using the
 function `credsNeeded`{.AgdaFunction}.
 
-In Dijkstra, the execution of a guard script can require several (including
-none) data. The function `assembleData` accounts for this situation by returning
-a list of lists of data (a list of data is part of the context of a script).
+For each needed credential, `getScript`{.AgdaFunction} finds the script, its
+redeemer and its cost model, and `toScript`{.AgdaFunction} pairs them with the
+script's data.  In Dijkstra, the execution of a guard script can require several
+(including none) data. The function `assembleData` accounts for this situation
+by returning a list of lists of data (a list of data is part of the context of a
+script).
 
 ```agda
+  getScript
+    : PParams → Tx ℓ → ℙ Script → Credential → ScriptPurpose
+    → Maybe (P2Script × Redeemer × ExUnits × CostModel)
+  getScript pp tx allScripts c sp = do
+    script               ← isScriptObj c >>= λ sh → lookupHash sh allScripts >>= toP2Script
+    (reedemer , exUnits) ← indexedRdmrs tx sp
+    costModel            ← lookupᵐ? (PParams.costmdls pp) (language script)
+    return (script , reedemer , exUnits , costModel)
+
+  toScript
+    : PParams → Tx ℓ → UTxO → ℙ Script → ScriptPurpose × Credential
+    → List (P2Script × List Data × ExUnits × CostModel)
+  toScript pp tx utxo allScripts (sp , c) =
+    do (script , reedemer , exUnits , costModel) ← fromMaybe (getScript pp tx allScripts c sp)
+       data′ ← assembleData reedemer sp
+       [ (script , data′ , exUnits , costModel) ]
+    where
+      context : ScriptPurpose → Data
+      context sp = valContext (txInfoForPurpose utxo tx sp) sp
+
+      assembleData : Redeemer → ScriptPurpose → List (List Data)
+      assembleData redeemer sp@(⟦ Spend , txin ⟧ˢᵖ)
+        = [ fromMaybe (getDatumSpend tx utxo txin) ++ (redeemer ∷ [ context sp ]) ]
+      assembleData redeemer sp           = [ redeemer ∷ [ context sp ] ]
+
   collectP2ScriptsWithContext
     : PParams
     → Tx ℓ
@@ -200,30 +228,7 @@ a list of lists of data (a list of data is part of the context of a script).
     → ℙ Script
     → List (P2Script × List Data × ExUnits × CostModel)
   collectP2ScriptsWithContext pp tx utxo allScripts
-    = concat (setToList (mapˢ toScript (credsNeeded utxo tx)))
-    where
-      context : ScriptPurpose → Data
-      context sp = valContext (txInfoForPurpose utxo tx sp) sp
-
-      getScript : Credential → ScriptPurpose → Maybe (P2Script × Redeemer × ExUnits × CostModel)
-      getScript c sp = do
-             script               ← isScriptObj c >>= λ sh → lookupHash sh allScripts >>= toP2Script
-             (reedemer , exUnits) ← indexedRdmrs tx sp
-             costModel            ← lookupᵐ? (PParams.costmdls pp) (language script)
-             return (script , reedemer , exUnits , costModel)
-
-      assembleData : Redeemer → ScriptPurpose → List (List Data)
-      assembleData redeemer sp@(⟦ Spend , txin ⟧ˢᵖ)
-        = [ fromMaybe (getDatumSpend tx utxo txin) ++ (redeemer ∷ [ context sp ]) ]
-      assembleData redeemer sp           = [ redeemer ∷ [ context sp ] ]
-
-      toScript
-        : ScriptPurpose × Credential
-        → List (P2Script × List Data × ExUnits × CostModel)
-      toScript (sp , c) =
-        do (script , reedemer , exUnits , costModel) ← fromMaybe (getScript c sp)
-           data′ ← assembleData reedemer sp
-           [ (script , data′ , exUnits , costModel) ]
+    = concat (setToList (mapˢ (toScript pp tx utxo allScripts) (credsNeeded utxo tx)))
 
 evalP2Scripts : List (P2Script × List Data × ExUnits × CostModel) → Bool
 evalP2Scripts = all (λ (s , d , eu , cm) → ¿ validP2Script cm d eu s ¿ᵇ)
